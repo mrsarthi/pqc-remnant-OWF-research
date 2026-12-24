@@ -1,0 +1,3647 @@
+{
+  "parameters": {
+    "N": 12,
+    "s1": 1,
+    "s2": 2,
+    "steps": 240,
+    "out": "data/baseline.json"
+  },
+  "initial_state": [
+    [
+      0,
+      1
+    ],
+    [
+      6,
+      -1
+    ]
+  ],
+  "trajectory": [
+    {
+      "t": 0,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 1,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 2,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 3,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 4,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 5,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 6,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 7,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 8,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 9,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 10,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 11,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 12,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 13,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 14,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 15,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 16,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 17,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 18,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 19,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 20,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 21,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 22,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 23,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 24,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 25,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 26,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 27,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 28,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 29,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 30,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 31,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 32,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 33,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 34,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 35,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 36,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 37,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 38,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 39,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 40,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 41,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 42,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 43,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 44,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 45,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 46,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 47,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 48,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 49,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 50,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 51,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 52,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 53,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 54,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 55,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 56,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 57,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 58,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 59,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 60,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 61,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 62,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 63,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 64,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 65,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 66,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 67,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 68,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 69,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 70,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 71,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 72,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 73,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 74,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 75,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 76,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 77,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 78,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 79,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 80,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 81,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 82,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 83,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 84,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 85,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 86,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 87,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 88,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 89,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 90,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 91,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 92,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 93,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 94,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 95,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 96,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 97,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 98,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 99,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 100,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 101,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 102,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 103,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 104,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 105,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 106,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 107,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 108,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 109,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 110,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 111,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 112,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 113,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 114,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 115,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 116,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 117,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 118,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 119,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 120,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 121,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 122,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 123,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 124,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 125,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 126,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 127,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 128,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 129,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 130,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 131,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 132,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 133,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 134,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 135,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 136,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 137,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 138,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 139,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 140,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 141,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 142,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 143,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 144,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 145,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 146,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 147,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 148,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 149,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 150,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 151,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 152,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 153,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 154,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 155,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 156,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 157,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 158,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 159,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 160,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 161,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 162,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 163,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 164,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 165,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 166,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 167,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 168,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 169,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 170,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 171,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 172,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 173,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 174,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 175,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 176,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 177,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 178,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 179,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 180,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 181,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 182,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 183,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 184,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 185,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 186,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 187,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 188,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 189,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 190,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 191,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 192,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 193,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 194,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 195,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 196,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 197,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 198,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 199,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 200,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 201,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 202,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 203,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 204,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 205,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 206,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 207,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 208,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 209,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 210,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 211,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 212,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 213,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 214,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 215,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 216,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 217,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 218,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 219,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 220,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 221,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 222,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 223,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 224,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 225,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 226,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 227,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 228,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 229,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 230,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 231,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 232,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 233,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 234,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 235,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 236,
+      "state": [
+        [
+          8,
+          -1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 237,
+      "state": [
+        [
+          9,
+          -1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 238,
+      "state": [
+        [
+          10,
+          -1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 239,
+      "state": [
+        [
+          11,
+          -1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    }
+  ],
+  "cycle": {
+    "transient": 0,
+    "period": 24
+  },
+  "algebraic_attack": {
+    "relative_formula": "r(t) = (r(0) + t*(s1-s2)) mod N",
+    "relative_initial": 6,
+    "relative_velocity": 11,
+    "classification": "finite modular affine recurrence; DEAD for cryptographic hardness"
+  },
+  "symbolic_metrics": {
+    "length": 240,
+    "period": 24,
+    "distinct_symbols": 2,
+    "empirical_entropy_bits": 0.24988229283318544,
+    "block_counts": {
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 8,
+      "8": 9
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "n": 84,
+  "K": 12,
+  "R": 6,
+  "degree": 6,
+  "seed": 120843,
+  "successful_switches_requested": 84000,
+  "solver_time_limit_seconds": 60,
+  "external_execution_limit_seconds": 75,
+  "status": "external execution timed out before Python process returned",
+  "solver_status_captured": false,
+  "result_file_written": false,
+  "interpretation": "No solver outcome is available. Do not count this as a 60-second HiGHS timeout or as evidence of hardness."
+}

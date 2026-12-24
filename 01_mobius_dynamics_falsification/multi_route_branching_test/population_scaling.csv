@@ -1,0 +1,7 @@
+geometry,initial_particles,trials,mean_max_generation_generated,mean_final_survivors,mean_total_pruned,mean_distinct_final_states,final_survivors_min,final_survivors_max,empty_final_population_trials
+mobius,1,100,61.16,5.31,97.6,5.2,0,19,18
+mobius,2,100,105.04,10.72,174.83,10.44,0,26,4
+mobius,4,100,209.54,22.81,364.25,22.04,7,41,0
+cycle,1,100,53.38,5.46,86.16,5.29,0,19,26
+cycle,2,100,110.17,12.2,184.32,12.01,0,26,6
+cycle,4,100,207.82,25.05,354.48,24.39,0,45,1

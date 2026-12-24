@@ -1,0 +1,437 @@
+{
+  "experiment": "Time Remnant Experiment 3 \u2014 Realistic Ed25519 Key Binding Control",
+  "master_seed": 20261219,
+  "cryptography_version": "46.0.4 (runtime checked)",
+  "scope": "Controlled key-binding/search experiment; not integrated with the original particle dynamics.",
+  "public_key_scheme": "Ed25519 public-key derivation from 32-byte seeds",
+  "tests": {
+    "A_known_candidate_histories": {
+      "purpose": "Measure candidate checking when histories are already available.",
+      "results": [
+        {
+          "candidate_count": 16,
+          "genuine_index_zero_based": 6,
+          "public_key_derivations": 7,
+          "expected_checks_uniform_order": 8.5,
+          "recovered_genuine_history": true,
+          "elapsed_seconds": 0.00032390199999099423,
+          "attacker_information": "complete list of candidate histories plus registered public key"
+        },
+        {
+          "candidate_count": 64,
+          "genuine_index_zero_based": 4,
+          "public_key_derivations": 5,
+          "expected_checks_uniform_order": 32.5,
+          "recovered_genuine_history": true,
+          "elapsed_seconds": 0.00015088700001797406,
+          "attacker_information": "complete list of candidate histories plus registered public key"
+        },
+        {
+          "candidate_count": 256,
+          "genuine_index_zero_based": 247,
+          "public_key_derivations": 248,
+          "expected_checks_uniform_order": 128.5,
+          "recovered_genuine_history": true,
+          "elapsed_seconds": 0.015968012000030285,
+          "attacker_information": "complete list of candidate histories plus registered public key"
+        },
+        {
+          "candidate_count": 1024,
+          "genuine_index_zero_based": 379,
+          "public_key_derivations": 380,
+          "expected_checks_uniform_order": 512.5,
+          "recovered_genuine_history": true,
+          "elapsed_seconds": 0.016652870000143594,
+          "attacker_information": "complete list of candidate histories plus registered public key"
+        }
+      ],
+      "interpretation": "The public key identifies the genuine member of a supplied candidate list after at most K ordinary public-key derivations. This is O(K) candidate checking, not recovery of an unknown history from the public key alone."
+    },
+    "B_hidden_history_search": {
+      "purpose": "Measure history search when the history is not supplied but a public signal leaks a known prefix.",
+      "results": [
+        {
+          "history_bits": 8,
+          "signal_leak_bits": 0,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 0,
+          "remaining_search_bits": 8,
+          "candidate_histories_consistent_with_signal": 256,
+          "public_key_derivations": 163,
+          "expected_checks_uniform_order": 128.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.005934399000125268,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 8,
+          "signal_leak_bits": 2,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 2,
+          "remaining_search_bits": 6,
+          "candidate_histories_consistent_with_signal": 64,
+          "public_key_derivations": 7,
+          "expected_checks_uniform_order": 32.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.0002092839999932039,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 8,
+          "signal_leak_bits": 4,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 10,
+          "remaining_search_bits": 4,
+          "candidate_histories_consistent_with_signal": 16,
+          "public_key_derivations": 6,
+          "expected_checks_uniform_order": 8.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.00021994100006850203,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 8,
+          "signal_leak_bits": 6,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 42,
+          "remaining_search_bits": 2,
+          "candidate_histories_consistent_with_signal": 4,
+          "public_key_derivations": 2,
+          "expected_checks_uniform_order": 2.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 6.075999999666237e-05,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 8,
+          "signal_leak_bits": 8,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 96,
+          "remaining_search_bits": 0,
+          "candidate_histories_consistent_with_signal": 1,
+          "public_key_derivations": 1,
+          "expected_checks_uniform_order": 1.0,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 3.0476999882012024e-05,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 12,
+          "signal_leak_bits": 0,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 0,
+          "remaining_search_bits": 12,
+          "candidate_histories_consistent_with_signal": 4096,
+          "public_key_derivations": 231,
+          "expected_checks_uniform_order": 2048.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.04875388599998587,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 12,
+          "signal_leak_bits": 3,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 7,
+          "remaining_search_bits": 9,
+          "candidate_histories_consistent_with_signal": 512,
+          "public_key_derivations": 330,
+          "expected_checks_uniform_order": 256.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.01122850899992045,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 12,
+          "signal_leak_bits": 6,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 50,
+          "remaining_search_bits": 6,
+          "candidate_histories_consistent_with_signal": 64,
+          "public_key_derivations": 39,
+          "expected_checks_uniform_order": 32.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.001280216999930417,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 12,
+          "signal_leak_bits": 9,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 297,
+          "remaining_search_bits": 3,
+          "candidate_histories_consistent_with_signal": 8,
+          "public_key_derivations": 6,
+          "expected_checks_uniform_order": 4.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.00027486200019666285,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 12,
+          "signal_leak_bits": 12,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 1345,
+          "remaining_search_bits": 0,
+          "candidate_histories_consistent_with_signal": 1,
+          "public_key_derivations": 1,
+          "expected_checks_uniform_order": 1.0,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 3.139299997201306e-05,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 16,
+          "signal_leak_bits": 0,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 0,
+          "remaining_search_bits": 16,
+          "candidate_histories_consistent_with_signal": 65536,
+          "public_key_derivations": 64351,
+          "expected_checks_uniform_order": 32768.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 3.6216420169998855,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 16,
+          "signal_leak_bits": 4,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 11,
+          "remaining_search_bits": 12,
+          "candidate_histories_consistent_with_signal": 4096,
+          "public_key_derivations": 3994,
+          "expected_checks_uniform_order": 2048.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.15042013199990834,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 16,
+          "signal_leak_bits": 8,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 228,
+          "remaining_search_bits": 8,
+          "candidate_histories_consistent_with_signal": 256,
+          "public_key_derivations": 162,
+          "expected_checks_uniform_order": 128.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.005947704999925918,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 16,
+          "signal_leak_bits": 12,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 75,
+          "remaining_search_bits": 4,
+          "candidate_histories_consistent_with_signal": 16,
+          "public_key_derivations": 15,
+          "expected_checks_uniform_order": 8.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.0004645530000289,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 16,
+          "signal_leak_bits": 16,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 3736,
+          "remaining_search_bits": 0,
+          "candidate_histories_consistent_with_signal": 1,
+          "public_key_derivations": 1,
+          "expected_checks_uniform_order": 1.0,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 3.132500000901928e-05,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 18,
+          "signal_leak_bits": 0,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 0,
+          "remaining_search_bits": 18,
+          "candidate_histories_consistent_with_signal": 262144,
+          "public_key_derivations": 227070,
+          "expected_checks_uniform_order": 131072.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 8.208364766000159,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 18,
+          "signal_leak_bits": 4,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 7,
+          "remaining_search_bits": 14,
+          "candidate_histories_consistent_with_signal": 16384,
+          "public_key_derivations": 9871,
+          "expected_checks_uniform_order": 8192.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.3713868800000455,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 18,
+          "signal_leak_bits": 9,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 131,
+          "remaining_search_bits": 9,
+          "candidate_histories_consistent_with_signal": 512,
+          "public_key_derivations": 256,
+          "expected_checks_uniform_order": 256.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.009373615000185964,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 18,
+          "signal_leak_bits": 13,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 121,
+          "remaining_search_bits": 5,
+          "candidate_histories_consistent_with_signal": 32,
+          "public_key_derivations": 3,
+          "expected_checks_uniform_order": 16.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.00010277199999109143,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 18,
+          "signal_leak_bits": 18,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 19978,
+          "remaining_search_bits": 0,
+          "candidate_histories_consistent_with_signal": 1,
+          "public_key_derivations": 1,
+          "expected_checks_uniform_order": 1.0,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 3.4453999887773534e-05,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 20,
+          "signal_leak_bits": 0,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 0,
+          "remaining_search_bits": 20,
+          "candidate_histories_consistent_with_signal": 1048576,
+          "public_key_derivations": 68812,
+          "expected_checks_uniform_order": 524288.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 2.6460255580000194,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 20,
+          "signal_leak_bits": 5,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 12,
+          "remaining_search_bits": 15,
+          "candidate_histories_consistent_with_signal": 32768,
+          "public_key_derivations": 2904,
+          "expected_checks_uniform_order": 16384.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.10611988899995595,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 20,
+          "signal_leak_bits": 10,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 383,
+          "remaining_search_bits": 10,
+          "candidate_histories_consistent_with_signal": 1024,
+          "public_key_derivations": 939,
+          "expected_checks_uniform_order": 512.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.03447432600000866,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 20,
+          "signal_leak_bits": 15,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 13187,
+          "remaining_search_bits": 5,
+          "candidate_histories_consistent_with_signal": 32,
+          "public_key_derivations": 27,
+          "expected_checks_uniform_order": 16.5,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 0.0008489580000059505,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        },
+        {
+          "history_bits": 20,
+          "signal_leak_bits": 20,
+          "signal_definition": "the leak_bits most-significant bits of the hidden binary history",
+          "public_signal_prefix": 941394,
+          "remaining_search_bits": 0,
+          "candidate_histories_consistent_with_signal": 1,
+          "public_key_derivations": 1,
+          "expected_checks_uniform_order": 1.0,
+          "recovered_exact_history": true,
+          "elapsed_seconds": 3.129500009890762e-05,
+          "attacker_information": "registered public key, public signal prefix, public history-to-seed encoding and public Ed25519 derivation"
+        }
+      ],
+      "interpretation": "Candidate public-key comparison does not reveal the hidden history without candidate enumeration. The signal reduces the search space from 2^n to 2^(n-leak_bits). This is a deliberately transparent leakage model, not the original remnant transition function."
+    },
+    "precomputation": {
+      "history_bits": 16,
+      "table_entries": 65536,
+      "build_public_key_derivations": 65536,
+      "build_elapsed_seconds": 2.6347248619999846,
+      "per_challenge_lookup_elapsed_seconds": 1.9681999901877134e-05,
+      "recovered_exact_history": true,
+      "interpretation": "Precomputation moves the exhaustive work before the challenge. It does not remove the 2^n build cost; it can amortize that cost across later challenges using the same history domain and derivation."
+    },
+    "repeated_execution_leakage": {
+      "stable_history_case": {
+        "history_bits": 128,
+        "sessions": [
+          {
+            "session": 1,
+            "revealed_32_bit_chunk": 833690220
+          },
+          {
+            "session": 2,
+            "revealed_32_bit_chunk": 3316956604
+          },
+          {
+            "session": 3,
+            "revealed_32_bit_chunk": 3820630035
+          },
+          {
+            "session": 4,
+            "revealed_32_bit_chunk": 441415430
+          }
+        ],
+        "history_reconstructed_after_sessions": 4,
+        "registered_public_key_match_after_reconstruction": true,
+        "lesson": "Repeated sessions can accumulate disjoint signal leakage about a reused history. The Ed25519 public key then confirms the reconstructed candidate."
+      },
+      "fresh_history_case": {
+        "history_bits_per_session": 128,
+        "sessions": 4,
+        "all_histories_distinct": true,
+        "public_keys_distinct": true,
+        "lesson": "With independently regenerated histories and keys, observations from earlier sessions do not reveal the later session's independently sampled history in this model."
+      }
+    }
+  },
+  "limitations": [
+    "Ed25519 is used as a classical public-key control and is not post-quantum secure.",
+    "Hidden histories are restricted to at most 20 bits for exhaustive measurement; this does not test the full 256-bit seed space.",
+    "The public signal is an explicit prefix-leakage model, not the actual time-remnant state-transition/output function.",
+    "A candidate public key is easy to compute from a candidate seed; the experiment measures how many candidate seeds must be tried.",
+    "No conclusion is made about the hardness of the original remnant construction or any new one-way function."
+  ],
+  "total_elapsed_seconds": 17.918182049000052,
+  "interpretive_notes": {
+    "candidate_list": "One sampled candidate ordering per K; expected checks for a uniformly random order are (K+1)/2, worst case K.",
+    "hidden_history": "One seeded target per (n, leaked_bits); observed checks depend on target position. Search-space size 2^(n-leaked_bits) is exact.",
+    "core_conclusion": "Registered public key enables exact testing of each proposed candidate seed; it does not by itself reveal an unknown history."
+  }
+}

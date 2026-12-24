@@ -1,0 +1,332 @@
+{
+  "control": {
+    "N": 6,
+    "combination": "control",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 144,
+        "max_candidates": 1
+      },
+      "positions": {
+        "distinct": 36,
+        "max_candidates": 4
+      },
+      "decay": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "collisions": {
+        "distinct": 12,
+        "max_candidates": 12
+      },
+      "survivor": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "combined": {
+        "distinct": 12,
+        "max_candidates": 12
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "position_position": {
+    "N": 6,
+    "combination": "position_position",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 144,
+        "max_candidates": 1
+      },
+      "positions": {
+        "distinct": 36,
+        "max_candidates": 4
+      },
+      "decay": {
+        "distinct": 36,
+        "max_candidates": 4
+      },
+      "collisions": {
+        "distinct": 11,
+        "max_candidates": 72
+      },
+      "survivor": {
+        "distinct": 5,
+        "max_candidates": 72
+      },
+      "combined": {
+        "distinct": 14,
+        "max_candidates": 72
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "coupled_coupled": {
+    "N": 6,
+    "combination": "coupled_coupled",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 144,
+        "max_candidates": 1
+      },
+      "positions": {
+        "distinct": 12,
+        "max_candidates": 12
+      },
+      "decay": {
+        "distinct": 34,
+        "max_candidates": 8
+      },
+      "collisions": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "survivor": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "combined": {
+        "distinct": 2,
+        "max_candidates": 132
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "coupled_collision": {
+    "N": 6,
+    "combination": "coupled_collision",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 60,
+        "max_candidates": 3
+      },
+      "positions": {
+        "distinct": 12,
+        "max_candidates": 12
+      },
+      "decay": {
+        "distinct": 3,
+        "max_candidates": 132
+      },
+      "collisions": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "survivor": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "combined": {
+        "distinct": 2,
+        "max_candidates": 132
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "nonlinear_collision": {
+    "N": 6,
+    "combination": "nonlinear_collision",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 20,
+        "max_candidates": 16
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 64
+      },
+      "decay": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "collisions": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "survivor": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "combined": {
+        "distinct": 2,
+        "max_candidates": 132
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "nonlinear_threshold": {
+    "N": 6,
+    "combination": "nonlinear_threshold",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 20,
+        "max_candidates": 16
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 64
+      },
+      "decay": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "collisions": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "survivor": {
+        "distinct": 2,
+        "max_candidates": 132
+      },
+      "combined": {
+        "distinct": 2,
+        "max_candidates": 132
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "fibonacci_exponential": {
+    "N": 6,
+    "combination": "fibonacci_exponential",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 144,
+        "max_candidates": 1
+      },
+      "positions": {
+        "distinct": 36,
+        "max_candidates": 4
+      },
+      "decay": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "collisions": {
+        "distinct": 10,
+        "max_candidates": 36
+      },
+      "survivor": {
+        "distinct": 4,
+        "max_candidates": 84
+      },
+      "combined": {
+        "distinct": 10,
+        "max_candidates": 36
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "periodic_variable": {
+    "N": 6,
+    "combination": "periodic_variable",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 144,
+        "max_candidates": 1
+      },
+      "positions": {
+        "distinct": 36,
+        "max_candidates": 4
+      },
+      "decay": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "collisions": {
+        "distinct": 4,
+        "max_candidates": 108
+      },
+      "survivor": {
+        "distinct": 3,
+        "max_candidates": 108
+      },
+      "combined": {
+        "distinct": 4,
+        "max_candidates": 108
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "rational_exponential": {
+    "N": 6,
+    "combination": "rational_exponential",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 144,
+        "max_candidates": 1
+      },
+      "positions": {
+        "distinct": 36,
+        "max_candidates": 4
+      },
+      "decay": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "collisions": {
+        "distinct": 12,
+        "max_candidates": 12
+      },
+      "survivor": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "combined": {
+        "distinct": 12,
+        "max_candidates": 12
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  },
+  "stochastic_survival": {
+    "N": 6,
+    "combination": "stochastic_survival",
+    "states": 144,
+    "steps": 12,
+    "observations": {
+      "full": {
+        "distinct": 144,
+        "max_candidates": 1
+      },
+      "positions": {
+        "distinct": 36,
+        "max_candidates": 4
+      },
+      "decay": {
+        "distinct": 1,
+        "max_candidates": 144
+      },
+      "collisions": {
+        "distinct": 4,
+        "max_candidates": 108
+      },
+      "survivor": {
+        "distinct": 2,
+        "max_candidates": 108
+      },
+      "combined": {
+        "distinct": 4,
+        "max_candidates": 108
+      }
+    },
+    "classification": "no hardness evidence; finite deterministic combined recurrence"
+  }
+}

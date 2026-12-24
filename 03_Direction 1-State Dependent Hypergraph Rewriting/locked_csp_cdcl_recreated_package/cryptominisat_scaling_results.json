@@ -1,0 +1,77 @@
+{
+  "python": "3.13.9",
+  "results": [
+    {
+      "n": 72,
+      "instance": "instance_n72_seed20261221072.json",
+      "instance_seed": 20261221072,
+      "mode": "CNF-only",
+      "solver": "CryptoMiniSat 5.18.1",
+      "solver_seed": "1",
+      "status": "SAT",
+      "wall_seconds": 6.89508940000087,
+      "valid_model": true,
+      "stats_available": false
+    },
+    {
+      "n": 72,
+      "instance": "instance_n72_seed20261221072.json",
+      "instance_seed": 20261221072,
+      "mode": "automatic-XOR",
+      "solver": "CryptoMiniSat 5.18.1",
+      "solver_seed": "1",
+      "status": "SAT",
+      "wall_seconds": 7.127819499990437,
+      "valid_model": true,
+      "stats_available": false
+    },
+    {
+      "n": 72,
+      "instance": "instance_n72_seed20261221072.json",
+      "instance_seed": 20261221072,
+      "mode": "explicit-XOR",
+      "solver": "CryptoMiniSat 5.18.1",
+      "solver_seed": "1",
+      "status": "SAT",
+      "wall_seconds": 1.299212500001886,
+      "valid_model": true,
+      "stats_available": false
+    },
+    {
+      "n": 84,
+      "instance": "instance_n84_seed20261221084.json",
+      "instance_seed": 20261221084,
+      "mode": "CNF-only",
+      "solver": "CryptoMiniSat 5.18.1",
+      "solver_seed": "1",
+      "status": "SAT",
+      "wall_seconds": 8.14939520000189,
+      "valid_model": true,
+      "stats_available": false
+    },
+    {
+      "n": 84,
+      "instance": "instance_n84_seed20261221084.json",
+      "instance_seed": 20261221084,
+      "mode": "automatic-XOR",
+      "solver": "CryptoMiniSat 5.18.1",
+      "solver_seed": "1",
+      "status": "SAT",
+      "wall_seconds": 8.870164699997986,
+      "valid_model": true,
+      "stats_available": false
+    },
+    {
+      "n": 84,
+      "instance": "instance_n84_seed20261221084.json",
+      "instance_seed": 20261221084,
+      "mode": "explicit-XOR",
+      "solver": "CryptoMiniSat 5.18.1",
+      "solver_seed": "1",
+      "status": "SAT",
+      "wall_seconds": 28.76699859999644,
+      "valid_model": true,
+      "stats_available": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+initial_population,final_population_explicit,final_population_aggregate,peak_population_explicit,peak_population_aggregate,final_distinct_states,peak_distinct_states,exact_match
+8,1,1,8,8,1,6,True
+16,0,0,16,16,0,8,True
+32,1,1,32,32,1,11,True
+64,5,5,64,64,5,14,True
+128,10,10,128,128,10,17,True
+256,25,25,256,256,25,25,True
+512,50,50,512,512,25,25,True

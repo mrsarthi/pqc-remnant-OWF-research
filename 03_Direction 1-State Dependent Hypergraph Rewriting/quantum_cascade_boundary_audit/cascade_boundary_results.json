@@ -1,0 +1,1529 @@
+{
+  "title": "Fixed-cross-section cascade boundary audit",
+  "classification": "exact exhaustive toy diagnostics plus a structural monotonicity lemma; not a quantum lower bound",
+  "dependency_campaigns": [
+    {
+      "parameters": {
+        "n": 4,
+        "ell": 3,
+        "q": 8,
+        "k": 12,
+        "instances": 20,
+        "max_t": 4,
+        "seed_base": 81200
+      },
+      "summary": {
+        "1": {
+          "instances": 20,
+          "mean_dependency_density": 0.7059027777777778,
+          "min_dependency_density": 0.6111111111111112,
+          "max_dependency_density": 0.7916666666666666,
+          "instances_with_full_dependency_matrix": 0,
+          "mean_outputs_fully_dependent": 0.85
+        },
+        "2": {
+          "instances": 20,
+          "mean_dependency_density": 0.9895833333333334,
+          "min_dependency_density": 0.9583333333333334,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 8,
+          "mean_outputs_fully_dependent": 11.05
+        },
+        "3": {
+          "instances": 20,
+          "mean_dependency_density": 1.0,
+          "min_dependency_density": 1.0,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 20,
+          "mean_outputs_fully_dependent": 12.0
+        },
+        "4": {
+          "instances": 20,
+          "mean_dependency_density": 1.0,
+          "min_dependency_density": 1.0,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 20,
+          "mean_outputs_fully_dependent": 12.0
+        }
+      },
+      "raw": {
+        "1": [
+          {
+            "seed": 81200,
+            "density": 0.7222222222222222,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81201,
+            "density": 0.7152777777777778,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81202,
+            "density": 0.7222222222222222,
+            "fully_dependent_outputs": 2,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81203,
+            "density": 0.7222222222222222,
+            "fully_dependent_outputs": 4,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81204,
+            "density": 0.7291666666666666,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81205,
+            "density": 0.7152777777777778,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81206,
+            "density": 0.7916666666666666,
+            "fully_dependent_outputs": 3,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81207,
+            "density": 0.7083333333333334,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81208,
+            "density": 0.75,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81209,
+            "density": 0.7152777777777778,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81210,
+            "density": 0.6111111111111112,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81211,
+            "density": 0.6111111111111112,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81212,
+            "density": 0.6736111111111112,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81213,
+            "density": 0.7152777777777778,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81214,
+            "density": 0.6458333333333334,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81215,
+            "density": 0.6944444444444444,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81216,
+            "density": 0.6666666666666666,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81217,
+            "density": 0.7361111111111112,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81218,
+            "density": 0.7083333333333334,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81219,
+            "density": 0.7638888888888888,
+            "fully_dependent_outputs": 2,
+            "all_outputs_depend_on_all_inputs": false
+          }
+        ],
+        "2": [
+          {
+            "seed": 81200,
+            "density": 0.9861111111111112,
+            "fully_dependent_outputs": 10,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81201,
+            "density": 0.9861111111111112,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81202,
+            "density": 0.9930555555555556,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81203,
+            "density": 0.9861111111111112,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81204,
+            "density": 0.9861111111111112,
+            "fully_dependent_outputs": 10,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81205,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81206,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81207,
+            "density": 0.9930555555555556,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81208,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81209,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81210,
+            "density": 0.9791666666666666,
+            "fully_dependent_outputs": 10,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81211,
+            "density": 0.9791666666666666,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81212,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81213,
+            "density": 0.9930555555555556,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81214,
+            "density": 0.9722222222222222,
+            "fully_dependent_outputs": 9,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81215,
+            "density": 0.9583333333333334,
+            "fully_dependent_outputs": 9,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81216,
+            "density": 0.9791666666666666,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81217,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81218,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81219,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          }
+        ],
+        "3": [
+          {
+            "seed": 81200,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81201,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81202,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81203,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81204,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81205,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81206,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81207,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81208,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81209,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81210,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81211,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81212,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81213,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81214,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81215,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81216,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81217,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81218,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81219,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          }
+        ],
+        "4": [
+          {
+            "seed": 81200,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81201,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81202,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81203,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81204,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81205,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81206,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81207,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81208,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81209,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81210,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81211,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81212,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81213,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81214,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81215,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81216,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81217,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81218,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81219,
+            "density": 1.0,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": true
+          }
+        ]
+      }
+    },
+    {
+      "parameters": {
+        "n": 7,
+        "ell": 2,
+        "q": 4,
+        "k": 14,
+        "instances": 10,
+        "max_t": 4,
+        "seed_base": 81300
+      },
+      "summary": {
+        "1": {
+          "instances": 10,
+          "mean_dependency_density": 0.6362244897959184,
+          "min_dependency_density": 0.5867346938775511,
+          "max_dependency_density": 0.7091836734693877,
+          "instances_with_full_dependency_matrix": 0,
+          "mean_outputs_fully_dependent": 0.2
+        },
+        "2": {
+          "instances": 10,
+          "mean_dependency_density": 0.9724489795918367,
+          "min_dependency_density": 0.9387755102040817,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 1,
+          "mean_outputs_fully_dependent": 11.1
+        },
+        "3": {
+          "instances": 10,
+          "mean_dependency_density": 1.0,
+          "min_dependency_density": 1.0,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 10,
+          "mean_outputs_fully_dependent": 14.0
+        },
+        "4": {
+          "instances": 10,
+          "mean_dependency_density": 1.0,
+          "min_dependency_density": 1.0,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 10,
+          "mean_outputs_fully_dependent": 14.0
+        }
+      },
+      "raw": {
+        "1": [
+          {
+            "seed": 81300,
+            "density": 0.5918367346938775,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81301,
+            "density": 0.6224489795918368,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81302,
+            "density": 0.6326530612244898,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81303,
+            "density": 0.6428571428571429,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81304,
+            "density": 0.6530612244897959,
+            "fully_dependent_outputs": 1,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81305,
+            "density": 0.6683673469387755,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81306,
+            "density": 0.7091836734693877,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81307,
+            "density": 0.6122448979591837,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81308,
+            "density": 0.5867346938775511,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81309,
+            "density": 0.6428571428571429,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          }
+        ],
+        "2": [
+          {
+            "seed": 81300,
+            "density": 0.9795918367346939,
+            "fully_dependent_outputs": 13,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81301,
+            "density": 0.9897959183673469,
+            "fully_dependent_outputs": 13,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81302,
+            "density": 0.9591836734693877,
+            "fully_dependent_outputs": 10,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81303,
+            "density": 0.9642857142857143,
+            "fully_dependent_outputs": 10,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81304,
+            "density": 0.9693877551020408,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81305,
+            "density": 0.9846938775510204,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81306,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81307,
+            "density": 0.9795918367346939,
+            "fully_dependent_outputs": 11,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81308,
+            "density": 0.9387755102040817,
+            "fully_dependent_outputs": 9,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81309,
+            "density": 0.9591836734693877,
+            "fully_dependent_outputs": 9,
+            "all_outputs_depend_on_all_inputs": false
+          }
+        ],
+        "3": [
+          {
+            "seed": 81300,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81301,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81302,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81303,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81304,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81305,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81306,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81307,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81308,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81309,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          }
+        ],
+        "4": [
+          {
+            "seed": 81300,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81301,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81302,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81303,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81304,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81305,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81306,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81307,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81308,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81309,
+            "density": 1.0,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": true
+          }
+        ]
+      }
+    },
+    {
+      "parameters": {
+        "n": 8,
+        "ell": 2,
+        "q": 4,
+        "k": 16,
+        "instances": 6,
+        "max_t": 4,
+        "seed_base": 81400
+      },
+      "summary": {
+        "1": {
+          "instances": 6,
+          "mean_dependency_density": 0.6256510416666666,
+          "min_dependency_density": 0.578125,
+          "max_dependency_density": 0.65234375,
+          "instances_with_full_dependency_matrix": 0,
+          "mean_outputs_fully_dependent": 0.0
+        },
+        "2": {
+          "instances": 6,
+          "mean_dependency_density": 0.9791666666666666,
+          "min_dependency_density": 0.96484375,
+          "max_dependency_density": 0.98828125,
+          "instances_with_full_dependency_matrix": 0,
+          "mean_outputs_fully_dependent": 12.833333333333334
+        },
+        "3": {
+          "instances": 6,
+          "mean_dependency_density": 1.0,
+          "min_dependency_density": 1.0,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 6,
+          "mean_outputs_fully_dependent": 16.0
+        },
+        "4": {
+          "instances": 6,
+          "mean_dependency_density": 1.0,
+          "min_dependency_density": 1.0,
+          "max_dependency_density": 1.0,
+          "instances_with_full_dependency_matrix": 6,
+          "mean_outputs_fully_dependent": 16.0
+        }
+      },
+      "raw": {
+        "1": [
+          {
+            "seed": 81400,
+            "density": 0.65234375,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81401,
+            "density": 0.578125,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81402,
+            "density": 0.6484375,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81403,
+            "density": 0.609375,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81404,
+            "density": 0.64453125,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81405,
+            "density": 0.62109375,
+            "fully_dependent_outputs": 0,
+            "all_outputs_depend_on_all_inputs": false
+          }
+        ],
+        "2": [
+          {
+            "seed": 81400,
+            "density": 0.9765625,
+            "fully_dependent_outputs": 13,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81401,
+            "density": 0.9765625,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81402,
+            "density": 0.98828125,
+            "fully_dependent_outputs": 14,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81403,
+            "density": 0.96484375,
+            "fully_dependent_outputs": 12,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81404,
+            "density": 0.98828125,
+            "fully_dependent_outputs": 13,
+            "all_outputs_depend_on_all_inputs": false
+          },
+          {
+            "seed": 81405,
+            "density": 0.98046875,
+            "fully_dependent_outputs": 13,
+            "all_outputs_depend_on_all_inputs": false
+          }
+        ],
+        "3": [
+          {
+            "seed": 81400,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81401,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81402,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81403,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81404,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81405,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          }
+        ],
+        "4": [
+          {
+            "seed": 81400,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81401,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81402,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81403,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81404,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          },
+          {
+            "seed": 81405,
+            "density": 1.0,
+            "fully_dependent_outputs": 16,
+            "all_outputs_depend_on_all_inputs": true
+          }
+        ]
+      }
+    }
+  ],
+  "linear_conjugacy_campaigns": [
+    {
+      "parameters": {
+        "n": 4,
+        "ell": 2,
+        "q": 4,
+        "k": 8,
+        "T": 4,
+        "instances": 4,
+        "encodings_per_instance": 12,
+        "seed_base": 919,
+        "encoding_family": "random invertible GL(k,2) matrices generated by elementary row operations"
+      },
+      "summary": {
+        "total_encodings": 48,
+        "mean_density": 1.0,
+        "min_density": 1.0,
+        "max_density": 1.0,
+        "fully_dense_encodings": 48
+      },
+      "raw": [
+        {
+          "instance": 0,
+          "encoding": 0,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 1,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 2,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 3,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 4,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 5,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 6,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 7,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 8,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 9,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 10,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 11,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 0,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 1,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 2,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 3,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 4,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 5,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 6,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 7,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 8,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 9,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 10,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 11,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 0,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 1,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 2,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 3,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 4,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 5,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 6,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 7,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 8,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 9,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 10,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 11,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 0,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 1,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 2,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 3,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 4,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 5,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 6,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 7,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 8,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 9,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 10,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 3,
+          "encoding": 11,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        }
+      ]
+    },
+    {
+      "parameters": {
+        "n": 5,
+        "ell": 2,
+        "q": 4,
+        "k": 10,
+        "T": 4,
+        "instances": 3,
+        "encodings_per_instance": 8,
+        "seed_base": 929,
+        "encoding_family": "random invertible GL(k,2) matrices generated by elementary row operations"
+      },
+      "summary": {
+        "total_encodings": 24,
+        "mean_density": 1.0,
+        "min_density": 1.0,
+        "max_density": 1.0,
+        "fully_dense_encodings": 24
+      },
+      "raw": [
+        {
+          "instance": 0,
+          "encoding": 0,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 1,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 2,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 3,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 4,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 5,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 6,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 0,
+          "encoding": 7,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 0,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 1,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 2,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 3,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 4,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 5,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 6,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 1,
+          "encoding": 7,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 0,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 1,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 2,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 3,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 4,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 5,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 6,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        },
+        {
+          "instance": 2,
+          "encoding": 7,
+          "density": 1.0,
+          "all_outputs_depend_on_all_inputs": true
+        }
+      ]
+    }
+  ],
+  "lemma": {
+    "statement": "In a d-dimensional cascade, every causal path is coordinatewise nondecreasing. If the same finite set P of distinct state-wire positions is used as both input and output interface for each round, and every output bit depends on every input bit, no such stationary interface exists.",
+    "proof_sketch": [
+      "A dependency from input port p to output port q requires a directed path, hence p <= q coordinatewise in the internal grid coordinates.",
+      "Full dependency would require p <= q for every p,q in P.",
+      "Since P is finite and contains distinct positions, choose distinct p,q. The reverse dependency also requires q <= p, forcing p=q, a contradiction."
+    ],
+    "scope": "Rules out a direct stationary-port embedding of a fully dependent transition into the published monotone cascade grid. It does not rule out changing state encodings, larger nonstationary representations, non-cascade quantum circuits, or other preprocessing attacks."
+  },
+  "limitations": [
+    "All function tables are exhaustively enumerated only for the stated toy dimensions.",
+    "Random matrix samples do not establish that full dependency holds asymptotically or for every matrix.",
+    "Random GL(k,2) encodings are a sample, not an exhaustive search over all invertible encodings.",
+    "The d-dimensional extension in arXiv:2612.27007 is stated as an exercise, not as a separately proved theorem in the paper.",
+    "No optimized quantum circuit or fault-tolerant resource estimate was generated."
+  ]
+}

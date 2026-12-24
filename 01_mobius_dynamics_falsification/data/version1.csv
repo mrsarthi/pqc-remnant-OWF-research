@@ -1,0 +1,26 @@
+mode,N,steps,initial_states,distinct_observations,min_candidates,max_candidates,mean_candidates,uniquely_recoverable_states,ambiguous_observations,any_valid_state_recoverable,bruteforce_cost_states_per_query,direct_method,runtime_seconds
+full,4,24,64,64,1,1,1.0,64,0,True,64,t=0 projection for full/longitudinal; finite enumeration otherwise,0.0013588000001618639
+full,8,24,256,256,1,1,1.0,256,0,True,256,t=0 projection for full/longitudinal; finite enumeration otherwise,0.005476599999383325
+full,12,24,576,576,1,1,1.0,576,0,True,576,t=0 projection for full/longitudinal; finite enumeration otherwise,0.013025600001128623
+full,16,24,1024,1024,1,1,1.0,1024,0,True,1024,t=0 projection for full/longitudinal; finite enumeration otherwise,0.023177200000645826
+full,24,24,2304,2304,1,1,1.0,2304,0,True,2304,t=0 projection for full/longitudinal; finite enumeration otherwise,0.057326399997691624
+longitudinal,4,24,64,16,4,4,4.0,0,16,True,64,t=0 projection for full/longitudinal; finite enumeration otherwise,0.0013228999996499624
+longitudinal,8,24,256,64,4,4,4.0,0,64,True,256,t=0 projection for full/longitudinal; finite enumeration otherwise,0.0067466000000422355
+longitudinal,12,24,576,144,4,4,4.0,0,144,True,576,t=0 projection for full/longitudinal; finite enumeration otherwise,0.012349900000117486
+longitudinal,16,24,1024,256,4,4,4.0,0,256,True,1024,t=0 projection for full/longitudinal; finite enumeration otherwise,0.021511099999770522
+longitudinal,24,24,2304,576,4,4,4.0,0,576,True,2304,t=0 projection for full/longitudinal; finite enumeration otherwise,0.0528002999999444
+collision_indicator,4,24,64,8,8,8,8.0,0,8,True,64,t=0 projection for full/longitudinal; finite enumeration otherwise,0.0021321999993233476
+collision_indicator,8,24,256,16,16,16,16.0,0,16,True,256,t=0 projection for full/longitudinal; finite enumeration otherwise,0.005837600001541432
+collision_indicator,12,24,576,24,24,24,24.0,0,24,True,576,t=0 projection for full/longitudinal; finite enumeration otherwise,0.01264649999939138
+collision_indicator,16,24,1024,25,32,256,40.96,0,25,True,1024,t=0 projection for full/longitudinal; finite enumeration otherwise,0.022776400001021102
+collision_indicator,24,24,2304,25,48,1152,92.16,0,25,True,2304,t=0 projection for full/longitudinal; finite enumeration otherwise,0.05054579999705311
+collision_times,4,24,64,8,8,8,8.0,0,8,True,64,t=0 projection for full/longitudinal; finite enumeration otherwise,0.001314100001764018
+collision_times,8,24,256,16,16,16,16.0,0,16,True,256,t=0 projection for full/longitudinal; finite enumeration otherwise,0.005134800001542317
+collision_times,12,24,576,24,24,24,24.0,0,24,True,576,t=0 projection for full/longitudinal; finite enumeration otherwise,0.0115990000012971
+collision_times,16,24,1024,25,32,256,40.96,0,25,True,1024,t=0 projection for full/longitudinal; finite enumeration otherwise,0.02031619999979739
+collision_times,24,24,2304,25,48,1152,92.16,0,25,True,2304,t=0 projection for full/longitudinal; finite enumeration otherwise,0.046057900002779206
+collision_decay_survivor,4,24,64,8,8,8,8.0,0,8,True,64,t=0 projection for full/longitudinal; finite enumeration otherwise,0.009177699997962918
+collision_decay_survivor,8,24,256,16,16,16,16.0,0,16,True,256,t=0 projection for full/longitudinal; finite enumeration otherwise,0.02099839999937103
+collision_decay_survivor,12,24,576,24,24,24,24.0,0,24,True,576,t=0 projection for full/longitudinal; finite enumeration otherwise,0.035119799998938106
+collision_decay_survivor,16,24,1024,25,32,256,40.96,0,25,True,1024,t=0 projection for full/longitudinal; finite enumeration otherwise,0.05240510000294307
+collision_decay_survivor,24,24,2304,25,48,1152,92.16,0,25,True,2304,t=0 projection for full/longitudinal; finite enumeration otherwise,0.09448730000076466

@@ -1,0 +1,1161 @@
+{
+  "baseline": [
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.006338699953630567
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.01121580001199618
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.010472399997524917
+    },
+    {
+      "N": 3,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 2,
+      "canonical_inputs": 1176,
+      "zero_survivors": 580,
+      "singleton_survivors": 540,
+      "multiple_survivors": 56,
+      "singleton_probability": 0.45918367346938777,
+      "population_size_distribution": {
+        "0": 580,
+        "1": 540,
+        "2": 56
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 3528,
+        "children_generated": 1828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 1828
+      },
+      "runtime_seconds": 0.020316400041338056
+    }
+  ],
+  "sensitivity": [
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 4,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.006912900018505752
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 4,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 338,
+      "singleton_survivors": 114,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2159090909090909,
+      "population_size_distribution": {
+        "0": 338,
+        "1": 114,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 34,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 794
+      },
+      "runtime_seconds": 0.007529900001827627
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 4,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 528,
+      "singleton_survivors": 0,
+      "multiple_survivors": 0,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 528
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1850,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 204,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 794
+      },
+      "runtime_seconds": 0.00904819997958839
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 4,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 528,
+      "singleton_survivors": 0,
+      "multiple_survivors": 0,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 528
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1850,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 204,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 794
+      },
+      "runtime_seconds": 0.009688500023912638
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 4,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 528,
+      "singleton_survivors": 0,
+      "multiple_survivors": 0,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 528
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1850,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 204,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 794
+      },
+      "runtime_seconds": 0.010616199986543506
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 6,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.005238600017037243
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 6,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.007507799949962646
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 6,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 68,
+      "multiple_survivors": 34,
+      "singleton_probability": 0.12878787878787878,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 68,
+        "2": 34
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 34,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 964
+      },
+      "runtime_seconds": 0.010743700026068836
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 6,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 494,
+      "singleton_survivors": 34,
+      "multiple_survivors": 0,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 494,
+        "1": 34
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2020,
+        "children_generated": 1066,
+        "children_eliminated_by_decay": 68,
+        "particles_consumed_by_pairing": 884,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.010316999978385866
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 6,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 528,
+      "singleton_survivors": 0,
+      "multiple_survivors": 0,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 528
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1066,
+        "children_eliminated_by_decay": 68,
+        "particles_consumed_by_pairing": 884,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.011200800014194101
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 8,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.00554859999101609
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 8,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.007611599983647466
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 8,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.00979350000852719
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 8,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1134,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 952,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.010590799967758358
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 8,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 528,
+      "singleton_survivors": 0,
+      "multiple_survivors": 0,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 528
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2190,
+        "children_generated": 1270,
+        "children_eliminated_by_decay": 136,
+        "particles_consumed_by_pairing": 1088,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.013580699975136667
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 10,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.005367999954614788
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 10,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.009155499981716275
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 10,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.009572500013746321
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 10,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1134,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 952,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.01039060001494363
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 10,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 34,
+      "multiple_survivors": 34,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 460,
+        "1": 34,
+        "2": 34
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2190,
+        "children_generated": 1270,
+        "children_eliminated_by_decay": 34,
+        "particles_consumed_by_pairing": 1088,
+        "particles_carried_forward": 1236
+      },
+      "runtime_seconds": 0.01144839997868985
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.005369699967559427
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.007747399969957769
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.009313800022937357
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1134,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 952,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.011368800012860447
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 12,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2190,
+        "children_generated": 1270,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 1088,
+        "particles_carried_forward": 1270
+      },
+      "runtime_seconds": 0.011537900019902736
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 14,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.005648499995004386
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 14,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.007804799999576062
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 14,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.009683199983555824
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 14,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1134,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 952,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.010755499999504536
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 14,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2190,
+        "children_generated": 1270,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 1088,
+        "particles_carried_forward": 1270
+      },
+      "runtime_seconds": 0.014395800011698157
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 16,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.006712300004437566
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 16,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.007826199987903237
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 16,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.01057699997909367
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 16,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1134,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 952,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.013601600017864257
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 16,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2190,
+        "children_generated": 1270,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 1088,
+        "particles_carried_forward": 1270
+      },
+      "runtime_seconds": 0.012931599980220199
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 20,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.008162499987520278
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 20,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.010713000025134534
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 20,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.009445799980312586
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 20,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1134,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 952,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.011422400013543665
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 20,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2190,
+        "children_generated": 1270,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 1088,
+        "particles_carried_forward": 1270
+      },
+      "runtime_seconds": 0.0117030999972485
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 24,
+      "T": 1,
+      "canonical_inputs": 528,
+      "zero_survivors": 132,
+      "singleton_survivors": 264,
+      "multiple_survivors": 132,
+      "singleton_probability": 0.5,
+      "population_size_distribution": {
+        "0": 132,
+        "1": 264,
+        "2": 132
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1056,
+        "children_generated": 528,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 544,
+        "particles_carried_forward": 528
+      },
+      "runtime_seconds": 0.005267500004265457
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 24,
+      "T": 2,
+      "canonical_inputs": 528,
+      "zero_survivors": 304,
+      "singleton_survivors": 148,
+      "multiple_survivors": 76,
+      "singleton_probability": 0.2803030303030303,
+      "population_size_distribution": {
+        "0": 304,
+        "1": 148,
+        "2": 76
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1584,
+        "children_generated": 828,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 680,
+        "particles_carried_forward": 828
+      },
+      "runtime_seconds": 0.008664799970574677
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 24,
+      "T": 3,
+      "canonical_inputs": 528,
+      "zero_survivors": 426,
+      "singleton_survivors": 34,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.06439393939393939,
+      "population_size_distribution": {
+        "0": 426,
+        "1": 34,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 1884,
+        "children_generated": 998,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 816,
+        "particles_carried_forward": 998
+      },
+      "runtime_seconds": 0.009071499982383102
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 24,
+      "T": 4,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2054,
+        "children_generated": 1134,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 952,
+        "particles_carried_forward": 1134
+      },
+      "runtime_seconds": 0.010480099997948855
+    },
+    {
+      "N": 2,
+      "Q": 7,
+      "D_MAX": 24,
+      "T": 5,
+      "canonical_inputs": 528,
+      "zero_survivors": 460,
+      "singleton_survivors": 0,
+      "multiple_survivors": 68,
+      "singleton_probability": 0.0,
+      "population_size_distribution": {
+        "0": 460,
+        "2": 68
+      },
+      "aggregate_generation_totals": {
+        "population_before_branching": 2190,
+        "children_generated": 1270,
+        "children_eliminated_by_decay": 0,
+        "particles_consumed_by_pairing": 1088,
+        "particles_carried_forward": 1270
+      },
+      "runtime_seconds": 0.013551199983339757
+    }
+  ],
+  "model_source": "model/original_compact_population_v2.py",
+  "rules_unchanged": true
+}

@@ -1,0 +1,49 @@
+{
+  "summary": {
+    "N": 2,
+    "Q": 7,
+    "D_MAX": 12,
+    "T": 3,
+    "initial_states": 32,
+    "ordered_inputs": 1024,
+    "distinct_outputs": 4,
+    "min_preimages": 64,
+    "max_preimages": 832,
+    "mean_preimages": 256.0,
+    "runtime_seconds": 0.05781689996365458,
+    "peak_memory_bytes": 306432
+  },
+  "validation": {
+    "checks": 1024,
+    "exact_matches": 1024,
+    "all_exact": true
+  },
+  "attacks": {
+    "target_preimage_found": true,
+    "examined_inputs": 1,
+    "any_preimage": [
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "dp_distinct_outputs": 4,
+    "mitm_midpoint_states": 68,
+    "independent_path_mismatches": 192,
+    "ordered_inputs": 1024
+  },
+  "groups": {
+    "()": 832,
+    "(((1, -1, 6, 5), 1), ((1, 1, 0, 5), 1))": 64,
+    "(((0, -1, 0, 5), 1), ((0, 1, 5, 7), 1))": 64,
+    "(((0, 1, 3, 5), 1),)": 64
+  }
+}

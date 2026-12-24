@@ -1,0 +1,5 @@
+n,instance_seed,GF2_rank,GF2_nullity,CSP_solutions,target_CSP_preimages,remnant_only_MITM_preimages,MITM_work_left_plus_right,MITM_seconds,MITM_preimages_also_CSP_valid
+24,20261223024,10,14,176,1,1,8192,0.0568,1
+24,20261223025,10,14,148,1,1,8192,0.0649,1
+36,20261223036,15,21,352,1,3,524288,6.7931,1
+36,20261223037,15,21,348,1,5,524288,6.1121,1

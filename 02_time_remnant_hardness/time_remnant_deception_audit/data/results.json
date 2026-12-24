@@ -1,0 +1,161 @@
+{
+  "experiment": "time-remnant deceptive-signal feasibility audit",
+  "seed": 20261219,
+  "scope": "Isolated output/deception-layer model; not integrated with the original particle dynamics.",
+  "parameters": {
+    "candidate_count": 16,
+    "decoys_per_execution": 15,
+    "coordinate_bits": 256,
+    "signal_bits": 32
+  },
+  "experiments": {
+    "exchangeable_single_run": {
+      "trials": 20000,
+      "candidate_count": 16,
+      "coordinate_bits": 256,
+      "signal_bits": 32,
+      "theoretical_optimal_success_probability": 0.0625,
+      "attack_success_rates": {
+        "max_coordinate": 0.06585,
+        "max_signal": 0.06325,
+        "min_coordinate": 0.0651,
+        "min_signal": 0.064
+      },
+      "interpretation": "With iid candidate records and a uniformly hidden genuine index, candidate contents carry no information about the genuine label. Any content-only strategy has success 1/M in expectation."
+    },
+    "independent_fresh_runs": {
+      "candidate_count": 16,
+      "trials_per_setting": 20000,
+      "results": {
+        "1": {
+          "batches_observed": 1,
+          "per_batch_success_rate": 0.0637,
+          "theoretical_rate": 0.0625
+        },
+        "2": {
+          "batches_observed": 2,
+          "per_batch_success_rate": 0.062425,
+          "theoretical_rate": 0.0625
+        },
+        "5": {
+          "batches_observed": 5,
+          "per_batch_success_rate": 0.06083,
+          "theoretical_rate": 0.0625
+        },
+        "10": {
+          "batches_observed": 10,
+          "per_batch_success_rate": 0.06217,
+          "theoretical_rate": 0.0625
+        },
+        "25": {
+          "batches_observed": 25,
+          "per_batch_success_rate": 0.062206,
+          "theoretical_rate": 0.0625
+        }
+      },
+      "interpretation": "Repeated independent executions do not improve identification when the genuine index and all candidate records are freshly and independently sampled each time."
+    },
+    "stable_real_fresh_decoys": {
+      "candidate_count": 16,
+      "coordinate_bits": 256,
+      "results": {
+        "1": {
+          "batches_observed": 1,
+          "trials": 5000,
+          "intersection_unique_rate": 0.0,
+          "attacker_success_rate": 0.0625,
+          "theoretical_note": "For a 256-bit coordinate domain, accidental intersection of independently sampled decoys is negligible at these sample sizes; with >=2 batches the stable genuine coordinate is exposed by set intersection."
+        },
+        "2": {
+          "batches_observed": 2,
+          "trials": 5000,
+          "intersection_unique_rate": 1.0,
+          "attacker_success_rate": 1.0,
+          "theoretical_note": "For a 256-bit coordinate domain, accidental intersection of independently sampled decoys is negligible at these sample sizes; with >=2 batches the stable genuine coordinate is exposed by set intersection."
+        },
+        "3": {
+          "batches_observed": 3,
+          "trials": 5000,
+          "intersection_unique_rate": 1.0,
+          "attacker_success_rate": 1.0,
+          "theoretical_note": "For a 256-bit coordinate domain, accidental intersection of independently sampled decoys is negligible at these sample sizes; with >=2 batches the stable genuine coordinate is exposed by set intersection."
+        },
+        "4": {
+          "batches_observed": 4,
+          "trials": 5000,
+          "intersection_unique_rate": 1.0,
+          "attacker_success_rate": 1.0,
+          "theoretical_note": "For a 256-bit coordinate domain, accidental intersection of independently sampled decoys is negligible at these sample sizes; with >=2 batches the stable genuine coordinate is exposed by set intersection."
+        },
+        "8": {
+          "batches_observed": 8,
+          "trials": 5000,
+          "intersection_unique_rate": 1.0,
+          "attacker_success_rate": 1.0,
+          "theoretical_note": "For a 256-bit coordinate domain, accidental intersection of independently sampled decoys is negligible at these sample sizes; with >=2 batches the stable genuine coordinate is exposed by set intersection."
+        }
+      },
+      "interpretation": "If the genuine destination remains fixed across executions while decoys are regenerated, repeated observations link the genuine point. Fresh decoys make the stable real point stand out rather than hide it."
+    },
+    "public_verifier": {
+      "candidate_count": 16,
+      "trials": 5000,
+      "mean_verifier_calls": 8.6034,
+      "median_verifier_calls": 9.0,
+      "theoretical_mean": 8.5,
+      "worst_case_calls": 16,
+      "interpretation": "If an efficient public test accepts exactly the genuine candidate and rejects decoys, an attacker can apply the same test to the visible candidate list. Deception then costs at most M verifier calls, not an exponential search."
+    },
+    "private_verifier": {
+      "candidate_count": 16,
+      "trials": 20000,
+      "attacker_success_rate": 0.06385,
+      "theoretical_rate": 0.0625,
+      "interpretation": "A private verifier can preserve ambiguity for outsiders, but it changes the trust model: outsiders cannot publicly verify the genuine candidate. This is secret-key authentication/authorization territory, not a public verification solution by itself."
+    },
+    "leaky_signal": {
+      "candidate_count": 16,
+      "genuine_feature_bias": 0.6,
+      "decoy_feature_bias": 0.5,
+      "results": {
+        "8": {
+          "signal_features": 8,
+          "trials": 10000,
+          "success_rate": 0.1494,
+          "random_baseline": 0.0625
+        },
+        "32": {
+          "signal_features": 32,
+          "trials": 10000,
+          "success_rate": 0.2915,
+          "random_baseline": 0.0625
+        },
+        "64": {
+          "signal_features": 64,
+          "trials": 10000,
+          "success_rate": 0.4514,
+          "random_baseline": 0.0625
+        },
+        "128": {
+          "signal_features": 128,
+          "trials": 10000,
+          "success_rate": 0.6866,
+          "random_baseline": 0.0625
+        },
+        "256": {
+          "signal_features": 256,
+          "trials": 10000,
+          "success_rate": 0.904,
+          "random_baseline": 0.0625
+        }
+      },
+      "interpretation": "Even a modest statistical difference between genuine and fake signals can accumulate over more observations and give an attacker a distinguishing advantage."
+    }
+  },
+  "limits": [
+    "The simulation uses ordinary pseudorandom sampling, not a cryptographic generator.",
+    "No original particle transition, interaction, pruning, or key-generation code was available in this sandbox run.",
+    "The ideal indistinguishability result follows from the explicit exchangeability assumption; finite simulation cannot prove cryptographic indistinguishability.",
+    "This experiment does not propose or validate a secure signature scheme."
+  ]
+}

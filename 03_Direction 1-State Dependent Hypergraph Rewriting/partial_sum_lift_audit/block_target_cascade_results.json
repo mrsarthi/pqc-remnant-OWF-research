@@ -1,0 +1,115 @@
+{
+  "test": "four_qubit_target_block_cascade_adder",
+  "seed": 20261224,
+  "block_basis_cases_checked": 32,
+  "block_permutation_collisions": 0,
+  "block_inverse_failures": 0,
+  "total_addition_cases_checked": 167380,
+  "total_addition_failures": 0,
+  "interpretation": "Finite basis-state verification of a clean reversible controlled four-qubit block cascade for addition. This does not synthesize or benchmark the 2025 quantum-precomputation circuit.",
+  "cascade_shape": {
+    "stage_target_block": "(s_i,t_i,u_i,v_i), 4 qubits",
+    "single_control": "previous carry v_(i-1)",
+    "block_action": "u_i ^= s_i XOR t_i XOR c_i; v_i ^= s_i*t_i XOR ((s_i XOR t_i)*c_i)",
+    "target_block_is_unitary": true,
+    "stages": "i=1,...,ell-1; base block i=0 has c_0=0"
+  },
+  "results": [
+    {
+      "ell": 1,
+      "exhaustive": true,
+      "cases_checked": 4,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 0
+    },
+    {
+      "ell": 2,
+      "exhaustive": true,
+      "cases_checked": 16,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 1
+    },
+    {
+      "ell": 3,
+      "exhaustive": true,
+      "cases_checked": 64,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 2
+    },
+    {
+      "ell": 4,
+      "exhaustive": true,
+      "cases_checked": 256,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 3
+    },
+    {
+      "ell": 5,
+      "exhaustive": true,
+      "cases_checked": 1024,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 4
+    },
+    {
+      "ell": 6,
+      "exhaustive": true,
+      "cases_checked": 4096,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 5
+    },
+    {
+      "ell": 7,
+      "exhaustive": true,
+      "cases_checked": 16384,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 6
+    },
+    {
+      "ell": 8,
+      "exhaustive": true,
+      "cases_checked": 65536,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 7
+    },
+    {
+      "ell": 9,
+      "exhaustive": false,
+      "cases_checked": 20000,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 8
+    },
+    {
+      "ell": 16,
+      "exhaustive": false,
+      "cases_checked": 20000,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 15
+    },
+    {
+      "ell": 32,
+      "exhaustive": false,
+      "cases_checked": 20000,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 31
+    },
+    {
+      "ell": 64,
+      "exhaustive": false,
+      "cases_checked": 20000,
+      "failures": 0,
+      "target_block_qubits": 4,
+      "controlled_stages": 63
+    }
+  ]
+}

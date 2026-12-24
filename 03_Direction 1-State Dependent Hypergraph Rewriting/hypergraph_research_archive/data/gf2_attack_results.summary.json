@@ -1,0 +1,59 @@
+{
+  "attack": "GF(2) row reduction followed by exhaustive nullspace enumeration and exact 2-in-4 checking",
+  "cases": [
+    {
+      "n": 32,
+      "degree": 3,
+      "seed": 3203,
+      "gf2_rank": 24,
+      "nullity": 8,
+      "nullspace_candidates": 256,
+      "solutions_found": 2,
+      "all_solutions_are_planted_pair": true,
+      "elimination_seconds": 9.6e-05,
+      "enumeration_seconds": 0.000118,
+      "total_seconds": 0.000214
+    },
+    {
+      "n": 48,
+      "degree": 3,
+      "seed": 4803,
+      "gf2_rank": 36,
+      "nullity": 12,
+      "nullspace_candidates": 4096,
+      "solutions_found": 4,
+      "all_solutions_are_planted_pair": false,
+      "elimination_seconds": 0.00017,
+      "enumeration_seconds": 0.002098,
+      "total_seconds": 0.002268
+    },
+    {
+      "n": 64,
+      "degree": 3,
+      "seed": 6403,
+      "gf2_rank": 48,
+      "nullity": 16,
+      "nullspace_candidates": 65536,
+      "solutions_found": 2,
+      "all_solutions_are_planted_pair": true,
+      "elimination_seconds": 0.000317,
+      "enumeration_seconds": 0.140315,
+      "total_seconds": 0.140633
+    },
+    {
+      "n": 80,
+      "degree": 3,
+      "seed": 8003,
+      "gf2_rank": 60,
+      "nullity": 20,
+      "nullspace_candidates": 1048576,
+      "solutions_found": 2,
+      "all_solutions_are_planted_pair": true,
+      "elimination_seconds": 0.000537,
+      "enumeration_seconds": 0.532664,
+      "total_seconds": 0.533202
+    }
+  ],
+  "complexity": "2^(n-rank_GF2(A)) candidates; rank is measured for each instance; checking each candidate costs O(m).",
+  "warning": "Finite-instance attack measurement only; not an asymptotic lower or upper bound for the best algorithm."
+}

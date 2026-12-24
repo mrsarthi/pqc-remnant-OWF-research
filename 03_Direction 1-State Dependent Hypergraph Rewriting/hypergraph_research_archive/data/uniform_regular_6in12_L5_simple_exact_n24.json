@@ -1,0 +1,20 @@
+{
+  "n": 24,
+  "K": 12,
+  "R": 6,
+  "degree": 5,
+  "m_edges": 10,
+  "seed": 2026127240,
+  "left_configuration_attempts": 210024,
+  "right_configuration_attempts": 101583,
+  "sampler": "configuration model; rejection conditioned only on simple incidence graphs; repeated scopes allowed; paired independent sides",
+  "gf2_rank": 10,
+  "gf2_nullity": 14,
+  "candidates_enumerated": 16384,
+  "exact_solution_count": 200,
+  "planted_and_complement_valid_by_direct_constraint_check": true,
+  "elapsed_seconds": 0.002738,
+  "instance_file": "uniform_regular_L5_n24_instance.txt",
+  "stdout": "n=24 m=10 nullity=14 candidates=16384 exact_solutions=200\nsolution_mask=856007\nsolution_mask=855951\nsolution_mask=923311\nsolution_mask=923367\nsolution_mask=669359\nsolution_mask=669415\nsolution_mask=743079\nsolution_mask=602055\nsolution_mask=601999\nsolution_mask=1669812\nsolution_mask=1670533\nsolution_mask=1668668\nsolution_mask=1668724\nsolution_mask=1995322\nsolution_mask=1995378\nsolution_mask=1996099\nsolution_mask=1996043\nsolution_mask=1997187\nsolution_mask=1928018\nsolution_mask=1927962\nsolution_mask=1923764\nsolution_mask=1924485\nsolution_mask=1922620\nsolution_mask=1922676\nsolution_mask=1848956\nsolution_mask=1850765\nsolution_mask=1850821\nsolution_mask=1850100\nsolution_mask=1850044\nsolution_mask=1382843\nsolution_mask=1382899\nsolution_mask=1381755\nsolution_mask=1128891\nsolution_mask=1128947\nsolution_mask=1127803\nsolution_mask=4147335\nsolution_mask=4146191\nsolution_mask=4146247\nsolution_mask=4072527\nsolution_mask=4073671\nsolution_mask=4073615\nsolution_mask=3893383\nsolution_mask=3892239\nsolution_mask=3892295\nsolution_mask=6368122\nsolution_mask=6364645\nsolution_mask=6364589\nsolution_mask=6511011\nsolution_mask=6509867\nsolution_mask=6509923\nsolution_mask=6436203\nsolution_mask=6437347\nsolution_mask=6437291\nsolution_mask=6690155\nsolution_mask=6691299\nsolution_mask=6691243\nsolution_mask=6622074\nsolution_mask=7089996\nsolution_mask=7163660\nsolution_mask=7163716\nsolution_mask=7231076\nsolution_mask=7231020\nsolution_mask=7232164\nsolution_mask=7236362\nsolution_mask=7236418\nsolution_mask=6977124\nsolution_mask=6977068\nsolution_mask=6978212\nsolution_mask=6909708\nsolution_mask=6909764\nsolution_mask=7616888\nsolution_mask=7700575\nsolution_mask=7690608\nsolution_mask=7690552\nsolution_mask=7734493\nsolution_mask=7480541\nsolution_mask=7554261\nsolution_mask=7554205\nsolution_mask=7436656\nsolution_mask=7436600\nsolution_mask=7446623\nsolution_mask=5370139\nsolution_mask=5370195\nsolution_mask=5404057\nsolution_mask=5404113\nsolution_mask=5658009\nsolution_mask=5658065\nsolution_mask=5624091\nsolution_mask=5624147\nsolution_mask=5550427\nsolution_mask=6091348\nsolution_mask=6091292\nsolution_mask=4911751\nsolution_mask=5165703\nsolution_mask=4589531\nsolution_mask=4335579\nsolution_mask=4409299\nsolution_mask=4409243\nsolution_mask=4297463\nsolution_mask=4297407\n",
+  "warning": "Exact for this finite instance only; not an asymptotic hardness result."
+}

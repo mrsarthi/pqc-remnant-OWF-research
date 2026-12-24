@@ -1,0 +1,5 @@
+n,hypergraph_degree,hyperedges,shadow_edges,triangles,milp_success,time_s,message
+40,9,120,360,1000,0,2.007589557000074,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+50,9,150,450,1014,0,2.0046347300000207,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+40,12,160,480,2297,0,2.0159461920000012,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+50,12,200,600,2308,0,2.0084590459999845,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)

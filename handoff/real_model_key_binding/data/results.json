@@ -1,0 +1,106 @@
+{
+  "rows": [
+    {
+      "config": [
+        2,
+        7,
+        12,
+        1
+      ],
+      "canonical_inputs": 528,
+      "zero_survivor": 132,
+      "singleton_survivor": 264,
+      "multiple_survivor": 132,
+      "singleton_probability": 0.5,
+      "distinct_outputs": 68,
+      "max_output_preimages": 132,
+      "duplicate_state_public_keys": 247,
+      "duplicate_ancestry_public_keys": 261,
+      "attack_histories_available": {
+        "candidate_derivations": 528,
+        "state_matches": 34,
+        "ancestry_matches": 34
+      },
+      "runtime_seconds": 0.08516289998078719,
+      "public_key_scheme": "Ed25519; SHA-256(seed derivation)"
+    },
+    {
+      "config": [
+        2,
+        7,
+        12,
+        2
+      ],
+      "canonical_inputs": 528,
+      "zero_survivor": 304,
+      "singleton_survivor": 148,
+      "multiple_survivor": 76,
+      "singleton_probability": 0.2803030303030303,
+      "distinct_outputs": 19,
+      "max_output_preimages": 304,
+      "duplicate_state_public_keys": 140,
+      "duplicate_ancestry_public_keys": 145,
+      "attack_histories_available": {
+        "candidate_derivations": 528,
+        "state_matches": 34,
+        "ancestry_matches": 34
+      },
+      "runtime_seconds": 0.031244799960404634,
+      "public_key_scheme": "Ed25519; SHA-256(seed derivation)"
+    },
+    {
+      "config": [
+        2,
+        7,
+        12,
+        3
+      ],
+      "canonical_inputs": 528,
+      "zero_survivor": 426,
+      "singleton_survivor": 34,
+      "multiple_survivor": 68,
+      "singleton_probability": 0.06439393939393939,
+      "distinct_outputs": 4,
+      "max_output_preimages": 426,
+      "duplicate_state_public_keys": 33,
+      "duplicate_ancestry_public_keys": 33,
+      "attack_histories_available": {
+        "candidate_derivations": 528,
+        "state_matches": 34,
+        "ancestry_matches": 34
+      },
+      "runtime_seconds": 0.02050250000320375,
+      "public_key_scheme": "Ed25519; SHA-256(seed derivation)"
+    },
+    {
+      "config": [
+        3,
+        7,
+        12,
+        2
+      ],
+      "canonical_inputs": 1176,
+      "zero_survivor": 580,
+      "singleton_survivor": 540,
+      "multiple_survivor": 56,
+      "singleton_probability": 0.45918367346938777,
+      "distinct_outputs": 47,
+      "max_output_preimages": 580,
+      "duplicate_state_public_keys": 526,
+      "duplicate_ancestry_public_keys": 536,
+      "attack_histories_available": {
+        "candidate_derivations": 1176,
+        "state_matches": 120,
+        "ancestry_matches": 34
+      },
+      "runtime_seconds": 0.09762829996179789,
+      "public_key_scheme": "Ed25519; SHA-256(seed derivation)"
+    }
+  ],
+  "random_key_control": {
+    "count": 1000,
+    "duplicate_public_keys": 0,
+    "seed": 20261219
+  },
+  "limitations": "Small exhaustive controls; Ed25519 is imported control only."
+}

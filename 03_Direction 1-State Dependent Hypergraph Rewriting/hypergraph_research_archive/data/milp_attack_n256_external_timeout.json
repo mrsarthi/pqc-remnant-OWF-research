@@ -1,0 +1,10 @@
+{
+  "n": 256,
+  "degree": 3,
+  "seed": 25601,
+  "solver_time_limit_seconds": 20,
+  "status": "outer execution timed out before the runner wrote final CSV",
+  "solver_status_captured": false,
+  "result_file_written": false,
+  "interpretation": "No reliable solver result is available for n=256. Do not count it as a 20-second solver timeout or as evidence of hardness."
+}

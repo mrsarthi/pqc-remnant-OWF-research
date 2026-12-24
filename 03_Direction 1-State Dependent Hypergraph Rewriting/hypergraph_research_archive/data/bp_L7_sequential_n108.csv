@@ -1,0 +1,6 @@
+instance,n,degree,m_edges,seed,sweeps,converged,max_delta,elapsed_seconds,assignment_valid,rounded_weight,hamming_to_planted,complement_invariant_distance,complement_invariant_overlap,mean_abs_marginal_bias,max_abs_marginal_bias
+L7_n108_proposals70000_seed2026122421.json,108,7,63,101,116,True,9.706813131060699e-11,2.124932,False,56,58,50,0.537037,0.0,1e-09
+L7_n108_proposals70000_seed2026122421.json,108,7,63,202,112,True,9.169509596063108e-11,2.041474,False,55,57,51,0.527778,0.0,1e-09
+L7_n108_proposals70000_seed2026122421.json,108,7,63,303,103,True,9.707357140342765e-11,1.870067,False,56,56,52,0.518519,0.0,1e-09
+L7_n108_proposals70000_seed2026122421.json,108,7,63,404,111,True,9.066092321319275e-11,1.881018,False,53,51,51,0.527778,0.0,1e-09
+L7_n108_proposals70000_seed2026122421.json,108,7,63,505,118,True,7.65689733839281e-11,1.889461,False,55,57,51,0.527778,0.0,1e-09

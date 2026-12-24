@@ -1,0 +1,118 @@
+{
+  "seed": 20261219,
+  "model_source": "C:\\Users\\wfors\\Desktop\\Scripts\\mobius-research\\handoff\\gpt_experiment\\model\\frozen_logistic_branching_v2.py",
+  "rows": [
+    {
+      "N": 2,
+      "T": 2,
+      "p": 3,
+      "decay_limit": 20,
+      "raw_histories": 9,
+      "valid_paths": 5,
+      "target": [
+        0,
+        6,
+        2
+      ],
+      "forward_checks": 12,
+      "backward_checks": 10800,
+      "backward_found": true,
+      "backward_root": [
+        0,
+        4,
+        0
+      ],
+      "backward_seconds": 0.017038699996192008,
+      "witness": [
+        0,
+        1
+      ],
+      "verification": true
+    },
+    {
+      "N": 2,
+      "T": 3,
+      "p": 3,
+      "decay_limit": 20,
+      "raw_histories": 27,
+      "valid_paths": 8,
+      "target": [
+        1,
+        6,
+        3
+      ],
+      "forward_checks": 27,
+      "backward_checks": 15120,
+      "backward_found": true,
+      "backward_root": [
+        0,
+        4,
+        0
+      ],
+      "backward_seconds": 0.023728700005449355,
+      "witness": [
+        0,
+        1,
+        0
+      ],
+      "verification": true
+    },
+    {
+      "N": 3,
+      "T": 3,
+      "p": 3,
+      "decay_limit": 20,
+      "raw_histories": 27,
+      "valid_paths": 4,
+      "target": [
+        1,
+        6,
+        3
+      ],
+      "forward_checks": 15,
+      "backward_checks": 29160,
+      "backward_found": true,
+      "backward_root": [
+        0,
+        4,
+        0
+      ],
+      "backward_seconds": 0.045471000019460917,
+      "witness": [
+        0,
+        1,
+        0
+      ],
+      "verification": true
+    },
+    {
+      "N": 3,
+      "T": 4,
+      "p": 4,
+      "decay_limit": 30,
+      "raw_histories": 81,
+      "valid_paths": 12,
+      "target": [
+        2,
+        13,
+        9
+      ],
+      "forward_checks": 45,
+      "backward_checks": 596700,
+      "backward_found": true,
+      "backward_root": [
+        0,
+        3,
+        2
+      ],
+      "backward_seconds": 0.9227644000202417,
+      "witness": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "verification": true
+    }
+  ]
+}

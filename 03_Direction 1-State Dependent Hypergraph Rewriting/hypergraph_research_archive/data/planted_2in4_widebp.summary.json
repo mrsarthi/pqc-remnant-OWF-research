@@ -1,0 +1,122 @@
+{
+  "n=32,d=3": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 3,
+      "3": 3
+    },
+    "median_dpll_nodes": 79,
+    "max_dpll_nodes": 98,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 0,
+    "bp_mean_abs_bias": 2.3666666666666668e-05,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.5260416666666666
+  },
+  "n=32,d=4": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 6,
+      "3": 0
+    },
+    "median_dpll_nodes": 45,
+    "max_dpll_nodes": 51,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 3,
+    "bp_mean_abs_bias": 0.6691708333333333,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.8385416666666666
+  },
+  "n=48,d=3": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 4,
+      "3": 2
+    },
+    "median_dpll_nodes": 269,
+    "max_dpll_nodes": 463,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 0,
+    "bp_mean_abs_bias": 0.0,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.53125
+  },
+  "n=48,d=4": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 6,
+      "3": 0
+    },
+    "median_dpll_nodes": 89,
+    "max_dpll_nodes": 103,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 3,
+    "bp_mean_abs_bias": 0.5280170000000001,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.875
+  },
+  "n=64,d=3": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 3,
+      "3": 3
+    },
+    "median_dpll_nodes": 1229,
+    "max_dpll_nodes": 1283,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 0,
+    "bp_mean_abs_bias": 0.0,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.5182291666666666
+  },
+  "n=64,d=4": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 6,
+      "3": 0
+    },
+    "median_dpll_nodes": 173,
+    "max_dpll_nodes": 211,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 3,
+    "bp_mean_abs_bias": 0.5335115,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.7942708333333334
+  },
+  "n=80,d=3": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 6,
+      "3": 0
+    },
+    "median_dpll_nodes": 4623,
+    "max_dpll_nodes": 5669,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 0,
+    "bp_mean_abs_bias": 0.0,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.5229166666666667
+  },
+  "n=80,d=4": {
+    "trials": 6,
+    "solutions_capped_histogram": {
+      "0": 0,
+      "1": 0,
+      "2": 6,
+      "3": 0
+    },
+    "median_dpll_nodes": 293,
+    "max_dpll_nodes": 495,
+    "node_limit_hits": 0,
+    "bp_valid_roundings": 3,
+    "bp_mean_abs_bias": 0.5302901666666667,
+    "bp_mean_overlap_to_nearer_of_planted_pair": 0.8041666666666667
+  }
+}

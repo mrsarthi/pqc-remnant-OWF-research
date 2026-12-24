@@ -1,0 +1,45 @@
+{
+  "title": "Nested Future Disclosure \u2014 AEAD Protocol Logic Pilot",
+  "classification": "toy SHA-256 iteration + AES-GCM; not a VDF or lattice TLP",
+  "parameters": {
+    "remnants": 5,
+    "stages_including_original": 6,
+    "toy_iterations_per_stage": 4000,
+    "toy_hash": "SHA-256 iterated T times",
+    "envelope": "AES-256-GCM",
+    "seed": 20261222
+  },
+  "correct_full_instance_hiding": {
+    "stage_inputs_public_at_start": 1,
+    "expected_sequential_hash_iterations": 24000,
+    "measured_hash_iterations_during_chain_decryption": 24000,
+    "measured_cpu_seconds": 0.01709102300003451,
+    "all_future_seeds_recovered_in_order": true,
+    "interpretation": "Only stage 0 input is visible. Each later VDF input is inside the previous stage's AEAD ciphertext, so this program cannot start its iteration until the previous stage is opened."
+  },
+  "attack_full_inputs_leaked": {
+    "stage_inputs_public_at_start": 6,
+    "precomputation_hash_iterations_total": 24000,
+    "ideal_parallel_depth_with_one_worker_per_stage": 4000,
+    "measured_precompute_cpu_seconds": 0.021250893999990694,
+    "measured_decryption_seconds_after_precomputation": 0.00018137699998987955,
+    "hash_iterations_during_chain_decryption": 0,
+    "all_future_seeds_recovered": true,
+    "interpretation": "Leaking the later sequential inputs lets an attacker precompute every stage in parallel; the nested ciphertexts then open without further sequential work."
+  },
+  "attack_reused_input": {
+    "unique_sequential_inputs": 1,
+    "sequential_hash_iterations_total": 4000,
+    "all_future_seeds_recovered": true,
+    "interpretation": "Reusing the same VDF input means one result can derive every stage key (stage IDs are public KDF salts, not protection against reuse)."
+  },
+  "tampering": {
+    "modified_outer_ciphertext_rejected": true
+  },
+  "conclusions": [
+    "The entire next TLP instance/input must be hidden, not merely the route seed or masked payload.",
+    "Every stage needs a fresh unpredictable sequential-function input; stage-specific labels do not prevent reuse of the same VDF output.",
+    "If those conditions hold, the toy wrapper enforces serial disclosure; actual security depends on a real TLP/VDF and a compositional proof.",
+    "This toy does not establish PaperCraft compatibility, lattice security, parallel sequentiality, or quantum resistance."
+  ]
+}

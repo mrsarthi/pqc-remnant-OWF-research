@@ -1,0 +1,172 @@
+{
+  "equivalence": {
+    "h": "x -> x+3 mod N",
+    "h_inverse": "x -> x-3 mod N",
+    "conjugacy_verified": true,
+    "conclusion": "efficient conjugacy preserves inversion difficulty"
+  },
+  "torus": [
+    {
+      "kind": "rotation",
+      "states": 24,
+      "injective": true,
+      "surjective": true,
+      "indegree_max": 1,
+      "cycles": [
+        12,
+        12
+      ],
+      "group_structure": "Z_N1 x Z_N2",
+      "classification": "BROKEN/INFORMATIONALLY AMBIGUOUS; no hardness evidence"
+    },
+    {
+      "kind": "coupled_rotation",
+      "states": 24,
+      "injective": false,
+      "surjective": false,
+      "indegree_max": 4,
+      "cycles": [
+        2
+      ],
+      "group_structure": "nonlinear finite map",
+      "classification": "BROKEN/INFORMATIONALLY AMBIGUOUS; no hardness evidence"
+    },
+    {
+      "kind": "position",
+      "states": 24,
+      "injective": false,
+      "surjective": false,
+      "indegree_max": 6,
+      "cycles": [
+        2
+      ],
+      "group_structure": "nonlinear finite map",
+      "classification": "BROKEN/INFORMATIONALLY AMBIGUOUS; no hardness evidence"
+    },
+    {
+      "kind": "nonlinear",
+      "states": 24,
+      "injective": false,
+      "surjective": false,
+      "indegree_max": 4,
+      "cycles": [
+        1,
+        2
+      ],
+      "group_structure": "nonlinear finite map",
+      "classification": "BROKEN/INFORMATIONALLY AMBIGUOUS; no hardness evidence"
+    }
+  ],
+  "graph": {
+    "vertices": 8,
+    "degree": 2,
+    "explicit_representation": true,
+    "indegrees": {
+      "0": 2,
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2
+    },
+    "predecessors": {
+      "0": [
+        6,
+        7
+      ],
+      "1": [
+        0,
+        7
+      ],
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        1,
+        2
+      ],
+      "4": [
+        2,
+        3
+      ],
+      "5": [
+        3,
+        4
+      ],
+      "6": [
+        4,
+        5
+      ],
+      "7": [
+        5,
+        6
+      ]
+    },
+    "note": "explicit graph inversion is predecessor lookup; succinct graph generation must be polynomial in lambda"
+  },
+  "skew_product": [
+    {
+      "kind": "invertible",
+      "states": 36,
+      "injective": true,
+      "surjective": true,
+      "indegree_max": 1,
+      "equations": "x'=x+1; y'=y+x+1",
+      "classification": "finite skew-product; algebraically reducible"
+    },
+    {
+      "kind": "noninvertible",
+      "states": 36,
+      "injective": true,
+      "surjective": true,
+      "indegree_max": 1,
+      "equations": "x'=x+1; y'=y+x^2",
+      "classification": "finite skew-product; algebraically reducible"
+    }
+  ],
+  "coupled_map": [
+    {
+      "kind": "polynomial",
+      "states": 36,
+      "injective": true,
+      "surjective": true,
+      "indegree_max": 1,
+      "cycles": [
+        1,
+        3,
+        4,
+        4,
+        12,
+        12
+      ],
+      "classification": "finite joint map; no hardness evidence"
+    },
+    {
+      "kind": "modular",
+      "states": 36,
+      "injective": false,
+      "surjective": false,
+      "indegree_max": 4,
+      "cycles": [
+        1,
+        4
+      ],
+      "classification": "finite joint map; no hardness evidence"
+    },
+    {
+      "kind": "nonlinear",
+      "states": 36,
+      "injective": false,
+      "surjective": false,
+      "indegree_max": 6,
+      "cycles": [
+        5
+      ],
+      "classification": "finite joint map; no hardness evidence"
+    }
+  ],
+  "complexity": "finite enumeration is polynomial in numeric N but exponential in log2(N); fixed-map forward evaluation is O(1)"
+}

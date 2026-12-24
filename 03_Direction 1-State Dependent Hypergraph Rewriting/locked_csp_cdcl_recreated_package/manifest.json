@@ -1,0 +1,93 @@
+{
+  "distribution": "regular_6in12_L5_exact_uniform_conditional_on_simplicity",
+  "instances": [
+    {
+      "n": 60,
+      "seed": 20261221060,
+      "json": "instance_n60_seed20261221060.json",
+      "cnf": "instance_n60_seed20261221060.cnf",
+      "m": 25,
+      "clauses": 1584
+    },
+    {
+      "n": 72,
+      "seed": 20261221072,
+      "json": "instance_n72_seed20261221072.json",
+      "cnf": "instance_n72_seed20261221072.cnf",
+      "m": 30,
+      "clauses": 1584
+    },
+    {
+      "n": 84,
+      "seed": 20261221084,
+      "json": "instance_n84_seed20261221084.json",
+      "cnf": "instance_n84_seed20261221084.cnf",
+      "m": 35,
+      "clauses": 1584
+    },
+    {
+      "n": 96,
+      "seed": 20261221096,
+      "json": "instance_n96_seed20261221096.json",
+      "cnf": "instance_n96_seed20261221096.cnf",
+      "m": 40,
+      "clauses": 1584
+    },
+    {
+      "n": 108,
+      "seed": 20261221108,
+      "json": "instance_n108_seed20261221108.json",
+      "cnf": "instance_n108_seed20261221108.cnf",
+      "m": 45,
+      "clauses": 1584
+    },
+    {
+      "n": 120,
+      "seed": 20261221120,
+      "json": "instance_n120_seed20261221120.json",
+      "cnf": "instance_n120_seed20261221120.cnf",
+      "m": 50,
+      "clauses": 1584
+    },
+    {
+      "n": 132,
+      "seed": 20261221132,
+      "json": "instance_n132_seed20261221132.json",
+      "cnf": "instance_n132_seed20261221132.cnf",
+      "m": 55,
+      "clauses": 1584
+    },
+    {
+      "n": 144,
+      "seed": 20261221144,
+      "json": "instance_n144_seed20261221144.json",
+      "cnf": "instance_n144_seed20261221144.cnf",
+      "m": 60,
+      "clauses": 1584
+    },
+    {
+      "n": 168,
+      "seed": 20261221168,
+      "json": "instance_n168_seed20261221168.json",
+      "cnf": "instance_n168_seed20261221168.cnf",
+      "m": 70,
+      "clauses": 1584
+    },
+    {
+      "n": 192,
+      "seed": 20261221192,
+      "json": "instance_n192_seed20261221192.json",
+      "cnf": "instance_n192_seed20261221192.cnf",
+      "m": 80,
+      "clauses": 1584
+    },
+    {
+      "n": 216,
+      "seed": 20261221216,
+      "json": "instance_n216_seed20261221216.json",
+      "cnf": "instance_n216_seed20261221216.cnf",
+      "m": 90,
+      "clauses": 1584
+    }
+  ]
+}

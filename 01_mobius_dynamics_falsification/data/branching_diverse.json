@@ -1,0 +1,1641 @@
+{
+  "mobius": {
+    "velocity_offset": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "velocity_offset",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 8,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 3.0,
+          "multiple_parent_states": 0,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 16,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 4.0,
+          "multiple_parent_states": 0,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 30,
+          "duplicate_rate": 0.0625,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 4.875,
+          "multiple_parent_states": 2,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 52,
+          "duplicate_rate": 0.1875,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 5.625,
+          "multiple_parent_states": 12,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 84,
+          "duplicate_rate": 0.34375,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 6.241729296672174,
+          "multiple_parent_states": 32,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 124,
+          "duplicate_rate": 0.515625,
+          "max_histories_one_state": 5,
+          "state_entropy_bits": 6.728373781480403,
+          "multiple_parent_states": 68,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 156,
+          "duplicate_rate": 0.6953125,
+          "max_histories_one_state": 8,
+          "state_entropy_bits": 7.013983669009903,
+          "multiple_parent_states": 112
+        }
+      ],
+      "final_distinct_states": 156,
+      "final_histories": 512,
+      "parent_merge_count": 148,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "orientation": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "orientation",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 4,
+          "duplicate_rate": 0.5,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 4,
+          "duplicate_rate": 0.75,
+          "max_histories_one_state": 4,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 4,
+          "duplicate_rate": 0.875,
+          "max_histories_one_state": 8,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 4,
+          "duplicate_rate": 0.9375,
+          "max_histories_one_state": 16,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 4,
+          "duplicate_rate": 0.96875,
+          "max_histories_one_state": 32,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 4,
+          "duplicate_rate": 0.984375,
+          "max_histories_one_state": 64,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 4,
+          "duplicate_rate": 0.9921875,
+          "max_histories_one_state": 128,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4
+        }
+      ],
+      "final_distinct_states": 4,
+      "final_histories": 512,
+      "parent_merge_count": 26,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "decay_state": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "decay_state",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 6,
+          "duplicate_rate": 0.25,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 2.5,
+          "multiple_parent_states": 2,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 8,
+          "duplicate_rate": 0.5,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 2.811278124459133,
+          "multiple_parent_states": 4,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 10,
+          "duplicate_rate": 0.6875,
+          "max_histories_one_state": 6,
+          "state_entropy_bits": 3.0306390622295662,
+          "multiple_parent_states": 6,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 12,
+          "duplicate_rate": 0.8125,
+          "max_histories_one_state": 10,
+          "state_entropy_bits": 3.198192411043098,
+          "multiple_parent_states": 8,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 14,
+          "duplicate_rate": 0.890625,
+          "max_histories_one_state": 20,
+          "state_entropy_bits": 3.3333620347709894,
+          "multiple_parent_states": 10,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 16,
+          "duplicate_rate": 0.9375,
+          "max_histories_one_state": 35,
+          "state_entropy_bits": 3.4466397511588904,
+          "multiple_parent_states": 12,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 18,
+          "duplicate_rate": 0.96484375,
+          "max_histories_one_state": 70,
+          "state_entropy_bits": 3.5441975074538083,
+          "multiple_parent_states": 14
+        }
+      ],
+      "final_distinct_states": 18,
+      "final_histories": 512,
+      "parent_merge_count": 56,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "position_velocity": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "position_velocity",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 8,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 3.0,
+          "multiple_parent_states": 0,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 16,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 4.0,
+          "multiple_parent_states": 0,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 32,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 5.0,
+          "multiple_parent_states": 0,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 64,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 6.0,
+          "multiple_parent_states": 0,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 128,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 7.0,
+          "multiple_parent_states": 0,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 240,
+          "duplicate_rate": 0.0625,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 7.875,
+          "multiple_parent_states": 16,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 408,
+          "duplicate_rate": 0.203125,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 8.57900610347337,
+          "multiple_parent_states": 94
+        }
+      ],
+      "final_distinct_states": 408,
+      "final_histories": 512,
+      "parent_merge_count": 147,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "collision_child": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "collision_child",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 8,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 3.0,
+          "multiple_parent_states": 0,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 16,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 4.0,
+          "multiple_parent_states": 0,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 31,
+          "duplicate_rate": 0.03125,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 4.9375,
+          "multiple_parent_states": 1,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 55,
+          "duplicate_rate": 0.140625,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 5.71875,
+          "multiple_parent_states": 9,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 94,
+          "duplicate_rate": 0.265625,
+          "max_histories_one_state": 4,
+          "state_entropy_bits": 6.417739648336087,
+          "multiple_parent_states": 26,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 156,
+          "duplicate_rate": 0.390625,
+          "max_histories_one_state": 6,
+          "state_entropy_bits": 7.053449097686942,
+          "multiple_parent_states": 56,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 245,
+          "duplicate_rate": 0.521484375,
+          "max_histories_one_state": 9,
+          "state_entropy_bits": 7.6000409068250505,
+          "multiple_parent_states": 114
+        }
+      ],
+      "final_distinct_states": 245,
+      "final_histories": 512,
+      "parent_merge_count": 161,
+      "max_distinct_parents": 4,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    }
+  },
+  "cycle_control": {
+    "velocity_offset": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "velocity_offset",
+        "geometry": "cycle",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 8,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 3.0,
+          "multiple_parent_states": 0,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 16,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 4.0,
+          "multiple_parent_states": 0,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 30,
+          "duplicate_rate": 0.0625,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 4.875,
+          "multiple_parent_states": 2,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 52,
+          "duplicate_rate": 0.1875,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 5.625,
+          "multiple_parent_states": 12,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 84,
+          "duplicate_rate": 0.34375,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 6.241729296672174,
+          "multiple_parent_states": 32,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 124,
+          "duplicate_rate": 0.515625,
+          "max_histories_one_state": 5,
+          "state_entropy_bits": 6.728373781480403,
+          "multiple_parent_states": 68,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 156,
+          "duplicate_rate": 0.6953125,
+          "max_histories_one_state": 8,
+          "state_entropy_bits": 7.013983669009903,
+          "multiple_parent_states": 112
+        }
+      ],
+      "final_distinct_states": 156,
+      "final_histories": 512,
+      "parent_merge_count": 148,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "orientation": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "orientation",
+        "geometry": "cycle",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 4,
+          "duplicate_rate": 0.5,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 4,
+          "duplicate_rate": 0.75,
+          "max_histories_one_state": 4,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 4,
+          "duplicate_rate": 0.875,
+          "max_histories_one_state": 8,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 4,
+          "duplicate_rate": 0.9375,
+          "max_histories_one_state": 16,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 4,
+          "duplicate_rate": 0.96875,
+          "max_histories_one_state": 32,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 4,
+          "duplicate_rate": 0.984375,
+          "max_histories_one_state": 64,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 4,
+          "duplicate_rate": 0.9921875,
+          "max_histories_one_state": 128,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 4
+        }
+      ],
+      "final_distinct_states": 4,
+      "final_histories": 512,
+      "parent_merge_count": 26,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "decay_state": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "decay_state",
+        "geometry": "cycle",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 6,
+          "duplicate_rate": 0.25,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 2.5,
+          "multiple_parent_states": 2,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 8,
+          "duplicate_rate": 0.5,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 2.811278124459133,
+          "multiple_parent_states": 4,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 10,
+          "duplicate_rate": 0.6875,
+          "max_histories_one_state": 6,
+          "state_entropy_bits": 3.0306390622295662,
+          "multiple_parent_states": 6,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 12,
+          "duplicate_rate": 0.8125,
+          "max_histories_one_state": 10,
+          "state_entropy_bits": 3.198192411043098,
+          "multiple_parent_states": 8,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 14,
+          "duplicate_rate": 0.890625,
+          "max_histories_one_state": 20,
+          "state_entropy_bits": 3.3333620347709894,
+          "multiple_parent_states": 10,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 16,
+          "duplicate_rate": 0.9375,
+          "max_histories_one_state": 35,
+          "state_entropy_bits": 3.4466397511588904,
+          "multiple_parent_states": 12,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 18,
+          "duplicate_rate": 0.96484375,
+          "max_histories_one_state": 70,
+          "state_entropy_bits": 3.5441975074538083,
+          "multiple_parent_states": 14
+        }
+      ],
+      "final_distinct_states": 18,
+      "final_histories": 512,
+      "parent_merge_count": 56,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "position_velocity": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "position_velocity",
+        "geometry": "cycle",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 8,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 3.0,
+          "multiple_parent_states": 0,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 16,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 4.0,
+          "multiple_parent_states": 0,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 32,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 5.0,
+          "multiple_parent_states": 0,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 64,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 6.0,
+          "multiple_parent_states": 0,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 128,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 7.0,
+          "multiple_parent_states": 0,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 240,
+          "duplicate_rate": 0.0625,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 7.875,
+          "multiple_parent_states": 16,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 408,
+          "duplicate_rate": 0.203125,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 8.57900610347337,
+          "multiple_parent_states": 94
+        }
+      ],
+      "final_distinct_states": 408,
+      "final_histories": 512,
+      "parent_merge_count": 147,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "collision_child": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "collision_child",
+        "geometry": "cycle",
+        "metadata": false,
+        "prune": null
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 4
+        },
+        {
+          "t": 1,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 8
+        },
+        {
+          "t": 2,
+          "histories": 8,
+          "distinct_states": 8,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 3.0,
+          "multiple_parent_states": 0,
+          "generated_next": 16,
+          "survived_next": 16
+        },
+        {
+          "t": 3,
+          "histories": 16,
+          "distinct_states": 16,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 4.0,
+          "multiple_parent_states": 0,
+          "generated_next": 32,
+          "survived_next": 32
+        },
+        {
+          "t": 4,
+          "histories": 32,
+          "distinct_states": 31,
+          "duplicate_rate": 0.03125,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 4.9375,
+          "multiple_parent_states": 1,
+          "generated_next": 64,
+          "survived_next": 64
+        },
+        {
+          "t": 5,
+          "histories": 64,
+          "distinct_states": 55,
+          "duplicate_rate": 0.140625,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 5.71875,
+          "multiple_parent_states": 9,
+          "generated_next": 128,
+          "survived_next": 128
+        },
+        {
+          "t": 6,
+          "histories": 128,
+          "distinct_states": 94,
+          "duplicate_rate": 0.265625,
+          "max_histories_one_state": 4,
+          "state_entropy_bits": 6.417739648336087,
+          "multiple_parent_states": 26,
+          "generated_next": 256,
+          "survived_next": 256
+        },
+        {
+          "t": 7,
+          "histories": 256,
+          "distinct_states": 156,
+          "duplicate_rate": 0.390625,
+          "max_histories_one_state": 6,
+          "state_entropy_bits": 7.053449097686942,
+          "multiple_parent_states": 56,
+          "generated_next": 512,
+          "survived_next": 512
+        },
+        {
+          "t": 8,
+          "histories": 512,
+          "distinct_states": 245,
+          "duplicate_rate": 0.521484375,
+          "max_histories_one_state": 9,
+          "state_entropy_bits": 7.6000409068250505,
+          "multiple_parent_states": 114
+        }
+      ],
+      "final_distinct_states": 245,
+      "final_histories": 512,
+      "parent_merge_count": 161,
+      "max_distinct_parents": 4,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    }
+  },
+  "metadata_control": {
+    "parameters": {
+      "N": 12,
+      "T": 8,
+      "k": 2,
+      "rule": "velocity_offset",
+      "geometry": "mobius",
+      "metadata": true,
+      "prune": null
+    },
+    "stats": [
+      {
+        "t": 0,
+        "histories": 2,
+        "distinct_states": 2,
+        "duplicate_rate": 0.0,
+        "max_histories_one_state": 1,
+        "state_entropy_bits": 1.0,
+        "multiple_parent_states": 0,
+        "generated_next": 4,
+        "survived_next": 4
+      },
+      {
+        "t": 1,
+        "histories": 4,
+        "distinct_states": 4,
+        "duplicate_rate": 0.0,
+        "max_histories_one_state": 1,
+        "state_entropy_bits": 2.0,
+        "multiple_parent_states": 0,
+        "generated_next": 8,
+        "survived_next": 8
+      },
+      {
+        "t": 2,
+        "histories": 8,
+        "distinct_states": 8,
+        "duplicate_rate": 0.0,
+        "max_histories_one_state": 1,
+        "state_entropy_bits": 3.0,
+        "multiple_parent_states": 0,
+        "generated_next": 16,
+        "survived_next": 16
+      },
+      {
+        "t": 3,
+        "histories": 16,
+        "distinct_states": 16,
+        "duplicate_rate": 0.0,
+        "max_histories_one_state": 1,
+        "state_entropy_bits": 4.0,
+        "multiple_parent_states": 0,
+        "generated_next": 32,
+        "survived_next": 32
+      },
+      {
+        "t": 4,
+        "histories": 32,
+        "distinct_states": 32,
+        "duplicate_rate": 0.0,
+        "max_histories_one_state": 1,
+        "state_entropy_bits": 5.0,
+        "multiple_parent_states": 0,
+        "generated_next": 64,
+        "survived_next": 64
+      },
+      {
+        "t": 5,
+        "histories": 64,
+        "distinct_states": 60,
+        "duplicate_rate": 0.0625,
+        "max_histories_one_state": 2,
+        "state_entropy_bits": 5.875,
+        "multiple_parent_states": 4,
+        "generated_next": 128,
+        "survived_next": 128
+      },
+      {
+        "t": 6,
+        "histories": 128,
+        "distinct_states": 104,
+        "duplicate_rate": 0.1875,
+        "max_histories_one_state": 2,
+        "state_entropy_bits": 6.625,
+        "multiple_parent_states": 24,
+        "generated_next": 256,
+        "survived_next": 256
+      },
+      {
+        "t": 7,
+        "histories": 256,
+        "distinct_states": 168,
+        "duplicate_rate": 0.34375,
+        "max_histories_one_state": 3,
+        "state_entropy_bits": 7.241729296672174,
+        "multiple_parent_states": 64,
+        "generated_next": 512,
+        "survived_next": 512
+      },
+      {
+        "t": 8,
+        "histories": 512,
+        "distinct_states": 248,
+        "duplicate_rate": 0.515625,
+        "max_histories_one_state": 5,
+        "state_entropy_bits": 7.728373781480403,
+        "multiple_parent_states": 136
+      }
+    ],
+    "final_distinct_states": 248,
+    "final_histories": 512,
+    "parent_merge_count": 170,
+    "max_distinct_parents": 3,
+    "any_valid_ancestry": "easy by explicit search on small instances",
+    "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+  },
+  "pruning": {
+    "decay": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "velocity_offset",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": [
+          "decay",
+          3
+        ]
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 0
+        },
+        {
+          "t": 1,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0,
+          "generated_next": 0,
+          "survived_next": 0
+        },
+        {
+          "t": 2,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0,
+          "generated_next": 0,
+          "survived_next": 0
+        },
+        {
+          "t": 3,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0,
+          "generated_next": 0,
+          "survived_next": 0
+        },
+        {
+          "t": 4,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0,
+          "generated_next": 0,
+          "survived_next": 0
+        },
+        {
+          "t": 5,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0,
+          "generated_next": 0,
+          "survived_next": 0
+        },
+        {
+          "t": 6,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0,
+          "generated_next": 0,
+          "survived_next": 0
+        },
+        {
+          "t": 7,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0,
+          "generated_next": 0,
+          "survived_next": 0
+        },
+        {
+          "t": 8,
+          "histories": 0,
+          "distinct_states": 0,
+          "duplicate_rate": 0,
+          "max_histories_one_state": 0,
+          "state_entropy_bits": 0,
+          "multiple_parent_states": 0
+        }
+      ],
+      "final_distinct_states": 0,
+      "final_histories": 0,
+      "parent_merge_count": 0,
+      "max_distinct_parents": 1,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "position": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "velocity_offset",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": [
+          "position",
+          6
+        ]
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 2
+        },
+        {
+          "t": 1,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 3
+        },
+        {
+          "t": 2,
+          "histories": 3,
+          "distinct_states": 3,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.584962500721156,
+          "multiple_parent_states": 0,
+          "generated_next": 6,
+          "survived_next": 4
+        },
+        {
+          "t": 3,
+          "histories": 4,
+          "distinct_states": 4,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.0,
+          "multiple_parent_states": 0,
+          "generated_next": 8,
+          "survived_next": 5
+        },
+        {
+          "t": 4,
+          "histories": 5,
+          "distinct_states": 4,
+          "duplicate_rate": 0.19999999999999996,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 1.9219280948873623,
+          "multiple_parent_states": 1,
+          "generated_next": 10,
+          "survived_next": 7
+        },
+        {
+          "t": 5,
+          "histories": 7,
+          "distinct_states": 5,
+          "duplicate_rate": 0.2857142857142857,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 2.2359263506290326,
+          "multiple_parent_states": 2,
+          "generated_next": 14,
+          "survived_next": 10
+        },
+        {
+          "t": 6,
+          "histories": 10,
+          "distinct_states": 5,
+          "duplicate_rate": 0.5,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 2.2464393446710154,
+          "multiple_parent_states": 4,
+          "generated_next": 20,
+          "survived_next": 15
+        },
+        {
+          "t": 7,
+          "histories": 15,
+          "distinct_states": 6,
+          "duplicate_rate": 0.6,
+          "max_histories_one_state": 4,
+          "state_entropy_bits": 2.4729055953200563,
+          "multiple_parent_states": 5,
+          "generated_next": 30,
+          "survived_next": 20
+        },
+        {
+          "t": 8,
+          "histories": 20,
+          "distinct_states": 5,
+          "duplicate_rate": 0.75,
+          "max_histories_one_state": 5,
+          "state_entropy_bits": 2.2854752972273342,
+          "multiple_parent_states": 5
+        }
+      ],
+      "final_distinct_states": 5,
+      "final_histories": 20,
+      "parent_merge_count": 11,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    },
+    "orientation": {
+      "parameters": {
+        "N": 12,
+        "T": 8,
+        "k": 2,
+        "rule": "velocity_offset",
+        "geometry": "mobius",
+        "metadata": false,
+        "prune": [
+          "orientation",
+          1
+        ]
+      },
+      "stats": [
+        {
+          "t": 0,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 2
+        },
+        {
+          "t": 1,
+          "histories": 2,
+          "distinct_states": 2,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.0,
+          "multiple_parent_states": 0,
+          "generated_next": 4,
+          "survived_next": 3
+        },
+        {
+          "t": 2,
+          "histories": 3,
+          "distinct_states": 3,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 1.584962500721156,
+          "multiple_parent_states": 0,
+          "generated_next": 6,
+          "survived_next": 6
+        },
+        {
+          "t": 3,
+          "histories": 6,
+          "distinct_states": 6,
+          "duplicate_rate": 0.0,
+          "max_histories_one_state": 1,
+          "state_entropy_bits": 2.584962500721156,
+          "multiple_parent_states": 0,
+          "generated_next": 12,
+          "survived_next": 10
+        },
+        {
+          "t": 4,
+          "histories": 10,
+          "distinct_states": 9,
+          "duplicate_rate": 0.09999999999999998,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 3.1219280948873624,
+          "multiple_parent_states": 1,
+          "generated_next": 20,
+          "survived_next": 16
+        },
+        {
+          "t": 5,
+          "histories": 16,
+          "distinct_states": 11,
+          "duplicate_rate": 0.3125,
+          "max_histories_one_state": 2,
+          "state_entropy_bits": 3.375,
+          "multiple_parent_states": 5,
+          "generated_next": 32,
+          "survived_next": 25
+        },
+        {
+          "t": 6,
+          "histories": 25,
+          "distinct_states": 13,
+          "duplicate_rate": 0.48,
+          "max_histories_one_state": 3,
+          "state_entropy_bits": 3.5932696895151084,
+          "multiple_parent_states": 9,
+          "generated_next": 50,
+          "survived_next": 40
+        },
+        {
+          "t": 7,
+          "histories": 40,
+          "distinct_states": 15,
+          "duplicate_rate": 0.625,
+          "max_histories_one_state": 5,
+          "state_entropy_bits": 3.725070520364182,
+          "multiple_parent_states": 11,
+          "generated_next": 80,
+          "survived_next": 60
+        },
+        {
+          "t": 8,
+          "histories": 60,
+          "distinct_states": 16,
+          "duplicate_rate": 0.7333333333333334,
+          "max_histories_one_state": 7,
+          "state_entropy_bits": 3.781624456985668,
+          "multiple_parent_states": 13
+        }
+      ],
+      "final_distinct_states": 16,
+      "final_histories": 60,
+      "parent_merge_count": 28,
+      "max_distinct_parents": 2,
+      "any_valid_ancestry": "easy by explicit search on small instances",
+      "explicit_complexity": "Theta(k^T) histories before pruning; exponential if T grows with lambda"
+    }
+  }
+}

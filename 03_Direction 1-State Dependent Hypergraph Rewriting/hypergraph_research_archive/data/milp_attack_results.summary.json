@@ -1,0 +1,63 @@
+{
+  "solver": "SciPy scipy.optimize.milp using HiGHS",
+  "model": "binary z_i; for every hyperedge e, sum(z_i for i in e)=2",
+  "time_limit_seconds_per_case": 20.0,
+  "cases": [
+    {
+      "n": 80,
+      "degree": 3,
+      "seed": 8001,
+      "solver_status": 0,
+      "valid_solution_returned": true,
+      "elapsed_seconds": 0.096979,
+      "mip_node_count": 12,
+      "mip_gap": 0.0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "n": 128,
+      "degree": 3,
+      "seed": 12801,
+      "solver_status": 0,
+      "valid_solution_returned": true,
+      "elapsed_seconds": 0.219069,
+      "mip_node_count": 278,
+      "mip_gap": 0.0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "n": 160,
+      "degree": 3,
+      "seed": 16001,
+      "solver_status": 0,
+      "valid_solution_returned": true,
+      "elapsed_seconds": 1.866891,
+      "mip_node_count": 2487,
+      "mip_gap": 0.0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "n": 192,
+      "degree": 3,
+      "seed": 19201,
+      "solver_status": 0,
+      "valid_solution_returned": true,
+      "elapsed_seconds": 4.932878,
+      "mip_node_count": 4561,
+      "mip_gap": 0.0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+    },
+    {
+      "n": 224,
+      "degree": 3,
+      "seed": 22401,
+      "solver_status": 1,
+      "valid_solution_returned": false,
+      "elapsed_seconds": 20.00389,
+      "mip_node_count": null,
+      "mip_gap": null,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+    }
+  ],
+  "warning": "Small finite experiments only; one solver and limited instances. No complexity lower bound."
+}

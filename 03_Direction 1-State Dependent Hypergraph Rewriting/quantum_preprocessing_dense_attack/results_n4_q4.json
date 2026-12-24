@@ -1,0 +1,6031 @@
+{
+  "parameters": {
+    "n": 4,
+    "ell": 2,
+    "q": 4,
+    "state_bits_k": 8,
+    "instances": 20,
+    "max_T": 5,
+    "seed_base": 271224,
+    "variable_orders_per_instance": 8,
+    "A_distribution": "independent uniform entries in Z_q"
+  },
+  "definition": "F_A(x)=-A*G^{-1}(x) mod q with coordinate-wise little-endian binary decomposition",
+  "classification": "exact exhaustive toy representation-size diagnostics; not a quantum circuit optimizer, attack, or lower bound",
+  "summary": [
+    {
+      "T": 1,
+      "total_anf_monomials": {
+        "mean": 58.95,
+        "median": 58.5,
+        "min": 39,
+        "max": 84
+      },
+      "max_anf_degree": {
+        "mean": 2.0,
+        "median": 2.0,
+        "min": 2,
+        "max": 2
+      },
+      "robdd_total_nodes_natural_order": {
+        "mean": 88.1,
+        "median": 92.0,
+        "min": 56,
+        "max": 111
+      },
+      "robdd_total_nodes_best_tested_order": {
+        "mean": 84.75,
+        "median": 89.0,
+        "min": 56,
+        "max": 108
+      },
+      "dense_truth_table_output_bits": 2048,
+      "anf_support_fraction_mean": 0.0287841796875
+    },
+    {
+      "T": 2,
+      "total_anf_monomials": {
+        "mean": 240.15,
+        "median": 239.5,
+        "min": 133,
+        "max": 415
+      },
+      "max_anf_degree": {
+        "mean": 4.0,
+        "median": 4.0,
+        "min": 4,
+        "max": 4
+      },
+      "robdd_total_nodes_natural_order": {
+        "mean": 306.05,
+        "median": 307.0,
+        "min": 170,
+        "max": 401
+      },
+      "robdd_total_nodes_best_tested_order": {
+        "mean": 272.15,
+        "median": 265.5,
+        "min": 170,
+        "max": 374
+      },
+      "dense_truth_table_output_bits": 2048,
+      "anf_support_fraction_mean": 0.1172607421875
+    },
+    {
+      "T": 3,
+      "total_anf_monomials": {
+        "mean": 619.55,
+        "median": 590.5,
+        "min": 381,
+        "max": 873
+      },
+      "max_anf_degree": {
+        "mean": 6.7,
+        "median": 7.0,
+        "min": 5,
+        "max": 8
+      },
+      "robdd_total_nodes_natural_order": {
+        "mean": 486.8,
+        "median": 497.5,
+        "min": 286,
+        "max": 587
+      },
+      "robdd_total_nodes_best_tested_order": {
+        "mean": 456.6,
+        "median": 464.0,
+        "min": 286,
+        "max": 558
+      },
+      "dense_truth_table_output_bits": 2048,
+      "anf_support_fraction_mean": 0.3025146484375
+    },
+    {
+      "T": 4,
+      "total_anf_monomials": {
+        "mean": 878.2,
+        "median": 914.5,
+        "min": 499,
+        "max": 1031
+      },
+      "max_anf_degree": {
+        "mean": 7.65,
+        "median": 8.0,
+        "min": 7,
+        "max": 8
+      },
+      "robdd_total_nodes_natural_order": {
+        "mean": 529.8,
+        "median": 565.0,
+        "min": 337,
+        "max": 589
+      },
+      "robdd_total_nodes_best_tested_order": {
+        "mean": 506.75,
+        "median": 547.5,
+        "min": 301,
+        "max": 570
+      },
+      "dense_truth_table_output_bits": 2048,
+      "anf_support_fraction_mean": 0.42880859375
+    },
+    {
+      "T": 5,
+      "total_anf_monomials": {
+        "mean": 951.85,
+        "median": 999.0,
+        "min": 443,
+        "max": 1055
+      },
+      "max_anf_degree": {
+        "mean": 7.8,
+        "median": 8.0,
+        "min": 7,
+        "max": 8
+      },
+      "robdd_total_nodes_natural_order": {
+        "mean": 535.9,
+        "median": 574.0,
+        "min": 344,
+        "max": 589
+      },
+      "robdd_total_nodes_best_tested_order": {
+        "mean": 513.0,
+        "median": 551.0,
+        "min": 285,
+        "max": 580
+      },
+      "dense_truth_table_output_bits": 2048,
+      "anf_support_fraction_mean": 0.4647705078125
+    }
+  ],
+  "instances": [
+    {
+      "instance": 0,
+      "seed": 271224,
+      "A": [
+        [
+          2,
+          3,
+          1,
+          3,
+          2,
+          3,
+          3,
+          2
+        ],
+        [
+          3,
+          3,
+          1,
+          2,
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          3,
+          2,
+          0,
+          0,
+          0,
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            5,
+            14,
+            4,
+            11,
+            3,
+            4,
+            1,
+            2
+          ],
+          "total_anf_monomials": 44,
+          "anf_support_fraction_of_dense_truth_table": 0.021484375,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 75,
+          "robdd_total_nodes_best_tested_order": 72,
+          "robdd_best_tested_order": [
+            6,
+            0,
+            2,
+            5,
+            1,
+            7,
+            4,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            9,
+            25,
+            7,
+            14,
+            5,
+            8,
+            1,
+            3
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            14,
+            77,
+            19,
+            62,
+            9,
+            30,
+            5,
+            14
+          ],
+          "total_anf_monomials": 230,
+          "anf_support_fraction_of_dense_truth_table": 0.1123046875,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            3,
+            1,
+            2
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 323,
+          "robdd_total_nodes_best_tested_order": 221,
+          "robdd_best_tested_order": [
+            5,
+            1,
+            7,
+            2,
+            0,
+            3,
+            6,
+            4
+          ],
+          "robdd_nodes_best_per_output": [
+            23,
+            55,
+            25,
+            43,
+            17,
+            31,
+            9,
+            18
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            59,
+            129,
+            78,
+            129,
+            26,
+            87,
+            14,
+            77
+          ],
+          "total_anf_monomials": 599,
+          "anf_support_fraction_of_dense_truth_table": 0.29248046875,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            4,
+            6,
+            3,
+            5,
+            2,
+            4
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 520,
+          "robdd_total_nodes_best_tested_order": 438,
+          "robdd_best_tested_order": [
+            5,
+            1,
+            7,
+            2,
+            0,
+            3,
+            6,
+            4
+          ],
+          "robdd_nodes_best_per_output": [
+            66,
+            66,
+            63,
+            69,
+            29,
+            63,
+            23,
+            59
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            125,
+            135,
+            129,
+            124,
+            85,
+            122,
+            59,
+            136
+          ],
+          "total_anf_monomials": 915,
+          "anf_support_fraction_of_dense_truth_table": 0.44677734375,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            7,
+            8,
+            5,
+            7,
+            4,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 589,
+          "robdd_total_nodes_best_tested_order": 523,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            69,
+            64,
+            64,
+            61,
+            66,
+            67,
+            65,
+            67
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            137,
+            134,
+            127,
+            135,
+            127,
+            137,
+            125,
+            133
+          ],
+          "total_anf_monomials": 1055,
+          "anf_support_fraction_of_dense_truth_table": 0.51513671875,
+          "max_anf_degree_per_output": [
+            8,
+            7,
+            7,
+            8,
+            7,
+            7,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 586,
+          "robdd_total_nodes_best_tested_order": 534,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            66,
+            66,
+            66,
+            66,
+            69,
+            66,
+            69,
+            66
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 1,
+      "seed": 271225,
+      "A": [
+        [
+          3,
+          0,
+          2,
+          3,
+          3,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          3,
+          0,
+          2,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          2,
+          3,
+          3,
+          1,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          3,
+          1,
+          1,
+          1,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            5,
+            13,
+            5,
+            13,
+            4,
+            10,
+            6,
+            21
+          ],
+          "total_anf_monomials": 77,
+          "anf_support_fraction_of_dense_truth_table": 0.03759765625,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 111,
+          "robdd_total_nodes_best_tested_order": 108,
+          "robdd_best_tested_order": [
+            0,
+            3,
+            5,
+            1,
+            2,
+            6,
+            4,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            9,
+            16,
+            9,
+            20,
+            7,
+            14,
+            11,
+            22
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            25,
+            87,
+            16,
+            65,
+            19,
+            88,
+            21,
+            94
+          ],
+          "total_anf_monomials": 415,
+          "anf_support_fraction_of_dense_truth_table": 0.20263671875,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 398,
+          "robdd_total_nodes_best_tested_order": 328,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            39,
+            48,
+            31,
+            57,
+            27,
+            46,
+            27,
+            53
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            92,
+            113,
+            100,
+            134,
+            87,
+            126,
+            90,
+            131
+          ],
+          "total_anf_monomials": 873,
+          "anf_support_fraction_of_dense_truth_table": 0.42626953125,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            4,
+            7,
+            4,
+            7,
+            4,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 587,
+          "robdd_total_nodes_best_tested_order": 524,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            65,
+            67,
+            63,
+            65,
+            65,
+            66,
+            66,
+            67
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            134,
+            130,
+            120,
+            124,
+            119,
+            133,
+            115,
+            129
+          ],
+          "total_anf_monomials": 1004,
+          "anf_support_fraction_of_dense_truth_table": 0.490234375,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 586,
+          "robdd_total_nodes_best_tested_order": 555,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            70,
+            69,
+            72,
+            72,
+            67,
+            70,
+            65,
+            70
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            115,
+            111,
+            114,
+            123,
+            113,
+            126,
+            127,
+            147
+          ],
+          "total_anf_monomials": 976,
+          "anf_support_fraction_of_dense_truth_table": 0.4765625,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 585,
+          "robdd_total_nodes_best_tested_order": 546,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            68,
+            70,
+            69,
+            69,
+            67,
+            65,
+            69,
+            69
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 2,
+      "seed": 271226,
+      "A": [
+        [
+          0,
+          3,
+          0,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          3,
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          1,
+          2,
+          3,
+          3,
+          3,
+          0,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            2,
+            4,
+            5,
+            17,
+            5,
+            12,
+            4,
+            10
+          ],
+          "total_anf_monomials": 59,
+          "anf_support_fraction_of_dense_truth_table": 0.02880859375,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 95,
+          "robdd_total_nodes_best_tested_order": 90,
+          "robdd_best_tested_order": [
+            6,
+            5,
+            1,
+            7,
+            4,
+            3,
+            0,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            3,
+            7,
+            9,
+            25,
+            9,
+            14,
+            7,
+            16
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            12,
+            25,
+            11,
+            54,
+            18,
+            80,
+            16,
+            60
+          ],
+          "total_anf_monomials": 276,
+          "anf_support_fraction_of_dense_truth_table": 0.134765625,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            4,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 329,
+          "robdd_total_nodes_best_tested_order": 312,
+          "robdd_best_tested_order": [
+            7,
+            5,
+            4,
+            1,
+            0,
+            3,
+            2,
+            6
+          ],
+          "robdd_nodes_best_per_output": [
+            21,
+            31,
+            17,
+            43,
+            37,
+            67,
+            29,
+            67
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            69,
+            118,
+            43,
+            110,
+            53,
+            131,
+            73,
+            114
+          ],
+          "total_anf_monomials": 711,
+          "anf_support_fraction_of_dense_truth_table": 0.34716796875,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            3,
+            5,
+            4,
+            7,
+            4,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 542,
+          "robdd_total_nodes_best_tested_order": 529,
+          "robdd_best_tested_order": [
+            0,
+            7,
+            2,
+            3,
+            4,
+            1,
+            5,
+            6
+          ],
+          "robdd_nodes_best_per_output": [
+            60,
+            73,
+            58,
+            72,
+            57,
+            72,
+            63,
+            74
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            120,
+            134,
+            90,
+            112,
+            126,
+            135,
+            136,
+            121
+          ],
+          "total_anf_monomials": 974,
+          "anf_support_fraction_of_dense_truth_table": 0.4755859375,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            5,
+            7,
+            7,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 578,
+          "robdd_total_nodes_best_tested_order": 567,
+          "robdd_best_tested_order": [
+            7,
+            5,
+            4,
+            1,
+            0,
+            3,
+            2,
+            6
+          ],
+          "robdd_nodes_best_per_output": [
+            68,
+            73,
+            71,
+            71,
+            71,
+            71,
+            70,
+            72
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            131,
+            118,
+            126,
+            136,
+            119,
+            128,
+            123,
+            139
+          ],
+          "total_anf_monomials": 1020,
+          "anf_support_fraction_of_dense_truth_table": 0.498046875,
+          "max_anf_degree_per_output": [
+            8,
+            7,
+            7,
+            7,
+            8,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 586,
+          "robdd_total_nodes_best_tested_order": 578,
+          "robdd_best_tested_order": [
+            6,
+            0,
+            4,
+            3,
+            7,
+            1,
+            2,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            73,
+            71,
+            71,
+            74,
+            72,
+            71,
+            74,
+            72
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 3,
+      "seed": 271227,
+      "A": [
+        [
+          3,
+          2,
+          0,
+          3,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1,
+          3,
+          0,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            3,
+            5,
+            8,
+            33,
+            5,
+            16,
+            4,
+            10
+          ],
+          "total_anf_monomials": 84,
+          "anf_support_fraction_of_dense_truth_table": 0.041015625,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 102,
+          "robdd_total_nodes_best_tested_order": 97,
+          "robdd_best_tested_order": [
+            0,
+            6,
+            5,
+            2,
+            3,
+            7,
+            4,
+            1
+          ],
+          "robdd_nodes_best_per_output": [
+            5,
+            7,
+            15,
+            24,
+            9,
+            16,
+            7,
+            14
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            30,
+            36,
+            22,
+            69,
+            17,
+            60,
+            14,
+            55
+          ],
+          "total_anf_monomials": 303,
+          "anf_support_fraction_of_dense_truth_table": 0.14794921875,
+          "max_anf_degree_per_output": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 392,
+          "robdd_total_nodes_best_tested_order": 362,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            24,
+            38,
+            41,
+            67,
+            41,
+            52,
+            31,
+            68
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            71,
+            126,
+            71,
+            123,
+            53,
+            139,
+            56,
+            121
+          ],
+          "total_anf_monomials": 760,
+          "anf_support_fraction_of_dense_truth_table": 0.37109375,
+          "max_anf_degree_per_output": [
+            4,
+            6,
+            4,
+            7,
+            4,
+            7,
+            4,
+            6
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 559,
+          "robdd_total_nodes_best_tested_order": 546,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            68,
+            68,
+            73,
+            72,
+            62,
+            69,
+            62,
+            72
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            128,
+            125,
+            118,
+            137,
+            119,
+            131,
+            120,
+            123
+          ],
+          "total_anf_monomials": 1001,
+          "anf_support_fraction_of_dense_truth_table": 0.48876953125,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            7,
+            7,
+            7,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 578,
+          "robdd_total_nodes_best_tested_order": 560,
+          "robdd_best_tested_order": [
+            0,
+            5,
+            1,
+            6,
+            7,
+            4,
+            3,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            72,
+            72,
+            73,
+            68,
+            67,
+            70,
+            71,
+            67
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            135,
+            115,
+            123,
+            131,
+            117,
+            130,
+            125,
+            126
+          ],
+          "total_anf_monomials": 1002,
+          "anf_support_fraction_of_dense_truth_table": 0.4892578125,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            7,
+            8,
+            7,
+            7,
+            8,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 564,
+          "robdd_total_nodes_best_tested_order": 561,
+          "robdd_best_tested_order": [
+            0,
+            5,
+            1,
+            6,
+            7,
+            4,
+            3,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            69,
+            71,
+            71,
+            72,
+            69,
+            72,
+            69,
+            68
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 4,
+      "seed": 271228,
+      "A": [
+        [
+          3,
+          2,
+          0,
+          2,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          2,
+          1,
+          3,
+          0,
+          1,
+          3,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          3,
+          0,
+          3,
+          3,
+          1
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            2,
+            5,
+            6,
+            18,
+            4,
+            12,
+            4,
+            10
+          ],
+          "total_anf_monomials": 61,
+          "anf_support_fraction_of_dense_truth_table": 0.02978515625,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 94,
+          "robdd_total_nodes_best_tested_order": 91,
+          "robdd_best_tested_order": [
+            6,
+            3,
+            2,
+            0,
+            7,
+            5,
+            4,
+            1
+          ],
+          "robdd_nodes_best_per_output": [
+            3,
+            9,
+            11,
+            18,
+            7,
+            18,
+            7,
+            18
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            6,
+            21,
+            12,
+            35,
+            12,
+            47,
+            14,
+            29
+          ],
+          "total_anf_monomials": 176,
+          "anf_support_fraction_of_dense_truth_table": 0.0859375,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            2,
+            3,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 315,
+          "robdd_total_nodes_best_tested_order": 262,
+          "robdd_best_tested_order": [
+            6,
+            3,
+            2,
+            0,
+            7,
+            5,
+            4,
+            1
+          ],
+          "robdd_nodes_best_per_output": [
+            11,
+            28,
+            22,
+            54,
+            21,
+            55,
+            20,
+            51
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            14,
+            36,
+            57,
+            81,
+            70,
+            105,
+            61,
+            63
+          ],
+          "total_anf_monomials": 487,
+          "anf_support_fraction_of_dense_truth_table": 0.23779296875,
+          "max_anf_degree_per_output": [
+            2,
+            3,
+            4,
+            5,
+            4,
+            6,
+            4,
+            5
+          ],
+          "max_anf_degree": 6,
+          "robdd_total_nodes_natural_order": 509,
+          "robdd_total_nodes_best_tested_order": 480,
+          "robdd_best_tested_order": [
+            6,
+            3,
+            2,
+            0,
+            7,
+            5,
+            4,
+            1
+          ],
+          "robdd_nodes_best_per_output": [
+            23,
+            53,
+            66,
+            71,
+            66,
+            69,
+            62,
+            70
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            60,
+            76,
+            111,
+            120,
+            108,
+            130,
+            106,
+            128
+          ],
+          "total_anf_monomials": 839,
+          "anf_support_fraction_of_dense_truth_table": 0.40966796875,
+          "max_anf_degree_per_output": [
+            4,
+            5,
+            6,
+            6,
+            6,
+            7,
+            6,
+            6
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 571,
+          "robdd_total_nodes_best_tested_order": 564,
+          "robdd_best_tested_order": [
+            2,
+            1,
+            3,
+            7,
+            4,
+            0,
+            6,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            55,
+            71,
+            72,
+            75,
+            71,
+            72,
+            73,
+            75
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            118,
+            114,
+            123,
+            127,
+            119,
+            125,
+            116,
+            131
+          ],
+          "total_anf_monomials": 973,
+          "anf_support_fraction_of_dense_truth_table": 0.47509765625,
+          "max_anf_degree_per_output": [
+            6,
+            6,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 587,
+          "robdd_total_nodes_best_tested_order": 574,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            72,
+            74,
+            73,
+            71,
+            70,
+            71,
+            73,
+            70
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 5,
+      "seed": 271229,
+      "A": [
+        [
+          0,
+          2,
+          3,
+          2,
+          1,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          2,
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          3,
+          2,
+          2,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          0,
+          3,
+          0,
+          2,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            4,
+            10,
+            5,
+            13,
+            3,
+            7,
+            4,
+            9
+          ],
+          "total_anf_monomials": 55,
+          "anf_support_fraction_of_dense_truth_table": 0.02685546875,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 93,
+          "robdd_total_nodes_best_tested_order": 90,
+          "robdd_best_tested_order": [
+            5,
+            7,
+            4,
+            0,
+            2,
+            6,
+            1,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            7,
+            14,
+            9,
+            21,
+            5,
+            15,
+            7,
+            12
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            8,
+            36,
+            21,
+            89,
+            13,
+            32,
+            10,
+            40
+          ],
+          "total_anf_monomials": 249,
+          "anf_support_fraction_of_dense_truth_table": 0.12158203125,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            3,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 299,
+          "robdd_total_nodes_best_tested_order": 293,
+          "robdd_best_tested_order": [
+            5,
+            7,
+            4,
+            0,
+            2,
+            6,
+            1,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            15,
+            62,
+            45,
+            69,
+            16,
+            40,
+            14,
+            32
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            42,
+            121,
+            94,
+            120,
+            39,
+            101,
+            42,
+            114
+          ],
+          "total_anf_monomials": 673,
+          "anf_support_fraction_of_dense_truth_table": 0.32861328125,
+          "max_anf_degree_per_output": [
+            3,
+            5,
+            4,
+            8,
+            4,
+            6,
+            4,
+            6
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 465,
+          "robdd_total_nodes_best_tested_order": 465,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            47,
+            63,
+            70,
+            68,
+            49,
+            68,
+            39,
+            61
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            114,
+            129,
+            131,
+            120,
+            118,
+            131,
+            120,
+            124
+          ],
+          "total_anf_monomials": 987,
+          "anf_support_fraction_of_dense_truth_table": 0.48193359375,
+          "max_anf_degree_per_output": [
+            6,
+            8,
+            8,
+            8,
+            5,
+            7,
+            5,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 535,
+          "robdd_total_nodes_best_tested_order": 518,
+          "robdd_best_tested_order": [
+            3,
+            0,
+            4,
+            1,
+            7,
+            6,
+            2,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            60,
+            66,
+            67,
+            61,
+            67,
+            65,
+            67,
+            65
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            124,
+            128,
+            106,
+            130,
+            133,
+            124,
+            124,
+            127
+          ],
+          "total_anf_monomials": 996,
+          "anf_support_fraction_of_dense_truth_table": 0.486328125,
+          "max_anf_degree_per_output": [
+            8,
+            8,
+            8,
+            7,
+            8,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 535,
+          "robdd_total_nodes_best_tested_order": 512,
+          "robdd_best_tested_order": [
+            0,
+            7,
+            1,
+            3,
+            4,
+            6,
+            2,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            66,
+            66,
+            63,
+            66,
+            67,
+            64,
+            60,
+            60
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 6,
+      "seed": 271230,
+      "A": [
+        [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          1,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          0,
+          2,
+          2,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            1,
+            6,
+            6,
+            19,
+            4,
+            13,
+            2,
+            7
+          ],
+          "total_anf_monomials": 58,
+          "anf_support_fraction_of_dense_truth_table": 0.0283203125,
+          "max_anf_degree_per_output": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 85,
+          "robdd_total_nodes_best_tested_order": 83,
+          "robdd_best_tested_order": [
+            3,
+            4,
+            5,
+            7,
+            0,
+            6,
+            2,
+            1
+          ],
+          "robdd_nodes_best_per_output": [
+            1,
+            11,
+            11,
+            16,
+            7,
+            19,
+            3,
+            15
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            2,
+            23,
+            23,
+            99,
+            13,
+            38,
+            17,
+            37
+          ],
+          "total_anf_monomials": 252,
+          "anf_support_fraction_of_dense_truth_table": 0.123046875,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            2,
+            4,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 236,
+          "robdd_total_nodes_best_tested_order": 236,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            3,
+            35,
+            35,
+            34,
+            19,
+            57,
+            16,
+            37
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            17,
+            92,
+            92,
+            131,
+            46,
+            128,
+            92,
+            90
+          ],
+          "total_anf_monomials": 688,
+          "anf_support_fraction_of_dense_truth_table": 0.3359375,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            4,
+            7,
+            4,
+            7,
+            4,
+            5
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 364,
+          "robdd_total_nodes_best_tested_order": 364,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            16,
+            46,
+            46,
+            52,
+            58,
+            59,
+            34,
+            53
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            92,
+            124,
+            124,
+            115,
+            113,
+            134,
+            119,
+            125
+          ],
+          "total_anf_monomials": 946,
+          "anf_support_fraction_of_dense_truth_table": 0.4619140625,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 420,
+          "robdd_total_nodes_best_tested_order": 420,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            34,
+            56,
+            56,
+            49,
+            58,
+            57,
+            53,
+            57
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            119,
+            130,
+            130,
+            141,
+            132,
+            106,
+            103,
+            133
+          ],
+          "total_anf_monomials": 994,
+          "anf_support_fraction_of_dense_truth_table": 0.4853515625,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            7,
+            8,
+            8,
+            8,
+            7,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 446,
+          "robdd_total_nodes_best_tested_order": 446,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            53,
+            55,
+            55,
+            56,
+            59,
+            57,
+            57,
+            54
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 7,
+      "seed": 271231,
+      "A": [
+        [
+          2,
+          2,
+          1,
+          0,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3,
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          3,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          3,
+          0,
+          2,
+          2,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            4,
+            13,
+            3,
+            7,
+            5,
+            13,
+            2,
+            5
+          ],
+          "total_anf_monomials": 52,
+          "anf_support_fraction_of_dense_truth_table": 0.025390625,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 83,
+          "robdd_total_nodes_best_tested_order": 78,
+          "robdd_best_tested_order": [
+            3,
+            6,
+            4,
+            0,
+            7,
+            2,
+            1,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            7,
+            16,
+            5,
+            13,
+            9,
+            12,
+            3,
+            13
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            3,
+            18,
+            6,
+            18,
+            22,
+            95,
+            8,
+            22
+          ],
+          "total_anf_monomials": 192,
+          "anf_support_fraction_of_dense_truth_table": 0.09375,
+          "max_anf_degree_per_output": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 280,
+          "robdd_total_nodes_best_tested_order": 274,
+          "robdd_best_tested_order": [
+            3,
+            6,
+            4,
+            0,
+            7,
+            2,
+            1,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            9,
+            41,
+            17,
+            25,
+            37,
+            75,
+            13,
+            57
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            16,
+            86,
+            19,
+            48,
+            93,
+            133,
+            16,
+            91
+          ],
+          "total_anf_monomials": 502,
+          "anf_support_fraction_of_dense_truth_table": 0.2451171875,
+          "max_anf_degree_per_output": [
+            3,
+            5,
+            3,
+            4,
+            4,
+            7,
+            3,
+            4
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 481,
+          "robdd_total_nodes_best_tested_order": 435,
+          "robdd_best_tested_order": [
+            4,
+            1,
+            6,
+            2,
+            0,
+            7,
+            5,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            33,
+            66,
+            49,
+            56,
+            66,
+            66,
+            31,
+            68
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            33,
+            119,
+            92,
+            108,
+            136,
+            138,
+            49,
+            128
+          ],
+          "total_anf_monomials": 803,
+          "anf_support_fraction_of_dense_truth_table": 0.39208984375,
+          "max_anf_degree_per_output": [
+            4,
+            8,
+            4,
+            6,
+            7,
+            7,
+            4,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 562,
+          "robdd_total_nodes_best_tested_order": 510,
+          "robdd_best_tested_order": [
+            4,
+            1,
+            6,
+            2,
+            0,
+            7,
+            5,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            59,
+            67,
+            67,
+            64,
+            64,
+            66,
+            58,
+            65
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            85,
+            121,
+            135,
+            122,
+            120,
+            126,
+            122,
+            124
+          ],
+          "total_anf_monomials": 955,
+          "anf_support_fraction_of_dense_truth_table": 0.46630859375,
+          "max_anf_degree_per_output": [
+            5,
+            8,
+            7,
+            7,
+            8,
+            7,
+            6,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 570,
+          "robdd_total_nodes_best_tested_order": 538,
+          "robdd_best_tested_order": [
+            4,
+            1,
+            6,
+            2,
+            0,
+            7,
+            5,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            67,
+            67,
+            68,
+            67,
+            68,
+            65,
+            69,
+            67
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 8,
+      "seed": 271232,
+      "A": [
+        [
+          3,
+          0,
+          0,
+          3,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          3,
+          2,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          0,
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          3,
+          1,
+          3,
+          0,
+          3,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            4,
+            8,
+            4,
+            10,
+            3,
+            7,
+            6,
+            17
+          ],
+          "total_anf_monomials": 59,
+          "anf_support_fraction_of_dense_truth_table": 0.02880859375,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 95,
+          "robdd_total_nodes_best_tested_order": 94,
+          "robdd_best_tested_order": [
+            2,
+            7,
+            3,
+            1,
+            6,
+            5,
+            0,
+            4
+          ],
+          "robdd_nodes_best_per_output": [
+            7,
+            10,
+            7,
+            19,
+            5,
+            15,
+            11,
+            20
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            13,
+            43,
+            10,
+            38,
+            15,
+            58,
+            20,
+            73
+          ],
+          "total_anf_monomials": 270,
+          "anf_support_fraction_of_dense_truth_table": 0.1318359375,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 365,
+          "robdd_total_nodes_best_tested_order": 323,
+          "robdd_best_tested_order": [
+            5,
+            6,
+            1,
+            0,
+            3,
+            4,
+            7,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            23,
+            55,
+            15,
+            49,
+            23,
+            54,
+            33,
+            71
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            55,
+            121,
+            54,
+            137,
+            53,
+            120,
+            67,
+            130
+          ],
+          "total_anf_monomials": 737,
+          "anf_support_fraction_of_dense_truth_table": 0.35986328125,
+          "max_anf_degree_per_output": [
+            4,
+            6,
+            4,
+            6,
+            3,
+            6,
+            4,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 564,
+          "robdd_total_nodes_best_tested_order": 550,
+          "robdd_best_tested_order": [
+            3,
+            7,
+            0,
+            5,
+            6,
+            2,
+            4,
+            1
+          ],
+          "robdd_nodes_best_per_output": [
+            60,
+            73,
+            54,
+            70,
+            73,
+            71,
+            74,
+            75
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            123,
+            125,
+            116,
+            112,
+            105,
+            114,
+            132,
+            132
+          ],
+          "total_anf_monomials": 959,
+          "anf_support_fraction_of_dense_truth_table": 0.46826171875,
+          "max_anf_degree_per_output": [
+            6,
+            8,
+            6,
+            7,
+            5,
+            7,
+            7,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 584,
+          "robdd_total_nodes_best_tested_order": 562,
+          "robdd_best_tested_order": [
+            0,
+            4,
+            1,
+            6,
+            5,
+            2,
+            3,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            70,
+            69,
+            71,
+            71,
+            73,
+            70,
+            71,
+            67
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            129,
+            135,
+            132,
+            131,
+            129,
+            117,
+            124,
+            128
+          ],
+          "total_anf_monomials": 1025,
+          "anf_support_fraction_of_dense_truth_table": 0.50048828125,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            8,
+            8,
+            8,
+            7,
+            8,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 583,
+          "robdd_total_nodes_best_tested_order": 557,
+          "robdd_best_tested_order": [
+            0,
+            4,
+            1,
+            6,
+            5,
+            2,
+            3,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            70,
+            68,
+            70,
+            68,
+            68,
+            72,
+            70,
+            71
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 9,
+      "seed": 271233,
+      "A": [
+        [
+          0,
+          1,
+          3,
+          3,
+          1,
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          1,
+          2,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          3,
+          1,
+          1,
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          3,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            6,
+            17,
+            4,
+            11,
+            6,
+            19,
+            5,
+            15
+          ],
+          "total_anf_monomials": 83,
+          "anf_support_fraction_of_dense_truth_table": 0.04052734375,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 104,
+          "robdd_total_nodes_best_tested_order": 101,
+          "robdd_best_tested_order": [
+            7,
+            2,
+            4,
+            0,
+            6,
+            1,
+            5,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            11,
+            16,
+            7,
+            15,
+            11,
+            16,
+            9,
+            16
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            24,
+            59,
+            20,
+            102,
+            20,
+            88,
+            16,
+            24
+          ],
+          "total_anf_monomials": 353,
+          "anf_support_fraction_of_dense_truth_table": 0.17236328125,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 401,
+          "robdd_total_nodes_best_tested_order": 338,
+          "robdd_best_tested_order": [
+            2,
+            1,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            33,
+            65,
+            23,
+            61,
+            41,
+            69,
+            16,
+            30
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            91,
+            129,
+            93,
+            136,
+            87,
+            132,
+            61,
+            97
+          ],
+          "total_anf_monomials": 826,
+          "anf_support_fraction_of_dense_truth_table": 0.4033203125,
+          "max_anf_degree_per_output": [
+            4,
+            8,
+            4,
+            8,
+            4,
+            8,
+            4,
+            5
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 583,
+          "robdd_total_nodes_best_tested_order": 535,
+          "robdd_best_tested_order": [
+            2,
+            1,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            68,
+            68,
+            62,
+            68,
+            67,
+            70,
+            65,
+            67
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            133,
+            120,
+            123,
+            140,
+            130,
+            123,
+            131,
+            131
+          ],
+          "total_anf_monomials": 1031,
+          "anf_support_fraction_of_dense_truth_table": 0.50341796875,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            7,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 581,
+          "robdd_total_nodes_best_tested_order": 540,
+          "robdd_best_tested_order": [
+            2,
+            1,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            67,
+            71,
+            69,
+            69,
+            69,
+            67,
+            64,
+            64
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            139,
+            127,
+            144,
+            124,
+            122,
+            127,
+            123,
+            123
+          ],
+          "total_anf_monomials": 1029,
+          "anf_support_fraction_of_dense_truth_table": 0.50244140625,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            7,
+            8,
+            8,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 569,
+          "robdd_total_nodes_best_tested_order": 544,
+          "robdd_best_tested_order": [
+            2,
+            1,
+            7,
+            3,
+            4,
+            6,
+            5,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            68,
+            67,
+            69,
+            69,
+            69,
+            68,
+            68,
+            66
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 10,
+      "seed": 271234,
+      "A": [
+        [
+          1,
+          2,
+          3,
+          3,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          3,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          2,
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          1,
+          1,
+          3,
+          2,
+          1,
+          3,
+          3,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            5,
+            15,
+            2,
+            4,
+            2,
+            6,
+            6,
+            20
+          ],
+          "total_anf_monomials": 60,
+          "anf_support_fraction_of_dense_truth_table": 0.029296875,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 91,
+          "robdd_total_nodes_best_tested_order": 88,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            4,
+            3,
+            1,
+            2,
+            0,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            9,
+            18,
+            3,
+            9,
+            3,
+            10,
+            11,
+            25
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            5,
+            20,
+            6,
+            11,
+            18,
+            39,
+            16,
+            51
+          ],
+          "total_anf_monomials": 166,
+          "anf_support_fraction_of_dense_truth_table": 0.0810546875,
+          "max_anf_degree_per_output": [
+            2,
+            3,
+            2,
+            2,
+            2,
+            3,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 235,
+          "robdd_total_nodes_best_tested_order": 225,
+          "robdd_best_tested_order": [
+            4,
+            0,
+            3,
+            2,
+            1,
+            7,
+            6,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            9,
+            45,
+            9,
+            24,
+            20,
+            51,
+            21,
+            46
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            18,
+            69,
+            13,
+            46,
+            49,
+            121,
+            42,
+            110
+          ],
+          "total_anf_monomials": 468,
+          "anf_support_fraction_of_dense_truth_table": 0.228515625,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            4,
+            6,
+            3,
+            6
+          ],
+          "max_anf_degree": 6,
+          "robdd_total_nodes_natural_order": 456,
+          "robdd_total_nodes_best_tested_order": 443,
+          "robdd_best_tested_order": [
+            4,
+            0,
+            3,
+            2,
+            1,
+            7,
+            6,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            34,
+            72,
+            24,
+            61,
+            54,
+            65,
+            70,
+            63
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            44,
+            108,
+            45,
+            116,
+            105,
+            127,
+            122,
+            122
+          ],
+          "total_anf_monomials": 789,
+          "anf_support_fraction_of_dense_truth_table": 0.38525390625,
+          "max_anf_degree_per_output": [
+            4,
+            6,
+            4,
+            6,
+            6,
+            7,
+            6,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 562,
+          "robdd_total_nodes_best_tested_order": 562,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            57,
+            71,
+            71,
+            74,
+            73,
+            70,
+            73,
+            73
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            118,
+            129,
+            99,
+            126,
+            115,
+            113,
+            141,
+            122
+          ],
+          "total_anf_monomials": 963,
+          "anf_support_fraction_of_dense_truth_table": 0.47021484375,
+          "max_anf_degree_per_output": [
+            6,
+            8,
+            6,
+            8,
+            7,
+            7,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 584,
+          "robdd_total_nodes_best_tested_order": 580,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            4,
+            3,
+            1,
+            2,
+            0,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            74,
+            73,
+            73,
+            72,
+            69,
+            71,
+            73,
+            75
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 11,
+      "seed": 271235,
+      "A": [
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          3,
+          0,
+          3,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            6,
+            18,
+            2,
+            3,
+            5,
+            17,
+            5,
+            12
+          ],
+          "total_anf_monomials": 68,
+          "anf_support_fraction_of_dense_truth_table": 0.033203125,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 96,
+          "robdd_total_nodes_best_tested_order": 91,
+          "robdd_best_tested_order": [
+            6,
+            5,
+            3,
+            4,
+            1,
+            0,
+            2,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            11,
+            16,
+            3,
+            7,
+            9,
+            20,
+            9,
+            16
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            23,
+            64,
+            5,
+            21,
+            21,
+            87,
+            5,
+            23
+          ],
+          "total_anf_monomials": 249,
+          "anf_support_fraction_of_dense_truth_table": 0.12158203125,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            1,
+            2,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 316,
+          "robdd_total_nodes_best_tested_order": 269,
+          "robdd_best_tested_order": [
+            0,
+            2,
+            3,
+            6,
+            4,
+            1,
+            7,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            37,
+            57,
+            9,
+            23,
+            39,
+            56,
+            11,
+            37
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            87,
+            126,
+            22,
+            47,
+            84,
+            116,
+            25,
+            75
+          ],
+          "total_anf_monomials": 582,
+          "anf_support_fraction_of_dense_truth_table": 0.2841796875,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            2,
+            4,
+            4,
+            7,
+            2,
+            4
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 436,
+          "robdd_total_nodes_best_tested_order": 387,
+          "robdd_best_tested_order": [
+            4,
+            2,
+            3,
+            7,
+            0,
+            5,
+            1,
+            6
+          ],
+          "robdd_nodes_best_per_output": [
+            52,
+            53,
+            27,
+            40,
+            55,
+            59,
+            39,
+            62
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            117,
+            124,
+            96,
+            138,
+            128,
+            148,
+            43,
+            120
+          ],
+          "total_anf_monomials": 914,
+          "anf_support_fraction_of_dense_truth_table": 0.4462890625,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            4,
+            6,
+            7,
+            7,
+            4,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 478,
+          "robdd_total_nodes_best_tested_order": 449,
+          "robdd_best_tested_order": [
+            0,
+            2,
+            3,
+            6,
+            4,
+            1,
+            7,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            56,
+            60,
+            53,
+            55,
+            59,
+            58,
+            51,
+            57
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            135,
+            130,
+            116,
+            125,
+            130,
+            142,
+            104,
+            126
+          ],
+          "total_anf_monomials": 1008,
+          "anf_support_fraction_of_dense_truth_table": 0.4921875,
+          "max_anf_degree_per_output": [
+            8,
+            8,
+            7,
+            7,
+            8,
+            8,
+            6,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 481,
+          "robdd_total_nodes_best_tested_order": 466,
+          "robdd_best_tested_order": [
+            0,
+            2,
+            3,
+            6,
+            4,
+            1,
+            7,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            58,
+            59,
+            61,
+            59,
+            58,
+            56,
+            59,
+            56
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 12,
+      "seed": 271236,
+      "A": [
+        [
+          0,
+          2,
+          2,
+          3,
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          3,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          1,
+          3,
+          2,
+          0,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            2,
+            6,
+            3,
+            7,
+            2,
+            6,
+            4,
+            9
+          ],
+          "total_anf_monomials": 39,
+          "anf_support_fraction_of_dense_truth_table": 0.01904296875,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 73,
+          "robdd_total_nodes_best_tested_order": 69,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            3,
+            13,
+            5,
+            10,
+            3,
+            11,
+            7,
+            17
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            9,
+            23,
+            12,
+            50,
+            6,
+            15,
+            10,
+            39
+          ],
+          "total_anf_monomials": 164,
+          "anf_support_fraction_of_dense_truth_table": 0.080078125,
+          "max_anf_degree_per_output": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            2,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 295,
+          "robdd_total_nodes_best_tested_order": 237,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            16,
+            37,
+            23,
+            55,
+            13,
+            23,
+            19,
+            51
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            50,
+            74,
+            33,
+            103,
+            22,
+            29,
+            28,
+            104
+          ],
+          "total_anf_monomials": 443,
+          "anf_support_fraction_of_dense_truth_table": 0.21630859375,
+          "max_anf_degree_per_output": [
+            4,
+            5,
+            3,
+            5,
+            3,
+            4,
+            3,
+            5
+          ],
+          "max_anf_degree": 5,
+          "robdd_total_nodes_natural_order": 486,
+          "robdd_total_nodes_best_tested_order": 463,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            55,
+            62,
+            57,
+            68,
+            37,
+            53,
+            57,
+            74
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            93,
+            132,
+            75,
+            117,
+            80,
+            100,
+            59,
+            125
+          ],
+          "total_anf_monomials": 781,
+          "anf_support_fraction_of_dense_truth_table": 0.38134765625,
+          "max_anf_degree_per_output": [
+            5,
+            6,
+            5,
+            7,
+            5,
+            5,
+            5,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 568,
+          "robdd_total_nodes_best_tested_order": 560,
+          "robdd_best_tested_order": [
+            2,
+            3,
+            4,
+            1,
+            0,
+            7,
+            6,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            74,
+            71,
+            75,
+            70,
+            75,
+            68,
+            55,
+            72
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            116,
+            127,
+            139,
+            127,
+            131,
+            135,
+            117,
+            133
+          ],
+          "total_anf_monomials": 1025,
+          "anf_support_fraction_of_dense_truth_table": 0.50048828125,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            7,
+            7,
+            6,
+            7,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 588,
+          "robdd_total_nodes_best_tested_order": 575,
+          "robdd_best_tested_order": [
+            1,
+            4,
+            3,
+            7,
+            2,
+            5,
+            6,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            72,
+            72,
+            72,
+            72,
+            74,
+            70,
+            72,
+            71
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 13,
+      "seed": 271237,
+      "A": [
+        [
+          2,
+          3,
+          1,
+          0,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          3,
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          3,
+          2,
+          3,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          1
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            6,
+            20,
+            2,
+            6,
+            4,
+            9,
+            4,
+            12
+          ],
+          "total_anf_monomials": 63,
+          "anf_support_fraction_of_dense_truth_table": 0.03076171875,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 99,
+          "robdd_total_nodes_best_tested_order": 96,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            11,
+            18,
+            3,
+            13,
+            7,
+            17,
+            7,
+            20
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            25,
+            73,
+            11,
+            20,
+            21,
+            109,
+            8,
+            55
+          ],
+          "total_anf_monomials": 322,
+          "anf_support_fraction_of_dense_truth_table": 0.1572265625,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            4,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 369,
+          "robdd_total_nodes_best_tested_order": 352,
+          "robdd_best_tested_order": [
+            7,
+            5,
+            4,
+            0,
+            2,
+            1,
+            6,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            41,
+            64,
+            17,
+            45,
+            34,
+            71,
+            15,
+            65
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            79,
+            140,
+            110,
+            120,
+            85,
+            134,
+            52,
+            122
+          ],
+          "total_anf_monomials": 842,
+          "anf_support_fraction_of_dense_truth_table": 0.4111328125,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            4,
+            6,
+            4,
+            7,
+            4,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 573,
+          "robdd_total_nodes_best_tested_order": 558,
+          "robdd_best_tested_order": [
+            3,
+            0,
+            6,
+            1,
+            7,
+            4,
+            5,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            66,
+            74,
+            73,
+            72,
+            71,
+            75,
+            58,
+            69
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            131,
+            120,
+            107,
+            127,
+            135,
+            122,
+            110,
+            120
+          ],
+          "total_anf_monomials": 972,
+          "anf_support_fraction_of_dense_truth_table": 0.474609375,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            7,
+            8,
+            7,
+            8,
+            7,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 574,
+          "robdd_total_nodes_best_tested_order": 570,
+          "robdd_best_tested_order": [
+            7,
+            5,
+            4,
+            0,
+            2,
+            1,
+            6,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            73,
+            74,
+            67,
+            71,
+            74,
+            70,
+            71,
+            70
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            132,
+            128,
+            129,
+            135,
+            138,
+            124,
+            132,
+            124
+          ],
+          "total_anf_monomials": 1042,
+          "anf_support_fraction_of_dense_truth_table": 0.5087890625,
+          "max_anf_degree_per_output": [
+            8,
+            8,
+            8,
+            7,
+            8,
+            7,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 589,
+          "robdd_total_nodes_best_tested_order": 566,
+          "robdd_best_tested_order": [
+            7,
+            5,
+            4,
+            0,
+            2,
+            1,
+            6,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            69,
+            72,
+            70,
+            74,
+            73,
+            70,
+            67,
+            71
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 14,
+      "seed": 271238,
+      "A": [
+        [
+          1,
+          0,
+          0,
+          1,
+          3,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3,
+          1,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            3,
+            8,
+            5,
+            12,
+            2,
+            7,
+            2,
+            3
+          ],
+          "total_anf_monomials": 42,
+          "anf_support_fraction_of_dense_truth_table": 0.0205078125,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 56,
+          "robdd_total_nodes_best_tested_order": 56,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            5,
+            10,
+            9,
+            12,
+            3,
+            10,
+            3,
+            4
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            13,
+            19,
+            16,
+            38,
+            7,
+            24,
+            4,
+            12
+          ],
+          "total_anf_monomials": 133,
+          "anf_support_fraction_of_dense_truth_table": 0.06494140625,
+          "max_anf_degree_per_output": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            3,
+            1,
+            2
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 170,
+          "robdd_total_nodes_best_tested_order": 170,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            12,
+            28,
+            23,
+            39,
+            11,
+            31,
+            7,
+            19
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            40,
+            78,
+            48,
+            105,
+            18,
+            48,
+            7,
+            37
+          ],
+          "total_anf_monomials": 381,
+          "anf_support_fraction_of_dense_truth_table": 0.18603515625,
+          "max_anf_degree_per_output": [
+            4,
+            5,
+            4,
+            6,
+            3,
+            4,
+            2,
+            4
+          ],
+          "max_anf_degree": 6,
+          "robdd_total_nodes_natural_order": 286,
+          "robdd_total_nodes_best_tested_order": 286,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            39,
+            42,
+            36,
+            46,
+            28,
+            44,
+            11,
+            40
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            105,
+            87,
+            111,
+            101,
+            62,
+            103,
+            22,
+            75
+          ],
+          "total_anf_monomials": 666,
+          "anf_support_fraction_of_dense_truth_table": 0.3251953125,
+          "max_anf_degree_per_output": [
+            6,
+            6,
+            6,
+            7,
+            5,
+            6,
+            3,
+            6
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 337,
+          "robdd_total_nodes_best_tested_order": 337,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            42,
+            39,
+            43,
+            46,
+            44,
+            42,
+            35,
+            46
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            88,
+            89,
+            98,
+            102,
+            84,
+            103,
+            68,
+            81
+          ],
+          "total_anf_monomials": 713,
+          "anf_support_fraction_of_dense_truth_table": 0.34814453125,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            7,
+            7,
+            6,
+            6,
+            5,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 347,
+          "robdd_total_nodes_best_tested_order": 347,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            42,
+            45,
+            42,
+            46,
+            45,
+            44,
+            43,
+            40
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 15,
+      "seed": 271239,
+      "A": [
+        [
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1,
+          3,
+          3,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          1,
+          2,
+          2,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          0,
+          3,
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            1,
+            4,
+            6,
+            18,
+            4,
+            11,
+            3,
+            3
+          ],
+          "total_anf_monomials": 50,
+          "anf_support_fraction_of_dense_truth_table": 0.0244140625,
+          "max_anf_degree_per_output": [
+            1,
+            1,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 74,
+          "robdd_total_nodes_best_tested_order": 71,
+          "robdd_best_tested_order": [
+            7,
+            6,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            1,
+            7,
+            11,
+            16,
+            7,
+            20,
+            5,
+            4
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            18,
+            18,
+            18,
+            43,
+            18,
+            51,
+            17,
+            16
+          ],
+          "total_anf_monomials": 199,
+          "anf_support_fraction_of_dense_truth_table": 0.09716796875,
+          "max_anf_degree_per_output": [
+            2,
+            2,
+            2,
+            4,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 219,
+          "robdd_total_nodes_best_tested_order": 190,
+          "robdd_best_tested_order": [
+            7,
+            3,
+            1,
+            6,
+            4,
+            2,
+            5,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            16,
+            19,
+            19,
+            42,
+            19,
+            41,
+            16,
+            18
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            43,
+            46,
+            49,
+            60,
+            46,
+            61,
+            44,
+            39
+          ],
+          "total_anf_monomials": 388,
+          "anf_support_fraction_of_dense_truth_table": 0.189453125,
+          "max_anf_degree_per_output": [
+            4,
+            4,
+            4,
+            6,
+            4,
+            6,
+            4,
+            5
+          ],
+          "max_anf_degree": 6,
+          "robdd_total_nodes_natural_order": 337,
+          "robdd_total_nodes_best_tested_order": 299,
+          "robdd_best_tested_order": [
+            0,
+            4,
+            5,
+            2,
+            1,
+            3,
+            7,
+            6
+          ],
+          "robdd_nodes_best_per_output": [
+            32,
+            34,
+            35,
+            35,
+            36,
+            60,
+            32,
+            35
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            60,
+            63,
+            63,
+            60,
+            64,
+            65,
+            58,
+            66
+          ],
+          "total_anf_monomials": 499,
+          "anf_support_fraction_of_dense_truth_table": 0.24365234375,
+          "max_anf_degree_per_output": [
+            6,
+            6,
+            6,
+            5,
+            6,
+            6,
+            6,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 341,
+          "robdd_total_nodes_best_tested_order": 301,
+          "robdd_best_tested_order": [
+            0,
+            4,
+            5,
+            2,
+            1,
+            3,
+            7,
+            6
+          ],
+          "robdd_nodes_best_per_output": [
+            35,
+            33,
+            34,
+            35,
+            34,
+            60,
+            36,
+            34
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            60,
+            55,
+            62,
+            54,
+            57,
+            52,
+            45,
+            58
+          ],
+          "total_anf_monomials": 443,
+          "anf_support_fraction_of_dense_truth_table": 0.21630859375,
+          "max_anf_degree_per_output": [
+            5,
+            7,
+            7,
+            6,
+            7,
+            6,
+            5,
+            6
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 344,
+          "robdd_total_nodes_best_tested_order": 285,
+          "robdd_best_tested_order": [
+            0,
+            4,
+            5,
+            2,
+            1,
+            3,
+            7,
+            6
+          ],
+          "robdd_nodes_best_per_output": [
+            35,
+            31,
+            33,
+            30,
+            34,
+            56,
+            34,
+            32
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 16,
+      "seed": 271240,
+      "A": [
+        [
+          3,
+          1,
+          1,
+          1,
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          3,
+          1,
+          3,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          3,
+          2,
+          0,
+          0,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            6,
+            20,
+            5,
+            13,
+            3,
+            7,
+            1,
+            3
+          ],
+          "total_anf_monomials": 58,
+          "anf_support_fraction_of_dense_truth_table": 0.0283203125,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 81,
+          "robdd_total_nodes_best_tested_order": 76,
+          "robdd_best_tested_order": [
+            2,
+            5,
+            1,
+            7,
+            6,
+            4,
+            3,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            11,
+            20,
+            9,
+            14,
+            5,
+            11,
+            1,
+            5
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            16,
+            66,
+            13,
+            38,
+            2,
+            10,
+            13,
+            20
+          ],
+          "total_anf_monomials": 178,
+          "anf_support_fraction_of_dense_truth_table": 0.0869140625,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            1,
+            2,
+            2,
+            2
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 254,
+          "robdd_total_nodes_best_tested_order": 216,
+          "robdd_best_tested_order": [
+            6,
+            3,
+            5,
+            1,
+            2,
+            0,
+            7,
+            4
+          ],
+          "robdd_nodes_best_per_output": [
+            33,
+            72,
+            14,
+            32,
+            3,
+            25,
+            16,
+            21
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            63,
+            112,
+            39,
+            88,
+            16,
+            49,
+            38,
+            63
+          ],
+          "total_anf_monomials": 468,
+          "anf_support_fraction_of_dense_truth_table": 0.228515625,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            4,
+            6,
+            2,
+            4,
+            4,
+            4
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 462,
+          "robdd_total_nodes_best_tested_order": 430,
+          "robdd_best_tested_order": [
+            6,
+            3,
+            5,
+            1,
+            2,
+            0,
+            7,
+            4
+          ],
+          "robdd_nodes_best_per_output": [
+            73,
+            72,
+            35,
+            61,
+            18,
+            66,
+            32,
+            73
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            112,
+            144,
+            83,
+            125,
+            40,
+            115,
+            88,
+            119
+          ],
+          "total_anf_monomials": 826,
+          "anf_support_fraction_of_dense_truth_table": 0.4033203125,
+          "max_anf_degree_per_output": [
+            7,
+            7,
+            6,
+            7,
+            4,
+            6,
+            6,
+            7
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 551,
+          "robdd_total_nodes_best_tested_order": 538,
+          "robdd_best_tested_order": [
+            6,
+            3,
+            5,
+            1,
+            2,
+            0,
+            7,
+            4
+          ],
+          "robdd_nodes_best_per_output": [
+            73,
+            74,
+            62,
+            70,
+            55,
+            71,
+            61,
+            72
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            132,
+            133,
+            130,
+            124,
+            77,
+            124,
+            125,
+            137
+          ],
+          "total_anf_monomials": 982,
+          "anf_support_fraction_of_dense_truth_table": 0.4794921875,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            7,
+            7,
+            6,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 578,
+          "robdd_total_nodes_best_tested_order": 557,
+          "robdd_best_tested_order": [
+            5,
+            4,
+            2,
+            6,
+            0,
+            3,
+            7,
+            1
+          ],
+          "robdd_nodes_best_per_output": [
+            69,
+            68,
+            70,
+            70,
+            71,
+            71,
+            69,
+            69
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 17,
+      "seed": 271241,
+      "A": [
+        [
+          0,
+          1,
+          3,
+          0,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          2,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          0,
+          3,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          2,
+          1,
+          0,
+          1,
+          1,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            4,
+            9,
+            2,
+            6,
+            3,
+            8,
+            5,
+            15
+          ],
+          "total_anf_monomials": 52,
+          "anf_support_fraction_of_dense_truth_table": 0.025390625,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 82,
+          "robdd_total_nodes_best_tested_order": 77,
+          "robdd_best_tested_order": [
+            3,
+            6,
+            5,
+            4,
+            1,
+            7,
+            2,
+            0
+          ],
+          "robdd_nodes_best_per_output": [
+            7,
+            13,
+            3,
+            11,
+            5,
+            15,
+            9,
+            14
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            13,
+            27,
+            15,
+            23,
+            11,
+            27,
+            13,
+            59
+          ],
+          "total_anf_monomials": 188,
+          "anf_support_fraction_of_dense_truth_table": 0.091796875,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            4,
+            2,
+            4
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 278,
+          "robdd_total_nodes_best_tested_order": 253,
+          "robdd_best_tested_order": [
+            5,
+            6,
+            1,
+            7,
+            0,
+            2,
+            3,
+            4
+          ],
+          "robdd_nodes_best_per_output": [
+            21,
+            26,
+            12,
+            38,
+            17,
+            42,
+            31,
+            66
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            58,
+            87,
+            56,
+            78,
+            33,
+            106,
+            53,
+            101
+          ],
+          "total_anf_monomials": 572,
+          "anf_support_fraction_of_dense_truth_table": 0.279296875,
+          "max_anf_degree_per_output": [
+            4,
+            6,
+            4,
+            5,
+            4,
+            5,
+            4,
+            6
+          ],
+          "max_anf_degree": 6,
+          "robdd_total_nodes_natural_order": 463,
+          "robdd_total_nodes_best_tested_order": 371,
+          "robdd_best_tested_order": [
+            0,
+            5,
+            4,
+            1,
+            6,
+            3,
+            7,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            46,
+            44,
+            48,
+            46,
+            49,
+            44,
+            47,
+            47
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            89,
+            85,
+            99,
+            105,
+            109,
+            93,
+            77,
+            107
+          ],
+          "total_anf_monomials": 764,
+          "anf_support_fraction_of_dense_truth_table": 0.373046875,
+          "max_anf_degree_per_output": [
+            6,
+            6,
+            6,
+            7,
+            6,
+            6,
+            6,
+            6
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 462,
+          "robdd_total_nodes_best_tested_order": 370,
+          "robdd_best_tested_order": [
+            0,
+            5,
+            4,
+            1,
+            6,
+            3,
+            7,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            46,
+            48,
+            43,
+            46,
+            44,
+            48,
+            47,
+            48
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            104,
+            91,
+            76,
+            88,
+            107,
+            104,
+            103,
+            87
+          ],
+          "total_anf_monomials": 760,
+          "anf_support_fraction_of_dense_truth_table": 0.37109375,
+          "max_anf_degree_per_output": [
+            6,
+            6,
+            6,
+            7,
+            6,
+            7,
+            7,
+            6
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 455,
+          "robdd_total_nodes_best_tested_order": 364,
+          "robdd_best_tested_order": [
+            0,
+            5,
+            4,
+            1,
+            6,
+            3,
+            7,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            45,
+            46,
+            45,
+            46,
+            45,
+            44,
+            48,
+            45
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 18,
+      "seed": 271242,
+      "A": [
+        [
+          1,
+          0,
+          3,
+          3,
+          2,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          2,
+          3,
+          3,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          3,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          1,
+          2,
+          0,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            6,
+            18,
+            4,
+            9,
+            5,
+            14,
+            3,
+            9
+          ],
+          "total_anf_monomials": 68,
+          "anf_support_fraction_of_dense_truth_table": 0.033203125,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 96,
+          "robdd_total_nodes_best_tested_order": 94,
+          "robdd_best_tested_order": [
+            3,
+            0,
+            5,
+            1,
+            6,
+            4,
+            7,
+            2
+          ],
+          "robdd_nodes_best_per_output": [
+            11,
+            20,
+            7,
+            14,
+            9,
+            16,
+            5,
+            12
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            19,
+            89,
+            19,
+            87,
+            20,
+            76,
+            8,
+            24
+          ],
+          "total_anf_monomials": 342,
+          "anf_support_fraction_of_dense_truth_table": 0.1669921875,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 389,
+          "robdd_total_nodes_best_tested_order": 374,
+          "robdd_best_tested_order": [
+            5,
+            1,
+            4,
+            0,
+            6,
+            3,
+            2,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            41,
+            69,
+            34,
+            64,
+            33,
+            74,
+            10,
+            49
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            87,
+            136,
+            83,
+            118,
+            60,
+            142,
+            90,
+            136
+          ],
+          "total_anf_monomials": 852,
+          "anf_support_fraction_of_dense_truth_table": 0.416015625,
+          "max_anf_degree_per_output": [
+            4,
+            7,
+            4,
+            7,
+            4,
+            7,
+            4,
+            6
+          ],
+          "max_anf_degree": 7,
+          "robdd_total_nodes_natural_order": 544,
+          "robdd_total_nodes_best_tested_order": 544,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            70,
+            69,
+            70,
+            73,
+            69,
+            69,
+            56,
+            68
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            112,
+            128,
+            134,
+            129,
+            138,
+            136,
+            107,
+            136
+          ],
+          "total_anf_monomials": 1020,
+          "anf_support_fraction_of_dense_truth_table": 0.498046875,
+          "max_anf_degree_per_output": [
+            7,
+            8,
+            7,
+            7,
+            7,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 559,
+          "robdd_total_nodes_best_tested_order": 559,
+          "robdd_best_tested_order": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            69,
+            71,
+            70,
+            70,
+            68,
+            68,
+            72,
+            71
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            128,
+            132,
+            128,
+            125,
+            133,
+            126,
+            137,
+            123
+          ],
+          "total_anf_monomials": 1032,
+          "anf_support_fraction_of_dense_truth_table": 0.50390625,
+          "max_anf_degree_per_output": [
+            8,
+            7,
+            8,
+            7,
+            8,
+            7,
+            7,
+            8
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 560,
+          "robdd_total_nodes_best_tested_order": 556,
+          "robdd_best_tested_order": [
+            5,
+            1,
+            4,
+            0,
+            6,
+            3,
+            2,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            72,
+            69,
+            71,
+            68,
+            72,
+            68,
+            69,
+            67
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    },
+    {
+      "instance": 19,
+      "seed": 271243,
+      "A": [
+        [
+          2,
+          1,
+          2,
+          0,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          3,
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          2,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "anf_monomials_per_output": [
+            3,
+            8,
+            5,
+            13,
+            3,
+            7,
+            2,
+            6
+          ],
+          "total_anf_monomials": 47,
+          "anf_support_fraction_of_dense_truth_table": 0.02294921875,
+          "max_anf_degree_per_output": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ],
+          "max_anf_degree": 2,
+          "robdd_total_nodes_natural_order": 77,
+          "robdd_total_nodes_best_tested_order": 73,
+          "robdd_best_tested_order": [
+            2,
+            6,
+            3,
+            1,
+            0,
+            4,
+            7,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            5,
+            17,
+            9,
+            12,
+            5,
+            13,
+            3,
+            9
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 2,
+          "anf_monomials_per_output": [
+            11,
+            29,
+            9,
+            30,
+            8,
+            34,
+            6,
+            19
+          ],
+          "total_anf_monomials": 146,
+          "anf_support_fraction_of_dense_truth_table": 0.0712890625,
+          "max_anf_degree_per_output": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            3
+          ],
+          "max_anf_degree": 4,
+          "robdd_total_nodes_natural_order": 258,
+          "robdd_total_nodes_best_tested_order": 208,
+          "robdd_best_tested_order": [
+            6,
+            7,
+            5,
+            4,
+            2,
+            0,
+            1,
+            3
+          ],
+          "robdd_nodes_best_per_output": [
+            20,
+            19,
+            19,
+            39,
+            15,
+            65,
+            6,
+            25
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 3,
+          "anf_monomials_per_output": [
+            37,
+            121,
+            38,
+            92,
+            35,
+            81,
+            37,
+            98
+          ],
+          "total_anf_monomials": 539,
+          "anf_support_fraction_of_dense_truth_table": 0.26318359375,
+          "max_anf_degree_per_output": [
+            4,
+            6,
+            4,
+            6,
+            4,
+            5,
+            4,
+            6
+          ],
+          "max_anf_degree": 6,
+          "robdd_total_nodes_natural_order": 519,
+          "robdd_total_nodes_best_tested_order": 485,
+          "robdd_best_tested_order": [
+            2,
+            6,
+            3,
+            1,
+            0,
+            4,
+            7,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            75,
+            71,
+            43,
+            71,
+            67,
+            74,
+            33,
+            51
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 4,
+          "anf_monomials_per_output": [
+            113,
+            125,
+            98,
+            122,
+            82,
+            126,
+            86,
+            122
+          ],
+          "total_anf_monomials": 874,
+          "anf_support_fraction_of_dense_truth_table": 0.4267578125,
+          "max_anf_degree_per_output": [
+            6,
+            8,
+            6,
+            7,
+            6,
+            7,
+            5,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 580,
+          "robdd_total_nodes_best_tested_order": 570,
+          "robdd_best_tested_order": [
+            6,
+            0,
+            1,
+            2,
+            4,
+            5,
+            3,
+            7
+          ],
+          "robdd_nodes_best_per_output": [
+            67,
+            69,
+            72,
+            74,
+            72,
+            72,
+            71,
+            73
+          ],
+          "tested_variable_orders": 8
+        },
+        {
+          "T": 5,
+          "anf_monomials_per_output": [
+            133,
+            128,
+            137,
+            136,
+            122,
+            132,
+            129,
+            127
+          ],
+          "total_anf_monomials": 1044,
+          "anf_support_fraction_of_dense_truth_table": 0.509765625,
+          "max_anf_degree_per_output": [
+            8,
+            8,
+            7,
+            7,
+            7,
+            8,
+            7,
+            7
+          ],
+          "max_anf_degree": 8,
+          "robdd_total_nodes_natural_order": 581,
+          "robdd_total_nodes_best_tested_order": 574,
+          "robdd_best_tested_order": [
+            0,
+            6,
+            1,
+            7,
+            3,
+            4,
+            2,
+            5
+          ],
+          "robdd_nodes_best_per_output": [
+            67,
+            72,
+            73,
+            69,
+            73,
+            76,
+            74,
+            70
+          ],
+          "tested_variable_orders": 8
+        }
+      ]
+    }
+  ],
+  "interpretation_limits": [
+    "ANF support counts the direct XOR-of-monomials representation; it is not the minimum Boolean circuit size.",
+    "ROBDD node counts depend on variable order; only a small subset of orders is tested, not the globally optimal order.",
+    "A compact classical representation does not automatically produce a low-depth quantum circuit.",
+    "Large ANF/ROBDD representations do not rule out other arithmetic, quantum, or nonuniform circuit representations.",
+    "The experiment does not model QRAM, coherent table lookup, arbitrary ancilla, or hardware connectivity."
+  ]
+}

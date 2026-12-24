@@ -1,0 +1,41 @@
+{
+  "parameters": {
+    "n": 5,
+    "ell": 2,
+    "q": 4,
+    "k_bits": 10,
+    "block_bits_b": 3,
+    "seed": 284224
+  },
+  "block_ranges": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      9,
+      10
+    ]
+  ],
+  "tables_entries_per_block": [
+    8,
+    8,
+    8,
+    2
+  ],
+  "table_entry_bits": 10,
+  "total_table_entries": 26,
+  "stored_table_bits": 260,
+  "full_map_truth_table_bits": 10240,
+  "memory_ratio_block_table_over_full_truth_table": 0.025390625,
+  "all_inputs_recombined_exactly": true,
+  "interpretation": "Exact additive block decomposition of one application F_A only. It does not provide F_A^2 or F_A^T without applying the map again."
+}

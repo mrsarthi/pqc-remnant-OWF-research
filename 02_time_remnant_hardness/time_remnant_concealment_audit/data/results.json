@@ -1,0 +1,246 @@
+{
+  "title": "Time-remnant signal-concealment audit",
+  "seed": 20261219,
+  "routes": 6,
+  "random_guess_baseline": 0.16666666666666666,
+  "tests": {
+    "five_signals_six_routes": {
+      "trials": 10000,
+      "signals_per_execution": 5,
+      "possible_routes": 6,
+      "attacker": "choose_the_only_route_without_a_signal",
+      "success_rate": 1.0,
+      "baseline": 0.16666666666666666,
+      "interpretation": "Missing-signal metadata reveals the genuine route perfectly."
+    },
+    "six_route_ideal_cover_control": {
+      "trials": 10000,
+      "signals_per_execution": 6,
+      "possible_routes": 6,
+      "attacker": "uniform_guess_after_observing_identically_distributed_signals",
+      "success_rate": 0.1697,
+      "baseline": 0.16666666666666666,
+      "interpretation": "Ideal control: with identical observable distributions, signals carry no information about the genuine route."
+    },
+    "repeated_observation_leakage": [
+      {
+        "delta_sigma": 0.0,
+        "rounds": 1,
+        "fixed_genuine_route_success": 0.1726,
+        "fresh_genuine_route_success_last_run": 0.1588,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.0,
+        "rounds": 4,
+        "fixed_genuine_route_success": 0.1702,
+        "fresh_genuine_route_success_last_run": 0.1636,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.0,
+        "rounds": 16,
+        "fixed_genuine_route_success": 0.1716,
+        "fresh_genuine_route_success_last_run": 0.1694,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.0,
+        "rounds": 64,
+        "fixed_genuine_route_success": 0.1636,
+        "fresh_genuine_route_success_last_run": 0.1566,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.0,
+        "rounds": 256,
+        "fixed_genuine_route_success": 0.1738,
+        "fresh_genuine_route_success_last_run": 0.1664,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.1,
+        "rounds": 1,
+        "fixed_genuine_route_success": 0.187,
+        "fresh_genuine_route_success_last_run": 0.1914,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.1,
+        "rounds": 4,
+        "fixed_genuine_route_success": 0.2048,
+        "fresh_genuine_route_success_last_run": 0.18,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.1,
+        "rounds": 16,
+        "fixed_genuine_route_success": 0.2746,
+        "fresh_genuine_route_success_last_run": 0.1844,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.1,
+        "rounds": 64,
+        "fixed_genuine_route_success": 0.3988,
+        "fresh_genuine_route_success_last_run": 0.189,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.1,
+        "rounds": 256,
+        "fixed_genuine_route_success": 0.6544,
+        "fresh_genuine_route_success_last_run": 0.187,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.25,
+        "rounds": 1,
+        "fixed_genuine_route_success": 0.2312,
+        "fresh_genuine_route_success_last_run": 0.2236,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.25,
+        "rounds": 4,
+        "fixed_genuine_route_success": 0.2848,
+        "fresh_genuine_route_success_last_run": 0.2178,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.25,
+        "rounds": 16,
+        "fixed_genuine_route_success": 0.4456,
+        "fresh_genuine_route_success_last_run": 0.2244,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.25,
+        "rounds": 64,
+        "fixed_genuine_route_success": 0.7622,
+        "fresh_genuine_route_success_last_run": 0.2198,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.25,
+        "rounds": 256,
+        "fixed_genuine_route_success": 0.9908,
+        "fresh_genuine_route_success_last_run": 0.2324,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.5,
+        "rounds": 1,
+        "fixed_genuine_route_success": 0.2962,
+        "fresh_genuine_route_success_last_run": 0.2916,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.5,
+        "rounds": 4,
+        "fixed_genuine_route_success": 0.466,
+        "fresh_genuine_route_success_last_run": 0.29,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.5,
+        "rounds": 16,
+        "fixed_genuine_route_success": 0.749,
+        "fresh_genuine_route_success_last_run": 0.278,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.5,
+        "rounds": 64,
+        "fixed_genuine_route_success": 0.9916,
+        "fresh_genuine_route_success_last_run": 0.2888,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 0.5,
+        "rounds": 256,
+        "fixed_genuine_route_success": 1.0,
+        "fresh_genuine_route_success_last_run": 0.3022,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 1.0,
+        "rounds": 1,
+        "fixed_genuine_route_success": 0.4424,
+        "fresh_genuine_route_success_last_run": 0.4398,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 1.0,
+        "rounds": 4,
+        "fixed_genuine_route_success": 0.7598,
+        "fresh_genuine_route_success_last_run": 0.4516,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 1.0,
+        "rounds": 16,
+        "fixed_genuine_route_success": 0.9912,
+        "fresh_genuine_route_success_last_run": 0.4468,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 1.0,
+        "rounds": 64,
+        "fixed_genuine_route_success": 1.0,
+        "fresh_genuine_route_success_last_run": 0.4552,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      },
+      {
+        "delta_sigma": 1.0,
+        "rounds": 256,
+        "fixed_genuine_route_success": 1.0,
+        "fresh_genuine_route_success_last_run": 0.4582,
+        "baseline": 0.16666666666666666,
+        "trials": 5000
+      }
+    ],
+    "ideal_model_analytic_check": {
+      "prior_probability_per_route": 0.16666666666666666,
+      "posterior_probability_per_route_after_identical_iid_signals": 0.16666666666666666,
+      "mutual_information_bits_in_idealized_signal_model": 0.0,
+      "assumptions": [
+        "All six routes produce the same number of observable signals.",
+        "Genuine and decoy signals are drawn from exactly the same distribution.",
+        "Signals are independent conditional on route role.",
+        "No external route metadata, public validity test, or cross-run stable fingerprint leaks the role."
+      ]
+    }
+  },
+  "limitations": [
+    "This is a toy signal-observation model, not a simulation of the original particle dynamics.",
+    "The ideal cover control assumes the original route is not distinguishable by any signal feature; it does not show how to build that property.",
+    "The six-signal case requires a cover signal for the genuine route, supplied by a decoy, ambient channel, or equivalent signal-layer mechanism. Five one-per-remnant signals alone leave one route silent.",
+    "The timing-leakage model deliberately gives genuine signals a small known mean shift; it measures how repeated observations can amplify leakage.",
+    "No cryptographic hardness, one-wayness, or post-quantum security is tested."
+  ]
+}

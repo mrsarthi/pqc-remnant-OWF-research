@@ -1,0 +1,31 @@
+{
+  "instance_seed_for_reproduction": 20261223025,
+  "planted_assignment_bits_lsb_first": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0
+  ],
+  "planted_assignment_integer": 1880547,
+  "complement_integer": 14896668
+}

@@ -1,0 +1,6 @@
+instance,n,degree,m_edges,seed,sweeps,converged,max_delta,elapsed_seconds,assignment_valid,rounded_weight,hamming_to_planted,complement_invariant_distance,complement_invariant_overlap,mean_abs_marginal_bias,max_abs_marginal_bias
+1in5_L4_n200_seed2026122900.json,200,4,160,101,185,True,9.159484282150743e-11,0.755914,False,0,40,40,0.8,0.1,0.100000001
+1in5_L4_n200_seed2026122900.json,200,4,160,202,189,True,9.658590593986105e-11,0.830068,False,0,40,40,0.8,0.1,0.100000001
+1in5_L4_n200_seed2026122900.json,200,4,160,303,193,True,9.746714546565727e-11,0.841739,False,0,40,40,0.8,0.1,0.100000001
+1in5_L4_n200_seed2026122900.json,200,4,160,404,183,True,9.704376191521646e-11,0.763708,False,0,40,40,0.8,0.1,0.100000001
+1in5_L4_n200_seed2026122900.json,200,4,160,505,191,True,9.239398135463261e-11,0.860795,False,0,40,40,0.8,0.1,0.100000001

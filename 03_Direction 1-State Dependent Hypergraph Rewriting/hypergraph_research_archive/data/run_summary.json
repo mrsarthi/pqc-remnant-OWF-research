@@ -1,0 +1,34 @@
+{
+  "experiment": "state-dependent-topology A/B/C toy model",
+  "range": {
+    "min_n": 10,
+    "max_n": 20,
+    "rounds": "T=n"
+  },
+  "domain": "all x in {0,1}^n, exhaustive enumeration",
+  "initial_topology": "g_0=0^n",
+  "models": {
+    "A": "fixed topology g=0; output x_T",
+    "B": "dynamic topology; output (x_T,g_T)",
+    "C": "dynamic topology; output x_T only, erasing g_T"
+  },
+  "collision_entropy_slopes": {
+    "A": {
+      "least_squares_slope_bits_per_n": 0.7361993977327181,
+      "least_squares_intercept_bits": -0.199278719392316
+    },
+    "B": {
+      "least_squares_slope_bits_per_n": 0.6606214877810273,
+      "least_squares_intercept_bits": -0.0557143883872282
+    },
+    "C": {
+      "least_squares_slope_bits_per_n": 0.5348480057015637,
+      "least_squares_intercept_bits": -0.050576356778909926
+    }
+  },
+  "warning": "Collision entropy is an output-distribution statistic, not an inversion-time or cryptographic-hardness measurement.",
+  "files": [
+    "abc_exhaustive_results.csv",
+    "full_transition_injectivity.csv"
+  ]
+}

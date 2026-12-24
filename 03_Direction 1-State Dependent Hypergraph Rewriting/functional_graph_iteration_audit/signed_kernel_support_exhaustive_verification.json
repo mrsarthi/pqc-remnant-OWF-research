@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "method": "complete enumeration of every A over each tiny parameter ensemble",
+    "purpose": "verify exact support-stratified signed-kernel mean/variance and zero cross-support covariance"
+  },
+  "results": [
+    {
+      "n": 1,
+      "ell": 3,
+      "k": 3,
+      "q": 8,
+      "N": 8,
+      "matrices_exhausted": 512,
+      "support_moments": [
+        {
+          "w": 1,
+          "classes": 3,
+          "observed_mean": "3/8",
+          "theory_mean": "3/8",
+          "observed_variance": "21/64",
+          "theory_variance": "21/64",
+          "mean_matches": true,
+          "variance_matches": true
+        },
+        {
+          "w": 2,
+          "classes": 6,
+          "observed_mean": "3/4",
+          "theory_mean": "3/4",
+          "observed_variance": "3/4",
+          "theory_variance": "3/4",
+          "mean_matches": true,
+          "variance_matches": true
+        },
+        {
+          "w": 3,
+          "classes": 4,
+          "observed_mean": "1/2",
+          "theory_mean": "1/2",
+          "observed_variance": "5/8",
+          "theory_variance": "5/8",
+          "mean_matches": true,
+          "variance_matches": true
+        }
+      ],
+      "cross_support_covariances": [
+        {
+          "w": 1,
+          "u": 2,
+          "covariance": "0",
+          "zero": true
+        },
+        {
+          "w": 1,
+          "u": 3,
+          "covariance": "0",
+          "zero": true
+        },
+        {
+          "w": 2,
+          "u": 3,
+          "covariance": "0",
+          "zero": true
+        }
+      ],
+      "minimum_support_histogram": {
+        "1": 169,
+        "2": 223,
+        "3": 72,
+        "None": 48
+      },
+      "all_means_and_variances_match": true,
+      "all_cross_support_covariances_zero": true
+    },
+    {
+      "n": 2,
+      "ell": 2,
+      "k": 4,
+      "q": 4,
+      "N": 16,
+      "matrices_exhausted": 65536,
+      "support_moments": [
+        {
+          "w": 1,
+          "classes": 4,
+          "observed_mean": "1/4",
+          "theory_mean": "1/4",
+          "observed_variance": "15/64",
+          "theory_variance": "15/64",
+          "mean_matches": true,
+          "variance_matches": true
+        },
+        {
+          "w": 2,
+          "classes": 12,
+          "observed_mean": "3/4",
+          "theory_mean": "3/4",
+          "observed_variance": "27/32",
+          "theory_variance": "27/32",
+          "mean_matches": true,
+          "variance_matches": true
+        },
+        {
+          "w": 3,
+          "classes": 16,
+          "observed_mean": "1",
+          "theory_mean": "1",
+          "observed_variance": "3/2",
+          "theory_variance": "3/2",
+          "mean_matches": true,
+          "variance_matches": true
+        },
+        {
+          "w": 4,
+          "classes": 8,
+          "observed_mean": "1/2",
+          "theory_mean": "1/2",
+          "observed_variance": "9/8",
+          "theory_variance": "9/8",
+          "mean_matches": true,
+          "variance_matches": true
+        }
+      ],
+      "cross_support_covariances": [
+        {
+          "w": 1,
+          "u": 2,
+          "covariance": "0",
+          "zero": true
+        },
+        {
+          "w": 1,
+          "u": 3,
+          "covariance": "0",
+          "zero": true
+        },
+        {
+          "w": 1,
+          "u": 4,
+          "covariance": "0",
+          "zero": true
+        },
+        {
+          "w": 2,
+          "u": 3,
+          "covariance": "0",
+          "zero": true
+        },
+        {
+          "w": 2,
+          "u": 4,
+          "covariance": "0",
+          "zero": true
+        },
+        {
+          "w": 3,
+          "u": 4,
+          "covariance": "0",
+          "zero": true
+        }
+      ],
+      "minimum_support_histogram": {
+        "1": 14911,
+        "2": 28737,
+        "3": 14976,
+        "None": 5760,
+        "4": 1152
+      },
+      "all_means_and_variances_match": true,
+      "all_cross_support_covariances_zero": true
+    }
+  ]
+}

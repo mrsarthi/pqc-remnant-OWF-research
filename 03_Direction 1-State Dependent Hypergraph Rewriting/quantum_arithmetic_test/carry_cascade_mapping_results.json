@@ -1,0 +1,6531 @@
+{
+  "title": "Ripple carry chain -> 1D multicontrolled cascade mapping",
+  "classification": "exact recurrence mapping plus basis-level verification; theorem application is structural, not a generated parallelized circuit",
+  "source_theorem": {
+    "paper": "Bene Watts, Chen, Helton, Parallelizing cascades of multicontrolled single qubit unitaries; implications for 2D cascades (2026)",
+    "url": "https://arxiv.org/abs/2612.27007",
+    "theorem": "Theorem 1.2.1, item 1",
+    "parameter_mapping": "m=ell-2 gates; every gate is 2-MultiC1 so tau_j=1; tau_max=1; m_{>1}=0; total wires n=2m+1",
+    "consequence": "Exact QNC depth O(log(tau_max+1)+log m)=O(log ell), using at most m-1=ell-3 ancillas for ell>=4.",
+    "important_scope": "Applies to the carry-propagation chain inside each modular addition, not automatically to the full dot-product oracle or to F_A^T across T iterations."
+  },
+  "carry_recurrence": "c_1=g_0; for i=1,...,ell-2: c_{i+1}=g_i XOR (p_i AND c_i).",
+  "gate_form": "Preload each target c_{i+1} with g_i using parallel CNOTs; then Toffoli(p_i,c_i -> c_{i+1}). The output c_{i+1} becomes a control of the next Toffoli.",
+  "rows": [
+    {
+      "ell": 2,
+      "pairs_checked": 16,
+      "verification": "exhaustive",
+      "cascade_gate_count_m": 0,
+      "theorem_tau_j": 0,
+      "theorem_tau_max": 0,
+      "total_cascade_wires_2m_plus_1": 0,
+      "example": {
+        "ell": 2,
+        "a": 0,
+        "b": 0,
+        "propagate_bits": [
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0
+        ],
+        "sum": 0,
+        "expected_mod_2ell": 0,
+        "cascade_gate_count": 0,
+        "cascade_gates": []
+      }
+    },
+    {
+      "ell": 3,
+      "pairs_checked": 64,
+      "verification": "exhaustive",
+      "cascade_gate_count_m": 1,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 3,
+      "example": {
+        "ell": 3,
+        "a": 0,
+        "b": 0,
+        "propagate_bits": [
+          0,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0
+        ],
+        "sum": 0,
+        "expected_mod_2ell": 0,
+        "cascade_gate_count": 1,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 4,
+      "pairs_checked": 256,
+      "verification": "exhaustive",
+      "cascade_gate_count_m": 2,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 5,
+      "example": {
+        "ell": 4,
+        "a": 0,
+        "b": 0,
+        "propagate_bits": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0
+        ],
+        "sum": 0,
+        "expected_mod_2ell": 0,
+        "cascade_gate_count": 2,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 5,
+      "pairs_checked": 1024,
+      "verification": "exhaustive",
+      "cascade_gate_count_m": 3,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 7,
+      "example": {
+        "ell": 5,
+        "a": 0,
+        "b": 0,
+        "propagate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 0,
+        "expected_mod_2ell": 0,
+        "cascade_gate_count": 3,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 6,
+      "pairs_checked": 4096,
+      "verification": "exhaustive",
+      "cascade_gate_count_m": 4,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 9,
+      "example": {
+        "ell": 6,
+        "a": 0,
+        "b": 0,
+        "propagate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 0,
+        "expected_mod_2ell": 0,
+        "cascade_gate_count": 4,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 7,
+      "pairs_checked": 16384,
+      "verification": "exhaustive",
+      "cascade_gate_count_m": 5,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 11,
+      "example": {
+        "ell": 7,
+        "a": 0,
+        "b": 0,
+        "propagate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 0,
+        "expected_mod_2ell": 0,
+        "cascade_gate_count": 5,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 8,
+      "pairs_checked": 65536,
+      "verification": "exhaustive",
+      "cascade_gate_count_m": 6,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 13,
+      "example": {
+        "ell": 8,
+        "a": 0,
+        "b": 0,
+        "propagate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 0,
+        "expected_mod_2ell": 0,
+        "cascade_gate_count": 6,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 9,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 7,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 15,
+      "example": {
+        "ell": 9,
+        "a": 43,
+        "b": 15,
+        "propagate_bits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "generate_bits": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 58,
+        "expected_mod_2ell": 58,
+        "cascade_gate_count": 7,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 10,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 8,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 17,
+      "example": {
+        "ell": 10,
+        "a": 914,
+        "b": 13,
+        "propagate_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 927,
+        "expected_mod_2ell": 927,
+        "cascade_gate_count": 8,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 11,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 9,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 19,
+      "example": {
+        "ell": 11,
+        "a": 1514,
+        "b": 1093,
+        "propagate_bits": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "sum": 559,
+        "expected_mod_2ell": 559,
+        "cascade_gate_count": 9,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 12,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 10,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 21,
+      "example": {
+        "ell": 12,
+        "a": 1336,
+        "b": 744,
+        "propagate_bits": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum": 2080,
+        "expected_mod_2ell": 2080,
+        "cascade_gate_count": 10,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 13,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 11,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 23,
+      "example": {
+        "ell": 13,
+        "a": 7771,
+        "b": 4564,
+        "propagate_bits": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum": 4143,
+        "expected_mod_2ell": 4143,
+        "cascade_gate_count": 11,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 14,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 12,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 25,
+      "example": {
+        "ell": 14,
+        "a": 11952,
+        "b": 15716,
+        "propagate_bits": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum": 11284,
+        "expected_mod_2ell": 11284,
+        "cascade_gate_count": 12,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 15,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 13,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 27,
+      "example": {
+        "ell": 15,
+        "a": 16064,
+        "b": 19641,
+        "propagate_bits": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum": 2937,
+        "expected_mod_2ell": 2937,
+        "cascade_gate_count": 13,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 16,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 14,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 29,
+      "example": {
+        "ell": 16,
+        "a": 52601,
+        "b": 32806,
+        "propagate_bits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 19871,
+        "expected_mod_2ell": 19871,
+        "cascade_gate_count": 14,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 17,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 15,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 31,
+      "example": {
+        "ell": 17,
+        "a": 17555,
+        "b": 40311,
+        "propagate_bits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "generate_bits": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sum": 57866,
+        "expected_mod_2ell": 57866,
+        "cascade_gate_count": 15,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 18,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 16,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 33,
+      "example": {
+        "ell": 18,
+        "a": 61038,
+        "b": 227370,
+        "propagate_bits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "generate_bits": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum": 26264,
+        "expected_mod_2ell": 26264,
+        "cascade_gate_count": 16,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 19,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 17,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 35,
+      "example": {
+        "ell": 19,
+        "a": 92881,
+        "b": 139770,
+        "propagate_bits": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sum": 232651,
+        "expected_mod_2ell": 232651,
+        "cascade_gate_count": 17,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 20,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 18,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 37,
+      "example": {
+        "ell": 20,
+        "a": 746502,
+        "b": 354287,
+        "propagate_bits": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "generate_bits": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sum": 52213,
+        "expected_mod_2ell": 52213,
+        "cascade_gate_count": 18,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 21,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 19,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 39,
+      "example": {
+        "ell": 21,
+        "a": 1782396,
+        "b": 1470264,
+        "propagate_bits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "sum": 1155508,
+        "expected_mod_2ell": 1155508,
+        "cascade_gate_count": 19,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 22,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 20,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 41,
+      "example": {
+        "ell": 22,
+        "a": 74308,
+        "b": 3247834,
+        "propagate_bits": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 3322142,
+        "expected_mod_2ell": 3322142,
+        "cascade_gate_count": 20,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 23,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 21,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 43,
+      "example": {
+        "ell": 23,
+        "a": 4516500,
+        "b": 2240359,
+        "propagate_bits": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "generate_bits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 6756859,
+        "expected_mod_2ell": 6756859,
+        "cascade_gate_count": 21,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 24,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 22,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 45,
+      "example": {
+        "ell": 24,
+        "a": 11669561,
+        "b": 2058124,
+        "propagate_bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "sum": 13727685,
+        "expected_mod_2ell": 13727685,
+        "cascade_gate_count": 22,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 25,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 23,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 47,
+      "example": {
+        "ell": 25,
+        "a": 23142699,
+        "b": 18650549,
+        "propagate_bits": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "generate_bits": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sum": 8238816,
+        "expected_mod_2ell": 8238816,
+        "cascade_gate_count": 23,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 26,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 24,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 49,
+      "example": {
+        "ell": 26,
+        "a": 37279012,
+        "b": 10234657,
+        "propagate_bits": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sum": 47513669,
+        "expected_mod_2ell": 47513669,
+        "cascade_gate_count": 24,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 23,
+            "controls": [
+              "c[24] (previous target)",
+              "p[24] (fresh side input)"
+            ],
+            "target": "c[25]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 27,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 25,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 51,
+      "example": {
+        "ell": 27,
+        "a": 97255579,
+        "b": 32797110,
+        "propagate_bits": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "generate_bits": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "sum": 130052689,
+        "expected_mod_2ell": 130052689,
+        "cascade_gate_count": 25,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 23,
+            "controls": [
+              "c[24] (previous target)",
+              "p[24] (fresh side input)"
+            ],
+            "target": "c[25]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 24,
+            "controls": [
+              "c[25] (previous target)",
+              "p[25] (fresh side input)"
+            ],
+            "target": "c[26]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 28,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 26,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 53,
+      "example": {
+        "ell": 28,
+        "a": 110735422,
+        "b": 149035358,
+        "propagate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "generate_bits": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "sum": 259770780,
+        "expected_mod_2ell": 259770780,
+        "cascade_gate_count": 26,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 23,
+            "controls": [
+              "c[24] (previous target)",
+              "p[24] (fresh side input)"
+            ],
+            "target": "c[25]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 24,
+            "controls": [
+              "c[25] (previous target)",
+              "p[25] (fresh side input)"
+            ],
+            "target": "c[26]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 25,
+            "controls": [
+              "c[26] (previous target)",
+              "p[26] (fresh side input)"
+            ],
+            "target": "c[27]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 29,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 27,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 55,
+      "example": {
+        "ell": 29,
+        "a": 450481817,
+        "b": 302735646,
+        "propagate_bits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sum": 216346551,
+        "expected_mod_2ell": 216346551,
+        "cascade_gate_count": 27,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 23,
+            "controls": [
+              "c[24] (previous target)",
+              "p[24] (fresh side input)"
+            ],
+            "target": "c[25]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 24,
+            "controls": [
+              "c[25] (previous target)",
+              "p[25] (fresh side input)"
+            ],
+            "target": "c[26]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 25,
+            "controls": [
+              "c[26] (previous target)",
+              "p[26] (fresh side input)"
+            ],
+            "target": "c[27]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 26,
+            "controls": [
+              "c[27] (previous target)",
+              "p[27] (fresh side input)"
+            ],
+            "target": "c[28]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 30,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 28,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 57,
+      "example": {
+        "ell": 30,
+        "a": 717979026,
+        "b": 964473993,
+        "propagate_bits": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "sum": 608711195,
+        "expected_mod_2ell": 608711195,
+        "cascade_gate_count": 28,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 23,
+            "controls": [
+              "c[24] (previous target)",
+              "p[24] (fresh side input)"
+            ],
+            "target": "c[25]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 24,
+            "controls": [
+              "c[25] (previous target)",
+              "p[25] (fresh side input)"
+            ],
+            "target": "c[26]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 25,
+            "controls": [
+              "c[26] (previous target)",
+              "p[26] (fresh side input)"
+            ],
+            "target": "c[27]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 26,
+            "controls": [
+              "c[27] (previous target)",
+              "p[27] (fresh side input)"
+            ],
+            "target": "c[28]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 27,
+            "controls": [
+              "c[28] (previous target)",
+              "p[28] (fresh side input)"
+            ],
+            "target": "c[29]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 31,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 29,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 59,
+      "example": {
+        "ell": 31,
+        "a": 1328005517,
+        "b": 1917153417,
+        "propagate_bits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "generate_bits": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sum": 1097675286,
+        "expected_mod_2ell": 1097675286,
+        "cascade_gate_count": 29,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 23,
+            "controls": [
+              "c[24] (previous target)",
+              "p[24] (fresh side input)"
+            ],
+            "target": "c[25]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 24,
+            "controls": [
+              "c[25] (previous target)",
+              "p[25] (fresh side input)"
+            ],
+            "target": "c[26]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 25,
+            "controls": [
+              "c[26] (previous target)",
+              "p[26] (fresh side input)"
+            ],
+            "target": "c[27]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 26,
+            "controls": [
+              "c[27] (previous target)",
+              "p[27] (fresh side input)"
+            ],
+            "target": "c[28]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 27,
+            "controls": [
+              "c[28] (previous target)",
+              "p[28] (fresh side input)"
+            ],
+            "target": "c[29]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 28,
+            "controls": [
+              "c[29] (previous target)",
+              "p[29] (fresh side input)"
+            ],
+            "target": "c[30]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    },
+    {
+      "ell": 32,
+      "pairs_checked": 1000,
+      "verification": "random",
+      "cascade_gate_count_m": 30,
+      "theorem_tau_j": 1,
+      "theorem_tau_max": 1,
+      "total_cascade_wires_2m_plus_1": 61,
+      "example": {
+        "ell": 32,
+        "a": 226743707,
+        "b": 983091160,
+        "propagate_bits": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "generate_bits": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "carry_bits_c1_to_c_ell_minus_1": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "sum": 1209834867,
+        "expected_mod_2ell": 1209834867,
+        "cascade_gate_count": 30,
+        "cascade_gates": [
+          {
+            "stage": 0,
+            "controls": [
+              "c[1] (previous target)",
+              "p[1] (fresh side input)"
+            ],
+            "target": "c[2]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 1,
+            "controls": [
+              "c[2] (previous target)",
+              "p[2] (fresh side input)"
+            ],
+            "target": "c[3]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 2,
+            "controls": [
+              "c[3] (previous target)",
+              "p[3] (fresh side input)"
+            ],
+            "target": "c[4]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 3,
+            "controls": [
+              "c[4] (previous target)",
+              "p[4] (fresh side input)"
+            ],
+            "target": "c[5]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 4,
+            "controls": [
+              "c[5] (previous target)",
+              "p[5] (fresh side input)"
+            ],
+            "target": "c[6]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 5,
+            "controls": [
+              "c[6] (previous target)",
+              "p[6] (fresh side input)"
+            ],
+            "target": "c[7]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 6,
+            "controls": [
+              "c[7] (previous target)",
+              "p[7] (fresh side input)"
+            ],
+            "target": "c[8]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 7,
+            "controls": [
+              "c[8] (previous target)",
+              "p[8] (fresh side input)"
+            ],
+            "target": "c[9]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 8,
+            "controls": [
+              "c[9] (previous target)",
+              "p[9] (fresh side input)"
+            ],
+            "target": "c[10]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 9,
+            "controls": [
+              "c[10] (previous target)",
+              "p[10] (fresh side input)"
+            ],
+            "target": "c[11]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 10,
+            "controls": [
+              "c[11] (previous target)",
+              "p[11] (fresh side input)"
+            ],
+            "target": "c[12]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 11,
+            "controls": [
+              "c[12] (previous target)",
+              "p[12] (fresh side input)"
+            ],
+            "target": "c[13]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 12,
+            "controls": [
+              "c[13] (previous target)",
+              "p[13] (fresh side input)"
+            ],
+            "target": "c[14]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 13,
+            "controls": [
+              "c[14] (previous target)",
+              "p[14] (fresh side input)"
+            ],
+            "target": "c[15]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 14,
+            "controls": [
+              "c[15] (previous target)",
+              "p[15] (fresh side input)"
+            ],
+            "target": "c[16]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 15,
+            "controls": [
+              "c[16] (previous target)",
+              "p[16] (fresh side input)"
+            ],
+            "target": "c[17]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 16,
+            "controls": [
+              "c[17] (previous target)",
+              "p[17] (fresh side input)"
+            ],
+            "target": "c[18]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 17,
+            "controls": [
+              "c[18] (previous target)",
+              "p[18] (fresh side input)"
+            ],
+            "target": "c[19]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 18,
+            "controls": [
+              "c[19] (previous target)",
+              "p[19] (fresh side input)"
+            ],
+            "target": "c[20]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 19,
+            "controls": [
+              "c[20] (previous target)",
+              "p[20] (fresh side input)"
+            ],
+            "target": "c[21]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 20,
+            "controls": [
+              "c[21] (previous target)",
+              "p[21] (fresh side input)"
+            ],
+            "target": "c[22]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 21,
+            "controls": [
+              "c[22] (previous target)",
+              "p[22] (fresh side input)"
+            ],
+            "target": "c[23]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 22,
+            "controls": [
+              "c[23] (previous target)",
+              "p[23] (fresh side input)"
+            ],
+            "target": "c[24]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 23,
+            "controls": [
+              "c[24] (previous target)",
+              "p[24] (fresh side input)"
+            ],
+            "target": "c[25]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 24,
+            "controls": [
+              "c[25] (previous target)",
+              "p[25] (fresh side input)"
+            ],
+            "target": "c[26]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 25,
+            "controls": [
+              "c[26] (previous target)",
+              "p[26] (fresh side input)"
+            ],
+            "target": "c[27]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 26,
+            "controls": [
+              "c[27] (previous target)",
+              "p[27] (fresh side input)"
+            ],
+            "target": "c[28]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 27,
+            "controls": [
+              "c[28] (previous target)",
+              "p[28] (fresh side input)"
+            ],
+            "target": "c[29]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 28,
+            "controls": [
+              "c[29] (previous target)",
+              "p[29] (fresh side input)"
+            ],
+            "target": "c[30]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          },
+          {
+            "stage": 29,
+            "controls": [
+              "c[30] (previous target)",
+              "p[30] (fresh side input)"
+            ],
+            "target": "c[31]",
+            "gate": "Toffoli / 2-MultiC1-X"
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "The script does not implement the paper's cosine-sine-decomposition parallelization circuit.",
+    "The theorem applies to the carry chain because it is a 1D cascade; it does not prove that the full F_A iteration chain is a cascade.",
+    "For ell=2 or 3 the carry chain is trivial or too short for the asymptotic theorem to matter.",
+    "Basis-level checks validate the Boolean recurrence, not a fault-tolerant gate compilation or an asymptotic lower bound."
+  ]
+}

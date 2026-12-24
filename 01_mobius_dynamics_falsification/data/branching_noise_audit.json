@@ -1,0 +1,330 @@
+{
+  "pruning": {
+    "active": false,
+    "reason": "Stage 9F calls aggregate() without a pruning predicate; no threshold or elimination step runs",
+    "per_generation": "population is exactly doubled; eliminated=0"
+  },
+  "exact_output_audit": {
+    "survivor_count": {
+      "distinct_outputs": 1,
+      "preimage_counts": [
+        64
+      ],
+      "min_preimages": 64,
+      "max_preimages": 64,
+      "mean_preimages": 64.0,
+      "all_inputs_same_output": true
+    },
+    "sum_positions": {
+      "distinct_outputs": 1,
+      "preimage_counts": [
+        64
+      ],
+      "min_preimages": 64,
+      "max_preimages": 64,
+      "mean_preimages": 64.0,
+      "all_inputs_same_output": true
+    },
+    "sum_velocities": {
+      "distinct_outputs": 1,
+      "preimage_counts": [
+        64
+      ],
+      "min_preimages": 64,
+      "max_preimages": 64,
+      "mean_preimages": 64.0,
+      "all_inputs_same_output": true
+    },
+    "orientation_counts": {
+      "distinct_outputs": 1,
+      "preimage_counts": [
+        64
+      ],
+      "min_preimages": 64,
+      "max_preimages": 64,
+      "mean_preimages": 64.0,
+      "all_inputs_same_output": true
+    },
+    "modular_vector": {
+      "distinct_outputs": 1,
+      "preimage_counts": [
+        64
+      ],
+      "min_preimages": 64,
+      "max_preimages": 64,
+      "mean_preimages": 64.0,
+      "all_inputs_same_output": true
+    },
+    "polynomial_moments": {
+      "distinct_outputs": 1,
+      "preimage_counts": [
+        64
+      ],
+      "min_preimages": 64,
+      "max_preimages": 64,
+      "mean_preimages": 64.0,
+      "all_inputs_same_output": true
+    }
+  },
+  "noise_audit": {
+    "survivor_count": [
+      {
+        "B": 0,
+        "noise": [
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 1,
+        "noise": [
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 4,
+        "noise": [
+          3
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      }
+    ],
+    "sum_positions": [
+      {
+        "B": 0,
+        "noise": [
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 1,
+        "noise": [
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 4,
+        "noise": [
+          3
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      }
+    ],
+    "sum_velocities": [
+      {
+        "B": 0,
+        "noise": [
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 1,
+        "noise": [
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 4,
+        "noise": [
+          3
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      }
+    ],
+    "orientation_counts": [
+      {
+        "B": 0,
+        "noise": [
+          0,
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 1,
+        "noise": [
+          0,
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 4,
+        "noise": [
+          3,
+          3
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      }
+    ],
+    "modular_vector": [
+      {
+        "B": 0,
+        "noise": [
+          0,
+          0,
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 1,
+        "noise": [
+          0,
+          0,
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 4,
+        "noise": [
+          3,
+          3,
+          3
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      }
+    ],
+    "polynomial_moments": [
+      {
+        "B": 0,
+        "noise": [
+          0,
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 1,
+        "noise": [
+          0,
+          0
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      },
+      {
+        "B": 4,
+        "noise": [
+          3,
+          3
+        ],
+        "candidates": 64,
+        "examined": 64,
+        "original_is_valid": true,
+        "random_guess_success": 1.0,
+        "exhaustive_success": true,
+        "exact_preimage_definition": "candidate equals z",
+        "approximate_definition": "max centered modular coordinate distance <= B"
+      }
+    ]
+  },
+  "conclusion": "The 64-candidate result is correct for these outputs, but it is caused by complete output invariance, not by a verifier failure. Original-state recovery metric in Stage 9F compared incompatible representations and requires correction."
+}

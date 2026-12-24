@@ -1,0 +1,16 @@
+{
+  "n": 40,
+  "K": 10,
+  "degree": 5,
+  "seed": 50040,
+  "switches": 20000,
+  "successful_switches": 20000,
+  "gf2_rank": 20,
+  "gf2_nullity": 20,
+  "candidates": 1048576,
+  "exact_solutions": 14,
+  "planted_found": true,
+  "complement_found": true,
+  "only_planted_pair": false,
+  "elapsed_seconds": 0.450728
+}

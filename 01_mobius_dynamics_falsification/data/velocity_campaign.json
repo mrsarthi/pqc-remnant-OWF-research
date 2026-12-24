@@ -1,0 +1,412 @@
+{
+  "periodic": {
+    "family": "periodic",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 256,
+        "min_candidates": 1,
+        "max_candidates": 1
+      },
+      "longitudinal": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "collision_indicator": {
+        "distinct": 4,
+        "min_candidates": 16,
+        "max_candidates": 208
+      },
+      "collision_times": {
+        "distinct": 4,
+        "min_candidates": 16,
+        "max_candidates": 208
+      },
+      "collision_survivor": {
+        "distinct": 4,
+        "min_candidates": 16,
+        "max_candidates": 208
+      }
+    },
+    "transition": {
+      "injective": true,
+      "surjective": true,
+      "max_predecessors": 1,
+      "many_to_one": false
+    },
+    "cumulative_displacement": "sum(v_j) mod N for externally scheduled velocities",
+    "classification": "BROKEN"
+  },
+  "fibonacci": {
+    "family": "fibonacci",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 256,
+        "min_candidates": 1,
+        "max_candidates": 1
+      },
+      "longitudinal": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "collision_indicator": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      },
+      "collision_times": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      },
+      "collision_survivor": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      }
+    },
+    "transition": {
+      "injective": true,
+      "surjective": true,
+      "max_predecessors": 1,
+      "many_to_one": false
+    },
+    "cumulative_displacement": "sum(v_j) mod N for externally scheduled velocities",
+    "classification": "BROKEN"
+  },
+  "lucas": {
+    "family": "lucas",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 256,
+        "min_candidates": 1,
+        "max_candidates": 1
+      },
+      "longitudinal": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "collision_indicator": {
+        "distinct": 11,
+        "min_candidates": 16,
+        "max_candidates": 96
+      },
+      "collision_times": {
+        "distinct": 11,
+        "min_candidates": 16,
+        "max_candidates": 96
+      },
+      "collision_survivor": {
+        "distinct": 11,
+        "min_candidates": 16,
+        "max_candidates": 96
+      }
+    },
+    "transition": {
+      "injective": true,
+      "surjective": true,
+      "max_predecessors": 1,
+      "many_to_one": false
+    },
+    "cumulative_displacement": "sum(v_j) mod N for externally scheduled velocities",
+    "classification": "BROKEN"
+  },
+  "pell": {
+    "family": "pell",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 256,
+        "min_candidates": 1,
+        "max_candidates": 1
+      },
+      "longitudinal": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "collision_indicator": {
+        "distinct": 13,
+        "min_candidates": 16,
+        "max_candidates": 64
+      },
+      "collision_times": {
+        "distinct": 13,
+        "min_candidates": 16,
+        "max_candidates": 64
+      },
+      "collision_survivor": {
+        "distinct": 13,
+        "min_candidates": 16,
+        "max_candidates": 64
+      }
+    },
+    "transition": {
+      "injective": true,
+      "surjective": true,
+      "max_predecessors": 1,
+      "many_to_one": false
+    },
+    "cumulative_displacement": "sum(v_j) mod N for externally scheduled velocities",
+    "classification": "BROKEN"
+  },
+  "polynomial": {
+    "family": "polynomial",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 256,
+        "min_candidates": 1,
+        "max_candidates": 1
+      },
+      "longitudinal": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "collision_indicator": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      },
+      "collision_times": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      },
+      "collision_survivor": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      }
+    },
+    "transition": {
+      "injective": true,
+      "surjective": true,
+      "max_predecessors": 1,
+      "many_to_one": false
+    },
+    "cumulative_displacement": "sum(v_j) mod N for externally scheduled velocities",
+    "classification": "BROKEN"
+  },
+  "irrational_rational": {
+    "family": "irrational_rational",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 256,
+        "min_candidates": 1,
+        "max_candidates": 1
+      },
+      "longitudinal": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "collision_indicator": {
+        "distinct": 9,
+        "min_candidates": 16,
+        "max_candidates": 128
+      },
+      "collision_times": {
+        "distinct": 9,
+        "min_candidates": 16,
+        "max_candidates": 128
+      },
+      "collision_survivor": {
+        "distinct": 9,
+        "min_candidates": 16,
+        "max_candidates": 128
+      }
+    },
+    "transition": {
+      "injective": true,
+      "surjective": true,
+      "max_predecessors": 1,
+      "many_to_one": false
+    },
+    "cumulative_displacement": "sum(v_j) mod N for externally scheduled velocities",
+    "classification": "BROKEN"
+  },
+  "position": {
+    "family": "position",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 60,
+        "min_candidates": 2,
+        "max_candidates": 6
+      },
+      "longitudinal": {
+        "distinct": 15,
+        "min_candidates": 8,
+        "max_candidates": 24
+      },
+      "collision_indicator": {
+        "distinct": 25,
+        "min_candidates": 2,
+        "max_candidates": 116
+      },
+      "collision_times": {
+        "distinct": 25,
+        "min_candidates": 2,
+        "max_candidates": 116
+      },
+      "collision_survivor": {
+        "distinct": 25,
+        "min_candidates": 2,
+        "max_candidates": 116
+      }
+    },
+    "transition": {
+      "injective": false,
+      "surjective": false,
+      "max_predecessors": 4,
+      "many_to_one": true
+    },
+    "cumulative_displacement": null,
+    "classification": "FINITE_STATE_REQUIRES_GRAPH_ANALYSIS"
+  },
+  "coupled": {
+    "family": "coupled",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 32,
+        "min_candidates": 6,
+        "max_candidates": 10
+      },
+      "longitudinal": {
+        "distinct": 8,
+        "min_candidates": 24,
+        "max_candidates": 40
+      },
+      "collision_indicator": {
+        "distinct": 2,
+        "min_candidates": 16,
+        "max_candidates": 240
+      },
+      "collision_times": {
+        "distinct": 2,
+        "min_candidates": 16,
+        "max_candidates": 240
+      },
+      "collision_survivor": {
+        "distinct": 2,
+        "min_candidates": 16,
+        "max_candidates": 240
+      }
+    },
+    "transition": {
+      "injective": false,
+      "surjective": false,
+      "max_predecessors": 3,
+      "many_to_one": true
+    },
+    "cumulative_displacement": null,
+    "classification": "FINITE_STATE_REQUIRES_GRAPH_ANALYSIS"
+  },
+  "nonlinear": {
+    "family": "nonlinear",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "longitudinal": {
+        "distinct": 16,
+        "min_candidates": 16,
+        "max_candidates": 16
+      },
+      "collision_indicator": {
+        "distinct": 2,
+        "min_candidates": 16,
+        "max_candidates": 240
+      },
+      "collision_times": {
+        "distinct": 2,
+        "min_candidates": 16,
+        "max_candidates": 240
+      },
+      "collision_survivor": {
+        "distinct": 2,
+        "min_candidates": 16,
+        "max_candidates": 240
+      }
+    },
+    "transition": {
+      "injective": false,
+      "surjective": false,
+      "max_predecessors": 4,
+      "many_to_one": true
+    },
+    "cumulative_displacement": null,
+    "classification": "FINITE_STATE_REQUIRES_GRAPH_ANALYSIS"
+  },
+  "stochastic": {
+    "family": "stochastic",
+    "N": 8,
+    "steps": 16,
+    "state_count": 256,
+    "observations": {
+      "full": {
+        "distinct": 256,
+        "min_candidates": 1,
+        "max_candidates": 1
+      },
+      "longitudinal": {
+        "distinct": 64,
+        "min_candidates": 4,
+        "max_candidates": 4
+      },
+      "collision_indicator": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      },
+      "collision_times": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      },
+      "collision_survivor": {
+        "distinct": 10,
+        "min_candidates": 16,
+        "max_candidates": 112
+      }
+    },
+    "transition": {
+      "injective": true,
+      "surjective": true,
+      "max_predecessors": 1,
+      "many_to_one": false
+    },
+    "cumulative_displacement": "sum(v_j) mod N for externally scheduled velocities",
+    "classification": "BROKEN"
+  }
+}

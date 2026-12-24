@@ -1,0 +1,3872 @@
+{
+  "metadata": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8",
+    "runtime_seconds": 20.08204269600003
+  },
+  "design": {
+    "q": 127,
+    "secret_set": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "eta": 1,
+    "lwe_equation": "b = A*s + e mod q",
+    "lattice": "Lambda = A*Z^n + q*Z^m; b is within eta of a lattice point"
+  },
+  "main_sweep": [
+    {
+      "n": 2,
+      "m": 4,
+      "q": 127,
+      "secret_domain_size": 5,
+      "secret_space": 25,
+      "true_secret_recovered_by_exhaustive": true,
+      "exhaustive_preimage_count": 1,
+      "exhaustive_candidate_checks_to_count_all": 25,
+      "bruteforce_any_preimage_checks": 7,
+      "bruteforce_any_preimage_seconds": 5.519299998013594e-05,
+      "exhaustive_seconds": 0.000246951999997691,
+      "mitm_found_any_preimage": true,
+      "mitm_work_units": 25,
+      "mitm_seconds": 9.651499999563384e-05,
+      "mitm_hash_rows": 2,
+      "babai_bdd_success": true,
+      "residual_inf_norm": 1,
+      "lll_basis_rows": 4,
+      "lll_basis_cols": 4,
+      "error": null,
+      "branch_histories_for_4_branches": 16,
+      "distinct_branch_endpoints": 4,
+      "branch_paths_collapse_to_one_endpoint_per_branch": true,
+      "branch_outputs_collapse_to_stacked_lattice_relation": true,
+      "intermediate_noise_sum_equals_final_error": true
+    },
+    {
+      "n": 3,
+      "m": 6,
+      "q": 127,
+      "secret_domain_size": 5,
+      "secret_space": 125,
+      "true_secret_recovered_by_exhaustive": true,
+      "exhaustive_preimage_count": 1,
+      "exhaustive_candidate_checks_to_count_all": 125,
+      "bruteforce_any_preimage_checks": 36,
+      "bruteforce_any_preimage_seconds": 0.0003306789999442117,
+      "exhaustive_seconds": 0.0009730049999916446,
+      "mitm_found_any_preimage": true,
+      "mitm_work_units": 108,
+      "mitm_seconds": 0.00021408300005987257,
+      "mitm_hash_rows": 2,
+      "babai_bdd_success": true,
+      "residual_inf_norm": 1,
+      "lll_basis_rows": 6,
+      "lll_basis_cols": 6,
+      "error": null,
+      "branch_histories_for_4_branches": 1296,
+      "distinct_branch_endpoints": 4,
+      "branch_paths_collapse_to_one_endpoint_per_branch": true,
+      "branch_outputs_collapse_to_stacked_lattice_relation": true,
+      "intermediate_noise_sum_equals_final_error": true
+    },
+    {
+      "n": 4,
+      "m": 8,
+      "q": 127,
+      "secret_domain_size": 5,
+      "secret_space": 625,
+      "true_secret_recovered_by_exhaustive": true,
+      "exhaustive_preimage_count": 1,
+      "exhaustive_candidate_checks_to_count_all": 625,
+      "bruteforce_any_preimage_checks": 235,
+      "bruteforce_any_preimage_seconds": 0.0017898259999356014,
+      "exhaustive_seconds": 0.004735684000024776,
+      "mitm_found_any_preimage": true,
+      "mitm_work_units": 125,
+      "mitm_seconds": 0.00027724699998543656,
+      "mitm_hash_rows": 2,
+      "babai_bdd_success": true,
+      "residual_inf_norm": 1,
+      "lll_basis_rows": 8,
+      "lll_basis_cols": 8,
+      "error": null,
+      "branch_histories_for_4_branches": 331776,
+      "distinct_branch_endpoints": 4,
+      "branch_paths_collapse_to_one_endpoint_per_branch": true,
+      "branch_outputs_collapse_to_stacked_lattice_relation": true,
+      "intermediate_noise_sum_equals_final_error": true
+    },
+    {
+      "n": 5,
+      "m": 10,
+      "q": 127,
+      "secret_domain_size": 5,
+      "secret_space": 3125,
+      "true_secret_recovered_by_exhaustive": true,
+      "exhaustive_preimage_count": 1,
+      "exhaustive_candidate_checks_to_count_all": 3125,
+      "bruteforce_any_preimage_checks": 1152,
+      "bruteforce_any_preimage_seconds": 0.008847348000017519,
+      "exhaustive_seconds": 0.025706354000021747,
+      "mitm_found_any_preimage": true,
+      "mitm_work_units": 290,
+      "mitm_seconds": 0.0005533739999918907,
+      "mitm_hash_rows": 2,
+      "babai_bdd_success": true,
+      "residual_inf_norm": 1,
+      "lll_basis_rows": 10,
+      "lll_basis_cols": 10,
+      "error": null,
+      "branch_histories_for_4_branches": 207360000,
+      "distinct_branch_endpoints": 4,
+      "branch_paths_collapse_to_one_endpoint_per_branch": true,
+      "branch_outputs_collapse_to_stacked_lattice_relation": true,
+      "intermediate_noise_sum_equals_final_error": true
+    },
+    {
+      "n": 6,
+      "m": 12,
+      "q": 127,
+      "secret_domain_size": 5,
+      "secret_space": 15625,
+      "true_secret_recovered_by_exhaustive": true,
+      "exhaustive_preimage_count": 1,
+      "exhaustive_candidate_checks_to_count_all": 15625,
+      "bruteforce_any_preimage_checks": 8849,
+      "bruteforce_any_preimage_seconds": 0.06862458800003424,
+      "exhaustive_seconds": 0.11922473300001002,
+      "mitm_found_any_preimage": true,
+      "mitm_work_units": 1124,
+      "mitm_seconds": 0.0022787130000097022,
+      "mitm_hash_rows": 2,
+      "babai_bdd_success": true,
+      "residual_inf_norm": 1,
+      "lll_basis_rows": 12,
+      "lll_basis_cols": 12,
+      "error": null,
+      "branch_histories_for_4_branches": 268738560000,
+      "distinct_branch_endpoints": 4,
+      "branch_paths_collapse_to_one_endpoint_per_branch": true,
+      "branch_outputs_collapse_to_stacked_lattice_relation": true,
+      "intermediate_noise_sum_equals_final_error": true
+    },
+    {
+      "n": 7,
+      "m": 14,
+      "q": 127,
+      "secret_domain_size": 5,
+      "secret_space": 78125,
+      "true_secret_recovered_by_exhaustive": true,
+      "exhaustive_preimage_count": 1,
+      "exhaustive_candidate_checks_to_count_all": 78125,
+      "bruteforce_any_preimage_checks": 15395,
+      "bruteforce_any_preimage_seconds": 0.12429000399993129,
+      "exhaustive_seconds": 0.6288874550000401,
+      "mitm_found_any_preimage": true,
+      "mitm_work_units": 4105,
+      "mitm_seconds": 0.009893083999941155,
+      "mitm_hash_rows": 2,
+      "babai_bdd_success": true,
+      "residual_inf_norm": 1,
+      "lll_basis_rows": 14,
+      "lll_basis_cols": 14,
+      "error": null,
+      "branch_histories_for_4_branches": 645241282560000,
+      "distinct_branch_endpoints": 4,
+      "branch_paths_collapse_to_one_endpoint_per_branch": true,
+      "branch_outputs_collapse_to_stacked_lattice_relation": true,
+      "intermediate_noise_sum_equals_final_error": true
+    },
+    {
+      "n": 8,
+      "m": 16,
+      "q": 127,
+      "secret_domain_size": 5,
+      "secret_space": 390625,
+      "true_secret_recovered_by_exhaustive": true,
+      "exhaustive_preimage_count": 1,
+      "exhaustive_candidate_checks_to_count_all": 390625,
+      "bruteforce_any_preimage_checks": 51679,
+      "bruteforce_any_preimage_seconds": 0.4485695079999914,
+      "exhaustive_seconds": 3.3787810679999666,
+      "mitm_found_any_preimage": true,
+      "mitm_work_units": 5048,
+      "mitm_seconds": 0.011971775000006346,
+      "mitm_hash_rows": 2,
+      "babai_bdd_success": true,
+      "residual_inf_norm": 1,
+      "lll_basis_rows": 16,
+      "lll_basis_cols": 16,
+      "error": null,
+      "branch_histories_for_4_branches": 2642908293365760000,
+      "distinct_branch_endpoints": 4,
+      "branch_paths_collapse_to_one_endpoint_per_branch": true,
+      "branch_outputs_collapse_to_stacked_lattice_relation": true,
+      "intermediate_noise_sum_equals_final_error": true
+    }
+  ],
+  "branch_budget_comparison": {
+    "n": 6,
+    "total_samples": 18,
+    "secret_space": 15625,
+    "base_valid_preimage_count": 1,
+    "records": [
+      {
+        "branch_count": 1,
+        "rows_per_branch": [
+          18
+        ],
+        "stacked_instance_identical_to_baseline": true,
+        "valid_preimage_count": 1,
+        "same_preimage_set_as_baseline": true,
+        "secret_search_space": 15625,
+        "bruteforce_checks_to_first_preimage": 7934,
+        "mitm_work_units": 716,
+        "mitm_found_any": true
+      },
+      {
+        "branch_count": 2,
+        "rows_per_branch": [
+          9,
+          9
+        ],
+        "stacked_instance_identical_to_baseline": true,
+        "valid_preimage_count": 1,
+        "same_preimage_set_as_baseline": true,
+        "secret_search_space": 15625,
+        "bruteforce_checks_to_first_preimage": 7934,
+        "mitm_work_units": 716,
+        "mitm_found_any": true
+      },
+      {
+        "branch_count": 3,
+        "rows_per_branch": [
+          6,
+          6,
+          6
+        ],
+        "stacked_instance_identical_to_baseline": true,
+        "valid_preimage_count": 1,
+        "same_preimage_set_as_baseline": true,
+        "secret_search_space": 15625,
+        "bruteforce_checks_to_first_preimage": 7934,
+        "mitm_work_units": 716,
+        "mitm_found_any": true
+      },
+      {
+        "branch_count": 6,
+        "rows_per_branch": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "stacked_instance_identical_to_baseline": true,
+        "valid_preimage_count": 1,
+        "same_preimage_set_as_baseline": true,
+        "secret_search_space": 15625,
+        "bruteforce_checks_to_first_preimage": 7934,
+        "mitm_work_units": 716,
+        "mitm_found_any": true
+      }
+    ]
+  },
+  "extra_branch_samples": {
+    "n": 6,
+    "records": [
+      {
+        "branch_count": 1,
+        "total_lwe_samples": 3,
+        "valid_preimage_count": 1,
+        "candidate_space": 15625,
+        "bruteforce_checks_to_first_preimage": 3189,
+        "mitm_work_units": 765,
+        "mitm_found_any": true
+      },
+      {
+        "branch_count": 2,
+        "total_lwe_samples": 6,
+        "valid_preimage_count": 1,
+        "candidate_space": 15625,
+        "bruteforce_checks_to_first_preimage": 3189,
+        "mitm_work_units": 764,
+        "mitm_found_any": true
+      },
+      {
+        "branch_count": 4,
+        "total_lwe_samples": 12,
+        "valid_preimage_count": 1,
+        "candidate_space": 15625,
+        "bruteforce_checks_to_first_preimage": 3189,
+        "mitm_work_units": 770,
+        "mitm_found_any": true
+      },
+      {
+        "branch_count": 8,
+        "total_lwe_samples": 24,
+        "valid_preimage_count": 1,
+        "candidate_space": 15625,
+        "bruteforce_checks_to_first_preimage": 3189,
+        "mitm_work_units": 765,
+        "mitm_found_any": true
+      }
+    ]
+  },
+  "pruning_leakage_test": {
+    "toy_parameters": {
+      "n": 6,
+      "m": 2,
+      "q": 31,
+      "eta": 1,
+      "secret_domain": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    "full_candidate_space": 15625,
+    "enumerated_candidates": 15625,
+    "first_lwe_preimage_candidate_index": 10,
+    "first_lwe_plus_flags_preimage_candidate_index": 16,
+    "lwe_valid_secret_count": 145,
+    "lwe_plus_pruning_valid_count": 3,
+    "pruning_flags": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "true_secret": [
+      -2,
+      -2,
+      -2,
+      -2,
+      1,
+      -2
+    ],
+    "true_secret_satisfies_all_flags": true,
+    "flag_evaluations_for_lwe_valid_candidates": 1160,
+    "baseline_valid_preimages": [
+      [
+        -2,
+        -2,
+        -2,
+        -2,
+        -1,
+        2
+      ],
+      [
+        -2,
+        -2,
+        -2,
+        -2,
+        0,
+        0
+      ],
+      [
+        -2,
+        -2,
+        -2,
+        -2,
+        1,
+        -2
+      ],
+      [
+        -2,
+        -2,
+        -2,
+        -2,
+        1,
+        1
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        -2,
+        0,
+        -2
+      ],
+      [
+        -2,
+        -2,
+        -1,
+        1,
+        2,
+        1
+      ],
+      [
+        -2,
+        -2,
+        0,
+        1,
+        2,
+        -1
+      ],
+      [
+        -2,
+        -2,
+        1,
+        -2,
+        2,
+        -2
+      ],
+      [
+        -2,
+        -1,
+        -2,
+        0,
+        -2,
+        0
+      ],
+      [
+        -2,
+        -1,
+        -1,
+        0,
+        -2,
+        -2
+      ],
+      [
+        -2,
+        -1,
+        1,
+        0,
+        -1,
+        0
+      ],
+      [
+        -2,
+        -1,
+        1,
+        0,
+        0,
+        -2
+      ],
+      [
+        -2,
+        0,
+        -2,
+        -2,
+        2,
+        2
+      ],
+      [
+        -2,
+        0,
+        1,
+        2,
+        -2,
+        -2
+      ],
+      [
+        -2,
+        0,
+        2,
+        -1,
+        -2,
+        0
+      ],
+      [
+        -2,
+        1,
+        -2,
+        0,
+        0,
+        2
+      ],
+      [
+        -2,
+        1,
+        -2,
+        0,
+        1,
+        0
+      ],
+      [
+        -2,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        -2,
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      [
+        -2,
+        2,
+        -2,
+        2,
+        -2,
+        2
+      ],
+      [
+        -2,
+        2,
+        -1,
+        -1,
+        -2,
+        1
+      ],
+      [
+        -2,
+        2,
+        0,
+        -1,
+        -2,
+        -1
+      ],
+      [
+        -2,
+        2,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        -2,
+        2,
+        1,
+        2,
+        -1,
+        -1
+      ],
+      [
+        -2,
+        2,
+        1,
+        2,
+        -1,
+        2
+      ],
+      [
+        -2,
+        2,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        -2,
+        2,
+        1,
+        2,
+        1,
+        -2
+      ],
+      [
+        -2,
+        2,
+        2,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -2,
+        2,
+        2,
+        -1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        -2,
+        2,
+        1,
+        -2,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -2,
+        -1,
+        -2,
+        0
+      ],
+      [
+        -1,
+        -1,
+        -2,
+        -1,
+        -1,
+        -2
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        2,
+        0,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        2,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        -1,
+        0,
+        -1,
+        1,
+        -2
+      ],
+      [
+        -1,
+        -1,
+        0,
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        0,
+        -1,
+        2,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        -1,
+        0,
+        0,
+        1,
+        -2,
+        0
+      ],
+      [
+        -1,
+        0,
+        0,
+        1,
+        -1,
+        -2
+      ],
+      [
+        -1,
+        0,
+        0,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        0,
+        1,
+        -2,
+        -2,
+        2
+      ],
+      [
+        -1,
+        0,
+        1,
+        -2,
+        -1,
+        0
+      ],
+      [
+        -1,
+        0,
+        1,
+        1,
+        -2,
+        -2
+      ],
+      [
+        -1,
+        0,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        -2,
+        -1,
+        1,
+        0
+      ],
+      [
+        -1,
+        1,
+        -2,
+        -1,
+        2,
+        -2
+      ],
+      [
+        -1,
+        2,
+        -2,
+        1,
+        -2,
+        -1
+      ],
+      [
+        -1,
+        2,
+        -2,
+        1,
+        -2,
+        2
+      ],
+      [
+        -1,
+        2,
+        -2,
+        1,
+        -1,
+        0
+      ],
+      [
+        -1,
+        2,
+        -2,
+        1,
+        0,
+        -2
+      ],
+      [
+        -1,
+        2,
+        -1,
+        -2,
+        -2,
+        1
+      ],
+      [
+        -1,
+        2,
+        -1,
+        -2,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        -1,
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        -1,
+        2,
+        0,
+        1,
+        2,
+        -2
+      ],
+      [
+        -1,
+        2,
+        1,
+        -2,
+        0,
+        1
+      ],
+      [
+        -1,
+        2,
+        1,
+        -2,
+        1,
+        -1
+      ],
+      [
+        -1,
+        2,
+        1,
+        -2,
+        1,
+        2
+      ],
+      [
+        -1,
+        2,
+        1,
+        -2,
+        2,
+        0
+      ],
+      [
+        -1,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        -2,
+        2,
+        0,
+        -2,
+        1
+      ],
+      [
+        0,
+        -2,
+        2,
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -2,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        -1,
+        -2,
+        1,
+        2,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -2,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -2,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -2
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        -2
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        2,
+        -1
+      ],
+      [
+        0,
+        1,
+        1,
+        -1,
+        -2,
+        -2
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        -2,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        -1,
+        -2
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        -1,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        0,
+        -1
+      ],
+      [
+        0,
+        2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        -1,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        2,
+        -2
+      ],
+      [
+        1,
+        -2,
+        -2,
+        2,
+        -2,
+        0
+      ],
+      [
+        1,
+        -2,
+        -2,
+        2,
+        -1,
+        -2
+      ],
+      [
+        1,
+        -2,
+        -1,
+        -1,
+        -2,
+        -1
+      ],
+      [
+        1,
+        -2,
+        0,
+        2,
+        -1,
+        2
+      ],
+      [
+        1,
+        -2,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        -2,
+        0,
+        2,
+        1,
+        -2
+      ],
+      [
+        1,
+        -2,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -2,
+        1,
+        -1,
+        0,
+        -1
+      ],
+      [
+        1,
+        -2,
+        1,
+        -1,
+        0,
+        2
+      ],
+      [
+        1,
+        -2,
+        1,
+        -1,
+        1,
+        0
+      ],
+      [
+        1,
+        -2,
+        2,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        -2,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        -2,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        -2,
+        2
+      ],
+      [
+        1,
+        -1,
+        2,
+        -2,
+        -2,
+        1
+      ],
+      [
+        1,
+        0,
+        -2,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        -2,
+        2,
+        0,
+        -1
+      ],
+      [
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        -2
+      ],
+      [
+        1,
+        0,
+        -1,
+        -1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        2,
+        -1
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        -1,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -2,
+        -2
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -2,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        0,
+        -2,
+        -2,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        -2,
+        -1,
+        -2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        2,
+        -2,
+        -1,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        -2,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        -2,
+        1,
+        -2
+      ],
+      [
+        1,
+        1,
+        2,
+        -2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        0,
+        -2,
+        0
+      ],
+      [
+        2,
+        -2,
+        -2,
+        -2,
+        -2,
+        1
+      ],
+      [
+        2,
+        -2,
+        -2,
+        -2,
+        -1,
+        -1
+      ],
+      [
+        2,
+        -2,
+        -2,
+        -2,
+        -1,
+        2
+      ],
+      [
+        2,
+        -2,
+        -2,
+        -2,
+        0,
+        0
+      ],
+      [
+        2,
+        -2,
+        -1,
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        -2,
+        -1,
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        -2,
+        -1,
+        1,
+        2,
+        -2
+      ],
+      [
+        2,
+        -2,
+        -1,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        -2,
+        0,
+        -2,
+        1,
+        2
+      ],
+      [
+        2,
+        -2,
+        0,
+        -2,
+        2,
+        0
+      ],
+      [
+        2,
+        -2,
+        0,
+        1,
+        1,
+        -2
+      ],
+      [
+        2,
+        -1,
+        0,
+        0,
+        -1,
+        2
+      ],
+      [
+        2,
+        -1,
+        1,
+        0,
+        -2,
+        -1
+      ],
+      [
+        2,
+        -1,
+        2,
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        -2,
+        -2,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        -2,
+        -2,
+        2,
+        -1
+      ],
+      [
+        2,
+        1,
+        -2,
+        0,
+        -1,
+        1
+      ],
+      [
+        2,
+        1,
+        -2,
+        0,
+        0,
+        -1
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        2,
+        -1
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        1,
+        1,
+        0,
+        1,
+        -1
+      ],
+      [
+        2,
+        2,
+        0,
+        2,
+        -1,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        -2,
+        -2
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        -2,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        -1,
+        -1
+      ],
+      [
+        2,
+        2,
+        2,
+        -1,
+        -2,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        -1,
+        -1,
+        -2
+      ]
+    ],
+    "combined_valid_preimages": [
+      [
+        -2,
+        -2,
+        -2,
+        -2,
+        1,
+        -2
+      ],
+      [
+        0,
+        1,
+        2,
+        2,
+        -1,
+        -2
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        2,
+        -2
+      ]
+    ],
+    "interpretation": "Flags add deterministic constraints/information; they do not enlarge the secret search space."
+  },
+  "noiseless_linear_control": [
+    {
+      "n": 2,
+      "m": 4,
+      "unique_solution_recovered": true,
+      "method": "Gaussian elimination over F_q",
+      "estimated_arithmetic_complexity": "O(m*n^2) field operations"
+    },
+    {
+      "n": 3,
+      "m": 6,
+      "unique_solution_recovered": true,
+      "method": "Gaussian elimination over F_q",
+      "estimated_arithmetic_complexity": "O(m*n^2) field operations"
+    },
+    {
+      "n": 4,
+      "m": 8,
+      "unique_solution_recovered": true,
+      "method": "Gaussian elimination over F_q",
+      "estimated_arithmetic_complexity": "O(m*n^2) field operations"
+    },
+    {
+      "n": 5,
+      "m": 10,
+      "unique_solution_recovered": true,
+      "method": "Gaussian elimination over F_q",
+      "estimated_arithmetic_complexity": "O(m*n^2) field operations"
+    },
+    {
+      "n": 6,
+      "m": 12,
+      "unique_solution_recovered": true,
+      "method": "Gaussian elimination over F_q",
+      "estimated_arithmetic_complexity": "O(m*n^2) field operations"
+    },
+    {
+      "n": 7,
+      "m": 14,
+      "unique_solution_recovered": true,
+      "method": "Gaussian elimination over F_q",
+      "estimated_arithmetic_complexity": "O(m*n^2) field operations"
+    },
+    {
+      "n": 8,
+      "m": 16,
+      "unique_solution_recovered": true,
+      "method": "Gaussian elimination over F_q",
+      "estimated_arithmetic_complexity": "O(m*n^2) field operations"
+    }
+  ],
+  "multi_seed_replication_audit": [
+    {
+      "n": 3,
+      "m": 6,
+      "trials": 12,
+      "babai_bdd_successes": 12,
+      "mitm_any_preimage_successes": 12,
+      "unique_small_secret_preimage_trials": 12,
+      "mean_valid_preimages": 1.0,
+      "mean_mitm_seconds": 0.00029416216668209927
+    },
+    {
+      "n": 4,
+      "m": 8,
+      "trials": 12,
+      "babai_bdd_successes": 12,
+      "mitm_any_preimage_successes": 12,
+      "unique_small_secret_preimage_trials": 12,
+      "mean_valid_preimages": 1.0,
+      "mean_mitm_seconds": 0.0002669037500121855
+    },
+    {
+      "n": 5,
+      "m": 10,
+      "trials": 12,
+      "babai_bdd_successes": 12,
+      "mitm_any_preimage_successes": 12,
+      "unique_small_secret_preimage_trials": 12,
+      "mean_valid_preimages": 1.0,
+      "mean_mitm_seconds": 0.0013961329999763923
+    },
+    {
+      "n": 6,
+      "m": 12,
+      "trials": 12,
+      "babai_bdd_successes": 12,
+      "mitm_any_preimage_successes": 12,
+      "unique_small_secret_preimage_trials": 12,
+      "mean_valid_preimages": 1.0,
+      "mean_mitm_seconds": 0.0016815681666647226
+    }
+  ],
+  "mitm_hash_row_sweep": {
+    "n": 8,
+    "m": 16,
+    "full_secret_space": 390625,
+    "records": [
+      {
+        "hash_rows": 1,
+        "found_any_preimage": true,
+        "work_units": 7229,
+        "seconds": 0.04637502599996424,
+        "hash_lookups": 1058,
+        "full_verifications": 5193
+      },
+      {
+        "hash_rows": 2,
+        "found_any_preimage": true,
+        "work_units": 4271,
+        "seconds": 0.009900152999989587,
+        "hash_lookups": 3174,
+        "full_verifications": 119
+      },
+      {
+        "hash_rows": 3,
+        "found_any_preimage": true,
+        "work_units": 10501,
+        "seconds": 0.019029034000027423,
+        "hash_lookups": 9521,
+        "full_verifications": 2
+      },
+      {
+        "hash_rows": 4,
+        "found_any_preimage": true,
+        "work_units": 29541,
+        "seconds": 0.05498949200000425,
+        "hash_lookups": 28562,
+        "full_verifications": 1
+      }
+    ]
+  },
+  "pruning_flag_replication_sweep": [
+    {
+      "branch_flags": 2,
+      "trials": 8,
+      "mean_base_preimages": 147.0,
+      "mean_after_flags": 51.0,
+      "median_base_preimages": 150.0,
+      "median_after_flags": 49.0,
+      "mean_checks_to_first_base_preimage": 100.625,
+      "mean_checks_to_first_pruned_preimage": 432.625,
+      "true_secret_survived_all_trials": true
+    },
+    {
+      "branch_flags": 4,
+      "trials": 8,
+      "mean_base_preimages": 147.0,
+      "mean_after_flags": 20.375,
+      "median_base_preimages": 150.0,
+      "median_after_flags": 14.5,
+      "mean_checks_to_first_base_preimage": 100.625,
+      "mean_checks_to_first_pruned_preimage": 1302.125,
+      "true_secret_survived_all_trials": true
+    },
+    {
+      "branch_flags": 8,
+      "trials": 8,
+      "mean_base_preimages": 147.0,
+      "mean_after_flags": 2.25,
+      "median_base_preimages": 150.0,
+      "median_after_flags": 1.5,
+      "mean_checks_to_first_base_preimage": 100.625,
+      "mean_checks_to_first_pruned_preimage": 4295.25,
+      "true_secret_survived_all_trials": true
+    },
+    {
+      "branch_flags": 12,
+      "trials": 8,
+      "mean_base_preimages": 147.0,
+      "mean_after_flags": 1.25,
+      "median_base_preimages": 150.0,
+      "median_after_flags": 1.0,
+      "mean_checks_to_first_base_preimage": 100.625,
+      "mean_checks_to_first_pruned_preimage": 5382.5,
+      "true_secret_survived_all_trials": true
+    }
+  ],
+  "pruning_mitm_attack": {
+    "toy_parameters": {
+      "n": 6,
+      "m": 2,
+      "q": 31,
+      "eta": 1,
+      "secret_domain": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    "records": [
+      {
+        "branch_flags": 2,
+        "lwe_preimages_found_by_mitm": 145,
+        "preimages_remaining_after_flags": 67,
+        "all_mitm_candidates_accounted_for": true,
+        "true_secret_is_among_final_candidates": true,
+        "mitm_work_units_to_enumerate_lwe_preimages": 1520,
+        "additional_branch_flag_evaluations": 290,
+        "combined_work_units": 1810,
+        "naive_bruteforce_checks_to_first_combined_preimage": 10
+      },
+      {
+        "branch_flags": 4,
+        "lwe_preimages_found_by_mitm": 145,
+        "preimages_remaining_after_flags": 16,
+        "all_mitm_candidates_accounted_for": true,
+        "true_secret_is_among_final_candidates": true,
+        "mitm_work_units_to_enumerate_lwe_preimages": 1520,
+        "additional_branch_flag_evaluations": 580,
+        "combined_work_units": 2100,
+        "naive_bruteforce_checks_to_first_combined_preimage": 13
+      },
+      {
+        "branch_flags": 8,
+        "lwe_preimages_found_by_mitm": 145,
+        "preimages_remaining_after_flags": 3,
+        "all_mitm_candidates_accounted_for": true,
+        "true_secret_is_among_final_candidates": true,
+        "mitm_work_units_to_enumerate_lwe_preimages": 1520,
+        "additional_branch_flag_evaluations": 1160,
+        "combined_work_units": 2680,
+        "naive_bruteforce_checks_to_first_combined_preimage": 16
+      },
+      {
+        "branch_flags": 12,
+        "lwe_preimages_found_by_mitm": 145,
+        "preimages_remaining_after_flags": 1,
+        "all_mitm_candidates_accounted_for": true,
+        "true_secret_is_among_final_candidates": true,
+        "mitm_work_units_to_enumerate_lwe_preimages": 1520,
+        "additional_branch_flag_evaluations": 1740,
+        "combined_work_units": 3260,
+        "naive_bruteforce_checks_to_first_combined_preimage": 16
+      }
+    ]
+  },
+  "pruning_mitm_early_stop_attack": {
+    "toy_parameters": {
+      "n": 6,
+      "m": 2,
+      "q": 31,
+      "eta": 1,
+      "secret_domain": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ]
+    },
+    "records": [
+      {
+        "branch_flags": 2,
+        "mitm_found_any_combined_preimage": true,
+        "mitm_work_units_to_first_combined_preimage": 154,
+        "mitm_seconds": 0.00010415700000976358,
+        "base_lwe_preimages": 145,
+        "combined_valid_preimages": 67,
+        "naive_bruteforce_checks_to_first_combined_preimage": 10
+      },
+      {
+        "branch_flags": 4,
+        "mitm_found_any_combined_preimage": true,
+        "mitm_work_units_to_first_combined_preimage": 325,
+        "mitm_seconds": 0.0009933170000522296,
+        "base_lwe_preimages": 145,
+        "combined_valid_preimages": 16,
+        "naive_bruteforce_checks_to_first_combined_preimage": 13
+      },
+      {
+        "branch_flags": 8,
+        "mitm_found_any_combined_preimage": true,
+        "mitm_work_units_to_first_combined_preimage": 439,
+        "mitm_seconds": 0.0025310130000661957,
+        "base_lwe_preimages": 145,
+        "combined_valid_preimages": 3,
+        "naive_bruteforce_checks_to_first_combined_preimage": 16
+      },
+      {
+        "branch_flags": 12,
+        "mitm_found_any_combined_preimage": true,
+        "mitm_work_units_to_first_combined_preimage": 511,
+        "mitm_seconds": 0.004014267000002292,
+        "base_lwe_preimages": 145,
+        "combined_valid_preimages": 1,
+        "naive_bruteforce_checks_to_first_combined_preimage": 16
+      }
+    ]
+  },
+  "pruning_mitm_replications": [
+    {
+      "branch_flags": 2,
+      "trials": 8,
+      "early_stop_mitm_successes": 8,
+      "mean_mitm_work_units": 186.625,
+      "median_mitm_work_units": 167.0,
+      "mean_mitm_seconds": 0.00039328350000289447,
+      "mean_naive_bruteforce_checks_to_first": 513.5,
+      "mean_remaining_preimages": 40.125
+    },
+    {
+      "branch_flags": 4,
+      "trials": 8,
+      "early_stop_mitm_successes": 8,
+      "mean_mitm_work_units": 312.125,
+      "median_mitm_work_units": 351.5,
+      "mean_mitm_seconds": 0.001218665750016612,
+      "mean_naive_bruteforce_checks_to_first": 1857.5,
+      "mean_remaining_preimages": 18.25
+    },
+    {
+      "branch_flags": 8,
+      "trials": 8,
+      "early_stop_mitm_successes": 8,
+      "mean_mitm_work_units": 922.625,
+      "median_mitm_work_units": 844.0,
+      "mean_mitm_seconds": 0.005404407750006612,
+      "mean_naive_bruteforce_checks_to_first": 6843.0,
+      "mean_remaining_preimages": 2.875
+    },
+    {
+      "branch_flags": 12,
+      "trials": 8,
+      "early_stop_mitm_successes": 8,
+      "mean_mitm_work_units": 1670.375,
+      "median_mitm_work_units": 1781.0,
+      "mean_mitm_seconds": 0.011346089749991961,
+      "mean_naive_bruteforce_checks_to_first": 7593.75,
+      "mean_remaining_preimages": 1.0
+    }
+  ],
+  "case_details": [
+    {
+      "row": {
+        "n": 2,
+        "m": 4,
+        "q": 127,
+        "secret_domain_size": 5,
+        "secret_space": 25,
+        "true_secret_recovered_by_exhaustive": true,
+        "exhaustive_preimage_count": 1,
+        "exhaustive_candidate_checks_to_count_all": 25,
+        "bruteforce_any_preimage_checks": 7,
+        "bruteforce_any_preimage_seconds": 5.519299998013594e-05,
+        "exhaustive_seconds": 0.000246951999997691,
+        "mitm_found_any_preimage": true,
+        "mitm_work_units": 25,
+        "mitm_seconds": 9.651499999563384e-05,
+        "mitm_hash_rows": 2,
+        "babai_bdd_success": true,
+        "residual_inf_norm": 1,
+        "lll_basis_rows": 4,
+        "lll_basis_cols": 4,
+        "error": null,
+        "branch_histories_for_4_branches": 16,
+        "distinct_branch_endpoints": 4,
+        "branch_paths_collapse_to_one_endpoint_per_branch": true,
+        "branch_outputs_collapse_to_stacked_lattice_relation": true,
+        "intermediate_noise_sum_equals_final_error": true
+      },
+      "A": [
+        [
+          18,
+          55
+        ],
+        [
+          65,
+          73
+        ],
+        [
+          83,
+          123
+        ],
+        [
+          86,
+          63
+        ]
+      ],
+      "s": [
+        -1,
+        -1
+      ],
+      "e": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "b": [
+        55,
+        116,
+        49,
+        106
+      ],
+      "mitm": {
+        "found": [
+          [
+            -1,
+            -1
+          ]
+        ],
+        "left_assignments": 5,
+        "right_assignments_examined": 2,
+        "hash_lookups": 17,
+        "full_verifications": 1,
+        "estimated_work_units": 25,
+        "seconds": 9.651499999563384e-05,
+        "hash_rows": 2
+      },
+      "branch": {
+        "branch_count": 4,
+        "dimension_per_branch": 2,
+        "histories_across_all_branches": 16,
+        "branch_endpoint_count": 4,
+        "stacked_endpoint_dimension": 8,
+        "equivalent_single_stacked_lattice_relation": true,
+        "branch_records": [
+          {
+            "branch": 0,
+            "permutation": [
+              0,
+              1
+            ],
+            "endpoint": [
+              -96,
+              -13
+            ],
+            "path_orderings_for_this_branch": 2
+          },
+          {
+            "branch": 1,
+            "permutation": [
+              1,
+              0
+            ],
+            "endpoint": [
+              -222,
+              -71
+            ],
+            "path_orderings_for_this_branch": 2
+          },
+          {
+            "branch": 2,
+            "permutation": [
+              1,
+              0
+            ],
+            "endpoint": [
+              -99,
+              -136
+            ],
+            "path_orderings_for_this_branch": 2
+          },
+          {
+            "branch": 3,
+            "permutation": [
+              1,
+              0
+            ],
+            "endpoint": [
+              -244,
+              -114
+            ],
+            "path_orderings_for_this_branch": 2
+          }
+        ]
+      },
+      "noise": {
+        "stages": 2,
+        "split_noise_exactly_preserved": true,
+        "final_noise": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stage_noise_sum": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "iid_stage_noise_sum": [
+          1,
+          0,
+          0,
+          -2
+        ],
+        "iid_stage_sum_range": [
+          -2,
+          1
+        ]
+      },
+      "preimages": [
+        [
+          -1,
+          -1
+        ]
+      ]
+    },
+    {
+      "row": {
+        "n": 3,
+        "m": 6,
+        "q": 127,
+        "secret_domain_size": 5,
+        "secret_space": 125,
+        "true_secret_recovered_by_exhaustive": true,
+        "exhaustive_preimage_count": 1,
+        "exhaustive_candidate_checks_to_count_all": 125,
+        "bruteforce_any_preimage_checks": 36,
+        "bruteforce_any_preimage_seconds": 0.0003306789999442117,
+        "exhaustive_seconds": 0.0009730049999916446,
+        "mitm_found_any_preimage": true,
+        "mitm_work_units": 108,
+        "mitm_seconds": 0.00021408300005987257,
+        "mitm_hash_rows": 2,
+        "babai_bdd_success": true,
+        "residual_inf_norm": 1,
+        "lll_basis_rows": 6,
+        "lll_basis_cols": 6,
+        "error": null,
+        "branch_histories_for_4_branches": 1296,
+        "distinct_branch_endpoints": 4,
+        "branch_paths_collapse_to_one_endpoint_per_branch": true,
+        "branch_outputs_collapse_to_stacked_lattice_relation": true,
+        "intermediate_noise_sum_equals_final_error": true
+      },
+      "A": [
+        [
+          35,
+          61,
+          10
+        ],
+        [
+          3,
+          69,
+          110
+        ],
+        [
+          112,
+          40,
+          31
+        ],
+        [
+          106,
+          44,
+          55
+        ],
+        [
+          126,
+          10,
+          40
+        ],
+        [
+          126,
+          118,
+          71
+        ]
+      ],
+      "s": [
+        -1,
+        0,
+        -2
+      ],
+      "e": [
+        -1,
+        -1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "b": [
+        71,
+        30,
+        81,
+        39,
+        48,
+        113
+      ],
+      "mitm": {
+        "found": [
+          [
+            -1,
+            0,
+            -2
+          ]
+        ],
+        "left_assignments": 5,
+        "right_assignments_examined": 11,
+        "hash_lookups": 91,
+        "full_verifications": 1,
+        "estimated_work_units": 108,
+        "seconds": 0.00021408300005987257,
+        "hash_rows": 2
+      },
+      "branch": {
+        "branch_count": 4,
+        "dimension_per_branch": 2,
+        "histories_across_all_branches": 1296,
+        "branch_endpoint_count": 4,
+        "stacked_endpoint_dimension": 8,
+        "equivalent_single_stacked_lattice_relation": true,
+        "branch_records": [
+          {
+            "branch": 0,
+            "permutation": [
+              1,
+              0,
+              2
+            ],
+            "endpoint": [
+              -229,
+              -286
+            ],
+            "path_orderings_for_this_branch": 6
+          },
+          {
+            "branch": 1,
+            "permutation": [
+              0,
+              2,
+              1
+            ],
+            "endpoint": [
+              -178,
+              -141
+            ],
+            "path_orderings_for_this_branch": 6
+          },
+          {
+            "branch": 2,
+            "permutation": [
+              2,
+              0,
+              1
+            ],
+            "endpoint": [
+              -197,
+              -145
+            ],
+            "path_orderings_for_this_branch": 6
+          },
+          {
+            "branch": 3,
+            "permutation": [
+              2,
+              0,
+              1
+            ],
+            "endpoint": [
+              -10,
+              -163
+            ],
+            "path_orderings_for_this_branch": 6
+          }
+        ]
+      },
+      "noise": {
+        "stages": 3,
+        "split_noise_exactly_preserved": true,
+        "final_noise": [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "stage_noise_sum": [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "iid_stage_noise_sum": [
+          -1,
+          2,
+          0,
+          0,
+          -1,
+          0
+        ],
+        "iid_stage_sum_range": [
+          -1,
+          2
+        ]
+      },
+      "preimages": [
+        [
+          -1,
+          0,
+          -2
+        ]
+      ]
+    },
+    {
+      "row": {
+        "n": 4,
+        "m": 8,
+        "q": 127,
+        "secret_domain_size": 5,
+        "secret_space": 625,
+        "true_secret_recovered_by_exhaustive": true,
+        "exhaustive_preimage_count": 1,
+        "exhaustive_candidate_checks_to_count_all": 625,
+        "bruteforce_any_preimage_checks": 235,
+        "bruteforce_any_preimage_seconds": 0.0017898259999356014,
+        "exhaustive_seconds": 0.004735684000024776,
+        "mitm_found_any_preimage": true,
+        "mitm_work_units": 125,
+        "mitm_seconds": 0.00027724699998543656,
+        "mitm_hash_rows": 2,
+        "babai_bdd_success": true,
+        "residual_inf_norm": 1,
+        "lll_basis_rows": 8,
+        "lll_basis_cols": 8,
+        "error": null,
+        "branch_histories_for_4_branches": 331776,
+        "distinct_branch_endpoints": 4,
+        "branch_paths_collapse_to_one_endpoint_per_branch": true,
+        "branch_outputs_collapse_to_stacked_lattice_relation": true,
+        "intermediate_noise_sum_equals_final_error": true
+      },
+      "A": [
+        [
+          91,
+          53,
+          69,
+          82
+        ],
+        [
+          25,
+          102,
+          68,
+          96
+        ],
+        [
+          94,
+          83,
+          42,
+          33
+        ],
+        [
+          57,
+          54,
+          44,
+          20
+        ],
+        [
+          111,
+          63,
+          122,
+          67
+        ],
+        [
+          87,
+          97,
+          29,
+          117
+        ],
+        [
+          55,
+          6,
+          61,
+          2
+        ],
+        [
+          21,
+          60,
+          71,
+          65
+        ]
+      ],
+      "s": [
+        -1,
+        2,
+        -1,
+        2
+      ],
+      "e": [
+        1,
+        0,
+        -1,
+        0,
+        0,
+        1,
+        0,
+        -1
+      ],
+      "b": [
+        111,
+        49,
+        95,
+        47,
+        27,
+        59,
+        27,
+        30
+      ],
+      "mitm": {
+        "found": [
+          [
+            -1,
+            2,
+            -1,
+            2
+          ]
+        ],
+        "left_assignments": 25,
+        "right_assignments_examined": 10,
+        "hash_lookups": 89,
+        "full_verifications": 1,
+        "estimated_work_units": 125,
+        "seconds": 0.00027724699998543656,
+        "hash_rows": 2
+      },
+      "branch": {
+        "branch_count": 4,
+        "dimension_per_branch": 2,
+        "histories_across_all_branches": 331776,
+        "branch_endpoint_count": 4,
+        "stacked_endpoint_dimension": 8,
+        "equivalent_single_stacked_lattice_relation": true,
+        "branch_records": [
+          {
+            "branch": 0,
+            "permutation": [
+              0,
+              2,
+              3,
+              1
+            ],
+            "endpoint": [
+              76,
+              243
+            ],
+            "path_orderings_for_this_branch": 24
+          },
+          {
+            "branch": 1,
+            "permutation": [
+              2,
+              0,
+              1,
+              3
+            ],
+            "endpoint": [
+              144,
+              194
+            ],
+            "path_orderings_for_this_branch": 24
+          },
+          {
+            "branch": 2,
+            "permutation": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "endpoint": [
+              182,
+              -124
+            ],
+            "path_orderings_for_this_branch": 24
+          },
+          {
+            "branch": 3,
+            "permutation": [
+              0,
+              3,
+              1,
+              2
+            ],
+            "endpoint": [
+              303,
+              15
+            ],
+            "path_orderings_for_this_branch": 24
+          }
+        ]
+      },
+      "noise": {
+        "stages": 4,
+        "split_noise_exactly_preserved": true,
+        "final_noise": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "stage_noise_sum": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "iid_stage_noise_sum": [
+          2,
+          0,
+          -1,
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        "iid_stage_sum_range": [
+          -1,
+          2
+        ]
+      },
+      "preimages": [
+        [
+          -1,
+          2,
+          -1,
+          2
+        ]
+      ]
+    },
+    {
+      "row": {
+        "n": 5,
+        "m": 10,
+        "q": 127,
+        "secret_domain_size": 5,
+        "secret_space": 3125,
+        "true_secret_recovered_by_exhaustive": true,
+        "exhaustive_preimage_count": 1,
+        "exhaustive_candidate_checks_to_count_all": 3125,
+        "bruteforce_any_preimage_checks": 1152,
+        "bruteforce_any_preimage_seconds": 0.008847348000017519,
+        "exhaustive_seconds": 0.025706354000021747,
+        "mitm_found_any_preimage": true,
+        "mitm_work_units": 290,
+        "mitm_seconds": 0.0005533739999918907,
+        "mitm_hash_rows": 2,
+        "babai_bdd_success": true,
+        "residual_inf_norm": 1,
+        "lll_basis_rows": 10,
+        "lll_basis_cols": 10,
+        "error": null,
+        "branch_histories_for_4_branches": 207360000,
+        "distinct_branch_endpoints": 4,
+        "branch_paths_collapse_to_one_endpoint_per_branch": true,
+        "branch_outputs_collapse_to_stacked_lattice_relation": true,
+        "intermediate_noise_sum_equals_final_error": true
+      },
+      "A": [
+        [
+          101,
+          49,
+          71,
+          75,
+          13
+        ],
+        [
+          98,
+          114,
+          87,
+          68,
+          77
+        ],
+        [
+          107,
+          66,
+          52,
+          112,
+          58
+        ],
+        [
+          15,
+          106,
+          104,
+          22,
+          57
+        ],
+        [
+          32,
+          108,
+          3,
+          42,
+          46
+        ],
+        [
+          100,
+          116,
+          50,
+          3,
+          82
+        ],
+        [
+          1,
+          112,
+          66,
+          123,
+          25
+        ],
+        [
+          99,
+          4,
+          67,
+          9,
+          15
+        ],
+        [
+          42,
+          18,
+          76,
+          91,
+          49
+        ],
+        [
+          47,
+          78,
+          65,
+          111,
+          11
+        ]
+      ],
+      "s": [
+        -1,
+        2,
+        -1,
+        -2,
+        -1
+      ],
+      "e": [
+        -1,
+        1,
+        -1,
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        -1,
+        0
+      ],
+      "b": [
+        16,
+        85,
+        71,
+        118,
+        51,
+        120,
+        14,
+        63,
+        67,
+        65
+      ],
+      "mitm": {
+        "found": [
+          [
+            -1,
+            2,
+            -1,
+            -2,
+            -1
+          ]
+        ],
+        "left_assignments": 25,
+        "right_assignments_examined": 27,
+        "hash_lookups": 237,
+        "full_verifications": 1,
+        "estimated_work_units": 290,
+        "seconds": 0.0005533739999918907,
+        "hash_rows": 2
+      },
+      "branch": {
+        "branch_count": 4,
+        "dimension_per_branch": 2,
+        "histories_across_all_branches": 207360000,
+        "branch_endpoint_count": 4,
+        "stacked_endpoint_dimension": 8,
+        "equivalent_single_stacked_lattice_relation": true,
+        "branch_records": [
+          {
+            "branch": 0,
+            "permutation": [
+              1,
+              2,
+              4,
+              3,
+              0
+            ],
+            "endpoint": [
+              -269,
+              -154
+            ],
+            "path_orderings_for_this_branch": 120
+          },
+          {
+            "branch": 1,
+            "permutation": [
+              1,
+              3,
+              0,
+              4,
+              2
+            ],
+            "endpoint": [
+              -231,
+              -458
+            ],
+            "path_orderings_for_this_branch": 120
+          },
+          {
+            "branch": 2,
+            "permutation": [
+              1,
+              4,
+              3,
+              2,
+              0
+            ],
+            "endpoint": [
+              -162,
+              -174
+            ],
+            "path_orderings_for_this_branch": 120
+          },
+          {
+            "branch": 3,
+            "permutation": [
+              4,
+              3,
+              0,
+              1,
+              2
+            ],
+            "endpoint": [
+              -247,
+              -335
+            ],
+            "path_orderings_for_this_branch": 120
+          }
+        ]
+      },
+      "noise": {
+        "stages": 5,
+        "split_noise_exactly_preserved": true,
+        "final_noise": [
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "stage_noise_sum": [
+          -1,
+          -1,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "iid_stage_noise_sum": [
+          -4,
+          4,
+          2,
+          1,
+          -1,
+          0,
+          -2,
+          -2,
+          0,
+          -1
+        ],
+        "iid_stage_sum_range": [
+          -4,
+          4
+        ]
+      },
+      "preimages": [
+        [
+          -1,
+          2,
+          -1,
+          -2,
+          -1
+        ]
+      ]
+    },
+    {
+      "row": {
+        "n": 6,
+        "m": 12,
+        "q": 127,
+        "secret_domain_size": 5,
+        "secret_space": 15625,
+        "true_secret_recovered_by_exhaustive": true,
+        "exhaustive_preimage_count": 1,
+        "exhaustive_candidate_checks_to_count_all": 15625,
+        "bruteforce_any_preimage_checks": 8849,
+        "bruteforce_any_preimage_seconds": 0.06862458800003424,
+        "exhaustive_seconds": 0.11922473300001002,
+        "mitm_found_any_preimage": true,
+        "mitm_work_units": 1124,
+        "mitm_seconds": 0.0022787130000097022,
+        "mitm_hash_rows": 2,
+        "babai_bdd_success": true,
+        "residual_inf_norm": 1,
+        "lll_basis_rows": 12,
+        "lll_basis_cols": 12,
+        "error": null,
+        "branch_histories_for_4_branches": 268738560000,
+        "distinct_branch_endpoints": 4,
+        "branch_paths_collapse_to_one_endpoint_per_branch": true,
+        "branch_outputs_collapse_to_stacked_lattice_relation": true,
+        "intermediate_noise_sum_equals_final_error": true
+      },
+      "A": [
+        [
+          100,
+          102,
+          44,
+          112,
+          105,
+          105
+        ],
+        [
+          46,
+          64,
+          33,
+          11,
+          39,
+          50
+        ],
+        [
+          90,
+          8,
+          120,
+          110,
+          111,
+          66
+        ],
+        [
+          88,
+          107,
+          22,
+          46,
+          125,
+          99
+        ],
+        [
+          94,
+          25,
+          83,
+          92,
+          48,
+          70
+        ],
+        [
+          126,
+          126,
+          124,
+          73,
+          18,
+          114
+        ],
+        [
+          98,
+          36,
+          81,
+          58,
+          5,
+          120
+        ],
+        [
+          24,
+          29,
+          64,
+          107,
+          61,
+          5
+        ],
+        [
+          9,
+          50,
+          61,
+          88,
+          84,
+          14
+        ],
+        [
+          56,
+          87,
+          49,
+          77,
+          78,
+          105
+        ],
+        [
+          89,
+          31,
+          78,
+          79,
+          81,
+          58
+        ],
+        [
+          17,
+          17,
+          18,
+          57,
+          46,
+          119
+        ]
+      ],
+      "s": [
+        0,
+        2,
+        -2,
+        1,
+        2,
+        1
+      ],
+      "e": [
+        -1,
+        1,
+        -1,
+        0,
+        1,
+        0,
+        -1,
+        1,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "b": [
+        34,
+        75,
+        46,
+        57,
+        16,
+        100,
+        97,
+        38,
+        120,
+        33,
+        79,
+        13
+      ],
+      "mitm": {
+        "found": [
+          [
+            0,
+            2,
+            -2,
+            1,
+            2,
+            1
+          ]
+        ],
+        "left_assignments": 125,
+        "right_assignments_examined": 99,
+        "hash_lookups": 885,
+        "full_verifications": 15,
+        "estimated_work_units": 1124,
+        "seconds": 0.0022787130000097022,
+        "hash_rows": 2
+      },
+      "branch": {
+        "branch_count": 4,
+        "dimension_per_branch": 3,
+        "histories_across_all_branches": 268738560000,
+        "branch_endpoint_count": 4,
+        "stacked_endpoint_dimension": 12,
+        "equivalent_single_stacked_lattice_relation": true,
+        "branch_records": [
+          {
+            "branch": 0,
+            "permutation": [
+              1,
+              4,
+              5,
+              0,
+              3,
+              2
+            ],
+            "endpoint": [
+              354,
+              47,
+              427
+            ],
+            "path_orderings_for_this_branch": 720
+          },
+          {
+            "branch": 1,
+            "permutation": [
+              2,
+              1,
+              5,
+              0,
+              3,
+              4
+            ],
+            "endpoint": [
+              428,
+              175,
+              236
+            ],
+            "path_orderings_for_this_branch": 720
+          },
+          {
+            "branch": 2,
+            "permutation": [
+              1,
+              4,
+              3,
+              5,
+              2,
+              0
+            ],
+            "endpoint": [
+              125,
+              201,
+              111
+            ],
+            "path_orderings_for_this_branch": 720
+          },
+          {
+            "branch": 3,
+            "permutation": [
+              0,
+              3,
+              5,
+              2,
+              4,
+              1
+            ],
+            "endpoint": [
+              276,
+              180,
+              395
+            ],
+            "path_orderings_for_this_branch": 720
+          }
+        ]
+      },
+      "noise": {
+        "stages": 6,
+        "split_noise_exactly_preserved": true,
+        "final_noise": [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "stage_noise_sum": [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "iid_stage_noise_sum": [
+          1,
+          2,
+          2,
+          -1,
+          2,
+          3,
+          2,
+          1,
+          -4,
+          0,
+          0,
+          1
+        ],
+        "iid_stage_sum_range": [
+          -4,
+          3
+        ]
+      },
+      "preimages": [
+        [
+          0,
+          2,
+          -2,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "row": {
+        "n": 7,
+        "m": 14,
+        "q": 127,
+        "secret_domain_size": 5,
+        "secret_space": 78125,
+        "true_secret_recovered_by_exhaustive": true,
+        "exhaustive_preimage_count": 1,
+        "exhaustive_candidate_checks_to_count_all": 78125,
+        "bruteforce_any_preimage_checks": 15395,
+        "bruteforce_any_preimage_seconds": 0.12429000399993129,
+        "exhaustive_seconds": 0.6288874550000401,
+        "mitm_found_any_preimage": true,
+        "mitm_work_units": 4105,
+        "mitm_seconds": 0.009893083999941155,
+        "mitm_hash_rows": 2,
+        "babai_bdd_success": true,
+        "residual_inf_norm": 1,
+        "lll_basis_rows": 14,
+        "lll_basis_cols": 14,
+        "error": null,
+        "branch_histories_for_4_branches": 645241282560000,
+        "distinct_branch_endpoints": 4,
+        "branch_paths_collapse_to_one_endpoint_per_branch": true,
+        "branch_outputs_collapse_to_stacked_lattice_relation": true,
+        "intermediate_noise_sum_equals_final_error": true
+      },
+      "A": [
+        [
+          9,
+          30,
+          27,
+          44,
+          120,
+          64,
+          88
+        ],
+        [
+          71,
+          113,
+          110,
+          5,
+          11,
+          68,
+          13
+        ],
+        [
+          7,
+          89,
+          121,
+          84,
+          114,
+          107,
+          19
+        ],
+        [
+          107,
+          117,
+          26,
+          36,
+          6,
+          97,
+          109
+        ],
+        [
+          98,
+          37,
+          29,
+          95,
+          87,
+          118,
+          115
+        ],
+        [
+          75,
+          17,
+          9,
+          60,
+          70,
+          31,
+          67
+        ],
+        [
+          28,
+          111,
+          58,
+          105,
+          12,
+          7,
+          30
+        ],
+        [
+          57,
+          35,
+          106,
+          116,
+          114,
+          21,
+          27
+        ],
+        [
+          46,
+          46,
+          66,
+          105,
+          56,
+          88,
+          47
+        ],
+        [
+          22,
+          83,
+          91,
+          25,
+          24,
+          54,
+          7
+        ],
+        [
+          37,
+          74,
+          121,
+          35,
+          95,
+          47,
+          95
+        ],
+        [
+          114,
+          107,
+          125,
+          8,
+          121,
+          40,
+          47
+        ],
+        [
+          102,
+          102,
+          54,
+          80,
+          46,
+          105,
+          58
+        ],
+        [
+          84,
+          80,
+          57,
+          83,
+          22,
+          32,
+          65
+        ]
+      ],
+      "s": [
+        -2,
+        2,
+        2,
+        1,
+        -2,
+        1,
+        2
+      ],
+      "e": [
+        0,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        0,
+        1,
+        1,
+        0,
+        -1,
+        0,
+        1,
+        0
+      ],
+      "b": [
+        13,
+        126,
+        27,
+        31,
+        77,
+        113,
+        49,
+        5,
+        54,
+        95,
+        16,
+        9,
+        64,
+        53
+      ],
+      "mitm": {
+        "found": [
+          [
+            -2,
+            2,
+            2,
+            1,
+            -2,
+            1,
+            2
+          ]
+        ],
+        "left_assignments": 125,
+        "right_assignments_examined": 395,
+        "hash_lookups": 3550,
+        "full_verifications": 35,
+        "estimated_work_units": 4105,
+        "seconds": 0.009893083999941155,
+        "hash_rows": 2
+      },
+      "branch": {
+        "branch_count": 4,
+        "dimension_per_branch": 3,
+        "histories_across_all_branches": 645241282560000,
+        "branch_endpoint_count": 4,
+        "stacked_endpoint_dimension": 12,
+        "equivalent_single_stacked_lattice_relation": true,
+        "branch_records": [
+          {
+            "branch": 0,
+            "permutation": [
+              4,
+              5,
+              3,
+              1,
+              2,
+              0,
+              6
+            ],
+            "endpoint": [
+              564,
+              561,
+              204
+            ],
+            "path_orderings_for_this_branch": 5040
+          },
+          {
+            "branch": 1,
+            "permutation": [
+              6,
+              2,
+              5,
+              1,
+              4,
+              3,
+              0
+            ],
+            "endpoint": [
+              380,
+              417,
+              66
+            ],
+            "path_orderings_for_this_branch": 5040
+          },
+          {
+            "branch": 2,
+            "permutation": [
+              4,
+              6,
+              1,
+              0,
+              5,
+              2,
+              3
+            ],
+            "endpoint": [
+              -54,
+              233,
+              34
+            ],
+            "path_orderings_for_this_branch": 5040
+          },
+          {
+            "branch": 3,
+            "permutation": [
+              5,
+              4,
+              3,
+              2,
+              6,
+              1,
+              0
+            ],
+            "endpoint": [
+              323,
+              313,
+              63
+            ],
+            "path_orderings_for_this_branch": 5040
+          }
+        ]
+      },
+      "noise": {
+        "stages": 7,
+        "split_noise_exactly_preserved": true,
+        "final_noise": [
+          0,
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "stage_noise_sum": [
+          0,
+          0,
+          -1,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "iid_stage_noise_sum": [
+          -1,
+          -1,
+          -2,
+          0,
+          0,
+          -1,
+          2,
+          1,
+          -5,
+          0,
+          0,
+          3,
+          2,
+          1
+        ],
+        "iid_stage_sum_range": [
+          -5,
+          3
+        ]
+      },
+      "preimages": [
+        [
+          -2,
+          2,
+          2,
+          1,
+          -2,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "row": {
+        "n": 8,
+        "m": 16,
+        "q": 127,
+        "secret_domain_size": 5,
+        "secret_space": 390625,
+        "true_secret_recovered_by_exhaustive": true,
+        "exhaustive_preimage_count": 1,
+        "exhaustive_candidate_checks_to_count_all": 390625,
+        "bruteforce_any_preimage_checks": 51679,
+        "bruteforce_any_preimage_seconds": 0.4485695079999914,
+        "exhaustive_seconds": 3.3787810679999666,
+        "mitm_found_any_preimage": true,
+        "mitm_work_units": 5048,
+        "mitm_seconds": 0.011971775000006346,
+        "mitm_hash_rows": 2,
+        "babai_bdd_success": true,
+        "residual_inf_norm": 1,
+        "lll_basis_rows": 16,
+        "lll_basis_cols": 16,
+        "error": null,
+        "branch_histories_for_4_branches": 2642908293365760000,
+        "distinct_branch_endpoints": 4,
+        "branch_paths_collapse_to_one_endpoint_per_branch": true,
+        "branch_outputs_collapse_to_stacked_lattice_relation": true,
+        "intermediate_noise_sum_equals_final_error": true
+      },
+      "A": [
+        [
+          7,
+          108,
+          111,
+          93,
+          4,
+          35,
+          10,
+          0
+        ],
+        [
+          87,
+          110,
+          123,
+          64,
+          68,
+          52,
+          109,
+          91
+        ],
+        [
+          100,
+          87,
+          119,
+          45,
+          73,
+          61,
+          118,
+          30
+        ],
+        [
+          108,
+          112,
+          64,
+          75,
+          98,
+          87,
+          58,
+          65
+        ],
+        [
+          10,
+          105,
+          68,
+          75,
+          75,
+          120,
+          109,
+          72
+        ],
+        [
+          90,
+          61,
+          78,
+          89,
+          14,
+          1,
+          112,
+          85
+        ],
+        [
+          77,
+          43,
+          81,
+          84,
+          95,
+          89,
+          81,
+          46
+        ],
+        [
+          98,
+          11,
+          53,
+          22,
+          65,
+          36,
+          43,
+          67
+        ],
+        [
+          50,
+          60,
+          99,
+          60,
+          32,
+          68,
+          68,
+          16
+        ],
+        [
+          116,
+          68,
+          120,
+          68,
+          5,
+          67,
+          110,
+          40
+        ],
+        [
+          41,
+          117,
+          13,
+          113,
+          14,
+          120,
+          44,
+          22
+        ],
+        [
+          53,
+          114,
+          80,
+          111,
+          15,
+          43,
+          63,
+          102
+        ],
+        [
+          101,
+          108,
+          7,
+          92,
+          60,
+          117,
+          19,
+          118
+        ],
+        [
+          46,
+          112,
+          58,
+          39,
+          14,
+          101,
+          49,
+          10
+        ],
+        [
+          126,
+          125,
+          46,
+          65,
+          48,
+          104,
+          84,
+          106
+        ],
+        [
+          103,
+          62,
+          123,
+          73,
+          115,
+          29,
+          110,
+          102
+        ]
+      ],
+      "s": [
+        -2,
+        1,
+        -1,
+        0,
+        1,
+        0,
+        -2,
+        1
+      ],
+      "e": [
+        -1,
+        1,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        0,
+        0,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "b": [
+        93,
+        9,
+        16,
+        5,
+        73,
+        58,
+        40,
+        61,
+        28,
+        48,
+        97,
+        46,
+        40,
+        16,
+        66,
+        110
+      ],
+      "mitm": {
+        "found": [
+          [
+            -2,
+            1,
+            -1,
+            0,
+            1,
+            0,
+            -2,
+            1
+          ]
+        ],
+        "left_assignments": 625,
+        "right_assignments_examined": 429,
+        "hash_lookups": 3855,
+        "full_verifications": 139,
+        "estimated_work_units": 5048,
+        "seconds": 0.011971775000006346,
+        "hash_rows": 2
+      },
+      "branch": {
+        "branch_count": 4,
+        "dimension_per_branch": 4,
+        "histories_across_all_branches": 2642908293365760000,
+        "branch_endpoint_count": 4,
+        "stacked_endpoint_dimension": 16,
+        "equivalent_single_stacked_lattice_relation": true,
+        "branch_records": [
+          {
+            "branch": 0,
+            "permutation": [
+              6,
+              3,
+              0,
+              7,
+              5,
+              4,
+              1,
+              2
+            ],
+            "endpoint": [
+              -168,
+              -354,
+              -52,
+              53
+            ],
+            "path_orderings_for_this_branch": 40320
+          },
+          {
+            "branch": 1,
+            "permutation": [
+              7,
+              0,
+              3,
+              5,
+              4,
+              6,
+              2,
+              1
+            ],
+            "endpoint": [
+              -302,
+              4,
+              -226,
+              -70
+            ],
+            "path_orderings_for_this_branch": 40320
+          },
+          {
+            "branch": 2,
+            "permutation": [
+              0,
+              7,
+              1,
+              4,
+              5,
+              6,
+              3,
+              2
+            ],
+            "endpoint": [
+              -169,
+              -281,
+              -159,
+              -101
+            ],
+            "path_orderings_for_this_branch": 40320
+          },
+          {
+            "branch": 3,
+            "permutation": [
+              4,
+              3,
+              2,
+              1,
+              6,
+              0,
+              7,
+              5
+            ],
+            "endpoint": [
+              47,
+              -200,
+              -120,
+              -142
+            ],
+            "path_orderings_for_this_branch": 40320
+          }
+        ]
+      },
+      "noise": {
+        "stages": 8,
+        "split_noise_exactly_preserved": true,
+        "final_noise": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          1,
+          0
+        ],
+        "stage_noise_sum": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          1,
+          0
+        ],
+        "iid_stage_noise_sum": [
+          0,
+          -3,
+          0,
+          -6,
+          -1,
+          0,
+          -1,
+          -2,
+          -2,
+          -4,
+          -1,
+          1,
+          -1,
+          3,
+          -2,
+          0
+        ],
+        "iid_stage_sum_range": [
+          -6,
+          3
+        ]
+      },
+      "preimages": [
+        [
+          -2,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          -2,
+          1
+        ]
+      ]
+    }
+  ]
+}

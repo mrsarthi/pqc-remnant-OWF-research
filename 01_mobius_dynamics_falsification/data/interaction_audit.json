@@ -1,0 +1,575 @@
+{
+  "audits": [
+    {
+      "rule": "persistent_memory",
+      "metadata_retained": false,
+      "equations": "p_i=(u_i,v_i,s_i,r_i,q_i,label_i); u_i' = u_i+s_i mod N; v_i flips on boundary crossings; m'=(m+1) mod M on collision, else m",
+      "properties": {
+        "injective": true,
+        "surjective": true,
+        "bijective": true,
+        "many_to_one": false,
+        "state_expanding": false
+      },
+      "scaling": [
+        {
+          "N": 4,
+          "lambda": 3,
+          "input_entropy_bits": 12,
+          "state_bits": 15,
+          "output_bits": 12,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 4,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 8,
+          "lambda": 4,
+          "input_entropy_bits": 16,
+          "state_bits": 20,
+          "output_bits": 16,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 8,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 16,
+          "lambda": 5,
+          "input_entropy_bits": 20,
+          "state_bits": 25,
+          "output_bits": 20,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 16,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 32,
+          "lambda": 6,
+          "input_entropy_bits": 24,
+          "state_bits": 30,
+          "output_bits": 24,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 32,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 64,
+          "lambda": 7,
+          "input_entropy_bits": 28,
+          "state_bits": 35,
+          "output_bits": 28,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 64,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        }
+      ],
+      "classification": "BROKEN or information-loss; no hardness evidence"
+    },
+    {
+      "rule": "rule_modify",
+      "metadata_retained": false,
+      "equations": "p_i=(u_i,v_i,s_i,r_i,q_i,label_i); u_i' = u_i+s_i mod N; v_i flips on boundary crossings; m'=(m+1) mod 2 on collision; s_i' = (-1)^m s_i",
+      "properties": {
+        "injective": true,
+        "surjective": true,
+        "bijective": true,
+        "many_to_one": false,
+        "state_expanding": false
+      },
+      "scaling": [
+        {
+          "N": 4,
+          "lambda": 3,
+          "input_entropy_bits": 12,
+          "state_bits": 13,
+          "output_bits": 12,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 2,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 8,
+          "lambda": 4,
+          "input_entropy_bits": 16,
+          "state_bits": 17,
+          "output_bits": 16,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 2,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 16,
+          "lambda": 5,
+          "input_entropy_bits": 20,
+          "state_bits": 21,
+          "output_bits": 20,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 2,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 32,
+          "lambda": 6,
+          "input_entropy_bits": 24,
+          "state_bits": 25,
+          "output_bits": 24,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 2,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 64,
+          "lambda": 7,
+          "input_entropy_bits": 28,
+          "state_bits": 29,
+          "output_bits": 28,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 2,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        }
+      ],
+      "classification": "BROKEN or information-loss; no hardness evidence"
+    },
+    {
+      "rule": "position_transform",
+      "metadata_retained": false,
+      "equations": "p_i=(u_i,v_i,s_i,r_i,q_i,label_i); u_i' = u_i+s_i mod N; v_i flips on boundary crossings; q_i'=(q_i+u_collision) mod N",
+      "properties": {
+        "injective": true,
+        "surjective": true,
+        "bijective": true,
+        "many_to_one": false,
+        "state_expanding": false
+      },
+      "scaling": [
+        {
+          "N": 4,
+          "lambda": 3,
+          "input_entropy_bits": 12,
+          "state_bits": 12,
+          "output_bits": 12,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 8,
+          "lambda": 4,
+          "input_entropy_bits": 16,
+          "state_bits": 16,
+          "output_bits": 16,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 16,
+          "lambda": 5,
+          "input_entropy_bits": 20,
+          "state_bits": 20,
+          "output_bits": 20,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 32,
+          "lambda": 6,
+          "input_entropy_bits": 24,
+          "state_bits": 24,
+          "output_bits": 24,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 64,
+          "lambda": 7,
+          "input_entropy_bits": 28,
+          "state_bits": 28,
+          "output_bits": 28,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        }
+      ],
+      "classification": "BROKEN or information-loss; no hardness evidence"
+    },
+    {
+      "rule": "orientation_transform",
+      "metadata_retained": false,
+      "equations": "p_i=(u_i,v_i,s_i,r_i,q_i,label_i); u_i' = u_i+s_i mod N; v_i flips on boundary crossings; s_i'=(-1)^(v_i<0)s_i on collision",
+      "properties": {
+        "injective": true,
+        "surjective": true,
+        "bijective": true,
+        "many_to_one": false,
+        "state_expanding": false
+      },
+      "scaling": [
+        {
+          "N": 4,
+          "lambda": 3,
+          "input_entropy_bits": 12,
+          "state_bits": 12,
+          "output_bits": 12,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 8,
+          "lambda": 4,
+          "input_entropy_bits": 16,
+          "state_bits": 16,
+          "output_bits": 16,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 16,
+          "lambda": 5,
+          "input_entropy_bits": 20,
+          "state_bits": 20,
+          "output_bits": 20,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 32,
+          "lambda": 6,
+          "input_entropy_bits": 24,
+          "state_bits": 24,
+          "output_bits": 24,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 64,
+          "lambda": 7,
+          "input_entropy_bits": 28,
+          "state_bits": 28,
+          "output_bits": 28,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        }
+      ],
+      "classification": "BROKEN or information-loss; no hardness evidence"
+    },
+    {
+      "rule": "merge_split",
+      "metadata_retained": false,
+      "equations": "p_i=(u_i,v_i,s_i,r_i,q_i,label_i); u_i' = u_i+s_i mod N; v_i flips on boundary crossings; merge: (p1,p2)->aggregate without identities/metadata",
+      "properties": {
+        "injective": false,
+        "surjective": false,
+        "bijective": false,
+        "many_to_one": true,
+        "state_expanding": true
+      },
+      "scaling": [
+        {
+          "N": 4,
+          "lambda": 3,
+          "input_entropy_bits": 12,
+          "state_bits": 12,
+          "output_bits": 12,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 0.03,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 8,
+          "lambda": 4,
+          "input_entropy_bits": 16,
+          "state_bits": 16,
+          "output_bits": 16,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 0.01,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 16,
+          "lambda": 5,
+          "input_entropy_bits": 20,
+          "state_bits": 20,
+          "output_bits": 20,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 0.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 32,
+          "lambda": 6,
+          "input_entropy_bits": 24,
+          "state_bits": 24,
+          "output_bits": 24,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 0.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 64,
+          "lambda": 7,
+          "input_entropy_bits": 28,
+          "state_bits": 28,
+          "output_bits": 28,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 0.0,
+            "budget": "O(1) sampled witness"
+          }
+        }
+      ],
+      "classification": "BROKEN or information-loss; no hardness evidence"
+    },
+    {
+      "rule": "merge_split",
+      "metadata_retained": true,
+      "equations": "p_i=(u_i,v_i,s_i,r_i,q_i,label_i); u_i' = u_i+s_i mod N; v_i flips on boundary crossings; merge: (p1,p2)->(aggregate); split: aggregate->children using metadata",
+      "properties": {
+        "injective": true,
+        "surjective": true,
+        "bijective": true,
+        "many_to_one": false,
+        "state_expanding": true
+      },
+      "scaling": [
+        {
+          "N": 4,
+          "lambda": 3,
+          "input_entropy_bits": 12,
+          "state_bits": 12,
+          "output_bits": 12,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 8,
+          "lambda": 4,
+          "input_entropy_bits": 16,
+          "state_bits": 16,
+          "output_bits": 16,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 16,
+          "lambda": 5,
+          "input_entropy_bits": 20,
+          "state_bits": 20,
+          "output_bits": 20,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 32,
+          "lambda": 6,
+          "input_entropy_bits": 24,
+          "state_bits": 24,
+          "output_bits": 24,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        },
+        {
+          "N": 64,
+          "lambda": 7,
+          "input_entropy_bits": 28,
+          "state_bits": 28,
+          "output_bits": 28,
+          "forward_cost": "O(1) fixed rule",
+          "transition_cost": "O(1)",
+          "memory_states": 1,
+          "attack": {
+            "trials": 100,
+            "any_preimage_success_probability": 1.0,
+            "original_recovery_probability": 1.0,
+            "budget": "O(1) sampled witness"
+          }
+        }
+      ],
+      "classification": "BROKEN or information-loss; no hardness evidence"
+    }
+  ],
+  "complexity_note": "lambda is binary bit length; O(N) is exponential in lambda. Memory is finite only when explicitly modular/bounded."
+}

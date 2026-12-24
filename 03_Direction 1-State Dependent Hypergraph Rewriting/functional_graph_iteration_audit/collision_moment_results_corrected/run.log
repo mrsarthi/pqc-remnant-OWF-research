@@ -1,0 +1,161 @@
+
+case n=2, ell=10, k=20, N=1,048,576; predicted C3 ratio=1.000000
+{
+  "n": 2,
+  "ell": 10,
+  "expectation": {
+    "N": 1048576,
+    "good_dependent_triples": 181509070050,
+    "expected_C2": 524287.5,
+    "random_mapping_expected_C3": 174762.16666698456,
+    "lattice_expected_C3": 174762.16666698456,
+    "C3_enhancement_vs_random": 1.0,
+    "expected_C4_random_mapping": 43690.41666710377,
+    "expected_C3_note": "Exactly matches a uniform random mapping, despite non-3-wise-independent output tuples."
+  },
+  "observed": {
+    "random_mapping": {
+      "instances": 30,
+      "C2_mean": 524134.4,
+      "C2_sd": 758.5805073997726,
+      "C3_mean": 174690.26666666666,
+      "C3_sd": 791.6248211566289,
+      "C3_over_random_theory": 0.9995885837210127,
+      "C4_mean": 43690.76666666667,
+      "C4_sd": 532.0544231518072,
+      "C4_over_random_theory": 1.0000080109000922
+    },
+    "lattice_map": {
+      "instances": 10,
+      "C2_mean": 519370.5,
+      "C2_sd": 33847.68479609138,
+      "C3_mean": 167558.4,
+      "C3_sd": 28757.07122778674,
+      "C3_over_random_theory": 0.9587795985574407,
+      "C4_mean": 39275.6,
+      "C4_sd": 12144.84420283402,
+      "C4_over_random_theory": 0.8989522873919429
+    }
+  }
+}
+
+case n=4, ell=5, k=20, N=1,048,576; predicted C3 ratio=1.000000
+{
+  "n": 4,
+  "ell": 5,
+  "expectation": {
+    "N": 1048576,
+    "good_dependent_triples": 181509070050,
+    "expected_C2": 524287.5,
+    "random_mapping_expected_C3": 174762.16666698456,
+    "lattice_expected_C3": 174762.16666698456,
+    "C3_enhancement_vs_random": 1.0,
+    "expected_C4_random_mapping": 43690.41666710377,
+    "expected_C3_note": "Exactly matches a uniform random mapping, despite non-3-wise-independent output tuples."
+  },
+  "observed": {
+    "random_mapping": {
+      "instances": 30,
+      "C2_mean": 524040.93333333335,
+      "C2_sd": 952.7680520040228,
+      "C3_mean": 174528.36666666667,
+      "C3_sd": 996.8240422784594,
+      "C3_over_random_theory": 0.9986621818396003,
+      "C4_mean": 43638.96666666667,
+      "C4_sd": 605.7761896559018,
+      "C4_over_random_theory": 0.9988223962058059
+    },
+    "lattice_map": {
+      "instances": 10,
+      "C2_mean": 518560.4,
+      "C2_sd": 29617.59361595739,
+      "C3_mean": 167637.6,
+      "C3_sd": 25995.712497769062,
+      "C3_over_random_theory": 0.9592327858891755,
+      "C4_mean": 39276.3,
+      "C4_sd": 11156.969939608753,
+      "C4_over_random_theory": 0.8989683092121361
+    }
+  }
+}
+
+case n=5, ell=4, k=20, N=1,048,576; predicted C3 ratio=1.000000
+{
+  "n": 5,
+  "ell": 4,
+  "expectation": {
+    "N": 1048576,
+    "good_dependent_triples": 181509070050,
+    "expected_C2": 524287.5,
+    "random_mapping_expected_C3": 174762.16666698456,
+    "lattice_expected_C3": 174762.16666698456,
+    "C3_enhancement_vs_random": 1.0,
+    "expected_C4_random_mapping": 43690.41666710377,
+    "expected_C3_note": "Exactly matches a uniform random mapping, despite non-3-wise-independent output tuples."
+  },
+  "observed": {
+    "random_mapping": {
+      "instances": 30,
+      "C2_mean": 524342.1,
+      "C2_sd": 725.0276261086123,
+      "C3_mean": 174815.86666666667,
+      "C3_sd": 891.5947252103888,
+      "C3_over_random_theory": 1.0003072747420467,
+      "C4_mean": 43756.433333333334,
+      "C4_sd": 623.6901686228359,
+      "C4_over_random_theory": 1.0015110102229643
+    },
+    "lattice_map": {
+      "instances": 10,
+      "C2_mean": 533990.5,
+      "C2_sd": 51468.404537260634,
+      "C3_mean": 184112.2,
+      "C3_sd": 60229.12146462042,
+      "C3_over_random_theory": 1.0535014729522796,
+      "C4_mean": 49862.6,
+      "C4_sd": 40220.11597364351,
+      "C4_over_random_theory": 1.1412708736546224
+    }
+  }
+}
+
+case n=10, ell=2, k=20, N=1,048,576; predicted C3 ratio=1.000000
+{
+  "n": 10,
+  "ell": 2,
+  "expectation": {
+    "N": 1048576,
+    "good_dependent_triples": 181509070050,
+    "expected_C2": 524287.5,
+    "random_mapping_expected_C3": 174762.16666698456,
+    "lattice_expected_C3": 174762.16666698456,
+    "C3_enhancement_vs_random": 1.0,
+    "expected_C4_random_mapping": 43690.41666710377,
+    "expected_C3_note": "Exactly matches a uniform random mapping, despite non-3-wise-independent output tuples."
+  },
+  "observed": {
+    "random_mapping": {
+      "instances": 30,
+      "C2_mean": 524476.3666666667,
+      "C2_sd": 705.3504134450666,
+      "C3_mean": 174977.4,
+      "C3_sd": 819.5848234067178,
+      "C3_over_random_theory": 1.0012315785339603,
+      "C4_mean": 43780.7,
+      "C4_sd": 568.0116044224983,
+      "C4_over_random_theory": 1.0020664333229903
+    },
+    "lattice_map": {
+      "instances": 10,
+      "C2_mean": 510617.6,
+      "C2_sd": 35788.80406930512,
+      "C3_mean": 162483.2,
+      "C3_sd": 35562.21201968929,
+      "C3_over_random_theory": 0.9297389881278907,
+      "C4_mean": 38606.0,
+      "C4_sd": 17592.255720439414,
+      "C4_over_random_theory": 0.8836262719615575
+    }
+  }
+}
+Saved collision_moment_results_corrected/collision_moment_results.json

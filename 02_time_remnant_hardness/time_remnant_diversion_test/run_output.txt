@@ -1,0 +1,76 @@
+{
+  "attacker_policy_results": {
+    "full_information_destination_known": {
+      "trials": 100000,
+      "original_escape_successes": 0,
+      "original_escape_rate": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        3.841311258303963e-05
+      ],
+      "mean_wraiths_chasing_original": 5.0
+    },
+    "six_tracks_hidden_destination_five_distinct_attackers": {
+      "trials": 100000,
+      "original_escape_successes": 16661,
+      "original_escape_rate": 0.16661,
+      "wilson_95_ci": [
+        0.16431328987788635,
+        0.16893232321732177
+      ],
+      "mean_wraiths_chasing_original": 0.83339
+    },
+    "six_tracks_hidden_destination_five_independent_attackers": {
+      "trials": 100000,
+      "original_escape_successes": 40291,
+      "original_escape_rate": 0.40291,
+      "wilson_95_ci": [
+        0.399873796622808,
+        0.40595366243539344
+      ],
+      "mean_wraiths_chasing_original": 0.83256
+    },
+    "only_five_decoy_signals_visible": {
+      "trials": 100000,
+      "original_escape_successes": 100000,
+      "original_escape_rate": 1.0,
+      "wilson_95_ci": [
+        0.999961586887417,
+        1.0
+      ],
+      "mean_wraiths_chasing_original": 0.0
+    },
+    "strongest_five_decoy_signals_naive_pursuers": {
+      "trials": 100000,
+      "original_escape_successes": 100000,
+      "original_escape_rate": 1.0,
+      "wilson_95_ci": [
+        0.999961586887417,
+        1.0
+      ],
+      "mean_wraiths_chasing_original": 0.0
+    },
+    "strongest_five_decoy_signals_informed_adversary": {
+      "trials": 100000,
+      "original_escape_successes": 0,
+      "original_escape_rate": 0.0,
+      "wilson_95_ci": [
+        0.0,
+        3.841311258303963e-05
+      ],
+      "mean_wraiths_chasing_original": 5.0
+    }
+  },
+  "repeated_execution": {
+    "trials": 20000,
+    "fresh_decoys_public_destination": {
+      "original_identification_rate": 1.0,
+      "interpretation": "New fake endpoints do not conceal a fixed, publicly known destination."
+    },
+    "fresh_exchangeable_routes_hidden_destination": {
+      "original_escape_rate": 0.164,
+      "theoretical_rate": 0.16666666666666666,
+      "interpretation": "Independent rerandomization prevents simple persistent-ID learning, but does not improve the per-run 5-of-6 selection probability."
+    }
+  }
+}

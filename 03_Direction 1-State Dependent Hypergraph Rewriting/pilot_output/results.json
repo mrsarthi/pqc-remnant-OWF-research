@@ -1,0 +1,239 @@
+{
+  "model": "single-survivor toy remnant",
+  "results": [
+    {
+      "n": 24,
+      "instance_seed": 20261223024,
+      "m": 10,
+      "integrity": {
+        "12_distinct_variables_per_constraint": true,
+        "every_variable_degree_5": true,
+        "balanced_planted_assignment": true,
+        "planted_assignment_satisfies_every_exact6_constraint": true,
+        "public_vertex_relabeling_applied": true
+      },
+      "gf2": {
+        "rank": 10,
+        "nullity": 14,
+        "parity_kernel_size": 16384,
+        "expected_nullity_7n_over_12": 14,
+        "matches_7n_over_12": true
+      },
+      "A_hypergraph_only": {
+        "exact6_satisfying_assignments": 176,
+        "other_than_planted_or_complement": 174
+      },
+      "B_remnant_only": {
+        "exact_mitm_prefix_candidates": 4096,
+        "exact_mitm_suffix_candidates": 4096,
+        "meet_in_middle_work_sum": 8192,
+        "mitm_wall_seconds": 0.05675331899999492,
+        "all_remnant_preimages_found": 1,
+        "preimages": [
+          5105352
+        ],
+        "planted_assignment_recovered": true
+      },
+      "C_coupled_without_target": {
+        "candidate_count_remains_hypergraph_solution_count": 176,
+        "forward_output_evaluated_for_each_candidate": true,
+        "meaning": "without a fixed target, the remnant is only a deterministic annotation and removes no CSP solutions"
+      },
+      "D_coupled_with_fixed_target": {
+        "distinct_remnant_outputs_over_csp_solutions": 176,
+        "target_preimages_among_csp_solutions": 1,
+        "target_conditioned_assignments": [
+          5105352
+        ],
+        "mitm_preimages_also_satisfying_hypergraph": 1,
+        "mitm_csp_intersection": [
+          5105352
+        ]
+      },
+      "timing_seconds": {
+        "gf2": 4.762100002153602e-05,
+        "exact_kernel_enumeration": 0.005889120999995612,
+        "forward_remnant_evaluation_over_csp_solutions": 0.0022669249999580643,
+        "mitm_attack": 0.05675331899999492,
+        "total": 5.409054075999961
+      }
+    },
+    {
+      "n": 24,
+      "instance_seed": 20261223025,
+      "m": 10,
+      "integrity": {
+        "12_distinct_variables_per_constraint": true,
+        "every_variable_degree_5": true,
+        "balanced_planted_assignment": true,
+        "planted_assignment_satisfies_every_exact6_constraint": true,
+        "public_vertex_relabeling_applied": true
+      },
+      "gf2": {
+        "rank": 10,
+        "nullity": 14,
+        "parity_kernel_size": 16384,
+        "expected_nullity_7n_over_12": 14,
+        "matches_7n_over_12": true
+      },
+      "A_hypergraph_only": {
+        "exact6_satisfying_assignments": 148,
+        "other_than_planted_or_complement": 146
+      },
+      "B_remnant_only": {
+        "exact_mitm_prefix_candidates": 4096,
+        "exact_mitm_suffix_candidates": 4096,
+        "meet_in_middle_work_sum": 8192,
+        "mitm_wall_seconds": 0.06493201299997509,
+        "all_remnant_preimages_found": 1,
+        "preimages": [
+          1880547
+        ],
+        "planted_assignment_recovered": true
+      },
+      "C_coupled_without_target": {
+        "candidate_count_remains_hypergraph_solution_count": 148,
+        "forward_output_evaluated_for_each_candidate": true,
+        "meaning": "without a fixed target, the remnant is only a deterministic annotation and removes no CSP solutions"
+      },
+      "D_coupled_with_fixed_target": {
+        "distinct_remnant_outputs_over_csp_solutions": 148,
+        "target_preimages_among_csp_solutions": 1,
+        "target_conditioned_assignments": [
+          1880547
+        ],
+        "mitm_preimages_also_satisfying_hypergraph": 1,
+        "mitm_csp_intersection": [
+          1880547
+        ]
+      },
+      "timing_seconds": {
+        "gf2": 6.639800005814323e-05,
+        "exact_kernel_enumeration": 0.005803679999985434,
+        "forward_remnant_evaluation_over_csp_solutions": 0.0035849949999828823,
+        "mitm_attack": 0.06493201299997509,
+        "total": 1.4236172580000357
+      }
+    },
+    {
+      "n": 36,
+      "instance_seed": 20261223036,
+      "m": 15,
+      "integrity": {
+        "12_distinct_variables_per_constraint": true,
+        "every_variable_degree_5": true,
+        "balanced_planted_assignment": true,
+        "planted_assignment_satisfies_every_exact6_constraint": true,
+        "public_vertex_relabeling_applied": true
+      },
+      "gf2": {
+        "rank": 15,
+        "nullity": 21,
+        "parity_kernel_size": 2097152,
+        "expected_nullity_7n_over_12": 21,
+        "matches_7n_over_12": true
+      },
+      "A_hypergraph_only": {
+        "exact6_satisfying_assignments": 352,
+        "other_than_planted_or_complement": 350
+      },
+      "B_remnant_only": {
+        "exact_mitm_prefix_candidates": 262144,
+        "exact_mitm_suffix_candidates": 262144,
+        "meet_in_middle_work_sum": 524288,
+        "mitm_wall_seconds": 6.793123413999979,
+        "all_remnant_preimages_found": 3,
+        "preimages": [
+          3473065740,
+          11259022923,
+          63457821651
+        ],
+        "planted_assignment_recovered": true
+      },
+      "C_coupled_without_target": {
+        "candidate_count_remains_hypergraph_solution_count": 352,
+        "forward_output_evaluated_for_each_candidate": true,
+        "meaning": "without a fixed target, the remnant is only a deterministic annotation and removes no CSP solutions"
+      },
+      "D_coupled_with_fixed_target": {
+        "distinct_remnant_outputs_over_csp_solutions": 352,
+        "target_preimages_among_csp_solutions": 1,
+        "target_conditioned_assignments": [
+          63457821651
+        ],
+        "mitm_preimages_also_satisfying_hypergraph": 1,
+        "mitm_csp_intersection": [
+          63457821651
+        ]
+      },
+      "timing_seconds": {
+        "gf2": 0.00011439800005064171,
+        "exact_kernel_enumeration": 0.8307519240000829,
+        "forward_remnant_evaluation_over_csp_solutions": 0.007319151999922724,
+        "mitm_attack": 6.793123413999979,
+        "total": 10.88629063399992
+      }
+    },
+    {
+      "n": 36,
+      "instance_seed": 20261223037,
+      "m": 15,
+      "integrity": {
+        "12_distinct_variables_per_constraint": true,
+        "every_variable_degree_5": true,
+        "balanced_planted_assignment": true,
+        "planted_assignment_satisfies_every_exact6_constraint": true,
+        "public_vertex_relabeling_applied": true
+      },
+      "gf2": {
+        "rank": 15,
+        "nullity": 21,
+        "parity_kernel_size": 2097152,
+        "expected_nullity_7n_over_12": 21,
+        "matches_7n_over_12": true
+      },
+      "A_hypergraph_only": {
+        "exact6_satisfying_assignments": 348,
+        "other_than_planted_or_complement": 346
+      },
+      "B_remnant_only": {
+        "exact_mitm_prefix_candidates": 262144,
+        "exact_mitm_suffix_candidates": 262144,
+        "meet_in_middle_work_sum": 524288,
+        "mitm_wall_seconds": 6.112117935000015,
+        "all_remnant_preimages_found": 5,
+        "preimages": [
+          4020159938,
+          5571324434,
+          24806029274,
+          29725256096,
+          57450306728
+        ],
+        "planted_assignment_recovered": true
+      },
+      "C_coupled_without_target": {
+        "candidate_count_remains_hypergraph_solution_count": 348,
+        "forward_output_evaluated_for_each_candidate": true,
+        "meaning": "without a fixed target, the remnant is only a deterministic annotation and removes no CSP solutions"
+      },
+      "D_coupled_with_fixed_target": {
+        "distinct_remnant_outputs_over_csp_solutions": 348,
+        "target_preimages_among_csp_solutions": 1,
+        "target_conditioned_assignments": [
+          29725256096
+        ],
+        "mitm_preimages_also_satisfying_hypergraph": 1,
+        "mitm_csp_intersection": [
+          29725256096
+        ]
+      },
+      "timing_seconds": {
+        "gf2": 0.00014278099990860937,
+        "exact_kernel_enumeration": 0.8228649159999577,
+        "forward_remnant_evaluation_over_csp_solutions": 0.006780889000083334,
+        "mitm_attack": 6.112117935000015,
+        "total": 9.949562819999983
+      }
+    }
+  ]
+}

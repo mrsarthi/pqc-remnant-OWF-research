@@ -1,0 +1,3654 @@
+{
+  "title": "Exact small-instance dependency test for F_A^T",
+  "classification": "exploratory exhaustive Boolean-structure diagnostic; not a quantum attack or security proof",
+  "parameters": {
+    "n": 4,
+    "ell": 2,
+    "q": 4,
+    "k_bits": 8,
+    "instances": 20,
+    "max_T": 5,
+    "seed_base": 2600,
+    "A_shape": [
+      4,
+      8
+    ],
+    "A_distribution": "independent uniform entries in Z_q"
+  },
+  "definition": "F_A(x) = -A * G^{-1}(x) mod q; G^{-1} is coordinate-wise little-endian binary decomposition",
+  "metrics": {
+    "dependency": "output bit i depends on input bit j if flipping j changes i for at least one of all 2^k inputs",
+    "density": "number of present dependencies divided by k^2",
+    "anf_degree": "maximum algebraic-normal-form degree over GF(2), per output bit"
+  },
+  "summary": [
+    {
+      "T": 1,
+      "mean_dependency_density": 0.63046875,
+      "min_dependency_density": 0.5,
+      "max_dependency_density": 0.75,
+      "mean_fully_dependent_output_bits": 0.45,
+      "min_fully_dependent_output_bits": 0,
+      "max_fully_dependent_output_bits": 2,
+      "mean_max_anf_degree": 2.0,
+      "min_max_anf_degree": 2,
+      "max_max_anf_degree": 2
+    },
+    {
+      "T": 2,
+      "mean_dependency_density": 0.909375,
+      "min_dependency_density": 0.78125,
+      "max_dependency_density": 1.0,
+      "mean_fully_dependent_output_bits": 4.95,
+      "min_fully_dependent_output_bits": 1,
+      "max_fully_dependent_output_bits": 8,
+      "mean_max_anf_degree": 4.0,
+      "min_max_anf_degree": 4,
+      "max_max_anf_degree": 4
+    },
+    {
+      "T": 3,
+      "mean_dependency_density": 0.98828125,
+      "min_dependency_density": 0.9375,
+      "max_dependency_density": 1.0,
+      "mean_fully_dependent_output_bits": 7.5,
+      "min_fully_dependent_output_bits": 5,
+      "max_fully_dependent_output_bits": 8,
+      "mean_max_anf_degree": 7.0,
+      "min_max_anf_degree": 6,
+      "max_max_anf_degree": 8
+    },
+    {
+      "T": 4,
+      "mean_dependency_density": 1.0,
+      "min_dependency_density": 1.0,
+      "max_dependency_density": 1.0,
+      "mean_fully_dependent_output_bits": 8.0,
+      "min_fully_dependent_output_bits": 8,
+      "max_fully_dependent_output_bits": 8,
+      "mean_max_anf_degree": 8.0,
+      "min_max_anf_degree": 8,
+      "max_max_anf_degree": 8
+    },
+    {
+      "T": 5,
+      "mean_dependency_density": 1.0,
+      "min_dependency_density": 1.0,
+      "max_dependency_density": 1.0,
+      "mean_fully_dependent_output_bits": 8.0,
+      "min_fully_dependent_output_bits": 8,
+      "max_fully_dependent_output_bits": 8,
+      "mean_max_anf_degree": 8.0,
+      "min_max_anf_degree": 8,
+      "max_max_anf_degree": 8
+    }
+  ],
+  "instances": [
+    {
+      "instance": 0,
+      "seed": 2600,
+      "A": [
+        [
+          3,
+          0,
+          3,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          2,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          2,
+          0,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.5625,
+          "dependencies_per_output_bit": [
+            5,
+            5,
+            1,
+            5,
+            4,
+            6,
+            5,
+            5
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.890625,
+          "dependencies_per_output_bit": [
+            7,
+            8,
+            5,
+            6,
+            7,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 4,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            3,
+            2,
+            2,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 6,
+          "anf_degree_per_output_bit": [
+            4,
+            6,
+            4,
+            4,
+            3,
+            6,
+            3,
+            6
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            6,
+            8,
+            6,
+            6,
+            5,
+            8,
+            5,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            7,
+            7,
+            8,
+            8,
+            8,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 1,
+      "seed": 2601,
+      "A": [
+        [
+          0,
+          2,
+          3,
+          1,
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          3,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.625,
+          "dependencies_per_output_bit": [
+            4,
+            6,
+            4,
+            6,
+            6,
+            6,
+            4,
+            4
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.96875,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            6,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            4,
+            8,
+            4,
+            7,
+            4,
+            7,
+            4,
+            6
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            8,
+            7,
+            8,
+            7,
+            7,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            8,
+            7,
+            7,
+            8,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 2,
+      "seed": 2602,
+      "A": [
+        [
+          0,
+          2,
+          3,
+          3,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          2,
+          0,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.625,
+          "dependencies_per_output_bit": [
+            2,
+            5,
+            6,
+            8,
+            5,
+            6,
+            3,
+            5
+          ],
+          "fully_dependent_output_bits": 1,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.953125,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            7,
+            8,
+            6,
+            8
+          ],
+          "fully_dependent_output_bits": 6,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            4,
+            6,
+            4,
+            7,
+            4,
+            7,
+            4,
+            6
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            8,
+            7,
+            7,
+            7,
+            8,
+            6,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            7,
+            8,
+            8,
+            7,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 3,
+      "seed": 2603,
+      "A": [
+        [
+          2,
+          2,
+          3,
+          0,
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          3,
+          0,
+          2,
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          3,
+          1,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          3,
+          1,
+          0,
+          2,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.671875,
+          "dependencies_per_output_bit": [
+            4,
+            6,
+            4,
+            5,
+            7,
+            7,
+            4,
+            6
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.9375,
+          "dependencies_per_output_bit": [
+            7,
+            8,
+            6,
+            8,
+            8,
+            8,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 5,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            4,
+            7,
+            4,
+            7,
+            4,
+            7,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            8,
+            7,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            8,
+            8,
+            7,
+            8,
+            7,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 4,
+      "seed": 2604,
+      "A": [
+        [
+          0,
+          2,
+          0,
+          2,
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          3,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          3,
+          0,
+          0,
+          2,
+          3,
+          1
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.5625,
+          "dependencies_per_output_bit": [
+            2,
+            4,
+            5,
+            6,
+            2,
+            6,
+            5,
+            6
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.84375,
+          "dependencies_per_output_bit": [
+            3,
+            7,
+            8,
+            8,
+            6,
+            7,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 3,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            2,
+            4,
+            2,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 0.9375,
+          "dependencies_per_output_bit": [
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            4,
+            7,
+            4,
+            5,
+            4,
+            6
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            2,
+            7,
+            7,
+            8,
+            6,
+            7,
+            6,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            3,
+            8,
+            8,
+            7,
+            7,
+            7,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 5,
+      "seed": 2605,
+      "A": [
+        [
+          0,
+          2,
+          3,
+          0,
+          0,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          3,
+          1,
+          0,
+          3,
+          0,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          2,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          3,
+          3,
+          1,
+          1,
+          3,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.625,
+          "dependencies_per_output_bit": [
+            2,
+            4,
+            4,
+            6,
+            3,
+            5,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 2,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.84375,
+          "dependencies_per_output_bit": [
+            4,
+            8,
+            7,
+            8,
+            3,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 5,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            2,
+            4,
+            2,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            4,
+            6,
+            2,
+            4,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            4,
+            6,
+            6,
+            7,
+            4,
+            7,
+            7,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            8,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 6,
+      "seed": 2606,
+      "A": [
+        [
+          3,
+          0,
+          3,
+          2,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          2,
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          2,
+          0,
+          3,
+          0,
+          1,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.625,
+          "dependencies_per_output_bit": [
+            5,
+            6,
+            6,
+            8,
+            3,
+            4,
+            3,
+            5
+          ],
+          "fully_dependent_output_bits": 1,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.84375,
+          "dependencies_per_output_bit": [
+            6,
+            8,
+            7,
+            8,
+            6,
+            8,
+            3,
+            8
+          ],
+          "fully_dependent_output_bits": 4,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            4,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 0.984375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 6,
+          "anf_degree_per_output_bit": [
+            4,
+            5,
+            4,
+            6,
+            4,
+            6,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            6,
+            7,
+            6,
+            8,
+            6,
+            8,
+            3,
+            6
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            8,
+            8,
+            7,
+            8,
+            8,
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 7,
+      "seed": 2607,
+      "A": [
+        [
+          1,
+          0,
+          1,
+          3,
+          3,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          3,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          3,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          0,
+          2,
+          1,
+          0,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.640625,
+          "dependencies_per_output_bit": [
+            6,
+            6,
+            5,
+            8,
+            3,
+            4,
+            4,
+            5
+          ],
+          "fully_dependent_output_bits": 1,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.875,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            7,
+            8,
+            6,
+            7,
+            5,
+            7
+          ],
+          "fully_dependent_output_bits": 3,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 0.984375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            4,
+            7,
+            4,
+            6,
+            4,
+            6,
+            4,
+            6
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            6,
+            8,
+            6,
+            8,
+            7,
+            8,
+            6,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            8,
+            7,
+            7,
+            8,
+            7,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 8,
+      "seed": 2608,
+      "A": [
+        [
+          2,
+          1,
+          3,
+          3,
+          0,
+          2,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          2,
+          0,
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          2,
+          1,
+          1,
+          0,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.5625,
+          "dependencies_per_output_bit": [
+            4,
+            7,
+            2,
+            5,
+            2,
+            4,
+            5,
+            7
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.875,
+          "dependencies_per_output_bit": [
+            7,
+            8,
+            6,
+            8,
+            5,
+            6,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 4,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            2,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 0.984375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            7,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            4,
+            6,
+            4,
+            6,
+            3,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            5,
+            7,
+            6,
+            7,
+            6,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            6,
+            7,
+            7,
+            8,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 9,
+      "seed": 2609,
+      "A": [
+        [
+          0,
+          3,
+          3,
+          3,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          0,
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          3,
+          1,
+          3,
+          1,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.640625,
+          "dependencies_per_output_bit": [
+            5,
+            5,
+            4,
+            5,
+            4,
+            5,
+            6,
+            7
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.984375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            7,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            4,
+            8,
+            4,
+            6,
+            4,
+            7,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            8,
+            8,
+            7,
+            8,
+            8,
+            8,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            7,
+            7,
+            7,
+            8,
+            8,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 10,
+      "seed": 2610,
+      "A": [
+        [
+          3,
+          3,
+          0,
+          3,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          2,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          3,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.609375,
+          "dependencies_per_output_bit": [
+            4,
+            5,
+            5,
+            5,
+            5,
+            6,
+            4,
+            5
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.84375,
+          "dependencies_per_output_bit": [
+            6,
+            8,
+            6,
+            7,
+            7,
+            7,
+            6,
+            7
+          ],
+          "fully_dependent_output_bits": 1,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            3
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 0.984375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 6,
+          "anf_degree_per_output_bit": [
+            3,
+            6,
+            3,
+            6,
+            4,
+            6,
+            4,
+            5
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            5,
+            8,
+            5,
+            8,
+            6,
+            8,
+            6,
+            6
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            6,
+            7,
+            6,
+            7,
+            8,
+            8,
+            8,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 11,
+      "seed": 2611,
+      "A": [
+        [
+          3,
+          2,
+          0,
+          2,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          0,
+          3,
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          1,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          3,
+          0,
+          0,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.5,
+          "dependencies_per_output_bit": [
+            2,
+            5,
+            5,
+            6,
+            3,
+            6,
+            2,
+            3
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.8125,
+          "dependencies_per_output_bit": [
+            4,
+            7,
+            7,
+            8,
+            6,
+            8,
+            5,
+            7
+          ],
+          "fully_dependent_output_bits": 2,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            3,
+            2,
+            4,
+            1,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 0.953125,
+          "dependencies_per_output_bit": [
+            7,
+            8,
+            8,
+            8,
+            7,
+            8,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 5,
+          "max_anf_degree": 6,
+          "anf_degree_per_output_bit": [
+            3,
+            4,
+            4,
+            6,
+            2,
+            4,
+            3,
+            4
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            4,
+            6,
+            6,
+            8,
+            4,
+            6,
+            4,
+            6
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            6,
+            8,
+            8,
+            7,
+            6,
+            8,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 12,
+      "seed": 2612,
+      "A": [
+        [
+          1,
+          3,
+          0,
+          1,
+          1,
+          0,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          3,
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          2,
+          1,
+          3,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.6875,
+          "dependencies_per_output_bit": [
+            6,
+            6,
+            3,
+            7,
+            6,
+            8,
+            3,
+            5
+          ],
+          "fully_dependent_output_bits": 1,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.984375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            4,
+            8,
+            4,
+            8,
+            4,
+            8,
+            4,
+            8
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            8,
+            7,
+            7,
+            8,
+            8,
+            7,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            7,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 13,
+      "seed": 2613,
+      "A": [
+        [
+          2,
+          3,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          3,
+          3,
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          0,
+          3,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.65625,
+          "dependencies_per_output_bit": [
+            2,
+            7,
+            4,
+            6,
+            5,
+            6,
+            5,
+            7
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.953125,
+          "dependencies_per_output_bit": [
+            6,
+            8,
+            8,
+            8,
+            7,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 6,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            3,
+            2,
+            4,
+            2,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            3,
+            5,
+            4,
+            7,
+            4,
+            6,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            5,
+            8,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            8,
+            8,
+            7,
+            7,
+            7,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 14,
+      "seed": 2614,
+      "A": [
+        [
+          1,
+          3,
+          1,
+          0,
+          3,
+          1,
+          0,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          1,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          3,
+          2,
+          1,
+          3,
+          2,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.625,
+          "dependencies_per_output_bit": [
+            5,
+            6,
+            3,
+            6,
+            3,
+            3,
+            6,
+            8
+          ],
+          "fully_dependent_output_bits": 1,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.9375,
+          "dependencies_per_output_bit": [
+            7,
+            8,
+            7,
+            7,
+            7,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 4,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            3,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 6,
+          "anf_degree_per_output_bit": [
+            4,
+            6,
+            3,
+            5,
+            4,
+            5,
+            4,
+            6
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            6,
+            7,
+            5,
+            7,
+            6,
+            7,
+            6,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            7,
+            7,
+            8,
+            8,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 15,
+      "seed": 2615,
+      "A": [
+        [
+          2,
+          3,
+          0,
+          3,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          2,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          3,
+          1
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.59375,
+          "dependencies_per_output_bit": [
+            3,
+            5,
+            4,
+            7,
+            3,
+            3,
+            6,
+            7
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.90625,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            5,
+            6,
+            7,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 5,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            3,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            4,
+            6,
+            4,
+            6,
+            4,
+            6,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            6,
+            7,
+            7,
+            8,
+            7,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            7,
+            8,
+            7,
+            7,
+            8,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 16,
+      "seed": 2616,
+      "A": [
+        [
+          3,
+          0,
+          2,
+          3,
+          3,
+          3,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          1,
+          3,
+          2,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          2,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          0,
+          3,
+          0,
+          0,
+          3,
+          2
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.75,
+          "dependencies_per_output_bit": [
+            6,
+            7,
+            6,
+            8,
+            6,
+            8,
+            3,
+            4
+          ],
+          "fully_dependent_output_bits": 2,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            4,
+            7,
+            4,
+            7,
+            4,
+            7,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            8,
+            7,
+            8,
+            7,
+            7,
+            7,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            8,
+            7,
+            7,
+            7,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 17,
+      "seed": 2617,
+      "A": [
+        [
+          0,
+          1,
+          1,
+          3,
+          3,
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          2,
+          2,
+          2,
+          0,
+          3,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          3,
+          0,
+          0,
+          3,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          2,
+          0,
+          3,
+          3,
+          0,
+          0
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.65625,
+          "dependencies_per_output_bit": [
+            6,
+            7,
+            3,
+            7,
+            5,
+            6,
+            3,
+            5
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.984375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            7,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 7,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            4,
+            7,
+            4,
+            7,
+            4,
+            8,
+            4,
+            7
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            8,
+            7,
+            8,
+            8,
+            8,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            8,
+            8,
+            7,
+            8,
+            8,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 18,
+      "seed": 2618,
+      "A": [
+        [
+          3,
+          1,
+          2,
+          3,
+          2,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          0,
+          3,
+          3,
+          2,
+          1,
+          0,
+          3
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          2,
+          3,
+          3,
+          2,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.65625,
+          "dependencies_per_output_bit": [
+            4,
+            7,
+            5,
+            6,
+            4,
+            6,
+            4,
+            6
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.78125,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            6,
+            8,
+            2,
+            8,
+            2,
+            8
+          ],
+          "fully_dependent_output_bits": 5,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            3,
+            1,
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 0.9375,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            6,
+            8,
+            6,
+            8
+          ],
+          "fully_dependent_output_bits": 6,
+          "max_anf_degree": 7,
+          "anf_degree_per_output_bit": [
+            4,
+            7,
+            3,
+            5,
+            1,
+            5,
+            1,
+            5
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            8,
+            5,
+            8,
+            2,
+            7,
+            2,
+            7
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            7,
+            8,
+            8,
+            4,
+            7,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "instance": 19,
+      "seed": 2619,
+      "A": [
+        [
+          3,
+          3,
+          2,
+          1,
+          3,
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          0,
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          2,
+          1,
+          0,
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          2,
+          2,
+          0,
+          3,
+          2,
+          3
+        ]
+      ],
+      "measurements": [
+        {
+          "T": 1,
+          "dependency_density": 0.734375,
+          "dependencies_per_output_bit": [
+            6,
+            7,
+            6,
+            7,
+            4,
+            7,
+            3,
+            7
+          ],
+          "fully_dependent_output_bits": 0,
+          "max_anf_degree": 2,
+          "anf_degree_per_output_bit": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2
+          ]
+        },
+        {
+          "T": 2,
+          "dependency_density": 0.96875,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            7,
+            8,
+            8,
+            8,
+            7,
+            8
+          ],
+          "fully_dependent_output_bits": 6,
+          "max_anf_degree": 4,
+          "anf_degree_per_output_bit": [
+            2,
+            4,
+            2,
+            4,
+            2,
+            4,
+            2,
+            4
+          ]
+        },
+        {
+          "T": 3,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            4,
+            8,
+            4,
+            7,
+            4,
+            7,
+            4,
+            8
+          ]
+        },
+        {
+          "T": 4,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            8,
+            7,
+            7,
+            7,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        {
+          "T": 5,
+          "dependency_density": 1.0,
+          "dependencies_per_output_bit": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "fully_dependent_output_bits": 8,
+          "max_anf_degree": 8,
+          "anf_degree_per_output_bit": [
+            7,
+            8,
+            7,
+            8,
+            7,
+            8,
+            8,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Only k=8 toy instances are used by the default campaign.",
+    "Exhaustive dependency and ANF measurements do not prove circuit-depth lower bounds.",
+    "Classical Boolean dependencies do not rule out quantum circuit transformations.",
+    "The experiment tests whether sparse local-dependency structure appears; it does not synthesize or optimize a quantum circuit."
+  ]
+}

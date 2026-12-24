@@ -1,0 +1,7 @@
+n,X,explicit_final_particles,aggregate_final_particles,explicit_distinct_final,aggregate_distinct_final,exact_match
+4,8,0,0,0,0,True
+4,32,0,0,0,0,True
+4,128,0,0,0,0,True
+8,8,0,0,0,0,True
+8,32,0,0,0,0,True
+8,128,0,0,0,0,True

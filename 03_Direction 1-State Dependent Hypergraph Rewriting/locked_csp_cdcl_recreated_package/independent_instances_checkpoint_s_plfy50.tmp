@@ -1,0 +1,13 @@
+{
+  "integrity": {
+    "20261222096": {
+      "n": 96,
+      "seed": 20261222096,
+      "rank": 40,
+      "nullity": 56,
+      "expected_nullity": 56,
+      "valid": true
+    }
+  },
+  "results": []
+}

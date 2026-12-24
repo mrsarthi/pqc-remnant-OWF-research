@@ -1,0 +1,58 @@
+{
+  "experiment": "C-TLP-inspired lattice-chain protocol logic pilot",
+  "scope": "Hash-chain stand-in for a one-bit TLP; not PaperCraft or a lattice TLP implementation.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "stage_count": 5,
+    "iterations_per_one_bit_challenge": 1000,
+    "parallel_key_bits": 256,
+    "cipher": "AES-256-GCM",
+    "sequential_function_surrogate": "SHA-256 iteration"
+  },
+  "protected_chain": {
+    "stages_recovered": 5,
+    "all_future_messages_match": true,
+    "total_toy_hash_evaluations": 1280000,
+    "theoretical_sequential_depth": 5000,
+    "theoretical_total_work_if_one_chain_per_key_bit": 1280000,
+    "stage_wall_seconds": [
+      0.21654545100000178,
+      0.23411690200009616,
+      0.20182866499999363,
+      0.1934987080001065,
+      0.19948463099990477
+    ],
+    "total_wall_seconds": 1.0454743570001028
+  },
+  "all_challenges_public_control": {
+    "stages": 5,
+    "keys_recovered": 5,
+    "parallel_depth_units": 1000,
+    "total_work_units": 1280000,
+    "single_process_wall_seconds": 1.0334329790000538,
+    "interpretation": "All independent challenges are available at once; enough parallel workers reduce depth to one stage delay."
+  },
+  "reused_challenge_control": {
+    "all_stage_keys_identical": true,
+    "sequential_depth_units": 1000,
+    "interpretation": "Challenge reuse collapses the whole chain to one delayed evaluation."
+  },
+  "predictable_next_challenge_control": {
+    "stages": 5,
+    "keys_recovered": 5,
+    "parallel_depth_units": 1000,
+    "total_work_units": 1280000,
+    "single_process_wall_seconds": 1.0098365339999873,
+    "interpretation": "All independent challenges are available at once; enough parallel workers reduce depth to one stage delay."
+  },
+  "authenticated_tampering_rejected": true,
+  "limitations": [
+    "SHA-256 iteration is only a toy sequential-function stand-in; it is not the lattice SIS-Seq candidate.",
+    "No PaperCraft proof system, lattice TLP, reusable garbling, FHE, or lattice parameter set is implemented.",
+    "The simulation models one 256-bit stage key as 256 independent one-bit delayed challenges evaluated in parallel.",
+    "Wall-clock timings are local Python measurements and are not a cryptographic delay guarantee.",
+    "The experiment tests the dependency structure, not multi-instance security or a formal reduction.",
+    "This does not test the Speedster's identity concealment, route observability, or physical interception problem."
+  ]
+}

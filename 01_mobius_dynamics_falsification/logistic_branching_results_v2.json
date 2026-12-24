@@ -1,0 +1,5891 @@
+{
+  "title": "Independent v2 logistic-map-driven multi-route branching/pruning prototype",
+  "date": "2026-12-14",
+  "scope_note": "Clean-room model based on the user-shared Stage 9I specification; not a run of the user's Windows implementation.",
+  "model": {
+    "graphs": {
+      "mobius": "2xN Mobius ladder: forward, backward with side flip at seam, and transverse rung",
+      "simple_cycle": "2N-cycle with forward/backward routes (out-degree 2)",
+      "circulant3": "2N-vertex directed circulant control with +1,+2,+4 routes (out-degree 3)"
+    },
+    "initial_population": 2,
+    "branching": "every particle creates one child per outgoing edge (degree 3)",
+    "route_offset": "(1 + 17*destination + 29*source + 13*edge_id) mod (Q+1)",
+    "logistic_fixed_point": "floor(a*X*(Q-X)/(b*Q)), Q=2^p",
+    "edge_cost": "1 + ((3*source + 5*destination + 7*edge_id) mod 5)",
+    "decay": "integer accumulated edge cost",
+    "pruning": "keep iff X/Q >= theta and accumulated_decay < D",
+    "population_semantics": "multiset; aggregation key is (vertex, X, decay), multiplicities preserved"
+  },
+  "logistic_diagnostics": [
+    {
+      "r": 2.8,
+      "a": 14,
+      "b": 5,
+      "lyapunov_estimate_double": -0.22314355131413605,
+      "known_mathematical_regime": "stable fixed point for the standard logistic map",
+      "fixed_point_graph_p8": {
+        "p": 8,
+        "Q": 256,
+        "domain_size": 257,
+        "distinct_images": 106,
+        "max_indegree": 12,
+        "indegree_histogram": {
+          "0": 151,
+          "2": 93,
+          "4": 9,
+          "6": 1,
+          "8": 1,
+          "9": 1,
+          "12": 1
+        },
+        "cycle_count": 2,
+        "cycle_lengths": [
+          1,
+          2
+        ],
+        "max_cycle_length": 2,
+        "max_transient_length": 17,
+        "periodic_fraction": 0.011673151750972763
+      },
+      "fixed_point_graph_p12": {
+        "p": 12,
+        "Q": 4096,
+        "domain_size": 4097,
+        "distinct_images": 1684,
+        "max_indegree": 48,
+        "indegree_histogram": {
+          "0": 2413,
+          "2": 1501,
+          "4": 121,
+          "6": 31,
+          "8": 12,
+          "10": 6,
+          "12": 3,
+          "14": 3,
+          "16": 1,
+          "18": 1,
+          "20": 1,
+          "24": 1,
+          "30": 1,
+          "35": 1,
+          "48": 1
+        },
+        "cycle_count": 3,
+        "cycle_lengths": [
+          1,
+          1,
+          2
+        ],
+        "max_cycle_length": 2,
+        "max_transient_length": 30,
+        "periodic_fraction": 0.000976324139614352
+      }
+    },
+    {
+      "r": 3.2,
+      "a": 16,
+      "b": 5,
+      "lyapunov_estimate_double": -0.9162907318745688,
+      "known_mathematical_regime": "stable period-2 regime for the standard logistic map",
+      "fixed_point_graph_p8": {
+        "p": 8,
+        "Q": 256,
+        "domain_size": 257,
+        "distinct_images": 109,
+        "max_indegree": 17,
+        "indegree_histogram": {
+          "0": 148,
+          "2": 99,
+          "4": 7,
+          "6": 1,
+          "8": 1,
+          "17": 1
+        },
+        "cycle_count": 3,
+        "cycle_lengths": [
+          1,
+          1,
+          2
+        ],
+        "max_cycle_length": 2,
+        "max_transient_length": 23,
+        "periodic_fraction": 0.01556420233463035
+      },
+      "fixed_point_graph_p12": {
+        "p": 12,
+        "Q": 4096,
+        "domain_size": 4097,
+        "distinct_images": 1729,
+        "max_indegree": 65,
+        "indegree_histogram": {
+          "0": 2368,
+          "2": 1569,
+          "4": 107,
+          "6": 26,
+          "8": 11,
+          "10": 5,
+          "12": 3,
+          "14": 2,
+          "16": 1,
+          "18": 1,
+          "20": 1,
+          "22": 1,
+          "32": 1,
+          "65": 1
+        },
+        "cycle_count": 3,
+        "cycle_lengths": [
+          1,
+          1,
+          2
+        ],
+        "max_cycle_length": 2,
+        "max_transient_length": 45,
+        "periodic_fraction": 0.000976324139614352
+      }
+    },
+    {
+      "r": 4.0,
+      "a": 4,
+      "b": 1,
+      "lyapunov_estimate_double": 0.6931213814046175,
+      "known_mathematical_regime": "chaotic reference case; typical Lyapunov exponent ln(2)",
+      "fixed_point_graph_p8": {
+        "p": 8,
+        "Q": 256,
+        "domain_size": 257,
+        "distinct_images": 113,
+        "max_indegree": 16,
+        "indegree_histogram": {
+          "0": 144,
+          "1": 1,
+          "2": 104,
+          "4": 5,
+          "6": 2,
+          "16": 1
+        },
+        "cycle_count": 3,
+        "cycle_lengths": [
+          1,
+          1,
+          4
+        ],
+        "max_cycle_length": 4,
+        "max_transient_length": 26,
+        "periodic_fraction": 0.023346303501945526
+      },
+      "fixed_point_graph_p12": {
+        "p": 12,
+        "Q": 4096,
+        "domain_size": 4097,
+        "distinct_images": 1793,
+        "max_indegree": 64,
+        "indegree_histogram": {
+          "0": 2304,
+          "1": 1,
+          "2": 1664,
+          "4": 85,
+          "6": 22,
+          "8": 8,
+          "10": 4,
+          "12": 3,
+          "14": 2,
+          "18": 1,
+          "20": 1,
+          "26": 1,
+          "64": 1
+        },
+        "cycle_count": 5,
+        "cycle_lengths": [
+          1,
+          1,
+          3,
+          8,
+          9
+        ],
+        "max_cycle_length": 9,
+        "max_transient_length": 115,
+        "periodic_fraction": 0.005369782767878936
+      }
+    }
+  ],
+  "sampled_large_precision_cycles_r4": [
+    {
+      "p": 16,
+      "samples": 250,
+      "step_cap": 100000,
+      "capped_without_cycle": 0,
+      "transient_min": 1,
+      "transient_median": 45.0,
+      "transient_max": 178,
+      "period_min": 18,
+      "period_median": 79.0,
+      "period_max": 119
+    },
+    {
+      "p": 24,
+      "samples": 250,
+      "step_cap": 100000,
+      "capped_without_cycle": 0,
+      "transient_min": 12,
+      "transient_median": 634.5,
+      "transient_max": 3655,
+      "period_min": 8,
+      "period_median": 272.0,
+      "period_max": 993
+    },
+    {
+      "p": 32,
+      "samples": 250,
+      "step_cap": 100000,
+      "capped_without_cycle": 0,
+      "transient_min": 19,
+      "transient_median": 18769.0,
+      "transient_max": 45816,
+      "period_min": 1046,
+      "period_median": 18675.0,
+      "period_max": 18675
+    }
+  ],
+  "exact_rational_growth_r4_x0_1_3": [
+    {
+      "t": 0,
+      "numerator_bits": 1,
+      "denominator_bits": 2,
+      "value_decimal": "0.33333333333333333333333333333333333333333333333333333333333333333333333333333333"
+    },
+    {
+      "t": 1,
+      "numerator_bits": 4,
+      "denominator_bits": 4,
+      "value_decimal": "0.88888888888888888888888888888888888888888888888888888888888888888888888888888889"
+    },
+    {
+      "t": 2,
+      "numerator_bits": 6,
+      "denominator_bits": 7,
+      "value_decimal": "0.39506172839506172839506172839506172839506172839506172839506172839506172839506173"
+    },
+    {
+      "t": 3,
+      "numerator_bits": 13,
+      "denominator_bits": 13,
+      "value_decimal": "0.95595183661027282426459381191891479957323578722755677488187776253619875019051974"
+    },
+    {
+      "t": 4,
+      "numerator_bits": 23,
+      "denominator_bits": 26,
+      "value_decimal": "0.16843169076687629703549313314712170527460151959077208226847289948054347739982332"
+    },
+    {
+      "t": 5,
+      "numerator_bits": 50,
+      "denominator_bits": 51,
+      "value_decimal": "0.56024982524915061994453472557408942531836144779626203724218915521797669040288055"
+    },
+    {
+      "t": 6,
+      "numerator_bits": 102,
+      "denominator_bits": 102,
+      "value_decimal": "0.98547983422978724974929805894692076080292575117155471747651077312079291343047846"
+    },
+    {
+      "t": 7,
+      "numerator_bits": 199,
+      "denominator_bits": 203,
+      "value_decimal": "0.057237322224873168879945173218028430456522803121643209014178525546984994191458028"
+    },
+    {
+      "t": 8,
+      "numerator_bits": 404,
+      "denominator_bits": 406,
+      "value_decimal": "0.21584484467759683550677451476907179675254589658021206800540480759666668134744774"
+    },
+    {
+      "t": 9,
+      "numerator_bits": 811,
+      "denominator_bits": 812,
+      "value_decimal": "0.67702339081480373015172092445305984389460770290326051724844361403430304062472333"
+    },
+    {
+      "t": 10,
+      "numerator_bits": 1623,
+      "denominator_bits": 1624,
+      "value_decimal": "0.87465087641771704937555670627844980308795801227969881380481032181705269950174532"
+    },
+    {
+      "t": 11,
+      "numerator_bits": 3245,
+      "denominator_bits": 3247,
+      "value_decimal": "0.43854688319774602755254928268474753361403025433840212154924866422496745503426294"
+    },
+    {
+      "t": 12,
+      "numerator_bits": 6492,
+      "denominator_bits": 6493,
+      "value_decimal": "0.98489405774115412198336231208548059418704288714767702905002233443012325861163518"
+    },
+    {
+      "t": 13,
+      "numerator_bits": 12980,
+      "denominator_bits": 12985,
+      "value_decimal": "0.059511011069273169236478765804054662945051140445305439283450629761010063892367556"
+    },
+    {
+      "t": 14,
+      "numerator_bits": 25966,
+      "denominator_bits": 25969,
+      "value_decimal": "0.22387780252314406223522437984770317235987629214811656697175013061241313763700157"
+    },
+    {
+      "t": 15,
+      "numerator_bits": 51936,
+      "denominator_bits": 51937,
+      "value_decimal": "0.69502612824220868958559275088598836496766604320022404469285795139622269711154103"
+    },
+    {
+      "t": 16,
+      "numerator_bits": 103872,
+      "denominator_bits": 103873,
+      "value_decimal": "0.84785923721141428058268317243561685260677584883518434092641938692456687645113877"
+    },
+    {
+      "t": 17,
+      "numerator_bits": 207744,
+      "denominator_bits": 207745,
+      "value_decimal": "0.51597580434677204114604733765328117191611095379696316527723921110707558270800062"
+    },
+    {
+      "t": 18,
+      "numerator_bits": 415489,
+      "denominator_bits": 415489,
+      "value_decimal": "0.99897909470189463822276310478905108935414825767887379409365013830887999071017950"
+    }
+  ],
+  "r4_math_facts": {
+    "identity": "If x=sin(pi*u)^2, then 4x(1-x)=sin(2*pi*u)^2.",
+    "inverse": "x_prev=(1 \u00b1 sqrt(1-y))/2; at most two real predecessors in [0,1].",
+    "meaning": "The r=4 real logistic map has an explicit two-branch inverse; chaos alone is not one-wayness."
+  },
+  "threshold_sweep": [
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 1.475,
+      "median_final_particles": 2.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 6,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 104.25,
+      "mean_final_unique_states": 1.475,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 13.575,
+          "mean_pruned": 4.425
+        },
+        {
+          "generation": 3,
+          "mean_generated": 40.725,
+          "mean_survivors": 15.5375,
+          "mean_pruned": 25.1875
+        },
+        {
+          "generation": 4,
+          "mean_generated": 46.6125,
+          "mean_survivors": 11.2875,
+          "mean_pruned": 35.325
+        },
+        {
+          "generation": 5,
+          "mean_generated": 33.8625,
+          "mean_survivors": 3.4625,
+          "mean_pruned": 30.4
+        },
+        {
+          "generation": 6,
+          "mean_generated": 10.3875,
+          "mean_survivors": 1.475,
+          "mean_pruned": 8.9125
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 49.2375,
+      "median_final_particles": 48.0,
+      "max_final_particles": 66,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 375.1625,
+      "mean_final_unique_states": 48.2875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 18.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 54.0,
+          "mean_survivors": 44.1125,
+          "mean_pruned": 9.8875
+        },
+        {
+          "generation": 4,
+          "mean_generated": 132.3375,
+          "mean_survivors": 71.225,
+          "mean_pruned": 61.1125
+        },
+        {
+          "generation": 5,
+          "mean_generated": 213.675,
+          "mean_survivors": 69.8625,
+          "mean_pruned": 143.8125
+        },
+        {
+          "generation": 6,
+          "mean_generated": 209.5875,
+          "mean_survivors": 49.2375,
+          "mean_pruned": 160.35
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 367.7875,
+      "median_final_particles": 371.0,
+      "max_final_particles": 432,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 636.0875,
+      "mean_final_unique_states": 347.7375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 18.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 54.0,
+          "mean_survivors": 54.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 162.0,
+          "mean_survivors": 144.2125,
+          "mean_pruned": 17.7875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 432.6375,
+          "mean_survivors": 276.725,
+          "mean_pruned": 155.9125
+        },
+        {
+          "generation": 6,
+          "mean_generated": 830.175,
+          "mean_survivors": 367.7875,
+          "mean_pruned": 462.3875
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 1369,
+      "median_final_particles": 1364.0,
+      "max_final_particles": 1423,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 84.4,
+      "mean_final_unique_states": 1264.075,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 18.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 54.0,
+          "mean_survivors": 54.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 162.0,
+          "mean_survivors": 162.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 5,
+          "mean_generated": 486.0,
+          "mean_survivors": 483.7,
+          "mean_pruned": 2.3
+        },
+        {
+          "generation": 6,
+          "mean_generated": 1451.1,
+          "mean_survivors": 1369.0,
+          "mean_pruned": 82.1
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.6375,
+      "median_final_particles": 1.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 37,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 72.8875,
+      "mean_final_unique_states": 0.6375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.3,
+          "mean_pruned": 0.7
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.9,
+          "mean_survivors": 10.4,
+          "mean_pruned": 5.5
+        },
+        {
+          "generation": 3,
+          "mean_generated": 31.2,
+          "mean_survivors": 10.1,
+          "mean_pruned": 21.1
+        },
+        {
+          "generation": 4,
+          "mean_generated": 30.3,
+          "mean_survivors": 6.1875,
+          "mean_pruned": 24.1125
+        },
+        {
+          "generation": 5,
+          "mean_generated": 18.5625,
+          "mean_survivors": 1.775,
+          "mean_pruned": 16.7875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 6.264705882352941,
+          "mean_survivors": 0.75,
+          "mean_pruned": 5.514705882352941
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 20.0125,
+      "median_final_particles": 19.0,
+      "max_final_particles": 43,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 218.7375,
+      "mean_final_unique_states": 19.75,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.1875,
+          "mean_pruned": 0.8125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.5625,
+          "mean_survivors": 13.425,
+          "mean_pruned": 2.1375
+        },
+        {
+          "generation": 3,
+          "mean_generated": 40.275,
+          "mean_survivors": 28.0125,
+          "mean_pruned": 12.2625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 84.0375,
+          "mean_survivors": 37.875,
+          "mean_pruned": 46.1625
+        },
+        {
+          "generation": 5,
+          "mean_generated": 113.625,
+          "mean_survivors": 31.875,
+          "mean_pruned": 81.75
+        },
+        {
+          "generation": 6,
+          "mean_generated": 95.625,
+          "mean_survivors": 20.0125,
+          "mean_pruned": 75.6125
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 151.7875,
+      "median_final_particles": 144.0,
+      "max_final_particles": 253,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 392.0625,
+      "mean_final_unique_states": 146.7125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.3,
+          "mean_pruned": 0.7
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.9,
+          "mean_survivors": 13.8625,
+          "mean_pruned": 2.0375
+        },
+        {
+          "generation": 3,
+          "mean_generated": 41.5875,
+          "mean_survivors": 35.5125,
+          "mean_pruned": 6.075
+        },
+        {
+          "generation": 4,
+          "mean_generated": 106.5375,
+          "mean_survivors": 80.9,
+          "mean_pruned": 25.6375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 242.7,
+          "mean_survivors": 133.35,
+          "mean_pruned": 109.35
+        },
+        {
+          "generation": 6,
+          "mean_generated": 400.05,
+          "mean_survivors": 151.7875,
+          "mean_pruned": 248.2625
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 513.175,
+      "median_final_particles": 520.0,
+      "max_final_particles": 803,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 179.525,
+      "mean_final_unique_states": 490.725,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.9625,
+          "mean_pruned": 1.0375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 14.8875,
+          "mean_survivors": 12.6875,
+          "mean_pruned": 2.2
+        },
+        {
+          "generation": 3,
+          "mean_generated": 38.0625,
+          "mean_survivors": 32.05,
+          "mean_pruned": 6.0125
+        },
+        {
+          "generation": 4,
+          "mean_generated": 96.15,
+          "mean_survivors": 82.3625,
+          "mean_pruned": 13.7875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 247.0875,
+          "mean_survivors": 211.2875,
+          "mean_pruned": 35.8
+        },
+        {
+          "generation": 6,
+          "mean_generated": 633.8625,
+          "mean_survivors": 513.175,
+          "mean_pruned": 120.6875
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.375,
+      "median_final_particles": 0.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 53,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 79,
+      "mean_total_pruned": 48.2,
+      "mean_final_unique_states": 0.375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.375,
+          "mean_pruned": 1.625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 13.291139240506329,
+          "mean_survivors": 7.215189873417722,
+          "mean_pruned": 6.075949367088608
+        },
+        {
+          "generation": 3,
+          "mean_generated": 21.645569620253166,
+          "mean_survivors": 5.949367088607595,
+          "mean_pruned": 15.69620253164557
+        },
+        {
+          "generation": 4,
+          "mean_generated": 17.848101265822784,
+          "mean_survivors": 2.9367088607594938,
+          "mean_pruned": 14.91139240506329
+        },
+        {
+          "generation": 5,
+          "mean_generated": 9.28,
+          "mean_survivors": 1.08,
+          "mean_pruned": 8.2
+        },
+        {
+          "generation": 6,
+          "mean_generated": 4.959183673469388,
+          "mean_survivors": 0.6122448979591837,
+          "mean_pruned": 4.346938775510204
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 8.175,
+      "median_final_particles": 7.0,
+      "max_final_particles": 25,
+      "empty_population_trials": 3,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 119.225,
+      "mean_final_unique_states": 8.125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.2625,
+          "mean_pruned": 1.7375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.7875,
+          "mean_survivors": 9.325,
+          "mean_pruned": 3.4625
+        },
+        {
+          "generation": 3,
+          "mean_generated": 27.975,
+          "mean_survivors": 15.75,
+          "mean_pruned": 12.225
+        },
+        {
+          "generation": 4,
+          "mean_generated": 47.848101265822784,
+          "mean_survivors": 18.620253164556964,
+          "mean_pruned": 29.227848101265824
+        },
+        {
+          "generation": 5,
+          "mean_generated": 56.57692307692308,
+          "mean_survivors": 13.307692307692308,
+          "mean_pruned": 43.26923076923077
+        },
+        {
+          "generation": 6,
+          "mean_generated": 39.92307692307692,
+          "mean_survivors": 8.384615384615385,
+          "mean_pruned": 31.53846153846154
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 54.0875,
+      "median_final_particles": 57.5,
+      "max_final_particles": 105,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 202.6875,
+      "mean_final_unique_states": 52.7125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.4875,
+          "mean_pruned": 1.5125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 13.4625,
+          "mean_survivors": 9.675,
+          "mean_pruned": 3.7875
+        },
+        {
+          "generation": 3,
+          "mean_generated": 29.025,
+          "mean_survivors": 20.4375,
+          "mean_pruned": 8.5875
+        },
+        {
+          "generation": 4,
+          "mean_generated": 61.3125,
+          "mean_survivors": 37.8125,
+          "mean_pruned": 23.5
+        },
+        {
+          "generation": 5,
+          "mean_generated": 113.4375,
+          "mean_survivors": 52.975,
+          "mean_pruned": 60.4625
+        },
+        {
+          "generation": 6,
+          "mean_generated": 158.925,
+          "mean_survivors": 54.0875,
+          "mean_pruned": 104.8375
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 163.3625,
+      "median_final_particles": 158.5,
+      "max_final_particles": 348,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 146.1625,
+      "mean_final_unique_states": 158.575,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.2,
+          "mean_pruned": 1.8
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.6,
+          "mean_survivors": 8.7875,
+          "mean_pruned": 3.8125
+        },
+        {
+          "generation": 3,
+          "mean_generated": 26.3625,
+          "mean_survivors": 18.2,
+          "mean_pruned": 8.1625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 54.6,
+          "mean_survivors": 38.4375,
+          "mean_pruned": 16.1625
+        },
+        {
+          "generation": 5,
+          "mean_generated": 115.3125,
+          "mean_survivors": 82.1375,
+          "mean_pruned": 33.175
+        },
+        {
+          "generation": 6,
+          "mean_generated": 246.4125,
+          "mean_survivors": 163.3625,
+          "mean_pruned": 83.05
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.075,
+      "median_final_particles": 0.0,
+      "max_final_particles": 1,
+      "empty_population_trials": 74,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 75,
+      "mean_total_pruned": 22.475,
+      "mean_final_unique_states": 0.075,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.05,
+          "mean_pruned": 2.95
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.76,
+          "mean_survivors": 3.2133333333333334,
+          "mean_pruned": 6.546666666666667
+        },
+        {
+          "generation": 3,
+          "mean_generated": 9.904109589041095,
+          "mean_survivors": 1.5342465753424657,
+          "mean_pruned": 8.36986301369863
+        },
+        {
+          "generation": 4,
+          "mean_generated": 6.461538461538462,
+          "mean_survivors": 0.8846153846153846,
+          "mean_pruned": 5.576923076923077
+        },
+        {
+          "generation": 5,
+          "mean_generated": 4.6,
+          "mean_survivors": 0.6333333333333333,
+          "mean_pruned": 3.966666666666667
+        },
+        {
+          "generation": 6,
+          "mean_generated": 3.8,
+          "mean_survivors": 0.4,
+          "mean_pruned": 3.4
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 2.15,
+      "median_final_particles": 1.0,
+      "max_final_particles": 8,
+      "empty_population_trials": 36,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 75,
+      "mean_total_pruned": 48.575,
+      "mean_final_unique_states": 2.1125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.2625,
+          "mean_pruned": 2.7375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 10.44,
+          "mean_survivors": 5.346666666666667,
+          "mean_pruned": 5.093333333333334
+        },
+        {
+          "generation": 3,
+          "mean_generated": 16.708333333333332,
+          "mean_survivors": 6.277777777777778,
+          "mean_pruned": 10.430555555555555
+        },
+        {
+          "generation": 4,
+          "mean_generated": 19.941176470588236,
+          "mean_survivors": 5.955882352941177,
+          "mean_pruned": 13.985294117647058
+        },
+        {
+          "generation": 5,
+          "mean_generated": 19.918032786885245,
+          "mean_survivors": 4.426229508196721,
+          "mean_pruned": 15.491803278688524
+        },
+        {
+          "generation": 6,
+          "mean_generated": 16.2,
+          "mean_survivors": 3.44,
+          "mean_pruned": 12.76
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 7.9,
+      "median_final_particles": 6.5,
+      "max_final_particles": 35,
+      "empty_population_trials": 24,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 75,
+      "mean_total_pruned": 58.75,
+      "mean_final_unique_states": 7.7875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 2.875,
+          "mean_pruned": 3.125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.2,
+          "mean_survivors": 4.333333333333333,
+          "mean_pruned": 4.866666666666666
+        },
+        {
+          "generation": 3,
+          "mean_generated": 13.928571428571429,
+          "mean_survivors": 7.071428571428571,
+          "mean_pruned": 6.857142857142857
+        },
+        {
+          "generation": 4,
+          "mean_generated": 22.16417910447761,
+          "mean_survivors": 10.328358208955224,
+          "mean_pruned": 11.835820895522389
+        },
+        {
+          "generation": 5,
+          "mean_generated": 30.98507462686567,
+          "mean_survivors": 10.208955223880597,
+          "mean_pruned": 20.776119402985074
+        },
+        {
+          "generation": 6,
+          "mean_generated": 34.2,
+          "mean_survivors": 10.533333333333333,
+          "mean_pruned": 23.666666666666668
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 31.175,
+      "median_final_particles": 27.0,
+      "max_final_particles": 95,
+      "empty_population_trials": 7,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 78,
+      "mean_total_pruned": 75.25,
+      "mean_final_unique_states": 30.6875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.075,
+          "mean_pruned": 2.925
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.461538461538462,
+          "mean_survivors": 4.846153846153846,
+          "mean_pruned": 4.615384615384615
+        },
+        {
+          "generation": 3,
+          "mean_generated": 15.324324324324325,
+          "mean_survivors": 8.35135135135135,
+          "mean_pruned": 6.972972972972973
+        },
+        {
+          "generation": 4,
+          "mean_generated": 25.054054054054053,
+          "mean_survivors": 14.0,
+          "mean_pruned": 11.054054054054054
+        },
+        {
+          "generation": 5,
+          "mean_generated": 42.57534246575342,
+          "mean_survivors": 23.82191780821918,
+          "mean_pruned": 18.753424657534246
+        },
+        {
+          "generation": 6,
+          "mean_generated": 71.46575342465754,
+          "mean_survivors": 34.16438356164384,
+          "mean_pruned": 37.3013698630137
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.8625,
+      "median_final_particles": 1.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 24,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 21.825,
+      "mean_final_unique_states": 0.8625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 4.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 8.0,
+          "mean_survivors": 5.6375,
+          "mean_pruned": 2.3625
+        },
+        {
+          "generation": 3,
+          "mean_generated": 11.275,
+          "mean_survivors": 4.975,
+          "mean_pruned": 6.3
+        },
+        {
+          "generation": 4,
+          "mean_generated": 9.95,
+          "mean_survivors": 2.4375,
+          "mean_pruned": 7.5125
+        },
+        {
+          "generation": 5,
+          "mean_generated": 5.2,
+          "mean_survivors": 1.7466666666666666,
+          "mean_pruned": 3.453333333333333
+        },
+        {
+          "generation": 6,
+          "mean_generated": 3.8529411764705883,
+          "mean_survivors": 1.0147058823529411,
+          "mean_pruned": 2.838235294117647
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 7.025,
+      "median_final_particles": 7.0,
+      "max_final_particles": 12,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 49.9125,
+      "mean_final_unique_states": 6.9375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 4.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 8.0,
+          "mean_survivors": 8.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 16.0,
+          "mean_survivors": 13.2,
+          "mean_pruned": 2.8
+        },
+        {
+          "generation": 4,
+          "mean_generated": 26.4,
+          "mean_survivors": 14.475,
+          "mean_pruned": 11.925
+        },
+        {
+          "generation": 5,
+          "mean_generated": 28.95,
+          "mean_survivors": 13.2625,
+          "mean_pruned": 15.6875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 26.525,
+          "mean_survivors": 7.025,
+          "mean_pruned": 19.5
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 34.4,
+      "median_final_particles": 34.0,
+      "max_final_particles": 56,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 62.4875,
+      "mean_final_unique_states": 33.9875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 4.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 8.0,
+          "mean_survivors": 8.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 16.0,
+          "mean_survivors": 16.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 32.0,
+          "mean_survivors": 26.8125,
+          "mean_pruned": 5.1875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 53.625,
+          "mean_survivors": 38.075,
+          "mean_pruned": 15.55
+        },
+        {
+          "generation": 6,
+          "mean_generated": 76.15,
+          "mean_survivors": 34.4,
+          "mean_pruned": 41.75
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 116,
+      "median_final_particles": 116.0,
+      "max_final_particles": 123,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 11.2625,
+      "mean_final_unique_states": 114.0375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 4.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 8.0,
+          "mean_survivors": 8.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 16.0,
+          "mean_survivors": 16.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 32.0,
+          "mean_survivors": 32.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 5,
+          "mean_generated": 64.0,
+          "mean_survivors": 63.2625,
+          "mean_pruned": 0.7375
+        },
+        {
+          "generation": 6,
+          "mean_generated": 126.525,
+          "mean_survivors": 116.0,
+          "mean_pruned": 10.525
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.3875,
+      "median_final_particles": 0.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 54,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 15.6875,
+      "mean_final_unique_states": 0.375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 3.25,
+          "mean_pruned": 0.75
+        },
+        {
+          "generation": 2,
+          "mean_generated": 6.5,
+          "mean_survivors": 3.7375,
+          "mean_pruned": 2.7625
+        },
+        {
+          "generation": 3,
+          "mean_generated": 7.666666666666667,
+          "mean_survivors": 2.9615384615384617,
+          "mean_pruned": 4.705128205128205
+        },
+        {
+          "generation": 4,
+          "mean_generated": 6.328767123287672,
+          "mean_survivors": 1.5068493150684932,
+          "mean_pruned": 4.821917808219178
+        },
+        {
+          "generation": 5,
+          "mean_generated": 4.0,
+          "mean_survivors": 1.2,
+          "mean_pruned": 2.8
+        },
+        {
+          "generation": 6,
+          "mean_generated": 3.142857142857143,
+          "mean_survivors": 0.7380952380952381,
+          "mean_pruned": 2.4047619047619047
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 3.2375,
+      "median_final_particles": 2.0,
+      "max_final_particles": 11,
+      "empty_population_trials": 10,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 33.15,
+      "mean_final_unique_states": 3.2125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 3.5625,
+          "mean_pruned": 0.4375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 7.125,
+          "mean_survivors": 6.025,
+          "mean_pruned": 1.1
+        },
+        {
+          "generation": 3,
+          "mean_generated": 12.05,
+          "mean_survivors": 8.5375,
+          "mean_pruned": 3.5125
+        },
+        {
+          "generation": 4,
+          "mean_generated": 17.075,
+          "mean_survivors": 7.8375,
+          "mean_pruned": 9.2375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 15.675,
+          "mean_survivors": 6.425,
+          "mean_pruned": 9.25
+        },
+        {
+          "generation": 6,
+          "mean_generated": 13.012658227848101,
+          "mean_survivors": 3.278481012658228,
+          "mean_pruned": 9.734177215189874
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 13.4875,
+      "median_final_particles": 12.5,
+      "max_final_particles": 30,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 40.5375,
+      "mean_final_unique_states": 13.35,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 3.4375,
+          "mean_pruned": 0.5625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 6.875,
+          "mean_survivors": 5.7,
+          "mean_pruned": 1.175
+        },
+        {
+          "generation": 3,
+          "mean_generated": 11.4,
+          "mean_survivors": 9.8375,
+          "mean_pruned": 1.5625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 19.675,
+          "mean_survivors": 13.9875,
+          "mean_pruned": 5.6875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 27.975,
+          "mean_survivors": 17.0625,
+          "mean_pruned": 10.9125
+        },
+        {
+          "generation": 6,
+          "mean_generated": 34.125,
+          "mean_survivors": 13.4875,
+          "mean_pruned": 20.6375
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 48.2875,
+      "median_final_particles": 47.0,
+      "max_final_particles": 82,
+      "empty_population_trials": 1,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 21.3375,
+      "mean_final_unique_states": 47.0625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 3.3875,
+          "mean_pruned": 0.6125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 6.775,
+          "mean_survivors": 5.6,
+          "mean_pruned": 1.175
+        },
+        {
+          "generation": 3,
+          "mean_generated": 11.2,
+          "mean_survivors": 9.7375,
+          "mean_pruned": 1.4625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 19.475,
+          "mean_survivors": 17.025,
+          "mean_pruned": 2.45
+        },
+        {
+          "generation": 5,
+          "mean_generated": 34.05,
+          "mean_survivors": 29.875,
+          "mean_pruned": 4.175
+        },
+        {
+          "generation": 6,
+          "mean_generated": 59.75,
+          "mean_survivors": 48.2875,
+          "mean_pruned": 11.4625
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.2,
+      "median_final_particles": 0.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 66,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 73,
+      "mean_total_pruned": 11.05,
+      "mean_final_unique_states": 0.1875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.375,
+          "mean_pruned": 1.625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 5.205479452054795,
+          "mean_survivors": 2.4657534246575343,
+          "mean_pruned": 2.73972602739726
+        },
+        {
+          "generation": 3,
+          "mean_generated": 5.454545454545454,
+          "mean_survivors": 1.8636363636363635,
+          "mean_pruned": 3.590909090909091
+        },
+        {
+          "generation": 4,
+          "mean_generated": 4.392857142857143,
+          "mean_survivors": 0.9464285714285714,
+          "mean_pruned": 3.4464285714285716
+        },
+        {
+          "generation": 5,
+          "mean_generated": 3.3125,
+          "mean_survivors": 1.0625,
+          "mean_pruned": 2.25
+        },
+        {
+          "generation": 6,
+          "mean_generated": 3.238095238095238,
+          "mean_survivors": 0.7619047619047619,
+          "mean_pruned": 2.4761904761904763
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 1.7,
+      "median_final_particles": 1.0,
+      "max_final_particles": 10,
+      "empty_population_trials": 31,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 76,
+      "mean_total_pruned": 21.7,
+      "mean_final_unique_states": 1.7,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.975,
+          "mean_pruned": 1.025
+        },
+        {
+          "generation": 2,
+          "mean_generated": 6.2631578947368425,
+          "mean_survivors": 4.315789473684211,
+          "mean_pruned": 1.9473684210526316
+        },
+        {
+          "generation": 3,
+          "mean_generated": 8.746666666666666,
+          "mean_survivors": 5.253333333333333,
+          "mean_pruned": 3.493333333333333
+        },
+        {
+          "generation": 4,
+          "mean_generated": 10.506666666666666,
+          "mean_survivors": 4.346666666666667,
+          "mean_pruned": 6.16
+        },
+        {
+          "generation": 5,
+          "mean_generated": 8.81081081081081,
+          "mean_survivors": 3.5945945945945947,
+          "mean_pruned": 5.216216216216216
+        },
+        {
+          "generation": 6,
+          "mean_generated": 8.444444444444445,
+          "mean_survivors": 2.1587301587301586,
+          "mean_pruned": 6.285714285714286
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 6.375,
+      "median_final_particles": 5.0,
+      "max_final_particles": 25,
+      "empty_population_trials": 13,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 78,
+      "mean_total_pruned": 25.1125,
+      "mean_final_unique_states": 6.3125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.8,
+          "mean_pruned": 1.2
+        },
+        {
+          "generation": 2,
+          "mean_generated": 5.743589743589744,
+          "mean_survivors": 3.8461538461538463,
+          "mean_pruned": 1.8974358974358974
+        },
+        {
+          "generation": 3,
+          "mean_generated": 7.894736842105263,
+          "mean_survivors": 5.9605263157894735,
+          "mean_pruned": 1.9342105263157894
+        },
+        {
+          "generation": 4,
+          "mean_generated": 11.921052631578947,
+          "mean_survivors": 7.552631578947368,
+          "mean_pruned": 4.368421052631579
+        },
+        {
+          "generation": 5,
+          "mean_generated": 15.513513513513514,
+          "mean_survivors": 8.756756756756756,
+          "mean_pruned": 6.756756756756757
+        },
+        {
+          "generation": 6,
+          "mean_generated": 18.0,
+          "mean_survivors": 7.083333333333333,
+          "mean_pruned": 10.916666666666666
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 21.1625,
+      "median_final_particles": 21.5,
+      "max_final_particles": 50,
+      "empty_population_trials": 12,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 74,
+      "mean_total_pruned": 18.6125,
+      "mean_final_unique_states": 20.525,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.7125,
+          "mean_pruned": 1.2875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 5.864864864864865,
+          "mean_survivors": 3.945945945945946,
+          "mean_pruned": 1.9189189189189189
+        },
+        {
+          "generation": 3,
+          "mean_generated": 8.225352112676056,
+          "mean_survivors": 6.394366197183099,
+          "mean_pruned": 1.8309859154929577
+        },
+        {
+          "generation": 4,
+          "mean_generated": 12.788732394366198,
+          "mean_survivors": 10.309859154929578,
+          "mean_pruned": 2.4788732394366195
+        },
+        {
+          "generation": 5,
+          "mean_generated": 20.619718309859156,
+          "mean_survivors": 16.43661971830986,
+          "mean_pruned": 4.183098591549296
+        },
+        {
+          "generation": 6,
+          "mean_generated": 32.87323943661972,
+          "mean_survivors": 23.845070422535212,
+          "mean_pruned": 9.028169014084508
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.05,
+      "median_final_particles": 0.0,
+      "max_final_particles": 1,
+      "empty_population_trials": 76,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 69,
+      "mean_total_pruned": 8.4625,
+      "mean_final_unique_states": 0.05,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.1125,
+          "mean_pruned": 1.8875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 4.828571428571428,
+          "mean_survivors": 1.542857142857143,
+          "mean_pruned": 3.2857142857142856
+        },
+        {
+          "generation": 3,
+          "mean_generated": 3.9272727272727272,
+          "mean_survivors": 0.9272727272727272,
+          "mean_pruned": 3.0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 2.8333333333333335,
+          "mean_survivors": 0.5833333333333334,
+          "mean_pruned": 2.25
+        },
+        {
+          "generation": 5,
+          "mean_generated": 2.625,
+          "mean_survivors": 0.75,
+          "mean_pruned": 1.875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 2.4,
+          "mean_survivors": 0.4,
+          "mean_pruned": 2.0
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 0.8375,
+      "median_final_particles": 0.0,
+      "max_final_particles": 6,
+      "empty_population_trials": 56,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 65,
+      "mean_total_pruned": 12.025,
+      "mean_final_unique_states": 0.8375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 1.9125,
+          "mean_pruned": 2.0875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 4.707692307692308,
+          "mean_survivors": 2.353846153846154,
+          "mean_pruned": 2.353846153846154
+        },
+        {
+          "generation": 3,
+          "mean_generated": 5.275862068965517,
+          "mean_survivors": 2.810344827586207,
+          "mean_pruned": 2.4655172413793105
+        },
+        {
+          "generation": 4,
+          "mean_generated": 6.150943396226415,
+          "mean_survivors": 2.4150943396226414,
+          "mean_pruned": 3.7358490566037736
+        },
+        {
+          "generation": 5,
+          "mean_generated": 5.688888888888889,
+          "mean_survivors": 2.488888888888889,
+          "mean_pruned": 3.2
+        },
+        {
+          "generation": 6,
+          "mean_generated": 6.222222222222222,
+          "mean_survivors": 1.8611111111111112,
+          "mean_pruned": 4.361111111111111
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 2.125,
+      "median_final_particles": 1.0,
+      "max_final_particles": 15,
+      "empty_population_trials": 36,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 72,
+      "mean_total_pruned": 14.4,
+      "mean_final_unique_states": 2.075,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.025,
+          "mean_pruned": 1.975
+        },
+        {
+          "generation": 2,
+          "mean_generated": 4.5,
+          "mean_survivors": 2.25,
+          "mean_pruned": 2.25
+        },
+        {
+          "generation": 3,
+          "mean_generated": 5.0625,
+          "mean_survivors": 3.53125,
+          "mean_pruned": 1.53125
+        },
+        {
+          "generation": 4,
+          "mean_generated": 7.0625,
+          "mean_survivors": 3.6875,
+          "mean_pruned": 3.375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 8.137931034482758,
+          "mean_survivors": 3.7241379310344827,
+          "mean_pruned": 4.413793103448276
+        },
+        {
+          "generation": 6,
+          "mean_generated": 8.307692307692308,
+          "mean_survivors": 3.269230769230769,
+          "mean_pruned": 5.038461538461538
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 7.1875,
+      "median_final_particles": 7.0,
+      "max_final_particles": 31,
+      "empty_population_trials": 22,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 69,
+      "mean_total_pruned": 13.85,
+      "mean_final_unique_states": 7.0125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.0375,
+          "mean_pruned": 1.9625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 4.72463768115942,
+          "mean_survivors": 2.3333333333333335,
+          "mean_pruned": 2.391304347826087
+        },
+        {
+          "generation": 3,
+          "mean_generated": 5.278688524590164,
+          "mean_survivors": 3.737704918032787,
+          "mean_pruned": 1.540983606557377
+        },
+        {
+          "generation": 4,
+          "mean_generated": 7.475409836065574,
+          "mean_survivors": 5.442622950819672,
+          "mean_pruned": 2.0327868852459017
+        },
+        {
+          "generation": 5,
+          "mean_generated": 10.885245901639344,
+          "mean_survivors": 7.852459016393443,
+          "mean_pruned": 3.0327868852459017
+        },
+        {
+          "generation": 6,
+          "mean_generated": 15.704918032786885,
+          "mean_survivors": 9.426229508196721,
+          "mean_pruned": 6.278688524590164
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0.1125,
+      "median_final_particles": 0.0,
+      "max_final_particles": 1,
+      "empty_population_trials": 71,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 102.2375,
+      "mean_final_unique_states": 0.1125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 13.925,
+          "mean_pruned": 4.075
+        },
+        {
+          "generation": 3,
+          "mean_generated": 41.775,
+          "mean_survivors": 16.9625,
+          "mean_pruned": 24.8125
+        },
+        {
+          "generation": 4,
+          "mean_generated": 50.8875,
+          "mean_survivors": 9.35,
+          "mean_pruned": 41.5375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 28.05,
+          "mean_survivors": 1.9375,
+          "mean_pruned": 26.1125
+        },
+        {
+          "generation": 6,
+          "mean_generated": 5.961538461538462,
+          "mean_survivors": 0.11538461538461539,
+          "mean_pruned": 5.846153846153846
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 39.25,
+      "median_final_particles": 40.0,
+      "max_final_particles": 58,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 381.25,
+      "mean_final_unique_states": 38.575,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 18.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 54.0,
+          "mean_survivors": 45.9375,
+          "mean_pruned": 8.0625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 137.8125,
+          "mean_survivors": 69.9,
+          "mean_pruned": 67.9125
+        },
+        {
+          "generation": 5,
+          "mean_generated": 209.7,
+          "mean_survivors": 67.4125,
+          "mean_pruned": 142.2875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 202.2375,
+          "mean_survivors": 39.25,
+          "mean_pruned": 162.9875
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 362.3125,
+      "median_final_particles": 361.0,
+      "max_final_particles": 434,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 644.2875,
+      "mean_final_unique_states": 344.95,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 18.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 54.0,
+          "mean_survivors": 54.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 162.0,
+          "mean_survivors": 144.7375,
+          "mean_pruned": 17.2625
+        },
+        {
+          "generation": 5,
+          "mean_generated": 434.2125,
+          "mean_survivors": 277.5625,
+          "mean_pruned": 156.65
+        },
+        {
+          "generation": 6,
+          "mean_generated": 832.6875,
+          "mean_survivors": 362.3125,
+          "mean_pruned": 470.375
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "0/1",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 1388.2,
+      "median_final_particles": 1385.0,
+      "max_final_particles": 1416,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 69.8,
+      "mean_final_unique_states": 1295.6875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 6.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 18.0,
+          "mean_survivors": 18.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 54.0,
+          "mean_survivors": 54.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 162.0,
+          "mean_survivors": 162.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 5,
+          "mean_generated": 486.0,
+          "mean_survivors": 486.0,
+          "mean_pruned": 0.0
+        },
+        {
+          "generation": 6,
+          "mean_generated": 1458.0,
+          "mean_survivors": 1388.2,
+          "mean_pruned": 69.8
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0,
+      "median_final_particles": 0.0,
+      "max_final_particles": 0,
+      "empty_population_trials": 80,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 66.525,
+      "mean_final_unique_states": 0,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.0375,
+          "mean_pruned": 0.9625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.1125,
+          "mean_survivors": 9.7625,
+          "mean_pruned": 5.35
+        },
+        {
+          "generation": 3,
+          "mean_generated": 29.2875,
+          "mean_survivors": 10.4625,
+          "mean_pruned": 18.825
+        },
+        {
+          "generation": 4,
+          "mean_generated": 31.3875,
+          "mean_survivors": 4.35,
+          "mean_pruned": 27.0375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 13.215189873417721,
+          "mean_survivors": 0.6582278481012658,
+          "mean_pruned": 12.556962025316455
+        },
+        {
+          "generation": 6,
+          "mean_generated": 3.391304347826087,
+          "mean_survivors": 0.0,
+          "mean_pruned": 3.391304347826087
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 15.9125,
+      "median_final_particles": 16.0,
+      "max_final_particles": 37,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 223.7875,
+      "mean_final_unique_states": 15.7125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.0625,
+          "mean_pruned": 0.9375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.1875,
+          "mean_survivors": 13.25,
+          "mean_pruned": 1.9375
+        },
+        {
+          "generation": 3,
+          "mean_generated": 39.75,
+          "mean_survivors": 28.25,
+          "mean_pruned": 11.5
+        },
+        {
+          "generation": 4,
+          "mean_generated": 84.75,
+          "mean_survivors": 38.05,
+          "mean_pruned": 46.7
+        },
+        {
+          "generation": 5,
+          "mean_generated": 114.15,
+          "mean_survivors": 32.2375,
+          "mean_pruned": 81.9125
+        },
+        {
+          "generation": 6,
+          "mean_generated": 96.7125,
+          "mean_survivors": 15.9125,
+          "mean_pruned": 80.8
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 142.45,
+      "median_final_particles": 142.0,
+      "max_final_particles": 223,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 381.525,
+      "mean_final_unique_states": 137.375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.25,
+          "mean_pruned": 0.75
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.75,
+          "mean_survivors": 13.4,
+          "mean_pruned": 2.35
+        },
+        {
+          "generation": 3,
+          "mean_generated": 40.2,
+          "mean_survivors": 34.525,
+          "mean_pruned": 5.675
+        },
+        {
+          "generation": 4,
+          "mean_generated": 103.575,
+          "mean_survivors": 77.9,
+          "mean_pruned": 25.675
+        },
+        {
+          "generation": 5,
+          "mean_generated": 233.7,
+          "mean_survivors": 127.9125,
+          "mean_pruned": 105.7875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 383.7375,
+          "mean_survivors": 142.45,
+          "mean_pruned": 241.2875
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 533.2875,
+      "median_final_particles": 543.5,
+      "max_final_particles": 750,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 193.0875,
+      "mean_final_unique_states": 512.2375,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.15,
+          "mean_pruned": 0.85
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.45,
+          "mean_survivors": 13.3375,
+          "mean_pruned": 2.1125
+        },
+        {
+          "generation": 3,
+          "mean_generated": 40.0125,
+          "mean_survivors": 34.075,
+          "mean_pruned": 5.9375
+        },
+        {
+          "generation": 4,
+          "mean_generated": 102.225,
+          "mean_survivors": 86.9,
+          "mean_pruned": 15.325
+        },
+        {
+          "generation": 5,
+          "mean_generated": 260.7,
+          "mean_survivors": 220.725,
+          "mean_pruned": 39.975
+        },
+        {
+          "generation": 6,
+          "mean_generated": 662.175,
+          "mean_survivors": 533.2875,
+          "mean_pruned": 128.8875
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0,
+      "median_final_particles": 0.0,
+      "max_final_particles": 0,
+      "empty_population_trials": 80,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 45.025,
+      "mean_final_unique_states": 0,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.225,
+          "mean_pruned": 1.775
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.675,
+          "mean_survivors": 6.7625,
+          "mean_pruned": 5.9125
+        },
+        {
+          "generation": 3,
+          "mean_generated": 20.2875,
+          "mean_survivors": 6.225,
+          "mean_pruned": 14.0625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 18.675,
+          "mean_survivors": 2.1125,
+          "mean_pruned": 16.5625
+        },
+        {
+          "generation": 5,
+          "mean_generated": 7.455882352941177,
+          "mean_survivors": 0.22058823529411764,
+          "mean_pruned": 7.235294117647059
+        },
+        {
+          "generation": 6,
+          "mean_generated": 3.0,
+          "mean_survivors": 0.0,
+          "mean_pruned": 3.0
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 5.1,
+      "median_final_particles": 4.0,
+      "max_final_particles": 22,
+      "empty_population_trials": 8,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 116.525,
+      "mean_final_unique_states": 5.025,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.1,
+          "mean_pruned": 1.9
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.3,
+          "mean_survivors": 8.9,
+          "mean_pruned": 3.4
+        },
+        {
+          "generation": 3,
+          "mean_generated": 26.7,
+          "mean_survivors": 14.9375,
+          "mean_pruned": 11.7625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 44.8125,
+          "mean_survivors": 17.3125,
+          "mean_pruned": 27.5
+        },
+        {
+          "generation": 5,
+          "mean_generated": 52.59493670886076,
+          "mean_survivors": 12.721518987341772,
+          "mean_pruned": 39.87341772151899
+        },
+        {
+          "generation": 6,
+          "mean_generated": 39.15584415584416,
+          "mean_survivors": 5.298701298701299,
+          "mean_pruned": 33.857142857142854
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 42.4875,
+      "median_final_particles": 41.5,
+      "max_final_particles": 93,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 183.2875,
+      "mean_final_unique_states": 41.4625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.25,
+          "mean_pruned": 1.75
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.75,
+          "mean_survivors": 9.1625,
+          "mean_pruned": 3.5875
+        },
+        {
+          "generation": 3,
+          "mean_generated": 27.4875,
+          "mean_survivors": 18.575,
+          "mean_pruned": 8.9125
+        },
+        {
+          "generation": 4,
+          "mean_generated": 55.725,
+          "mean_survivors": 33.2375,
+          "mean_pruned": 22.4875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 99.7125,
+          "mean_survivors": 44.6625,
+          "mean_pruned": 55.05
+        },
+        {
+          "generation": 6,
+          "mean_generated": 133.9875,
+          "mean_survivors": 42.4875,
+          "mean_pruned": 91.5
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 131.9125,
+      "median_final_particles": 129.5,
+      "max_final_particles": 267,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 143.8125,
+      "mean_final_unique_states": 129.7625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.125,
+          "mean_pruned": 1.875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.375,
+          "mean_survivors": 8.775,
+          "mean_pruned": 3.6
+        },
+        {
+          "generation": 3,
+          "mean_generated": 26.325,
+          "mean_survivors": 17.45,
+          "mean_pruned": 8.875
+        },
+        {
+          "generation": 4,
+          "mean_generated": 52.35,
+          "mean_survivors": 35.1,
+          "mean_pruned": 17.25
+        },
+        {
+          "generation": 5,
+          "mean_generated": 105.3,
+          "mean_survivors": 69.4125,
+          "mean_pruned": 35.8875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 208.2375,
+          "mean_survivors": 131.9125,
+          "mean_pruned": 76.325
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 8,
+      "trials": 80,
+      "mean_final_particles": 0,
+      "median_final_particles": 0.0,
+      "max_final_particles": 0,
+      "empty_population_trials": 80,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 77,
+      "mean_total_pruned": 25.35,
+      "mean_final_unique_states": 0,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.0125,
+          "mean_pruned": 2.9875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.38961038961039,
+          "mean_survivors": 3.9740259740259742,
+          "mean_pruned": 5.415584415584416
+        },
+        {
+          "generation": 3,
+          "mean_generated": 12.078947368421053,
+          "mean_survivors": 2.486842105263158,
+          "mean_pruned": 9.592105263157896
+        },
+        {
+          "generation": 4,
+          "mean_generated": 9.14516129032258,
+          "mean_survivors": 0.6129032258064516,
+          "mean_pruned": 8.53225806451613
+        },
+        {
+          "generation": 5,
+          "mean_generated": 4.56,
+          "mean_survivors": 0.0,
+          "mean_pruned": 4.56
+        },
+        {
+          "generation": 6,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 12,
+      "trials": 80,
+      "mean_final_particles": 0.2875,
+      "median_final_particles": 0.0,
+      "max_final_particles": 3,
+      "empty_population_trials": 66,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 74,
+      "mean_total_pruned": 37.0875,
+      "mean_final_unique_states": 0.2875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 2.675,
+          "mean_pruned": 3.325
+        },
+        {
+          "generation": 2,
+          "mean_generated": 8.675675675675675,
+          "mean_survivors": 4.756756756756757,
+          "mean_pruned": 3.918918918918919
+        },
+        {
+          "generation": 3,
+          "mean_generated": 14.873239436619718,
+          "mean_survivors": 4.676056338028169,
+          "mean_pruned": 10.19718309859155
+        },
+        {
+          "generation": 4,
+          "mean_generated": 15.5625,
+          "mean_survivors": 3.84375,
+          "mean_pruned": 11.71875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 13.418181818181818,
+          "mean_survivors": 2.018181818181818,
+          "mean_pruned": 11.4
+        },
+        {
+          "generation": 6,
+          "mean_generated": 8.538461538461538,
+          "mean_survivors": 0.5897435897435898,
+          "mean_pruned": 7.948717948717949
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 3.825,
+      "median_final_particles": 2.5,
+      "max_final_particles": 17,
+      "empty_population_trials": 15,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 61.925,
+      "mean_final_unique_states": 3.825,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.1125,
+          "mean_pruned": 2.8875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.3375,
+          "mean_survivors": 5.4125,
+          "mean_pruned": 3.925
+        },
+        {
+          "generation": 3,
+          "mean_generated": 16.443037974683545,
+          "mean_survivors": 7.075949367088608,
+          "mean_pruned": 9.367088607594937
+        },
+        {
+          "generation": 4,
+          "mean_generated": 21.5,
+          "mean_survivors": 8.0,
+          "mean_pruned": 13.5
+        },
+        {
+          "generation": 5,
+          "mean_generated": 24.96,
+          "mean_survivors": 7.0,
+          "mean_pruned": 17.96
+        },
+        {
+          "generation": 6,
+          "mean_generated": 21.575342465753426,
+          "mean_survivors": 4.191780821917808,
+          "mean_pruned": 17.383561643835616
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 24,
+      "trials": 80,
+      "mean_final_particles": 8.4875,
+      "median_final_particles": 7.0,
+      "max_final_particles": 33,
+      "empty_population_trials": 19,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 77,
+      "mean_total_pruned": 56.1375,
+      "mean_final_unique_states": 8.45,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.0625,
+          "mean_pruned": 2.9375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.545454545454545,
+          "mean_survivors": 5.1558441558441555,
+          "mean_pruned": 4.3896103896103895
+        },
+        {
+          "generation": 3,
+          "mean_generated": 15.467532467532468,
+          "mean_survivors": 6.285714285714286,
+          "mean_pruned": 9.181818181818182
+        },
+        {
+          "generation": 4,
+          "mean_generated": 20.166666666666668,
+          "mean_survivors": 7.902777777777778,
+          "mean_pruned": 12.26388888888889
+        },
+        {
+          "generation": 5,
+          "mean_generated": 26.671875,
+          "mean_survivors": 10.15625,
+          "mean_pruned": 16.515625
+        },
+        {
+          "generation": 6,
+          "mean_generated": 31.451612903225808,
+          "mean_survivors": 10.951612903225806,
+          "mean_pruned": 20.5
+        }
+      ]
+    }
+  ],
+  "regime_comparison": [
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 14.475,
+      "median_final_particles": 12.5,
+      "max_final_particles": 50,
+      "empty_population_trials": 9,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 77,
+      "mean_total_pruned": 76.325,
+      "mean_final_unique_states": 14.05,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.075,
+          "mean_pruned": 2.925
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.584415584415584,
+          "mean_survivors": 5.064935064935065,
+          "mean_pruned": 4.51948051948052
+        },
+        {
+          "generation": 3,
+          "mean_generated": 15.6,
+          "mean_survivors": 8.24,
+          "mean_pruned": 7.36
+        },
+        {
+          "generation": 4,
+          "mean_generated": 24.72,
+          "mean_survivors": 12.706666666666667,
+          "mean_pruned": 12.013333333333334
+        },
+        {
+          "generation": 5,
+          "mean_generated": 38.12,
+          "mean_survivors": 15.8,
+          "mean_pruned": 22.32
+        },
+        {
+          "generation": 6,
+          "mean_generated": 48.04054054054054,
+          "mean_survivors": 15.64864864864865,
+          "mean_pruned": 32.391891891891895
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 119.4125,
+      "median_final_particles": 115.5,
+      "max_final_particles": 256,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 286.5625,
+      "mean_final_unique_states": 114.425,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.7875,
+          "mean_pruned": 1.2125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 14.3625,
+          "mean_survivors": 11.2,
+          "mean_pruned": 3.1625
+        },
+        {
+          "generation": 3,
+          "mean_generated": 33.6,
+          "mean_survivors": 26.5875,
+          "mean_pruned": 7.0125
+        },
+        {
+          "generation": 4,
+          "mean_generated": 79.7625,
+          "mean_survivors": 58.9875,
+          "mean_pruned": 20.775
+        },
+        {
+          "generation": 5,
+          "mean_generated": 176.9625,
+          "mean_survivors": 98.425,
+          "mean_pruned": 78.5375
+        },
+        {
+          "generation": 6,
+          "mean_generated": 295.275,
+          "mean_survivors": 119.4125,
+          "mean_pruned": 175.8625
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 0,
+      "median_final_particles": 0.0,
+      "max_final_particles": 0,
+      "empty_population_trials": 80,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 0,
+      "mean_total_pruned": 6,
+      "mean_final_unique_states": 0,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 0.0,
+          "mean_pruned": 6.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 5,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 6,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 33.5375,
+      "median_final_particles": 31.0,
+      "max_final_particles": 94,
+      "empty_population_trials": 5,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 78,
+      "mean_total_pruned": 136.7125,
+      "mean_final_unique_states": 32.5,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.9375,
+          "mean_pruned": 2.0625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.115384615384615,
+          "mean_survivors": 7.32051282051282,
+          "mean_pruned": 4.794871794871795
+        },
+        {
+          "generation": 3,
+          "mean_generated": 21.96153846153846,
+          "mean_survivors": 14.115384615384615,
+          "mean_pruned": 7.846153846153846
+        },
+        {
+          "generation": 4,
+          "mean_generated": 42.896103896103895,
+          "mean_survivors": 25.07792207792208,
+          "mean_pruned": 17.818181818181817
+        },
+        {
+          "generation": 5,
+          "mean_generated": 76.22368421052632,
+          "mean_survivors": 34.89473684210526,
+          "mean_pruned": 41.328947368421055
+        },
+        {
+          "generation": 6,
+          "mean_generated": 104.6842105263158,
+          "mean_survivors": 35.30263157894737,
+          "mean_pruned": 69.38157894736842
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 149.65,
+      "median_final_particles": 150.0,
+      "max_final_particles": 280,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 359.35,
+      "mean_final_unique_states": 142.3,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.175,
+          "mean_pruned": 0.825
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.525,
+          "mean_survivors": 13.15,
+          "mean_pruned": 2.375
+        },
+        {
+          "generation": 3,
+          "mean_generated": 39.45,
+          "mean_survivors": 33.0125,
+          "mean_pruned": 6.4375
+        },
+        {
+          "generation": 4,
+          "mean_generated": 99.0375,
+          "mean_survivors": 75.175,
+          "mean_pruned": 23.8625
+        },
+        {
+          "generation": 5,
+          "mean_generated": 225.525,
+          "mean_survivors": 124.9875,
+          "mean_pruned": 100.5375
+        },
+        {
+          "generation": 6,
+          "mean_generated": 374.9625,
+          "mean_survivors": 149.65,
+          "mean_pruned": 225.3125
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 0.2625,
+      "median_final_particles": 0.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 68,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 62,
+      "mean_total_pruned": 15.4875,
+      "mean_final_unique_states": 0.2625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 1.4625,
+          "mean_pruned": 4.5375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 5.661290322580645,
+          "mean_survivors": 1.7096774193548387,
+          "mean_pruned": 3.9516129032258065
+        },
+        {
+          "generation": 3,
+          "mean_generated": 6.76595744680851,
+          "mean_survivors": 1.5106382978723405,
+          "mean_pruned": 5.25531914893617
+        },
+        {
+          "generation": 4,
+          "mean_generated": 6.264705882352941,
+          "mean_survivors": 1.7647058823529411,
+          "mean_pruned": 4.5
+        },
+        {
+          "generation": 5,
+          "mean_generated": 6.666666666666667,
+          "mean_survivors": 1.3333333333333333,
+          "mean_pruned": 5.333333333333333
+        },
+        {
+          "generation": 6,
+          "mean_generated": 4.32,
+          "mean_survivors": 0.84,
+          "mean_pruned": 3.48
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 51.625,
+      "median_final_particles": 53.0,
+      "max_final_particles": 121,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 200.825,
+      "mean_final_unique_states": 49.65,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.525,
+          "mean_pruned": 1.475
+        },
+        {
+          "generation": 2,
+          "mean_generated": 13.575,
+          "mean_survivors": 9.4625,
+          "mean_pruned": 4.1125
+        },
+        {
+          "generation": 3,
+          "mean_generated": 28.3875,
+          "mean_survivors": 20.4625,
+          "mean_pruned": 7.925
+        },
+        {
+          "generation": 4,
+          "mean_generated": 61.3875,
+          "mean_survivors": 37.3125,
+          "mean_pruned": 24.075
+        },
+        {
+          "generation": 5,
+          "mean_generated": 111.9375,
+          "mean_survivors": 51.4625,
+          "mean_pruned": 60.475
+        },
+        {
+          "generation": 6,
+          "mean_generated": 154.3875,
+          "mean_survivors": 51.625,
+          "mean_pruned": 102.7625
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 143.4375,
+      "median_final_particles": 145.0,
+      "max_final_particles": 222,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 380.7125,
+      "mean_final_unique_states": 137.6125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.3125,
+          "mean_pruned": 0.6875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.9375,
+          "mean_survivors": 13.5125,
+          "mean_pruned": 2.425
+        },
+        {
+          "generation": 3,
+          "mean_generated": 40.5375,
+          "mean_survivors": 34.9875,
+          "mean_pruned": 5.55
+        },
+        {
+          "generation": 4,
+          "mean_generated": 104.9625,
+          "mean_survivors": 78.675,
+          "mean_pruned": 26.2875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 236.025,
+          "mean_survivors": 126.5875,
+          "mean_pruned": 109.4375
+        },
+        {
+          "generation": 6,
+          "mean_generated": 379.7625,
+          "mean_survivors": 143.4375,
+          "mean_pruned": 236.325
+        }
+      ]
+    },
+    {
+      "geometry": "mobius",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 8.0875,
+      "median_final_particles": 6.5,
+      "max_final_particles": 38,
+      "empty_population_trials": 19,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 75,
+      "mean_total_pruned": 62.5125,
+      "mean_final_unique_states": 7.9625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 2.9125,
+          "mean_pruned": 3.0875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.32,
+          "mean_survivors": 4.626666666666667,
+          "mean_pruned": 4.693333333333333
+        },
+        {
+          "generation": 3,
+          "mean_generated": 14.458333333333334,
+          "mean_survivors": 7.583333333333333,
+          "mean_pruned": 6.875
+        },
+        {
+          "generation": 4,
+          "mean_generated": 23.73913043478261,
+          "mean_survivors": 10.753623188405797,
+          "mean_pruned": 12.985507246376812
+        },
+        {
+          "generation": 5,
+          "mean_generated": 32.26086956521739,
+          "mean_survivors": 10.376811594202898,
+          "mean_pruned": 21.884057971014492
+        },
+        {
+          "generation": 6,
+          "mean_generated": 31.58823529411765,
+          "mean_survivors": 9.514705882352942,
+          "mean_pruned": 22.073529411764707
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 5.225,
+      "median_final_particles": 4.0,
+      "max_final_particles": 23,
+      "empty_population_trials": 19,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 72,
+      "mean_total_pruned": 16.125,
+      "mean_final_unique_states": 4.975,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.1,
+          "mean_pruned": 1.9
+        },
+        {
+          "generation": 2,
+          "mean_generated": 4.666666666666667,
+          "mean_survivors": 2.5555555555555554,
+          "mean_pruned": 2.111111111111111
+        },
+        {
+          "generation": 3,
+          "mean_generated": 5.575757575757576,
+          "mean_survivors": 3.8484848484848486,
+          "mean_pruned": 1.7272727272727273
+        },
+        {
+          "generation": 4,
+          "mean_generated": 8.063492063492063,
+          "mean_survivors": 5.507936507936508,
+          "mean_pruned": 2.5555555555555554
+        },
+        {
+          "generation": 5,
+          "mean_generated": 11.015873015873016,
+          "mean_survivors": 6.904761904761905,
+          "mean_pruned": 4.111111111111111
+        },
+        {
+          "generation": 6,
+          "mean_generated": 13.80952380952381,
+          "mean_survivors": 6.634920634920635,
+          "mean_pruned": 7.174603174603175
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 17.7625,
+      "median_final_particles": 18.0,
+      "max_final_particles": 36,
+      "empty_population_trials": 2,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 79,
+      "mean_total_pruned": 35.525,
+      "mean_final_unique_states": 17.325,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 3.225,
+          "mean_pruned": 0.775
+        },
+        {
+          "generation": 2,
+          "mean_generated": 6.531645569620253,
+          "mean_survivors": 5.2025316455696204,
+          "mean_pruned": 1.3291139240506329
+        },
+        {
+          "generation": 3,
+          "mean_generated": 10.405063291139241,
+          "mean_survivors": 8.69620253164557,
+          "mean_pruned": 1.7088607594936709
+        },
+        {
+          "generation": 4,
+          "mean_generated": 17.39240506329114,
+          "mean_survivors": 13.848101265822784,
+          "mean_pruned": 3.5443037974683542
+        },
+        {
+          "generation": 5,
+          "mean_generated": 27.696202531645568,
+          "mean_survivors": 18.89873417721519,
+          "mean_pruned": 8.79746835443038
+        },
+        {
+          "generation": 6,
+          "mean_generated": 38.282051282051285,
+          "mean_survivors": 18.21794871794872,
+          "mean_pruned": 20.064102564102566
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 0,
+      "median_final_particles": 0.0,
+      "max_final_particles": 0,
+      "empty_population_trials": 80,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 0,
+      "mean_total_pruned": 4,
+      "mean_final_unique_states": 0,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 0.0,
+          "mean_pruned": 4.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 5,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 6,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 6.6875,
+      "median_final_particles": 7.0,
+      "max_final_particles": 22,
+      "empty_population_trials": 10,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 72,
+      "mean_total_pruned": 19.3375,
+      "mean_final_unique_states": 6.4625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.2875,
+          "mean_pruned": 1.7125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 5.083333333333333,
+          "mean_survivors": 3.0416666666666665,
+          "mean_pruned": 2.0416666666666665
+        },
+        {
+          "generation": 3,
+          "mean_generated": 6.257142857142857,
+          "mean_survivors": 4.542857142857143,
+          "mean_pruned": 1.7142857142857142
+        },
+        {
+          "generation": 4,
+          "mean_generated": 9.085714285714285,
+          "mean_survivors": 6.542857142857143,
+          "mean_pruned": 2.5428571428571427
+        },
+        {
+          "generation": 5,
+          "mean_generated": 13.085714285714285,
+          "mean_survivors": 8.342857142857143,
+          "mean_pruned": 4.742857142857143
+        },
+        {
+          "generation": 6,
+          "mean_generated": 16.685714285714287,
+          "mean_survivors": 7.642857142857143,
+          "mean_pruned": 9.042857142857143
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 17.95,
+      "median_final_particles": 17.0,
+      "max_final_particles": 39,
+      "empty_population_trials": 1,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 37.85,
+      "mean_final_unique_states": 17.525,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 3.3375,
+          "mean_pruned": 0.6625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 6.675,
+          "mean_survivors": 5.55,
+          "mean_pruned": 1.125
+        },
+        {
+          "generation": 3,
+          "mean_generated": 11.1,
+          "mean_survivors": 9.2375,
+          "mean_pruned": 1.8625
+        },
+        {
+          "generation": 4,
+          "mean_generated": 18.475,
+          "mean_survivors": 14.1375,
+          "mean_pruned": 4.3375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 28.275,
+          "mean_survivors": 19.5375,
+          "mean_pruned": 8.7375
+        },
+        {
+          "generation": 6,
+          "mean_generated": 39.075,
+          "mean_survivors": 17.95,
+          "mean_pruned": 21.125
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 0.1125,
+      "median_final_particles": 0.0,
+      "max_final_particles": 2,
+      "empty_population_trials": 74,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 47,
+      "mean_total_pruned": 6.375,
+      "mean_final_unique_states": 0.1125,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 1.0875,
+          "mean_pruned": 2.9125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 3.702127659574468,
+          "mean_survivors": 0.8936170212765957,
+          "mean_pruned": 2.8085106382978724
+        },
+        {
+          "generation": 3,
+          "mean_generated": 3.36,
+          "mean_survivors": 1.44,
+          "mean_pruned": 1.92
+        },
+        {
+          "generation": 4,
+          "mean_generated": 3.272727272727273,
+          "mean_survivors": 0.8181818181818182,
+          "mean_pruned": 2.4545454545454546
+        },
+        {
+          "generation": 5,
+          "mean_generated": 2.769230769230769,
+          "mean_survivors": 1.2307692307692308,
+          "mean_pruned": 1.5384615384615385
+        },
+        {
+          "generation": 6,
+          "mean_generated": 2.909090909090909,
+          "mean_survivors": 0.8181818181818182,
+          "mean_pruned": 2.090909090909091
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 7.3,
+      "median_final_particles": 6.0,
+      "max_final_particles": 22,
+      "empty_population_trials": 10,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 74,
+      "mean_total_pruned": 24,
+      "mean_final_unique_states": 7.2,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 2.65,
+          "mean_pruned": 1.35
+        },
+        {
+          "generation": 2,
+          "mean_generated": 5.72972972972973,
+          "mean_survivors": 3.9594594594594597,
+          "mean_pruned": 1.7702702702702702
+        },
+        {
+          "generation": 3,
+          "mean_generated": 8.027397260273972,
+          "mean_survivors": 6.109589041095891,
+          "mean_pruned": 1.917808219178082
+        },
+        {
+          "generation": 4,
+          "mean_generated": 12.219178082191782,
+          "mean_survivors": 7.780821917808219,
+          "mean_pruned": 4.438356164383562
+        },
+        {
+          "generation": 5,
+          "mean_generated": 15.561643835616438,
+          "mean_survivors": 9.10958904109589,
+          "mean_pruned": 6.4520547945205475
+        },
+        {
+          "generation": 6,
+          "mean_generated": 19.0,
+          "mean_survivors": 8.342857142857143,
+          "mean_pruned": 10.657142857142857
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 15.325,
+      "median_final_particles": 14.5,
+      "max_final_particles": 33,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 40.3625,
+      "mean_final_unique_states": 15.1875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 3.3,
+          "mean_pruned": 0.7
+        },
+        {
+          "generation": 2,
+          "mean_generated": 6.6,
+          "mean_survivors": 5.7375,
+          "mean_pruned": 0.8625
+        },
+        {
+          "generation": 3,
+          "mean_generated": 11.475,
+          "mean_survivors": 9.9375,
+          "mean_pruned": 1.5375
+        },
+        {
+          "generation": 4,
+          "mean_generated": 19.875,
+          "mean_survivors": 14.3875,
+          "mean_pruned": 5.4875
+        },
+        {
+          "generation": 5,
+          "mean_generated": 28.775,
+          "mean_survivors": 18.325,
+          "mean_pruned": 10.45
+        },
+        {
+          "generation": 6,
+          "mean_generated": 36.65,
+          "mean_survivors": 15.325,
+          "mean_pruned": 21.325
+        }
+      ]
+    },
+    {
+      "geometry": "simple_cycle",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 2,
+      "median_final_particles": 1.0,
+      "max_final_particles": 11,
+      "empty_population_trials": 35,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 67,
+      "mean_total_pruned": 14.7375,
+      "mean_final_unique_states": 1.9875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 4.0,
+          "mean_survivors": 1.9125,
+          "mean_pruned": 2.0875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 4.567164179104478,
+          "mean_survivors": 2.5074626865671643,
+          "mean_pruned": 2.0597014925373136
+        },
+        {
+          "generation": 3,
+          "mean_generated": 5.694915254237288,
+          "mean_survivors": 3.9322033898305087,
+          "mean_pruned": 1.7627118644067796
+        },
+        {
+          "generation": 4,
+          "mean_generated": 7.864406779661017,
+          "mean_survivors": 4.203389830508475,
+          "mean_pruned": 3.6610169491525424
+        },
+        {
+          "generation": 5,
+          "mean_generated": 8.857142857142858,
+          "mean_survivors": 3.892857142857143,
+          "mean_pruned": 4.964285714285714
+        },
+        {
+          "generation": 6,
+          "mean_generated": 8.384615384615385,
+          "mean_survivors": 3.076923076923077,
+          "mean_pruned": 5.3076923076923075
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 1.4875,
+      "median_final_particles": 1.0,
+      "max_final_particles": 11,
+      "empty_population_trials": 38,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 79,
+      "mean_total_pruned": 58.8375,
+      "mean_final_unique_states": 1.4875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.125,
+          "mean_pruned": 2.875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 9.49367088607595,
+          "mean_survivors": 5.594936708860759,
+          "mean_pruned": 3.8987341772151898
+        },
+        {
+          "generation": 3,
+          "mean_generated": 17.22077922077922,
+          "mean_survivors": 7.0519480519480515,
+          "mean_pruned": 10.168831168831169
+        },
+        {
+          "generation": 4,
+          "mean_generated": 22.013513513513512,
+          "mean_survivors": 7.513513513513513,
+          "mean_pruned": 14.5
+        },
+        {
+          "generation": 5,
+          "mean_generated": 24.529411764705884,
+          "mean_survivors": 5.617647058823529,
+          "mean_pruned": 18.91176470588235
+        },
+        {
+          "generation": 6,
+          "mean_generated": 18.483870967741936,
+          "mean_survivors": 1.9193548387096775,
+          "mean_pruned": 16.56451612903226
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 66.4,
+      "median_final_particles": 67.0,
+      "max_final_particles": 133,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 268.4,
+      "mean_final_unique_states": 65.25,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.7375,
+          "mean_pruned": 1.2625
+        },
+        {
+          "generation": 2,
+          "mean_generated": 14.2125,
+          "mean_survivors": 11.4625,
+          "mean_pruned": 2.75
+        },
+        {
+          "generation": 3,
+          "mean_generated": 34.3875,
+          "mean_survivors": 25.5625,
+          "mean_pruned": 8.825
+        },
+        {
+          "generation": 4,
+          "mean_generated": 76.6875,
+          "mean_survivors": 51.0625,
+          "mean_pruned": 25.625
+        },
+        {
+          "generation": 5,
+          "mean_generated": 153.1875,
+          "mean_survivors": 71.575,
+          "mean_pruned": 81.6125
+        },
+        {
+          "generation": 6,
+          "mean_generated": 214.725,
+          "mean_survivors": 66.4,
+          "mean_pruned": 148.325
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "14/5",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 0,
+      "median_final_particles": 0.0,
+      "max_final_particles": 0,
+      "empty_population_trials": 80,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 0,
+      "mean_total_pruned": 6,
+      "mean_final_unique_states": 0,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 0.0,
+          "mean_pruned": 6.0
+        },
+        {
+          "generation": 2,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 3,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 4,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 5,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        },
+        {
+          "generation": 6,
+          "mean_generated": 0,
+          "mean_survivors": 0,
+          "mean_pruned": 0
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 12.1625,
+      "median_final_particles": 8.5,
+      "max_final_particles": 44,
+      "empty_population_trials": 5,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 106.7625,
+      "mean_final_unique_states": 11.7875,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 3.9625,
+          "mean_pruned": 2.0375
+        },
+        {
+          "generation": 2,
+          "mean_generated": 11.8875,
+          "mean_survivors": 7.1875,
+          "mean_pruned": 4.7
+        },
+        {
+          "generation": 3,
+          "mean_generated": 21.835443037974684,
+          "mean_survivors": 11.405063291139241,
+          "mean_pruned": 10.430379746835444
+        },
+        {
+          "generation": 4,
+          "mean_generated": 34.65384615384615,
+          "mean_survivors": 16.692307692307693,
+          "mean_pruned": 17.96153846153846
+        },
+        {
+          "generation": 5,
+          "mean_generated": 50.07692307692308,
+          "mean_survivors": 18.23076923076923,
+          "mean_pruned": 31.846153846153847
+        },
+        {
+          "generation": 6,
+          "mean_generated": 54.69230769230769,
+          "mean_survivors": 12.474358974358974,
+          "mean_pruned": 42.217948717948715
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 98.4125,
+      "median_final_particles": 97.5,
+      "max_final_particles": 179,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 322.2875,
+      "mean_final_unique_states": 96.0625,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.075,
+          "mean_pruned": 0.925
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.225,
+          "mean_survivors": 12.4625,
+          "mean_pruned": 2.7625
+        },
+        {
+          "generation": 3,
+          "mean_generated": 37.3875,
+          "mean_survivors": 29.4,
+          "mean_pruned": 7.9875
+        },
+        {
+          "generation": 4,
+          "mean_generated": 88.2,
+          "mean_survivors": 62.5625,
+          "mean_pruned": 25.6375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 187.6875,
+          "mean_survivors": 97.85,
+          "mean_pruned": 89.8375
+        },
+        {
+          "generation": 6,
+          "mean_generated": 293.55,
+          "mean_survivors": 98.4125,
+          "mean_pruned": 195.1375
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "16/5",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 0,
+      "median_final_particles": 0.0,
+      "max_final_particles": 0,
+      "empty_population_trials": 80,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 68,
+      "mean_total_pruned": 12.35,
+      "mean_final_unique_states": 0,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 1.575,
+          "mean_pruned": 4.425
+        },
+        {
+          "generation": 2,
+          "mean_generated": 5.5588235294117645,
+          "mean_survivors": 1.4411764705882353,
+          "mean_pruned": 4.117647058823529
+        },
+        {
+          "generation": 3,
+          "mean_generated": 5.653846153846154,
+          "mean_survivors": 0.40384615384615385,
+          "mean_pruned": 5.25
+        },
+        {
+          "generation": 4,
+          "mean_generated": 3.9375,
+          "mean_survivors": 0.5,
+          "mean_pruned": 3.4375
+        },
+        {
+          "generation": 5,
+          "mean_generated": 3.4285714285714284,
+          "mean_survivors": 0.14285714285714285,
+          "mean_pruned": 3.2857142857142856
+        },
+        {
+          "generation": 6,
+          "mean_generated": 3.0,
+          "mean_survivors": 0.0,
+          "mean_pruned": 3.0
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/2",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 41.9125,
+      "median_final_particles": 39.0,
+      "max_final_particles": 102,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 176.3375,
+      "mean_final_unique_states": 41.275,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 4.1875,
+          "mean_pruned": 1.8125
+        },
+        {
+          "generation": 2,
+          "mean_generated": 12.5625,
+          "mean_survivors": 9.1125,
+          "mean_pruned": 3.45
+        },
+        {
+          "generation": 3,
+          "mean_generated": 27.3375,
+          "mean_survivors": 17.8625,
+          "mean_pruned": 9.475
+        },
+        {
+          "generation": 4,
+          "mean_generated": 53.5875,
+          "mean_survivors": 31.8375,
+          "mean_pruned": 21.75
+        },
+        {
+          "generation": 5,
+          "mean_generated": 95.5125,
+          "mean_survivors": 43.125,
+          "mean_pruned": 52.3875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 129.375,
+          "mean_survivors": 41.9125,
+          "mean_pruned": 87.4625
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "1/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 137.1625,
+      "median_final_particles": 131.0,
+      "max_final_particles": 212,
+      "empty_population_trials": 0,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 80,
+      "mean_total_pruned": 365.9875,
+      "mean_final_unique_states": 133.35,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 5.025,
+          "mean_pruned": 0.975
+        },
+        {
+          "generation": 2,
+          "mean_generated": 15.075,
+          "mean_survivors": 13.0875,
+          "mean_pruned": 1.9875
+        },
+        {
+          "generation": 3,
+          "mean_generated": 39.2625,
+          "mean_survivors": 32.9875,
+          "mean_pruned": 6.275
+        },
+        {
+          "generation": 4,
+          "mean_generated": 98.9625,
+          "mean_survivors": 74.8375,
+          "mean_pruned": 24.125
+        },
+        {
+          "generation": 5,
+          "mean_generated": 224.5125,
+          "mean_survivors": 122.6375,
+          "mean_pruned": 101.875
+        },
+        {
+          "generation": 6,
+          "mean_generated": 367.9125,
+          "mean_survivors": 137.1625,
+          "mean_pruned": 230.75
+        }
+      ]
+    },
+    {
+      "geometry": "circulant3",
+      "N": 12,
+      "T": 6,
+      "p": 8,
+      "r": "4/1",
+      "theta": "3/4",
+      "decay_limit": 16,
+      "trials": 80,
+      "mean_final_particles": 2.275,
+      "median_final_particles": 1.0,
+      "max_final_particles": 14,
+      "empty_population_trials": 29,
+      "trials_with_any_pruning": 80,
+      "trials_with_selective_pruning": 75,
+      "mean_total_pruned": 47.7,
+      "mean_final_unique_states": 2.275,
+      "per_generation_means": [
+        {
+          "generation": 1,
+          "mean_generated": 6.0,
+          "mean_survivors": 2.7125,
+          "mean_pruned": 3.2875
+        },
+        {
+          "generation": 2,
+          "mean_generated": 8.68,
+          "mean_survivors": 4.693333333333333,
+          "mean_pruned": 3.986666666666667
+        },
+        {
+          "generation": 3,
+          "mean_generated": 14.873239436619718,
+          "mean_survivors": 5.887323943661972,
+          "mean_pruned": 8.985915492957746
+        },
+        {
+          "generation": 4,
+          "mean_generated": 18.71641791044776,
+          "mean_survivors": 6.343283582089552,
+          "mean_pruned": 12.373134328358208
+        },
+        {
+          "generation": 5,
+          "mean_generated": 19.921875,
+          "mean_survivors": 5.421875,
+          "mean_pruned": 14.5
+        },
+        {
+          "generation": 6,
+          "mean_generated": 18.927272727272726,
+          "mean_survivors": 3.309090909090909,
+          "mean_pruned": 15.618181818181819
+        }
+      ]
+    }
+  ],
+  "explicit_aggregation_validation": {
+    "cases": 180,
+    "all_exact_matches": true,
+    "details": [
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 4,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 6,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "mobius",
+        "p": 8,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 4,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 6,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "simple_cycle",
+        "p": 8,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 4,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 6,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 0,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 1,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 2,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 3,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 4,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 5,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 6,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 7,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 8,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 9,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 10,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 11,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 12,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 13,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 14,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 15,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 16,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 17,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 18,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      },
+      {
+        "geometry": "circulant3",
+        "p": 8,
+        "case": 19,
+        "identical_final_population": true,
+        "identical_final_particle_count": true
+      }
+    ]
+  },
+  "small_input_distribution_audit": {
+    "mobius": {
+      "N": 4,
+      "p": 3,
+      "T": 4,
+      "initial_particle_state_count": 72,
+      "ordered_two_particle_inputs": 5184,
+      "distinct_compact_outputs": 982,
+      "max_compact_output_preimages": 144,
+      "mean_compact_output_preimages": 5.279022403258656,
+      "distinct_full_population_outputs": 1003,
+      "max_full_population_preimages": 144,
+      "min_entropy_uniform_input_bits": 12.339850002884624
+    },
+    "simple_cycle": {
+      "N": 4,
+      "p": 3,
+      "T": 4,
+      "initial_particle_state_count": 72,
+      "ordered_two_particle_inputs": 5184,
+      "distinct_compact_outputs": 193,
+      "max_compact_output_preimages": 900,
+      "mean_compact_output_preimages": 26.860103626943005,
+      "distinct_full_population_outputs": 271,
+      "max_full_population_preimages": 900,
+      "min_entropy_uniform_input_bits": 12.339850002884624
+    },
+    "circulant3": {
+      "N": 4,
+      "p": 3,
+      "T": 4,
+      "initial_particle_state_count": 72,
+      "ordered_two_particle_inputs": 5184,
+      "distinct_compact_outputs": 1380,
+      "max_compact_output_preimages": 24,
+      "mean_compact_output_preimages": 3.756521739130435,
+      "distinct_full_population_outputs": 1409,
+      "max_full_population_preimages": 24,
+      "min_entropy_uniform_input_bits": 12.339850002884624
+    }
+  },
+  "complexity_notes": {
+    "explicit_tree": "With branching degree d and no pruning, raw histories grow as P0*d^T; explicit evaluation is exponential in T when T scales with lambda.",
+    "aggregated_dp": "Exact aggregation costs at least the number of reachable (vertex, X, decay) states times outgoing degree; polynomial scaling has not been established.",
+    "fixed_point_logistic": "For each fixed p the map is a finite deterministic function and therefore eventually periodic. This does not imply that its cycle is easy to compute for all parameterizations, but the chosen logistic recurrence is explicit and has direct structure.",
+    "r4_inverse": "The real r=4 logistic map has a direct two-branch inverse; a single observed logistic value does not hide a difficult inverse.",
+    "security": "No cryptographic hardness or quantum resistance is established by this experiment."
+  },
+  "runtime_seconds_total": 9.834239556
+}

@@ -1,0 +1,21 @@
+Completed role/provenance audit. See results.json for exhaustive per-input detail.
+
+Baseline reproduction checks (match prior GPT/Gemini population-size histograms):
+N=2,Q=7,T=1: 0=132, singleton=264, multiple=132; distinct outputs=68
+N=2,Q=7,T=2: 0=304, singleton=148, multiple=76; distinct outputs=19
+N=2,Q=7,T=3: 0=426, singleton=34, multiple=68; distinct outputs=4
+N=3,Q=7,T=2: 0=580, singleton=540, multiple=56; distinct outputs=47
+
+Ordered initial role assignment rates:
+N=2,Q=7,T=1: strict=12.50%, weak=50.00%
+N=2,Q=7,T=2: strict=7.81%, weak=32.81%
+N=2,Q=7,T=3: strict=0.00%, weak=18.75%
+N=3,Q=7,T=2: strict=14.58%, weak=31.25%
+
+Exact-copy starts (same complete state; original and remnant are separately labelled):
+N=2,Q=7,T=1: strict=0/32, weak=24/32, empty=8/32
+N=2,Q=7,T=2: strict=0/32, weak=16/32, empty=16/32
+N=2,Q=7,T=3: strict=0/32, weak=12/32, empty=20/32
+N=3,Q=7,T=2: strict=0/48, weak=24/48, empty=24/48
+
+The transition outputs were unchanged by labels (zero labelled/unlabelled state mismatches).

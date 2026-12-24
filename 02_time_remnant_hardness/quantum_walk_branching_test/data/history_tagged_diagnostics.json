@@ -1,0 +1,428 @@
+[
+  {
+    "N": 8,
+    "T": 6,
+    "expected_histories_2_pow_T": 64,
+    "distinct_orthogonal_history_records": 64,
+    "nonzero_joint_basis_amplitudes": 64,
+    "distinct_walker_endpoints_after_tracing_history": 8,
+    "max_histories_per_walker_endpoint": 10,
+    "reduced_walker_distribution_total_probability": 0.9999999999999992,
+    "global_state_norm": 0.9999999999999999,
+    "global_inverse_max_abs_error": 9.992007221626409e-16,
+    "history_register_retained": true,
+    "mps_diagnostics": {
+      "qubits": 10,
+      "max_exact_MPS_bond_rank": 8,
+      "bond_ranks_by_cut": [
+        2,
+        4,
+        6,
+        8,
+        8,
+        8,
+        4,
+        2,
+        2
+      ]
+    },
+    "walker_probability_distribution": [
+      [
+        0.1562499999999999,
+        0.1562499999999999
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.1562499999999999,
+        0.09374999999999992
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.09374999999999992,
+        0.09374999999999992
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.09374999999999992,
+        0.1562499999999999
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "N": 16,
+    "T": 8,
+    "expected_histories_2_pow_T": 256,
+    "distinct_orthogonal_history_records": 256,
+    "nonzero_joint_basis_amplitudes": 256,
+    "distinct_walker_endpoints_after_tracing_history": 16,
+    "max_histories_per_walker_endpoint": 35,
+    "reduced_walker_distribution_total_probability": 0.9999999999999989,
+    "global_state_norm": 0.9999999999999999,
+    "global_inverse_max_abs_error": 1.2212453270876722e-15,
+    "history_register_retained": true,
+    "mps_diagnostics": {
+      "qubits": 13,
+      "max_exact_MPS_bond_rank": 16,
+      "bond_ranks_by_cut": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        8,
+        4,
+        2,
+        2
+      ]
+    },
+    "walker_probability_distribution": [
+      [
+        0.1367187499999999,
+        0.1367187499999999
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.1367187499999999,
+        0.08203124999999989
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.08203124999999989,
+        0.02734374999999996
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.02734374999999996,
+        0.003906249999999995
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.003906249999999995,
+        0.003906249999999995
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.003906249999999995,
+        0.02734374999999996
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.02734374999999996,
+        0.08203124999999989
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.08203124999999989,
+        0.1367187499999999
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "N": 16,
+    "T": 12,
+    "expected_histories_2_pow_T": 4096,
+    "distinct_orthogonal_history_records": 4096,
+    "nonzero_joint_basis_amplitudes": 4096,
+    "distinct_walker_endpoints_after_tracing_history": 16,
+    "max_histories_per_walker_endpoint": 462,
+    "reduced_walker_distribution_total_probability": 0.9999999999999996,
+    "global_state_norm": 0.9999999999999999,
+    "global_inverse_max_abs_error": 1.887379141862766e-15,
+    "history_register_retained": true,
+    "mps_diagnostics": {
+      "qubits": 17,
+      "max_exact_MPS_bond_rank": 16,
+      "bond_ranks_by_cut": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        16,
+        16,
+        16,
+        16,
+        8,
+        4,
+        2,
+        2
+      ]
+    },
+    "walker_probability_distribution": [
+      [
+        0.11279296874999997,
+        0.11279296874999997
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.11279296874999997,
+        0.08056640624999997
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.08056640624999997,
+        0.04052734374999998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.04052734374999998,
+        0.01611328124999998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01611328124999998,
+        0.01611328124999998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01611328124999998,
+        0.04052734374999998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.04052734374999998,
+        0.08056640624999997
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.08056640624999997,
+        0.11279296874999997
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  {
+    "N": 32,
+    "T": 12,
+    "expected_histories_2_pow_T": 4096,
+    "distinct_orthogonal_history_records": 4096,
+    "nonzero_joint_basis_amplitudes": 4096,
+    "distinct_walker_endpoints_after_tracing_history": 24,
+    "max_histories_per_walker_endpoint": 462,
+    "reduced_walker_distribution_total_probability": 0.9999999999999996,
+    "global_state_norm": 0.9999999999999999,
+    "global_inverse_max_abs_error": 1.887379141862766e-15,
+    "history_register_retained": true,
+    "mps_diagnostics": {
+      "qubits": 18,
+      "max_exact_MPS_bond_rank": 24,
+      "bond_ranks_by_cut": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        16,
+        8,
+        4,
+        2,
+        2
+      ]
+    },
+    "walker_probability_distribution": [
+      [
+        0.11279296874999997,
+        0.11279296874999997
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.11279296874999997,
+        0.08056640624999997
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.08056640624999997,
+        0.04028320312499998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.04028320312499998,
+        0.01342773437499998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01342773437499998,
+        0.002685546874999995
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.002685546874999995,
+        0.0002441406249999995
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0002441406249999995,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0002441406249999995
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0002441406249999995,
+        0.002685546874999995
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.002685546874999995,
+        0.01342773437499998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.01342773437499998,
+        0.04028320312499998
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.04028320312499998,
+        0.08056640624999997
+      ],
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.08056640624999997,
+        0.11279296874999997
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  }
+]

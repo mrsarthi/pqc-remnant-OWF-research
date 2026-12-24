@@ -1,0 +1,6 @@
+{
+  "family": "balanced planted regular 6-in-12 CSP",
+  "variable_degree": 5,
+  "rows": 6,
+  "warning": "Finite solver benchmark; a timeout is not a hardness proof."
+}

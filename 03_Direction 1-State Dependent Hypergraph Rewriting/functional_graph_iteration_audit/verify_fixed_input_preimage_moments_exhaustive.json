@@ -1,0 +1,49 @@
+{
+  "method": "enumerate every A and all nonempty subsets c for fixed input b=0",
+  "cases": [
+    {
+      "n": 1,
+      "ell": 3,
+      "k": 3,
+      "theory": {
+        "mean1": "7/8",
+        "mean2_factorial": "21/32",
+        "mean3_factorial": "117/128"
+      },
+      "exhaustive": {
+        "matrices": 512,
+        "mean1": "7/8",
+        "mean2": "21/32",
+        "mean3": "117/128",
+        "mean4": "105/64",
+        "mean1_float": 0.875,
+        "mean2_float": 0.65625,
+        "mean3_float": 0.9140625,
+        "mean4_float": 1.640625
+      },
+      "all_moments_match": true
+    },
+    {
+      "n": 2,
+      "ell": 2,
+      "k": 4,
+      "theory": {
+        "mean1": "15/16",
+        "mean2_factorial": "105/128",
+        "mean3_factorial": "645/512"
+      },
+      "exhaustive": {
+        "matrices": 65536,
+        "mean1": "15/16",
+        "mean2": "105/128",
+        "mean3": "645/512",
+        "mean4": "3015/1024",
+        "mean1_float": 0.9375,
+        "mean2_float": 0.8203125,
+        "mean3_float": 1.259765625,
+        "mean4_float": 2.9443359375
+      },
+      "all_moments_match": true
+    }
+  ]
+}

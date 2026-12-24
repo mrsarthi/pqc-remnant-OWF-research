@@ -1,0 +1,139 @@
+{
+  "small_exact_comparison": {
+    "N": 12,
+    "T": 8,
+    "k": 2,
+    "explicit": {
+      "count": 512,
+      "sum_positions": 2820,
+      "sum_velocities": 2816,
+      "orientation_counts": [
+        223,
+        289
+      ],
+      "cross_position_velocity": 15484
+    },
+    "direct_count": 512,
+    "direct_velocity_sum": 2816,
+    "exact_matches": {
+      "count": true,
+      "sum_velocities": true
+    },
+    "statistics_requiring_distribution": [
+      "sum_positions",
+      "orientation_counts",
+      "cross_position_velocity",
+      "decay",
+      "modular_vector",
+      "polynomial_moments"
+    ],
+    "reason": "position-dependent velocity and M\u00f6bius wrap make position/orientation updates depend on the full residue distribution",
+    "recurrence_trace": [
+      [
+        4,
+        8
+      ],
+      [
+        8,
+        20
+      ],
+      [
+        16,
+        48
+      ],
+      [
+        32,
+        112
+      ],
+      [
+        64,
+        256
+      ],
+      [
+        128,
+        576
+      ],
+      [
+        256,
+        1280
+      ],
+      [
+        512,
+        2816
+      ]
+    ]
+  },
+  "lambda_scaling": [
+    {
+      "lambda": 2,
+      "N": 4,
+      "T": 2,
+      "raw_histories": 8,
+      "unique_states": null,
+      "count_exact": true,
+      "velocity_sum_exact": true,
+      "representation": "O(1) for count/velocity; full distribution for other outputs"
+    },
+    {
+      "lambda": 3,
+      "N": 8,
+      "T": 3,
+      "raw_histories": 16,
+      "unique_states": null,
+      "count_exact": true,
+      "velocity_sum_exact": true,
+      "representation": "O(1) for count/velocity; full distribution for other outputs"
+    },
+    {
+      "lambda": 4,
+      "N": 16,
+      "T": 4,
+      "raw_histories": 32,
+      "unique_states": null,
+      "count_exact": true,
+      "velocity_sum_exact": true,
+      "representation": "O(1) for count/velocity; full distribution for other outputs"
+    },
+    {
+      "lambda": 5,
+      "N": 32,
+      "T": 5,
+      "raw_histories": 64,
+      "unique_states": null,
+      "count_exact": true,
+      "velocity_sum_exact": true,
+      "representation": "O(1) for count/velocity; full distribution for other outputs"
+    },
+    {
+      "lambda": 6,
+      "N": 64,
+      "T": 6,
+      "raw_histories": 128,
+      "unique_states": null,
+      "count_exact": true,
+      "velocity_sum_exact": true,
+      "representation": "O(1) for count/velocity; full distribution for other outputs"
+    },
+    {
+      "lambda": 7,
+      "N": 128,
+      "T": 7,
+      "raw_histories": 256,
+      "unique_states": null,
+      "count_exact": true,
+      "velocity_sum_exact": true,
+      "representation": "O(1) for count/velocity; full distribution for other outputs"
+    }
+  ],
+  "representations": {
+    "count": "closed recurrence P_(t+1)=kP_t",
+    "velocity_sum": "V_(t+1)=kV_t+P_t*k(k-1)/2",
+    "position": "requires residue/velocity distribution",
+    "orientation": "requires side and crossing distribution",
+    "moments": "moment hierarchy does not close under modular wrap",
+    "generating_function": "exact but coefficient support grows with reachable states",
+    "transfer_operator": "exact sparse operator; size tracks reachable state space"
+  },
+  "any_preimage": "Count and velocity-sum outputs have trivial valid witnesses under public parameters; no hardness evidence.",
+  "classification": "Some outputs are polynomial-size and easily invertible; position/orientation-dependent outputs remain distribution-sized under the tested exact method."
+}

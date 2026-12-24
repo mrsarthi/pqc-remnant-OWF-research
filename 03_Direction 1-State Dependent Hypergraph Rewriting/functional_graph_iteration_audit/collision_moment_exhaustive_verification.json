@@ -1,0 +1,27 @@
+{
+  "verification": "complete enumeration of every A for both settings",
+  "results": [
+    {
+      "n": 1,
+      "ell": 3,
+      "k": 3,
+      "N": 8,
+      "matrices": 512,
+      "mean_C2_exhaustive": "7/2",
+      "Var_C2_exhaustive": "71/8",
+      "mean_C4_exhaustive": "39/128",
+      "all_exact_formula_checks_passed": true
+    },
+    {
+      "n": 2,
+      "ell": 2,
+      "k": 4,
+      "N": 16,
+      "matrices": 65536,
+      "mean_C2_exhaustive": "15/2",
+      "Var_C2_exhaustive": "285/8",
+      "mean_C4_exhaustive": "215/256",
+      "all_exact_formula_checks_passed": true
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "canonical_tests": {
+    "states": 64,
+    "roundtrip_passed": true
+  },
+  "explicit_vs_aggregate": {
+    "exact_match": true
+  },
+  "threshold_sweep": [
+    {
+      "threshold": null,
+      "initial_states": 64,
+      "mean_survivors": 32.0,
+      "empty_frequency": 0.0,
+      "max_survivors": 32,
+      "pruning_percentage": 0.0,
+      "outputs": {
+        "full": {
+          "distinct": 64,
+          "min_preimages": 1,
+          "max_preimages": 1,
+          "mean_preimages": 1.0
+        },
+        "positions": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "count": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "decay": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "orientations": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        }
+      }
+    },
+    {
+      "threshold": 0,
+      "initial_states": 64,
+      "mean_survivors": 32.0,
+      "empty_frequency": 0.0,
+      "max_survivors": 32,
+      "pruning_percentage": 0.0,
+      "outputs": {
+        "full": {
+          "distinct": 64,
+          "min_preimages": 1,
+          "max_preimages": 1,
+          "mean_preimages": 1.0
+        },
+        "positions": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "count": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "decay": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "orientations": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        }
+      }
+    },
+    {
+      "threshold": 1,
+      "initial_states": 64,
+      "mean_survivors": 32.0,
+      "empty_frequency": 0.0,
+      "max_survivors": 32,
+      "pruning_percentage": 0.0,
+      "outputs": {
+        "full": {
+          "distinct": 64,
+          "min_preimages": 1,
+          "max_preimages": 1,
+          "mean_preimages": 1.0
+        },
+        "positions": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "count": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "decay": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "orientations": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        }
+      }
+    },
+    {
+      "threshold": 4,
+      "initial_states": 64,
+      "mean_survivors": 32.0,
+      "empty_frequency": 0.0,
+      "max_survivors": 32,
+      "pruning_percentage": 0.0,
+      "outputs": {
+        "full": {
+          "distinct": 64,
+          "min_preimages": 1,
+          "max_preimages": 1,
+          "mean_preimages": 1.0
+        },
+        "positions": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "count": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "decay": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "orientations": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        }
+      }
+    },
+    {
+      "threshold": 7,
+      "initial_states": 64,
+      "mean_survivors": 0.0,
+      "empty_frequency": 1.0,
+      "max_survivors": 0,
+      "pruning_percentage": 1.0,
+      "outputs": {
+        "full": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "positions": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "count": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "decay": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "orientations": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        }
+      }
+    },
+    {
+      "threshold": 8,
+      "initial_states": 64,
+      "mean_survivors": 0.0,
+      "empty_frequency": 1.0,
+      "max_survivors": 0,
+      "pruning_percentage": 1.0,
+      "outputs": {
+        "full": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "positions": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "count": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "decay": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "orientations": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        }
+      }
+    },
+    {
+      "threshold": 9,
+      "initial_states": 64,
+      "mean_survivors": 0.0,
+      "empty_frequency": 1.0,
+      "max_survivors": 0,
+      "pruning_percentage": 1.0,
+      "outputs": {
+        "full": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "positions": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "count": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "decay": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        },
+        "orientations": {
+          "distinct": 1,
+          "min_preimages": 64,
+          "max_preimages": 64,
+          "mean_preimages": 64.0
+        }
+      }
+    }
+  ],
+  "classification": "Correctness baseline; no noise and no hardness claim"
+}

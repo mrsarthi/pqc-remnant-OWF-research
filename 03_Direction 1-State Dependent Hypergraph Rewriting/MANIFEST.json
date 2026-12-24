@@ -1,0 +1,91 @@
+{
+  "package": "Direction-1 CSP + Single-Survivor Remnant Coupling Sandbox Pilot",
+  "scope": "Simplified prototype, not historical remnant source or cryptographic security evidence.",
+  "files": [
+    {
+      "path": "run_single_survivor_coupling.py",
+      "sha256": "595f270b5bb90d0d7c886ba330860c68db86028ff18c1d56f1c27955a77df259",
+      "bytes": 11750
+    },
+    {
+      "path": "pilot_output/README.md",
+      "sha256": "5a3dc7a8836ce5458c7c92290a05925be6e81b2438a77796a3415dd9940c48bd",
+      "bytes": 1546
+    },
+    {
+      "path": "pilot_output/REPORT.md",
+      "sha256": "a9f52dddf09e68f243bf25a3059f035efc378728305347f0c698cc35b6228b52",
+      "bytes": 7987
+    },
+    {
+      "path": "pilot_output/results.json",
+      "sha256": "d0eb9beb3e23f375ebdafc736f4175144b56633d4c3c498f00931bf8f4505b54",
+      "bytes": 8115
+    },
+    {
+      "path": "pilot_output/summary.csv",
+      "sha256": "12d6a87893758bd5ad1399dbb08936645b3a713081ccad0cd12f90337e4e4f45",
+      "bytes": 350
+    },
+    {
+      "path": "pilot_output/public_instance_n24_seed20261223024.json",
+      "sha256": "134b89a4a414d5064b56de4a3fc9e1129f365753d910126efe8afa503d910d29",
+      "bytes": 1327
+    },
+    {
+      "path": "pilot_output/public_instance_n24_seed20261223025.json",
+      "sha256": "04a3c04bf8fe899e04db2abb64c8c3fa4e2ca6be073b6827b5b1a1d9f4de840c",
+      "bytes": 1327
+    },
+    {
+      "path": "pilot_output/public_instance_n36_seed20261223036.json",
+      "sha256": "ee57e534608095ad7f6df28c83b708916da4bb267521a01ad227179691f0fa05",
+      "bytes": 1987
+    },
+    {
+      "path": "pilot_output/public_instance_n36_seed20261223037.json",
+      "sha256": "a722aa336fc2275828d7bcb616d48a9aceeee249c148eaa708fdf22bc59a3d7f",
+      "bytes": 1987
+    },
+    {
+      "path": "pilot_output/public_challenge_n24_seed20261223024.json",
+      "sha256": "24e7e0c7198418e468b7830144dbbd55216d9ce01af92fa7aa25e1e0bddb7e77",
+      "bytes": 363
+    },
+    {
+      "path": "pilot_output/public_challenge_n24_seed20261223025.json",
+      "sha256": "8b2a08629883f80dd3dbff4e8b8ffe7ffdaa479de18c6aa4afc7b23dc9945064",
+      "bytes": 363
+    },
+    {
+      "path": "pilot_output/public_challenge_n36_seed20261223036.json",
+      "sha256": "6d39408bba68d9332ca88b1d637e414a46648fe8ef983c395cdc7277792c9b55",
+      "bytes": 364
+    },
+    {
+      "path": "pilot_output/public_challenge_n36_seed20261223037.json",
+      "sha256": "905361e9a9e8622e768a64d711704bc966a5c49b53e50770c559403723de3e5a",
+      "bytes": 364
+    },
+    {
+      "path": "pilot_output/hidden_witness_n24_seed20261223024.json",
+      "sha256": "0db084747cef8d36c8847005e91552b7425a1562bb8b969f993a9b14f6b33de6",
+      "bytes": 339
+    },
+    {
+      "path": "pilot_output/hidden_witness_n24_seed20261223025.json",
+      "sha256": "8f2e0551a79bbaf34e6867f4b49e6d39ebfd15f149ab5a32c177d2f1aee71945",
+      "bytes": 339
+    },
+    {
+      "path": "pilot_output/hidden_witness_n36_seed20261223036.json",
+      "sha256": "39f0c2363965410c9f109277ec4a40144807a7a857a3f26479c79d39baad338d",
+      "bytes": 429
+    },
+    {
+      "path": "pilot_output/hidden_witness_n36_seed20261223037.json",
+      "sha256": "e3779f33e370915d152d100b827632fdf717982a254b716744be84eb4738be38",
+      "bytes": 430
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "input": "data/uniform_regular_6in12_L5_simple_sampler_larger_milp.csv",
+  "cases": [
+    {
+      "n": 120,
+      "K": 12,
+      "R": 6,
+      "degree": "5",
+      "seed": "2026129200",
+      "time_limit_seconds": 20.0,
+      "solver_status": 1,
+      "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+      "valid_solution": false,
+      "hamming_distance_from_plant": null,
+      "elapsed_seconds": 20.003356,
+      "mip_node_count": null,
+      "solution": null
+    }
+  ],
+  "warning": "A bounded MILP retry is not a complexity lower bound."
+}

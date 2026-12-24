@@ -1,0 +1,5 @@
+branch_count,rows_per_branch,stacked_instance_identical_to_baseline,valid_preimage_count,same_preimage_set_as_baseline,secret_search_space,bruteforce_checks_to_first_preimage,mitm_work_units,mitm_found_any
+1,[18],True,1,True,15625,7934,716,True
+2,"[9, 9]",True,1,True,15625,7934,716,True
+3,"[6, 6, 6]",True,1,True,15625,7934,716,True
+6,"[3, 3, 3, 3, 3, 3]",True,1,True,15625,7934,716,True

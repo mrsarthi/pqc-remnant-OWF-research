@@ -1,0 +1,1038 @@
+{
+  "experiments": [
+    {
+      "analysis": {
+        "N": 4,
+        "kind": "linear",
+        "state_count": 64,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 48,
+          "4": 16
+        },
+        "cycle_count": 2,
+        "cycle_lengths": [
+          2,
+          2
+        ],
+        "max_final_state_candidates": 16,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 4,
+        "kind": "linear",
+        "states": 64,
+        "any_preimage_rate": 0.0625,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 64,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 4,
+        "kind": "quadratic",
+        "state_count": 64,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 48,
+          "4": 16
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 4,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 4,
+        "kind": "quadratic",
+        "states": 64,
+        "any_preimage_rate": 0.25,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 64,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 4,
+        "kind": "piecewise",
+        "state_count": 64,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 2,
+        "indegree_histogram": {
+          "0": 32,
+          "2": 32
+        },
+        "cycle_count": 8,
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 2,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 4,
+        "kind": "piecewise",
+        "states": 64,
+        "any_preimage_rate": 0.5,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 64,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 4,
+        "kind": "modpoly",
+        "state_count": 64,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 48,
+          "4": 16
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 4,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 4,
+        "kind": "modpoly",
+        "states": 64,
+        "any_preimage_rate": 0.25,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 64,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 4,
+        "kind": "coupled_linear",
+        "state_count": 64,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 48,
+          "4": 16
+        },
+        "cycle_count": 2,
+        "cycle_lengths": [
+          2,
+          2
+        ],
+        "max_final_state_candidates": 16,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 4,
+        "kind": "coupled_linear",
+        "states": 64,
+        "any_preimage_rate": 0.0625,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 64,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 4,
+        "kind": "coupled_product",
+        "state_count": 64,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 20,
+          "1": 32,
+          "2": 8,
+          "4": 4
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "max_final_state_candidates": 6,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 4,
+        "kind": "coupled_product",
+        "states": 64,
+        "any_preimage_rate": 0.5,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 64,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 4,
+        "kind": "coupled_poly",
+        "state_count": 64,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 2,
+        "indegree_histogram": {
+          "0": 32,
+          "2": 32
+        },
+        "cycle_count": 2,
+        "cycle_lengths": [
+          8,
+          8
+        ],
+        "max_final_state_candidates": 4,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 4,
+        "kind": "coupled_poly",
+        "states": 64,
+        "any_preimage_rate": 0.25,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 64,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 6,
+        "kind": "linear",
+        "state_count": 144,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 108,
+          "4": 36
+        },
+        "cycle_count": 10,
+        "cycle_lengths": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 4,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 6,
+        "kind": "linear",
+        "states": 144,
+        "any_preimage_rate": 0.25,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 144,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 6,
+        "kind": "quadratic",
+        "state_count": 144,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 16,
+        "indegree_histogram": {
+          "0": 128,
+          "4": 4,
+          "8": 8,
+          "16": 4
+        },
+        "cycle_count": 8,
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "max_final_state_candidates": 16,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 6,
+        "kind": "quadratic",
+        "states": 144,
+        "any_preimage_rate": 0.1111111111111111,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 144,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 6,
+        "kind": "piecewise",
+        "state_count": 144,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 2,
+        "indegree_histogram": {
+          "0": 48,
+          "1": 48,
+          "2": 48
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "max_final_state_candidates": 2,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 6,
+        "kind": "piecewise",
+        "states": 144,
+        "any_preimage_rate": 0.6666666666666666,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 144,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 6,
+        "kind": "modpoly",
+        "state_count": 144,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 8,
+        "indegree_histogram": {
+          "0": 112,
+          "2": 8,
+          "4": 16,
+          "8": 8
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 12,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 6,
+        "kind": "modpoly",
+        "states": 144,
+        "any_preimage_rate": 0.1111111111111111,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 144,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 6,
+        "kind": "coupled_linear",
+        "state_count": 144,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 6,
+        "indegree_histogram": {
+          "0": 120,
+          "6": 24
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          2,
+          2,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 12,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 6,
+        "kind": "coupled_linear",
+        "states": 144,
+        "any_preimage_rate": 0.08333333333333333,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 144,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 6,
+        "kind": "coupled_product",
+        "state_count": 144,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 72,
+          "1": 24,
+          "2": 36,
+          "4": 12
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          10,
+          10,
+          20,
+          20
+        ],
+        "max_final_state_candidates": 6,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 6,
+        "kind": "coupled_product",
+        "states": 144,
+        "any_preimage_rate": 0.4166666666666667,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 144,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 6,
+        "kind": "coupled_poly",
+        "state_count": 144,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 2,
+        "indegree_histogram": {
+          "0": 32,
+          "1": 80,
+          "2": 32
+        },
+        "cycle_count": 8,
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          12,
+          12,
+          12,
+          12
+        ],
+        "max_final_state_candidates": 3,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 6,
+        "kind": "coupled_poly",
+        "states": 144,
+        "any_preimage_rate": 0.4444444444444444,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 144,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 8,
+        "kind": "linear",
+        "state_count": 256,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 192,
+          "4": 64
+        },
+        "cycle_count": 2,
+        "cycle_lengths": [
+          2,
+          2
+        ],
+        "max_final_state_candidates": 64,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 8,
+        "kind": "linear",
+        "states": 256,
+        "any_preimage_rate": 0.015625,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 256,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 8,
+        "kind": "quadratic",
+        "state_count": 256,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 192,
+          "4": 64
+        },
+        "cycle_count": 8,
+        "cycle_lengths": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "max_final_state_candidates": 4,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 8,
+        "kind": "quadratic",
+        "states": 256,
+        "any_preimage_rate": 0.25,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 256,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 8,
+        "kind": "piecewise",
+        "state_count": 256,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 2,
+        "indegree_histogram": {
+          "0": 64,
+          "1": 128,
+          "2": 64
+        },
+        "cycle_count": 16,
+        "cycle_lengths": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "max_final_state_candidates": 3,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 8,
+        "kind": "piecewise",
+        "states": 256,
+        "any_preimage_rate": 0.5,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 256,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 8,
+        "kind": "modpoly",
+        "state_count": 256,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 8,
+        "indegree_histogram": {
+          "0": 208,
+          "4": 32,
+          "8": 16
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "max_final_state_candidates": 8,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 8,
+        "kind": "modpoly",
+        "states": 256,
+        "any_preimage_rate": 0.125,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 256,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 8,
+        "kind": "coupled_linear",
+        "state_count": 256,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 8,
+        "indegree_histogram": {
+          "0": 224,
+          "8": 32
+        },
+        "cycle_count": 2,
+        "cycle_lengths": [
+          2,
+          2
+        ],
+        "max_final_state_candidates": 64,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 8,
+        "kind": "coupled_linear",
+        "states": 256,
+        "any_preimage_rate": 0.015625,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 256,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 8,
+        "kind": "coupled_product",
+        "state_count": 256,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 96,
+          "1": 128,
+          "4": 32
+        },
+        "cycle_count": 6,
+        "cycle_lengths": [
+          16,
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "max_final_state_candidates": 16,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 8,
+        "kind": "coupled_product",
+        "states": 256,
+        "any_preimage_rate": 0.375,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 256,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 8,
+        "kind": "coupled_poly",
+        "state_count": 256,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 160,
+          "2": 64,
+          "4": 32
+        },
+        "cycle_count": 2,
+        "cycle_lengths": [
+          8,
+          8
+        ],
+        "max_final_state_candidates": 16,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 8,
+        "kind": "coupled_poly",
+        "states": 256,
+        "any_preimage_rate": 0.0625,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 256,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 12,
+        "kind": "linear",
+        "state_count": 576,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 432,
+          "4": 144
+        },
+        "cycle_count": 10,
+        "cycle_lengths": [
+          2,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 16,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 12,
+        "kind": "linear",
+        "states": 576,
+        "any_preimage_rate": 0.0625,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 576,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 12,
+        "kind": "quadratic",
+        "state_count": 576,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 16,
+        "indegree_histogram": {
+          "0": 512,
+          "4": 16,
+          "8": 32,
+          "16": 16
+        },
+        "cycle_count": 16,
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 16,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 12,
+        "kind": "quadratic",
+        "states": 576,
+        "any_preimage_rate": 0.1111111111111111,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 576,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 12,
+        "kind": "piecewise",
+        "state_count": 576,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 2,
+        "indegree_histogram": {
+          "0": 96,
+          "1": 384,
+          "2": 96
+        },
+        "cycle_count": 8,
+        "cycle_lengths": [
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48,
+          48
+        ],
+        "max_final_state_candidates": 3,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 12,
+        "kind": "piecewise",
+        "states": 576,
+        "any_preimage_rate": 0.6666666666666666,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 576,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 12,
+        "kind": "modpoly",
+        "state_count": 576,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 16,
+        "indegree_histogram": {
+          "0": 512,
+          "4": 16,
+          "8": 32,
+          "16": 16
+        },
+        "cycle_count": 8,
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 24,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 12,
+        "kind": "modpoly",
+        "states": 576,
+        "any_preimage_rate": 0.05555555555555555,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 576,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 12,
+        "kind": "coupled_linear",
+        "state_count": 576,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 12,
+        "indegree_histogram": {
+          "0": 528,
+          "12": 48
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          2,
+          2,
+          4,
+          4
+        ],
+        "max_final_state_candidates": 48,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 12,
+        "kind": "coupled_linear",
+        "states": 576,
+        "any_preimage_rate": 0.020833333333333332,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 576,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 12,
+        "kind": "coupled_product",
+        "state_count": 576,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 8,
+        "indegree_histogram": {
+          "0": 312,
+          "1": 96,
+          "2": 120,
+          "4": 36,
+          "8": 12
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          40,
+          40,
+          40,
+          40
+        ],
+        "max_final_state_candidates": 18,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 12,
+        "kind": "coupled_product",
+        "states": 576,
+        "any_preimage_rate": 0.2777777777777778,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 576,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    },
+    {
+      "analysis": {
+        "N": 12,
+        "kind": "coupled_poly",
+        "state_count": 576,
+        "injective": false,
+        "surjective": false,
+        "indegree_min": 0,
+        "indegree_max": 4,
+        "indegree_histogram": {
+          "0": 352,
+          "2": 160,
+          "4": 64
+        },
+        "cycle_count": 4,
+        "cycle_lengths": [
+          8,
+          8,
+          24,
+          24
+        ],
+        "max_final_state_candidates": 12,
+        "any_preimage_success": true,
+        "classification": "finite deterministic map; no hardness claim"
+      },
+      "attack": {
+        "N": 12,
+        "kind": "coupled_poly",
+        "states": 576,
+        "any_preimage_rate": 0.1111111111111111,
+        "original_rate": 1.0,
+        "bruteforce_tests_per_query": 576,
+        "analytical_attack": "inverse polynomial solving where available; otherwise graph enumeration"
+      }
+    }
+  ],
+  "rational_rotation": {
+    "exact_reference": "omega=(sqrt(5)-1)/2 (not used for exact finite computation)",
+    "continued_fraction_approximation": "55/89",
+    "approximation_error": 5.6460660007306984e-05,
+    "implementation_domain": "Fraction",
+    "period_of_rational_model": 89,
+    "finite_precision_note": "float simulation is a third, separate model"
+  },
+  "complexity_note": "state enumeration is O(N^2) and exponential in log2(N); forward maps are O(1) for fixed arithmetic expressions."
+}

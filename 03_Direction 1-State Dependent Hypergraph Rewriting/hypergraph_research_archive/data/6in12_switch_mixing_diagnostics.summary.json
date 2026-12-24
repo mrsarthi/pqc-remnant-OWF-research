@@ -1,0 +1,96 @@
+{
+  "statistic": "number of 4-cycles in the bipartite incidence graph of one planted colour-class q-uniform hypergraph; computed as sum_{vertex_pairs} binom(codegree,2)",
+  "model": "q=6 regular hypergraph, cyclic start, random degree-preserving vertex-exchange 2-switches",
+  "multipliers": "number of attempted switches per hyperedge in one colour-class chain",
+  "important_caveat": "A plateau in one structural statistic is only a diagnostic. It does not establish rapid mixing, uniform stationarity sampling, or equivalence to the random regular ensemble.",
+  "summary": {
+    "48": {
+      "0": {
+        "mean_four_cycles": 613,
+        "stdev_four_cycles": 0.0,
+        "min": 613,
+        "max": 613,
+        "samples": 8
+      },
+      "1": {
+        "mean_four_cycles": 236.375,
+        "stdev_four_cycles": 17.131,
+        "min": 197,
+        "max": 259,
+        "samples": 8
+      },
+      "10": {
+        "mean_four_cycles": 166.75,
+        "stdev_four_cycles": 8.54,
+        "min": 157,
+        "max": 179,
+        "samples": 8
+      },
+      "100": {
+        "mean_four_cycles": 171.375,
+        "stdev_four_cycles": 10.416,
+        "min": 154,
+        "max": 190,
+        "samples": 8
+      },
+      "500": {
+        "mean_four_cycles": 168.875,
+        "stdev_four_cycles": 11.062,
+        "min": 155,
+        "max": 188,
+        "samples": 8
+      },
+      "1000": {
+        "mean_four_cycles": 173.375,
+        "stdev_four_cycles": 9.446,
+        "min": 163,
+        "max": 195,
+        "samples": 8
+      }
+    },
+    "84": {
+      "0": {
+        "mean_four_cycles": 973,
+        "stdev_four_cycles": 0.0,
+        "min": 973,
+        "max": 973,
+        "samples": 4
+      },
+      "1": {
+        "mean_four_cycles": 311.5,
+        "stdev_four_cycles": 15.042,
+        "min": 286,
+        "max": 323,
+        "samples": 4
+      },
+      "10": {
+        "mean_four_cycles": 161.5,
+        "stdev_four_cycles": 7.018,
+        "min": 154,
+        "max": 169,
+        "samples": 4
+      },
+      "100": {
+        "mean_four_cycles": 165.25,
+        "stdev_four_cycles": 10.779,
+        "min": 151,
+        "max": 181,
+        "samples": 4
+      },
+      "500": {
+        "mean_four_cycles": 168.5,
+        "stdev_four_cycles": 8.047,
+        "min": 160,
+        "max": 180,
+        "samples": 4
+      },
+      "1000": {
+        "mean_four_cycles": 163,
+        "stdev_four_cycles": 9.566,
+        "min": 147,
+        "max": 172,
+        "samples": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,786 @@
+{
+  "passive": {
+    "N": 4,
+    "rule": "passive",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "velocity_exchange": {
+    "N": 4,
+    "rule": "velocity_exchange",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "decay_exchange": {
+    "N": 4,
+    "rule": "decay_exchange",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "direction_reversal": {
+    "N": 4,
+    "rule": "direction_reversal",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "internal_exchange": {
+    "N": 4,
+    "rule": "internal_exchange",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "partial_exchange": {
+    "N": 4,
+    "rule": "partial_exchange",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "internal_modify": {
+    "N": 4,
+    "rule": "internal_modify",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "merge": {
+    "N": 4,
+    "rule": "merge",
+    "initial_states": 64,
+    "variable_particle_count": true,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "split": {
+    "N": 4,
+    "rule": "split",
+    "initial_states": 64,
+    "variable_particle_count": true,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "persistent_memory": {
+    "N": 4,
+    "rule": "persistent_memory",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "count_transform": {
+    "N": 4,
+    "rule": "count_transform",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "orientation_transform": {
+    "N": 4,
+    "rule": "orientation_transform",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "position_transform": {
+    "N": 4,
+    "rule": "position_transform",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  },
+  "rule_modify": {
+    "N": 4,
+    "rule": "rule_modify",
+    "initial_states": 64,
+    "variable_particle_count": false,
+    "injective": true,
+    "surjective": false,
+    "indegree_min": 0,
+    "indegree_max": 1,
+    "cycle_count": 8,
+    "cycle_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "observations": {
+      "full": {
+        "distinct": 8,
+        "max_candidates": 8
+      },
+      "positions": {
+        "distinct": 4,
+        "max_candidates": 16
+      },
+      "labels": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "internal": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "count": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "memory": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "collision": {
+        "distinct": 1,
+        "max_candidates": 64
+      },
+      "combined": {
+        "distinct": 1,
+        "max_candidates": 64
+      }
+    },
+    "classification": "finite deterministic interaction; no hardness evidence"
+  }
+}

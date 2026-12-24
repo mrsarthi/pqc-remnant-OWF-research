@@ -1,0 +1,254 @@
+{
+  "output": "/mnt/data/quantum_cascade_boundary_audit/fixed_grid_cascade_boundary_results.json",
+  "dependency": [
+    {
+      "1": {
+        "instances": 20,
+        "mean_dependency_density": 0.63828125,
+        "min_dependency_density": 0.53125,
+        "max_dependency_density": 0.75,
+        "instances_strongly_connected": 19,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 0,
+        "mean_largest_scc": 7.95,
+        "min_largest_scc": 7,
+        "mean_reciprocal_pairs": 11.15
+      },
+      "2": {
+        "instances": 20,
+        "mean_dependency_density": 0.91875,
+        "min_dependency_density": 0.8125,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 19,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 1,
+        "mean_largest_scc": 7.95,
+        "min_largest_scc": 7,
+        "mean_reciprocal_pairs": 23.45
+      },
+      "3": {
+        "instances": 20,
+        "mean_dependency_density": 0.984375,
+        "min_dependency_density": 0.875,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 19,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 15,
+        "mean_largest_scc": 7.95,
+        "min_largest_scc": 7,
+        "mean_reciprocal_pairs": 27.15
+      },
+      "4": {
+        "instances": 20,
+        "mean_dependency_density": 0.99296875,
+        "min_dependency_density": 0.875,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 19,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 18,
+        "mean_largest_scc": 7.95,
+        "min_largest_scc": 7,
+        "mean_reciprocal_pairs": 27.6
+      }
+    },
+    {
+      "1": {
+        "instances": 20,
+        "mean_dependency_density": 0.7059027777777778,
+        "min_dependency_density": 0.6111111111111112,
+        "max_dependency_density": 0.7916666666666666,
+        "instances_strongly_connected": 20,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 0,
+        "mean_largest_scc": 12.0,
+        "min_largest_scc": 12,
+        "mean_reciprocal_pairs": 32.55
+      },
+      "2": {
+        "instances": 20,
+        "mean_dependency_density": 0.9895833333333334,
+        "min_dependency_density": 0.9583333333333334,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 20,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 8,
+        "mean_largest_scc": 12.0,
+        "min_largest_scc": 12,
+        "mean_reciprocal_pairs": 64.65
+      },
+      "3": {
+        "instances": 20,
+        "mean_dependency_density": 1.0,
+        "min_dependency_density": 1.0,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 20,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 20,
+        "mean_largest_scc": 12.0,
+        "min_largest_scc": 12,
+        "mean_reciprocal_pairs": 66.0
+      },
+      "4": {
+        "instances": 20,
+        "mean_dependency_density": 1.0,
+        "min_dependency_density": 1.0,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 20,
+        "instances_with_nontrivial_scc": 20,
+        "instances_with_complete_dependency": 20,
+        "mean_largest_scc": 12.0,
+        "min_largest_scc": 12,
+        "mean_reciprocal_pairs": 66.0
+      }
+    },
+    {
+      "1": {
+        "instances": 10,
+        "mean_dependency_density": 0.6362244897959184,
+        "min_dependency_density": 0.5867346938775511,
+        "max_dependency_density": 0.7091836734693877,
+        "instances_strongly_connected": 10,
+        "instances_with_nontrivial_scc": 10,
+        "instances_with_complete_dependency": 0,
+        "mean_largest_scc": 14.0,
+        "min_largest_scc": 14,
+        "mean_reciprocal_pairs": 36.8
+      },
+      "2": {
+        "instances": 10,
+        "mean_dependency_density": 0.9724489795918367,
+        "min_dependency_density": 0.9387755102040817,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 10,
+        "instances_with_nontrivial_scc": 10,
+        "instances_with_complete_dependency": 1,
+        "mean_largest_scc": 14.0,
+        "min_largest_scc": 14,
+        "mean_reciprocal_pairs": 86.0
+      },
+      "3": {
+        "instances": 10,
+        "mean_dependency_density": 1.0,
+        "min_dependency_density": 1.0,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 10,
+        "instances_with_nontrivial_scc": 10,
+        "instances_with_complete_dependency": 10,
+        "mean_largest_scc": 14.0,
+        "min_largest_scc": 14,
+        "mean_reciprocal_pairs": 91.0
+      },
+      "4": {
+        "instances": 10,
+        "mean_dependency_density": 1.0,
+        "min_dependency_density": 1.0,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 10,
+        "instances_with_nontrivial_scc": 10,
+        "instances_with_complete_dependency": 10,
+        "mean_largest_scc": 14.0,
+        "min_largest_scc": 14,
+        "mean_reciprocal_pairs": 91.0
+      }
+    },
+    {
+      "1": {
+        "instances": 6,
+        "mean_dependency_density": 0.6256510416666666,
+        "min_dependency_density": 0.578125,
+        "max_dependency_density": 0.65234375,
+        "instances_strongly_connected": 6,
+        "instances_with_nontrivial_scc": 6,
+        "instances_with_complete_dependency": 0,
+        "mean_largest_scc": 16.0,
+        "min_largest_scc": 16,
+        "mean_reciprocal_pairs": 48.166666666666664
+      },
+      "2": {
+        "instances": 6,
+        "mean_dependency_density": 0.9791666666666666,
+        "min_dependency_density": 0.96484375,
+        "max_dependency_density": 0.98828125,
+        "instances_strongly_connected": 6,
+        "instances_with_nontrivial_scc": 6,
+        "instances_with_complete_dependency": 0,
+        "mean_largest_scc": 16.0,
+        "min_largest_scc": 16,
+        "mean_reciprocal_pairs": 114.66666666666667
+      },
+      "3": {
+        "instances": 6,
+        "mean_dependency_density": 1.0,
+        "min_dependency_density": 1.0,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 6,
+        "instances_with_nontrivial_scc": 6,
+        "instances_with_complete_dependency": 6,
+        "mean_largest_scc": 16.0,
+        "min_largest_scc": 16,
+        "mean_reciprocal_pairs": 120.0
+      },
+      "4": {
+        "instances": 6,
+        "mean_dependency_density": 1.0,
+        "min_dependency_density": 1.0,
+        "max_dependency_density": 1.0,
+        "instances_strongly_connected": 6,
+        "instances_with_nontrivial_scc": 6,
+        "instances_with_complete_dependency": 6,
+        "mean_largest_scc": 16.0,
+        "min_largest_scc": 16,
+        "mean_reciprocal_pairs": 120.0
+      }
+    }
+  ],
+  "linear_encodings": [
+    {
+      "total_encodings": 48,
+      "mean_density": 0.9996744791666666,
+      "min_density": 0.984375,
+      "max_density": 1.0,
+      "strongly_connected_encodings": 48,
+      "complete_dependency_encodings": 47,
+      "minimum_largest_scc": 8
+    },
+    {
+      "total_encodings": 24,
+      "mean_density": 1.0,
+      "min_density": 1.0,
+      "max_density": 1.0,
+      "strongly_connected_encodings": 24,
+      "complete_dependency_encodings": 24,
+      "minimum_largest_scc": 10
+    }
+  ],
+  "nonlinear_encodings": {
+    "1": {
+      "samples_including_identity": 84,
+      "mean_density": 0.9808407738095238,
+      "min_density": 0.515625,
+      "max_density": 1.0,
+      "strongly_connected": 84,
+      "complete_dependency_matrices": 80,
+      "minimum_largest_scc": 8
+    },
+    "2": {
+      "samples_including_identity": 84,
+      "mean_density": 0.9947916666666666,
+      "min_density": 0.78125,
+      "max_density": 1.0,
+      "strongly_connected": 84,
+      "complete_dependency_matrices": 80,
+      "minimum_largest_scc": 8
+    },
+    "3": {
+      "samples_including_identity": 84,
+      "mean_density": 0.9983258928571429,
+      "min_density": 0.9375,
+      "max_density": 1.0,
+      "strongly_connected": 84,
+      "complete_dependency_matrices": 81,
+      "minimum_largest_scc": 8
+    }
+  }
+}

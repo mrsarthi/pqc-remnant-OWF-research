@@ -1,0 +1,819 @@
+{
+  "mobius_scaling": [
+    {
+      "lambda": 2,
+      "N": 4,
+      "T": 2,
+      "k": 2,
+      "input_support": 64,
+      "input_min_entropy_bits": 6.0,
+      "input_encoding_bits": 10,
+      "raw_histories": 8,
+      "unique_final_states": 8,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 7.18000010238029e-05,
+      "output_examples": {
+        "survivor_count": 8,
+        "sum_positions": 12,
+        "sum_velocities": 20,
+        "orientation_counts": [
+          3,
+          5
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          3,
+          5
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 3,
+      "N": 8,
+      "T": 3,
+      "k": 2,
+      "input_support": 256,
+      "input_min_entropy_bits": 8.0,
+      "input_encoding_bits": 14,
+      "raw_histories": 16,
+      "unique_final_states": 16,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 8.36000035633333e-05,
+      "output_examples": {
+        "survivor_count": 16,
+        "sum_positions": 56,
+        "sum_velocities": 48,
+        "orientation_counts": [
+          9,
+          7
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          9,
+          7
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 4,
+      "N": 16,
+      "T": 4,
+      "k": 2,
+      "input_support": 1024,
+      "input_min_entropy_bits": 10.0,
+      "input_encoding_bits": 18,
+      "raw_histories": 32,
+      "unique_final_states": 32,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 4,
+          "raw_histories": 32,
+          "unique_states": 32,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 0.00015500000154133886,
+      "output_examples": {
+        "survivor_count": 32,
+        "sum_positions": 240,
+        "sum_velocities": 112,
+        "orientation_counts": [
+          17,
+          15
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          17,
+          15
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 5,
+      "N": 32,
+      "T": 5,
+      "k": 2,
+      "input_support": 4096,
+      "input_min_entropy_bits": 12.0,
+      "input_encoding_bits": 22,
+      "raw_histories": 64,
+      "unique_final_states": 64,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 4,
+          "raw_histories": 32,
+          "unique_states": 32,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 5,
+          "raw_histories": 64,
+          "unique_states": 64,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 0.00030419999529840425,
+      "output_examples": {
+        "survivor_count": 64,
+        "sum_positions": 992,
+        "sum_velocities": 256,
+        "orientation_counts": [
+          32,
+          32
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          32,
+          32
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 6,
+      "N": 64,
+      "T": 6,
+      "k": 2,
+      "input_support": 16384,
+      "input_min_entropy_bits": 14.0,
+      "input_encoding_bits": 26,
+      "raw_histories": 128,
+      "unique_final_states": 128,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 4,
+          "raw_histories": 32,
+          "unique_states": 32,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 5,
+          "raw_histories": 64,
+          "unique_states": 64,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 6,
+          "raw_histories": 128,
+          "unique_states": 128,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 0.0006204000019351952,
+      "output_examples": {
+        "survivor_count": 128,
+        "sum_positions": 3520,
+        "sum_velocities": 576,
+        "orientation_counts": [
+          74,
+          54
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          74,
+          54
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    }
+  ],
+  "cycle_scaling": [
+    {
+      "lambda": 2,
+      "N": 4,
+      "T": 2,
+      "k": 2,
+      "input_support": 64,
+      "input_min_entropy_bits": 6.0,
+      "input_encoding_bits": 10,
+      "raw_histories": 8,
+      "unique_final_states": 8,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 3.2500000088475645e-05,
+      "output_examples": {
+        "survivor_count": 8,
+        "sum_positions": 12,
+        "sum_velocities": 20,
+        "orientation_counts": [
+          4,
+          4
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          4,
+          4
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 3,
+      "N": 8,
+      "T": 3,
+      "k": 2,
+      "input_support": 256,
+      "input_min_entropy_bits": 8.0,
+      "input_encoding_bits": 14,
+      "raw_histories": 16,
+      "unique_final_states": 16,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 6.669999856967479e-05,
+      "output_examples": {
+        "survivor_count": 16,
+        "sum_positions": 56,
+        "sum_velocities": 48,
+        "orientation_counts": [
+          8,
+          8
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          8,
+          8
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 4,
+      "N": 16,
+      "T": 4,
+      "k": 2,
+      "input_support": 1024,
+      "input_min_entropy_bits": 10.0,
+      "input_encoding_bits": 18,
+      "raw_histories": 32,
+      "unique_final_states": 32,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 4,
+          "raw_histories": 32,
+          "unique_states": 32,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 0.00013529999705497175,
+      "output_examples": {
+        "survivor_count": 32,
+        "sum_positions": 240,
+        "sum_velocities": 112,
+        "orientation_counts": [
+          16,
+          16
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          16,
+          16
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 5,
+      "N": 32,
+      "T": 5,
+      "k": 2,
+      "input_support": 4096,
+      "input_min_entropy_bits": 12.0,
+      "input_encoding_bits": 22,
+      "raw_histories": 64,
+      "unique_final_states": 64,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 4,
+          "raw_histories": 32,
+          "unique_states": 32,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 5,
+          "raw_histories": 64,
+          "unique_states": 64,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 0.00027260000206297264,
+      "output_examples": {
+        "survivor_count": 64,
+        "sum_positions": 992,
+        "sum_velocities": 256,
+        "orientation_counts": [
+          64,
+          0
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          64,
+          0
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    },
+    {
+      "lambda": 6,
+      "N": 64,
+      "T": 6,
+      "k": 2,
+      "input_support": 16384,
+      "input_min_entropy_bits": 14.0,
+      "input_encoding_bits": 26,
+      "raw_histories": 128,
+      "unique_final_states": 128,
+      "unique_per_generation": [
+        {
+          "t": 0,
+          "raw_histories": 2,
+          "unique_states": 2,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 1,
+          "raw_histories": 4,
+          "unique_states": 4,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 2,
+          "raw_histories": 8,
+          "unique_states": 8,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 3,
+          "raw_histories": 16,
+          "unique_states": 16,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 4,
+          "raw_histories": 32,
+          "unique_states": 32,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 5,
+          "raw_histories": 64,
+          "unique_states": 64,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        },
+        {
+          "t": 6,
+          "raw_histories": 128,
+          "unique_states": 128,
+          "ratio": 1.0,
+          "max_multiplicity": 1
+        }
+      ],
+      "max_history_multiplicity": 1,
+      "aggregation_runtime_seconds": 0.0005539999983739108,
+      "output_examples": {
+        "survivor_count": 128,
+        "sum_positions": 3520,
+        "sum_velocities": 576,
+        "orientation_counts": [
+          128,
+          0
+        ],
+        "aggregate_decay": 0,
+        "position_orientation_stats": [
+          0,
+          128,
+          0
+        ],
+        "modular_vector": [
+          0,
+          0,
+          0
+        ],
+        "polynomial_moments": [
+          0,
+          0
+        ]
+      },
+      "forward_complexity": "O(k * U_t) per generation; U_t measured, not assumed polynomial"
+    }
+  ],
+  "small_output_distribution_mobius": {
+    "inputs": 64,
+    "input_min_entropy_bits": 6.0,
+    "outputs": {
+      "survivor_count": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "32": 64
+        }
+      },
+      "sum_positions": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "48": 64
+        }
+      },
+      "sum_velocities": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "112": 64
+        }
+      },
+      "orientation_counts": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "(16, 16)": 64
+        }
+      },
+      "aggregate_decay": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "0": 64
+        }
+      },
+      "position_orientation_stats": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "(0, 16, 16)": 64
+        }
+      },
+      "modular_vector": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "(0, 0, 0)": 64
+        }
+      },
+      "polynomial_moments": {
+        "distinct": 1,
+        "max_preimages": 64,
+        "distribution": {
+          "(0, 0)": 64
+        }
+      }
+    }
+  },
+  "classification": "No hardness evidence; output compactness and any-preimage ambiguity are measured separately"
+}

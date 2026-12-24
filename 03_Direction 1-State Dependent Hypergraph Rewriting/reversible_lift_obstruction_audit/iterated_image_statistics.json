@@ -1,0 +1,185 @@
+[
+  {
+    "n": 2,
+    "ell": 3,
+    "trials": 100,
+    "means": [
+      {
+        "T": 0,
+        "mean_image_size": 64,
+        "mean_max_preimage": 3.09,
+        "mean_conditional_entropy_bits": 0.8192411942975493
+      },
+      {
+        "T": 1,
+        "mean_image_size": 40.44,
+        "mean_max_preimage": 2.5,
+        "mean_conditional_entropy_bits": 0.29277124658453496
+      },
+      {
+        "T": 2,
+        "mean_image_size": 31.42,
+        "mean_max_preimage": 2.27,
+        "mean_conditional_entropy_bits": 0.1704962421996695
+      },
+      {
+        "T": 3,
+        "mean_image_size": 26.12,
+        "mean_max_preimage": 2.18,
+        "mean_conditional_entropy_bits": 0.1088035722720478
+      },
+      {
+        "T": 4,
+        "mean_image_size": 22.73,
+        "mean_max_preimage": 2.12,
+        "mean_conditional_entropy_bits": 0.08465836523876955
+      },
+      {
+        "T": 5,
+        "mean_image_size": 20.08,
+        "mean_max_preimage": 1.97,
+        "mean_conditional_entropy_bits": 0.059457707033278254
+      },
+      {
+        "T": 6,
+        "mean_image_size": 18.2,
+        "mean_max_preimage": 1.89,
+        "mean_conditional_entropy_bits": 0.044416353516639126
+      },
+      {
+        "T": 7,
+        "mean_image_size": 16.79,
+        "mean_max_preimage": 1.82,
+        "mean_conditional_entropy_bits": 0.033791353516639124
+      },
+      {
+        "T": 8,
+        "mean_image_size": 15.72,
+        "mean_max_preimage": 1.72,
+        "mean_conditional_entropy_bits": 0.02761795117221304
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "ell": 3,
+    "trials": 30,
+    "means": [
+      {
+        "T": 0,
+        "mean_image_size": 512,
+        "mean_max_preimage": 4.133333333333334,
+        "mean_conditional_entropy_bits": 0.8656839737209405
+      },
+      {
+        "T": 1,
+        "mean_image_size": 313.53333333333336,
+        "mean_max_preimage": 3.433333333333333,
+        "mean_conditional_entropy_bits": 0.3198299336949639
+      },
+      {
+        "T": 2,
+        "mean_image_size": 236,
+        "mean_max_preimage": 3.1,
+        "mean_conditional_entropy_bits": 0.18153391521942927
+      },
+      {
+        "T": 3,
+        "mean_image_size": 191.2,
+        "mean_max_preimage": 2.933333333333333,
+        "mean_conditional_entropy_bits": 0.11823230062708148
+      },
+      {
+        "T": 4,
+        "mean_image_size": 161.7,
+        "mean_max_preimage": 2.7,
+        "mean_conditional_entropy_bits": 0.0834418082730181
+      },
+      {
+        "T": 5,
+        "mean_image_size": 140.76666666666668,
+        "mean_max_preimage": 2.466666666666667,
+        "mean_conditional_entropy_bits": 0.06188851074528622
+      },
+      {
+        "T": 6,
+        "mean_image_size": 125.2,
+        "mean_max_preimage": 2.466666666666667,
+        "mean_conditional_entropy_bits": 0.04880130045826448
+      },
+      {
+        "T": 7,
+        "mean_image_size": 112.93333333333334,
+        "mean_max_preimage": 2.3333333333333335,
+        "mean_conditional_entropy_bits": 0.039912672527731875
+      },
+      {
+        "T": 8,
+        "mean_image_size": 102.86666666666666,
+        "mean_max_preimage": 2.2666666666666666,
+        "mean_conditional_entropy_bits": 0.03156210856246557
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "ell": 2,
+    "trials": 30,
+    "means": [
+      {
+        "T": 0,
+        "mean_image_size": 256,
+        "mean_max_preimage": 3.5,
+        "mean_conditional_entropy_bits": 0.7959149585380146
+      },
+      {
+        "T": 1,
+        "mean_image_size": 163.4,
+        "mean_max_preimage": 3.033333333333333,
+        "mean_conditional_entropy_bits": 0.32042105835732987
+      },
+      {
+        "T": 2,
+        "mean_image_size": 124.13333333333334,
+        "mean_max_preimage": 2.7333333333333334,
+        "mean_conditional_entropy_bits": 0.19182996746256514
+      },
+      {
+        "T": 3,
+        "mean_image_size": 100.4,
+        "mean_max_preimage": 2.6333333333333333,
+        "mean_conditional_entropy_bits": 0.12775219401830432
+      },
+      {
+        "T": 4,
+        "mean_image_size": 84.5,
+        "mean_max_preimage": 2.4,
+        "mean_conditional_entropy_bits": 0.08656680827301809
+      },
+      {
+        "T": 5,
+        "mean_image_size": 73.66666666666667,
+        "mean_max_preimage": 2.2666666666666666,
+        "mean_conditional_entropy_bits": 0.06520755045826448
+      },
+      {
+        "T": 6,
+        "mean_image_size": 65.46666666666667,
+        "mean_max_preimage": 2.2,
+        "mean_conditional_entropy_bits": 0.049611920574043476
+      },
+      {
+        "T": 7,
+        "mean_image_size": 59.2,
+        "mean_max_preimage": 2.2,
+        "mean_conditional_entropy_bits": 0.04284108724071014
+      },
+      {
+        "T": 8,
+        "mean_image_size": 53.8,
+        "mean_max_preimage": 2.1666666666666665,
+        "mean_conditional_entropy_bits": 0.034345629884221004
+      }
+    ]
+  }
+]

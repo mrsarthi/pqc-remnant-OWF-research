@@ -1,0 +1,113 @@
+{
+  "cases": [
+    {
+      "N": 5,
+      "s1": 1,
+      "s2": 2,
+      "gcd": 1,
+      "period": 10,
+      "states_tested": 100,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 0.004736800001410302,
+      "brute_sample_seconds": 0.008799100003670901
+    },
+    {
+      "N": 12,
+      "s1": 1,
+      "s2": 2,
+      "gcd": 1,
+      "period": 24,
+      "states_tested": 576,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 0.1324687999804155,
+      "brute_sample_seconds": 0.10759119999784161
+    },
+    {
+      "N": 12,
+      "s1": 1,
+      "s2": 1,
+      "gcd": 12,
+      "period": 24,
+      "states_tested": 576,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 5.930018600029143,
+      "brute_sample_seconds": 0.10732010000720038
+    },
+    {
+      "N": 12,
+      "s1": 2,
+      "s2": 4,
+      "gcd": 2,
+      "period": 12,
+      "states_tested": 576,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 1.7051328000125068,
+      "brute_sample_seconds": 0.05773320000298554
+    },
+    {
+      "N": 15,
+      "s1": 2,
+      "s2": 5,
+      "gcd": 3,
+      "period": 30,
+      "states_tested": 200,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 2.6625200000089535,
+      "brute_sample_seconds": 0.21181720000095083
+    },
+    {
+      "N": 17,
+      "s1": 3,
+      "s2": 8,
+      "gcd": 1,
+      "period": 34,
+      "states_tested": 200,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 0.09235679999255808,
+      "brute_sample_seconds": 0.30395989999669837
+    },
+    {
+      "N": 12,
+      "s1": -1,
+      "s2": 2,
+      "gcd": 3,
+      "period": 24,
+      "states_tested": 576,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 4.1961748000612715,
+      "brute_sample_seconds": 0.10791009999229573
+    },
+    {
+      "N": 18,
+      "s1": -3,
+      "s2": 5,
+      "gcd": 2,
+      "period": 36,
+      "states_tested": 200,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 5.511428800000431,
+      "brute_sample_seconds": 0.359744999990653
+    },
+    {
+      "N": 20,
+      "s1": -2,
+      "s2": -6,
+      "gcd": 4,
+      "period": 20,
+      "states_tested": 200,
+      "failures": [],
+      "all_passed": true,
+      "analytical_seconds": 4.030742699978873,
+      "brute_sample_seconds": 0.2612636000085331
+    }
+  ],
+  "classification": "Analytical candidate construction; no hardness claim"
+}

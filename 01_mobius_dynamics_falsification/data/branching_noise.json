@@ -1,0 +1,215 @@
+{
+  "models": [
+    {
+      "N": 4,
+      "T": 4,
+      "output": "survivor_count",
+      "noise": "bounded_integer",
+      "B": 0,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "survivor_count",
+      "noise": "bounded_integer",
+      "B": 1,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "survivor_count",
+      "noise": "bounded_integer",
+      "B": 4,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "sum_positions",
+      "noise": "bounded_integer",
+      "B": 0,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "sum_positions",
+      "noise": "bounded_integer",
+      "B": 1,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "sum_positions",
+      "noise": "bounded_integer",
+      "B": 4,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "sum_velocities",
+      "noise": "bounded_integer",
+      "B": 0,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "sum_velocities",
+      "noise": "bounded_integer",
+      "B": 1,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "sum_velocities",
+      "noise": "bounded_integer",
+      "B": 4,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "orientation_counts",
+      "noise": "bounded_integer",
+      "B": 0,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "orientation_counts",
+      "noise": "bounded_integer",
+      "B": 1,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "orientation_counts",
+      "noise": "bounded_integer",
+      "B": 4,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "modular_vector",
+      "noise": "bounded_integer",
+      "B": 0,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "modular_vector",
+      "noise": "bounded_integer",
+      "B": 1,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "modular_vector",
+      "noise": "bounded_integer",
+      "B": 4,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "polynomial_moments",
+      "noise": "bounded_integer",
+      "B": 0,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "polynomial_moments",
+      "noise": "bounded_integer",
+      "B": 1,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    },
+    {
+      "N": 4,
+      "T": 4,
+      "output": "polynomial_moments",
+      "noise": "bounded_integer",
+      "B": 4,
+      "trials": 50,
+      "any_preimage_success": 1.0,
+      "original_recovery_success": 0.0,
+      "mean_valid_preimages": 64.0
+    }
+  ],
+  "gaussian_example": {
+    "sigma": 2,
+    "trials": 50,
+    "distribution": "rounded Gaussian e=round(N(0,sigma)); public sigma"
+  },
+  "generic_control": {
+    "definition": "b_i=<a_i,s>+e_i mod q, scalar comparison",
+    "q": 257,
+    "noise_bound": 1,
+    "classification": "known noisy linear structure; not evidence for branching hardness"
+  },
+  "verification": "centered modular coordinate distance <= B",
+  "classification": "No security or LWE claim; output noise creates ambiguity to be measured"
+}

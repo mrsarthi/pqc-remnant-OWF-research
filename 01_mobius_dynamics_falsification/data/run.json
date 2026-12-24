@@ -1,0 +1,347 @@
+{
+  "parameters": {
+    "N": 12,
+    "s1": 1,
+    "s2": 2,
+    "steps": 20,
+    "out": "data/run.json"
+  },
+  "initial_state": [
+    [
+      0,
+      1
+    ],
+    [
+      6,
+      -1
+    ]
+  ],
+  "trajectory": [
+    {
+      "t": 0,
+      "state": [
+        [
+          0,
+          1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 1,
+      "state": [
+        [
+          1,
+          1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 2,
+      "state": [
+        [
+          2,
+          1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 3,
+      "state": [
+        [
+          3,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 4,
+      "state": [
+        [
+          4,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 5,
+      "state": [
+        [
+          5,
+          1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 6,
+      "state": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": true,
+      "relative_u": 0
+    },
+    {
+      "t": 7,
+      "state": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    },
+    {
+      "t": 8,
+      "state": [
+        [
+          8,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 10
+    },
+    {
+      "t": 9,
+      "state": [
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 9
+    },
+    {
+      "t": 10,
+      "state": [
+        [
+          10,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 8
+    },
+    {
+      "t": 11,
+      "state": [
+        [
+          11,
+          1
+        ],
+        [
+          4,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 7
+    },
+    {
+      "t": 12,
+      "state": [
+        [
+          0,
+          -1
+        ],
+        [
+          6,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 6
+    },
+    {
+      "t": 13,
+      "state": [
+        [
+          1,
+          -1
+        ],
+        [
+          8,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 5
+    },
+    {
+      "t": 14,
+      "state": [
+        [
+          2,
+          -1
+        ],
+        [
+          10,
+          -1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 4
+    },
+    {
+      "t": 15,
+      "state": [
+        [
+          3,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 3
+    },
+    {
+      "t": 16,
+      "state": [
+        [
+          4,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 2
+    },
+    {
+      "t": 17,
+      "state": [
+        [
+          5,
+          -1
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 1
+    },
+    {
+      "t": 18,
+      "state": [
+        [
+          6,
+          -1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 0
+    },
+    {
+      "t": 19,
+      "state": [
+        [
+          7,
+          -1
+        ],
+        [
+          8,
+          1
+        ]
+      ],
+      "collision": false,
+      "relative_u": 11
+    }
+  ],
+  "cycle": {
+    "transient": 0,
+    "period": 24
+  },
+  "algebraic_attack": {
+    "relative_formula": "r(t) = (r(0) + t*(s1-s2)) mod N",
+    "relative_initial": 6,
+    "relative_velocity": 11,
+    "classification": "finite modular affine recurrence; DEAD for cryptographic hardness"
+  },
+  "symbolic_metrics": {
+    "length": 20,
+    "period": 20,
+    "distinct_symbols": 2,
+    "empirical_entropy_bits": 0.28639695711595625,
+    "block_counts": {
+      "1": 2,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 8,
+      "8": 8
+    }
+  }
+}

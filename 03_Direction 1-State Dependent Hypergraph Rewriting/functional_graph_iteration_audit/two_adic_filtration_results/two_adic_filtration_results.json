@@ -1,0 +1,2393 @@
+{
+  "metadata": {
+    "seed": 20261224,
+    "trials_per_setting": 15,
+    "settings": "4,4;2,8;4,5",
+    "method": "Exact column-HNF membership; theorem gives conditional output support coset 2^(ell-R) Z_(2^ell) per coordinate and entropy nR bits."
+  },
+  "results": [
+    {
+      "n": 4,
+      "ell": 4,
+      "k": 16,
+      "q": 16,
+      "N": 65536,
+      "trials": 15,
+      "steps_per_trial": 21,
+      "mean_first_full_gf2_rank_index": 17.357142857142858,
+      "fraction_reached_full_gf2_rank": 0.9333333333333333,
+      "mean_first_state_repeat_index_among_repeats": null,
+      "repeat_count": 0,
+      "repeat_fraction": 0.0,
+      "mean_total_conditional_entropy_bits": 255.73333333333332,
+      "profile": [
+        {
+          "t": 0,
+          "mean_gf2_rank": 0.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 1,
+          "mean_gf2_rank": 1.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 2,
+          "mean_gf2_rank": 2.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 3,
+          "mean_gf2_rank": 3.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 4,
+          "mean_gf2_rank": 4.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 5,
+          "mean_gf2_rank": 5.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 6,
+          "mean_gf2_rank": 6.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 7,
+          "mean_gf2_rank": 7.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 8,
+          "mean_gf2_rank": 8.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 9,
+          "mean_gf2_rank": 9.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 10,
+          "mean_gf2_rank": 10.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 11,
+          "mean_gf2_rank": 11.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 12,
+          "mean_gf2_rank": 12.0,
+          "mean_R": 4.0,
+          "R_hist": {
+            "4": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 13,
+          "mean_gf2_rank": 13.0,
+          "mean_R": 3.8,
+          "R_hist": {
+            "1": 1,
+            "4": 14
+          },
+          "mean_conditional_entropy_bits": 15.2,
+          "mean_fixed_low_bits_per_coordinate": 0.2,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 14,
+          "mean_gf2_rank": 13.933333333333334,
+          "mean_R": 3.8666666666666667,
+          "R_hist": {
+            "3": 2,
+            "4": 13
+          },
+          "mean_conditional_entropy_bits": 15.466666666666667,
+          "mean_fixed_low_bits_per_coordinate": 0.13333333333333333,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 15,
+          "mean_gf2_rank": 14.8,
+          "mean_R": 2.7333333333333334,
+          "R_hist": {
+            "1": 3,
+            "2": 4,
+            "3": 2,
+            "4": 6
+          },
+          "mean_conditional_entropy_bits": 10.933333333333334,
+          "mean_fixed_low_bits_per_coordinate": 1.2666666666666666,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 16,
+          "mean_gf2_rank": 15.2,
+          "mean_R": 1.2,
+          "R_hist": {
+            "0": 6,
+            "1": 3,
+            "2": 3,
+            "3": 3
+          },
+          "mean_conditional_entropy_bits": 4.8,
+          "mean_fixed_low_bits_per_coordinate": 2.8,
+          "fraction_output_fully_determined": 0.4,
+          "fraction_full_gf2_rank_before_query": 0.2
+        },
+        {
+          "t": 17,
+          "mean_gf2_rank": 15.666666666666666,
+          "mean_R": 0.2,
+          "R_hist": {
+            "0": 13,
+            "1": 1,
+            "2": 1
+          },
+          "mean_conditional_entropy_bits": 0.8,
+          "mean_fixed_low_bits_per_coordinate": 3.8,
+          "fraction_output_fully_determined": 0.8666666666666667,
+          "fraction_full_gf2_rank_before_query": 0.6666666666666666
+        },
+        {
+          "t": 18,
+          "mean_gf2_rank": 15.8,
+          "mean_R": 0.0,
+          "R_hist": {
+            "0": 15
+          },
+          "mean_conditional_entropy_bits": 0.0,
+          "mean_fixed_low_bits_per_coordinate": 4.0,
+          "fraction_output_fully_determined": 1.0,
+          "fraction_full_gf2_rank_before_query": 0.8
+        },
+        {
+          "t": 19,
+          "mean_gf2_rank": 15.8,
+          "mean_R": 0.13333333333333333,
+          "R_hist": {
+            "0": 13,
+            "1": 2
+          },
+          "mean_conditional_entropy_bits": 0.5333333333333333,
+          "mean_fixed_low_bits_per_coordinate": 3.8666666666666667,
+          "fraction_output_fully_determined": 0.8666666666666667,
+          "fraction_full_gf2_rank_before_query": 0.8
+        },
+        {
+          "t": 20,
+          "mean_gf2_rank": 15.933333333333334,
+          "mean_R": 0.0,
+          "R_hist": {
+            "0": 15
+          },
+          "mean_conditional_entropy_bits": 0.0,
+          "mean_fixed_low_bits_per_coordinate": 4.0,
+          "fraction_output_fully_determined": 1.0,
+          "fraction_full_gf2_rank_before_query": 0.9333333333333333
+        }
+      ],
+      "sample_trajectories": [
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 14,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 15,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 3,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 15,
+              "R": 3,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 12
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": 17,
+          "unique_states": 21,
+          "total_conditional_entropy_bits": 256
+        },
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 14,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 15,
+              "R": 2,
+              "fixed_low_bits_per_output_coordinate": 2,
+              "conditional_output_entropy_bits": 8
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 15,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 3,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 15,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 15,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 15,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 15,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": null,
+          "unique_states": 21,
+          "total_conditional_entropy_bits": 252
+        },
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 3,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 13,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 14,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 15,
+              "R": 2,
+              "fixed_low_bits_per_output_coordinate": 2,
+              "conditional_output_entropy_bits": 8
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 15,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 3,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": 18,
+          "unique_states": 21,
+          "total_conditional_entropy_bits": 256
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "ell": 8,
+      "k": 16,
+      "q": 256,
+      "N": 65536,
+      "trials": 15,
+      "steps_per_trial": 21,
+      "mean_first_full_gf2_rank_index": 18.266666666666666,
+      "fraction_reached_full_gf2_rank": 1.0,
+      "mean_first_state_repeat_index_among_repeats": null,
+      "repeat_count": 0,
+      "repeat_fraction": 0.0,
+      "mean_total_conditional_entropy_bits": 256.0,
+      "profile": [
+        {
+          "t": 0,
+          "mean_gf2_rank": 0.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 1,
+          "mean_gf2_rank": 1.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 2,
+          "mean_gf2_rank": 2.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 3,
+          "mean_gf2_rank": 3.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 4,
+          "mean_gf2_rank": 4.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 5,
+          "mean_gf2_rank": 5.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 6,
+          "mean_gf2_rank": 6.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 7,
+          "mean_gf2_rank": 7.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 8,
+          "mean_gf2_rank": 8.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 9,
+          "mean_gf2_rank": 9.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 10,
+          "mean_gf2_rank": 10.0,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 11,
+          "mean_gf2_rank": 11.0,
+          "mean_R": 7.933333333333334,
+          "R_hist": {
+            "7": 1,
+            "8": 14
+          },
+          "mean_conditional_entropy_bits": 15.866666666666667,
+          "mean_fixed_low_bits_per_coordinate": 0.06666666666666667,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 12,
+          "mean_gf2_rank": 11.933333333333334,
+          "mean_R": 8.0,
+          "R_hist": {
+            "8": 15
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 13,
+          "mean_gf2_rank": 12.933333333333334,
+          "mean_R": 7.933333333333334,
+          "R_hist": {
+            "7": 1,
+            "8": 14
+          },
+          "mean_conditional_entropy_bits": 15.866666666666667,
+          "mean_fixed_low_bits_per_coordinate": 0.06666666666666667,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 14,
+          "mean_gf2_rank": 13.866666666666667,
+          "mean_R": 7.533333333333333,
+          "R_hist": {
+            "6": 1,
+            "7": 5,
+            "8": 9
+          },
+          "mean_conditional_entropy_bits": 15.066666666666666,
+          "mean_fixed_low_bits_per_coordinate": 0.4666666666666667,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 15,
+          "mean_gf2_rank": 14.466666666666667,
+          "mean_R": 5.8,
+          "R_hist": {
+            "0": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "6": 1,
+            "7": 8,
+            "8": 2
+          },
+          "mean_conditional_entropy_bits": 11.6,
+          "mean_fixed_low_bits_per_coordinate": 2.2,
+          "fraction_output_fully_determined": 0.06666666666666667,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 16,
+          "mean_gf2_rank": 14.8,
+          "mean_R": 2.066666666666667,
+          "R_hist": {
+            "0": 4,
+            "1": 6,
+            "2": 1,
+            "4": 2,
+            "7": 1,
+            "8": 1
+          },
+          "mean_conditional_entropy_bits": 4.133333333333334,
+          "mean_fixed_low_bits_per_coordinate": 5.933333333333334,
+          "fraction_output_fully_determined": 0.26666666666666666,
+          "fraction_full_gf2_rank_before_query": 0.06666666666666667
+        },
+        {
+          "t": 17,
+          "mean_gf2_rank": 15.333333333333334,
+          "mean_R": 0.26666666666666666,
+          "R_hist": {
+            "0": 11,
+            "1": 4
+          },
+          "mean_conditional_entropy_bits": 0.5333333333333333,
+          "mean_fixed_low_bits_per_coordinate": 7.733333333333333,
+          "fraction_output_fully_determined": 0.7333333333333333,
+          "fraction_full_gf2_rank_before_query": 0.4
+        },
+        {
+          "t": 18,
+          "mean_gf2_rank": 15.533333333333333,
+          "mean_R": 0.26666666666666666,
+          "R_hist": {
+            "0": 11,
+            "1": 4
+          },
+          "mean_conditional_entropy_bits": 0.5333333333333333,
+          "mean_fixed_low_bits_per_coordinate": 7.733333333333333,
+          "fraction_output_fully_determined": 0.7333333333333333,
+          "fraction_full_gf2_rank_before_query": 0.5333333333333333
+        },
+        {
+          "t": 19,
+          "mean_gf2_rank": 15.8,
+          "mean_R": 0.13333333333333333,
+          "R_hist": {
+            "0": 13,
+            "1": 2
+          },
+          "mean_conditional_entropy_bits": 0.26666666666666666,
+          "mean_fixed_low_bits_per_coordinate": 7.866666666666666,
+          "fraction_output_fully_determined": 0.8666666666666667,
+          "fraction_full_gf2_rank_before_query": 0.8
+        },
+        {
+          "t": 20,
+          "mean_gf2_rank": 15.933333333333334,
+          "mean_R": 0.06666666666666667,
+          "R_hist": {
+            "0": 14,
+            "1": 1
+          },
+          "mean_conditional_entropy_bits": 0.13333333333333333,
+          "mean_fixed_low_bits_per_coordinate": 7.933333333333334,
+          "fraction_output_fully_determined": 0.9333333333333333,
+          "fraction_full_gf2_rank_before_query": 0.9333333333333333
+        }
+      ],
+      "sample_trajectories": [
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 14,
+              "R": 6,
+              "fixed_low_bits_per_output_coordinate": 2,
+              "conditional_output_entropy_bits": 12
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 14,
+              "R": 2,
+              "fixed_low_bits_per_output_coordinate": 6,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 15,
+              "R": 7,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 14
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 15,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 7,
+              "conditional_output_entropy_bits": 2
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": 18,
+          "unique_states": 21,
+          "total_conditional_entropy_bits": 256
+        },
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 7,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 14
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 13,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 14,
+              "R": 7,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 14
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 15,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 7,
+              "conditional_output_entropy_bits": 2
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 15,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 15,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 7,
+              "conditional_output_entropy_bits": 2
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": 19,
+          "unique_states": 21,
+          "total_conditional_entropy_bits": 256
+        },
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 14,
+              "R": 7,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 14
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 14,
+              "R": 8,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 15,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 15,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 15,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 7,
+              "conditional_output_entropy_bits": 2
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 16,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 8,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": 19,
+          "unique_states": 21,
+          "total_conditional_entropy_bits": 256
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "ell": 5,
+      "k": 20,
+      "q": 32,
+      "N": 1048576,
+      "trials": 15,
+      "steps_per_trial": 25,
+      "mean_first_full_gf2_rank_index": 22.153846153846153,
+      "fraction_reached_full_gf2_rank": 0.8666666666666667,
+      "mean_first_state_repeat_index_among_repeats": null,
+      "repeat_count": 0,
+      "repeat_fraction": 0.0,
+      "mean_total_conditional_entropy_bits": 399.46666666666664,
+      "profile": [
+        {
+          "t": 0,
+          "mean_gf2_rank": 0.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 1,
+          "mean_gf2_rank": 1.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 2,
+          "mean_gf2_rank": 2.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 3,
+          "mean_gf2_rank": 3.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 4,
+          "mean_gf2_rank": 4.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 5,
+          "mean_gf2_rank": 5.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 6,
+          "mean_gf2_rank": 6.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 7,
+          "mean_gf2_rank": 7.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 8,
+          "mean_gf2_rank": 8.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 9,
+          "mean_gf2_rank": 9.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 10,
+          "mean_gf2_rank": 10.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 11,
+          "mean_gf2_rank": 11.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 12,
+          "mean_gf2_rank": 12.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 13,
+          "mean_gf2_rank": 13.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 14,
+          "mean_gf2_rank": 14.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 15,
+          "mean_gf2_rank": 15.0,
+          "mean_R": 5.0,
+          "R_hist": {
+            "5": 15
+          },
+          "mean_conditional_entropy_bits": 20.0,
+          "mean_fixed_low_bits_per_coordinate": 0.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 16,
+          "mean_gf2_rank": 16.0,
+          "mean_R": 4.933333333333334,
+          "R_hist": {
+            "4": 1,
+            "5": 14
+          },
+          "mean_conditional_entropy_bits": 19.733333333333334,
+          "mean_fixed_low_bits_per_coordinate": 0.06666666666666667,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 17,
+          "mean_gf2_rank": 16.933333333333334,
+          "mean_R": 4.866666666666666,
+          "R_hist": {
+            "4": 2,
+            "5": 13
+          },
+          "mean_conditional_entropy_bits": 19.466666666666665,
+          "mean_fixed_low_bits_per_coordinate": 0.13333333333333333,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 18,
+          "mean_gf2_rank": 17.8,
+          "mean_R": 4.733333333333333,
+          "R_hist": {
+            "4": 4,
+            "5": 11
+          },
+          "mean_conditional_entropy_bits": 18.933333333333334,
+          "mean_fixed_low_bits_per_coordinate": 0.26666666666666666,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 19,
+          "mean_gf2_rank": 18.6,
+          "mean_R": 4.0,
+          "R_hist": {
+            "1": 1,
+            "3": 3,
+            "4": 5,
+            "5": 6
+          },
+          "mean_conditional_entropy_bits": 16.0,
+          "mean_fixed_low_bits_per_coordinate": 1.0,
+          "fraction_output_fully_determined": 0.0,
+          "fraction_full_gf2_rank_before_query": 0.0
+        },
+        {
+          "t": 20,
+          "mean_gf2_rank": 19.0,
+          "mean_R": 0.6666666666666666,
+          "R_hist": {
+            "0": 9,
+            "1": 3,
+            "2": 2,
+            "3": 1
+          },
+          "mean_conditional_entropy_bits": 2.6666666666666665,
+          "mean_fixed_low_bits_per_coordinate": 4.333333333333333,
+          "fraction_output_fully_determined": 0.6,
+          "fraction_full_gf2_rank_before_query": 0.13333333333333333
+        },
+        {
+          "t": 21,
+          "mean_gf2_rank": 19.333333333333332,
+          "mean_R": 0.13333333333333333,
+          "R_hist": {
+            "0": 13,
+            "1": 2
+          },
+          "mean_conditional_entropy_bits": 0.5333333333333333,
+          "mean_fixed_low_bits_per_coordinate": 4.866666666666666,
+          "fraction_output_fully_determined": 0.8666666666666667,
+          "fraction_full_gf2_rank_before_query": 0.3333333333333333
+        },
+        {
+          "t": 22,
+          "mean_gf2_rank": 19.4,
+          "mean_R": 0.4,
+          "R_hist": {
+            "0": 10,
+            "1": 4,
+            "2": 1
+          },
+          "mean_conditional_entropy_bits": 1.6,
+          "mean_fixed_low_bits_per_coordinate": 4.6,
+          "fraction_output_fully_determined": 0.6666666666666666,
+          "fraction_full_gf2_rank_before_query": 0.4
+        },
+        {
+          "t": 23,
+          "mean_gf2_rank": 19.733333333333334,
+          "mean_R": 0.13333333333333333,
+          "R_hist": {
+            "0": 13,
+            "1": 2
+          },
+          "mean_conditional_entropy_bits": 0.5333333333333333,
+          "mean_fixed_low_bits_per_coordinate": 4.866666666666666,
+          "fraction_output_fully_determined": 0.8666666666666667,
+          "fraction_full_gf2_rank_before_query": 0.7333333333333333
+        },
+        {
+          "t": 24,
+          "mean_gf2_rank": 19.866666666666667,
+          "mean_R": 0.0,
+          "R_hist": {
+            "0": 15
+          },
+          "mean_conditional_entropy_bits": 0.0,
+          "mean_fixed_low_bits_per_coordinate": 5.0,
+          "fraction_output_fully_determined": 1.0,
+          "fraction_full_gf2_rank_before_query": 0.8666666666666667
+        }
+      ],
+      "sample_trajectories": [
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 14,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 15,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 16,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 17,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 17,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 18,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 19,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 21,
+              "gf2_rank_before_query": 19,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 22,
+              "gf2_rank_before_query": 19,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 23,
+              "gf2_rank_before_query": 19,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 24,
+              "gf2_rank_before_query": 19,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": null,
+          "unique_states": 25,
+          "total_conditional_entropy_bits": 396
+        },
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 14,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 15,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 16,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 17,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 18,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 19,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 19,
+              "R": 3,
+              "fixed_low_bits_per_output_coordinate": 2,
+              "conditional_output_entropy_bits": 12
+            },
+            {
+              "t": 21,
+              "gf2_rank_before_query": 19,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 22,
+              "gf2_rank_before_query": 19,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 23,
+              "gf2_rank_before_query": 19,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 24,
+              "gf2_rank_before_query": 20,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": 24,
+          "unique_states": 25,
+          "total_conditional_entropy_bits": 400
+        },
+        {
+          "trajectory": [
+            {
+              "t": 0,
+              "gf2_rank_before_query": 0,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 1,
+              "gf2_rank_before_query": 1,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 2,
+              "gf2_rank_before_query": 2,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 3,
+              "gf2_rank_before_query": 3,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 4,
+              "gf2_rank_before_query": 4,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 5,
+              "gf2_rank_before_query": 5,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 6,
+              "gf2_rank_before_query": 6,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 7,
+              "gf2_rank_before_query": 7,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 8,
+              "gf2_rank_before_query": 8,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 9,
+              "gf2_rank_before_query": 9,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 10,
+              "gf2_rank_before_query": 10,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 11,
+              "gf2_rank_before_query": 11,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 12,
+              "gf2_rank_before_query": 12,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 13,
+              "gf2_rank_before_query": 13,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 14,
+              "gf2_rank_before_query": 14,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 15,
+              "gf2_rank_before_query": 15,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 16,
+              "gf2_rank_before_query": 16,
+              "R": 4,
+              "fixed_low_bits_per_output_coordinate": 1,
+              "conditional_output_entropy_bits": 16
+            },
+            {
+              "t": 17,
+              "gf2_rank_before_query": 16,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 18,
+              "gf2_rank_before_query": 17,
+              "R": 5,
+              "fixed_low_bits_per_output_coordinate": 0,
+              "conditional_output_entropy_bits": 20
+            },
+            {
+              "t": 19,
+              "gf2_rank_before_query": 18,
+              "R": 3,
+              "fixed_low_bits_per_output_coordinate": 2,
+              "conditional_output_entropy_bits": 12
+            },
+            {
+              "t": 20,
+              "gf2_rank_before_query": 18,
+              "R": 2,
+              "fixed_low_bits_per_output_coordinate": 3,
+              "conditional_output_entropy_bits": 8
+            },
+            {
+              "t": 21,
+              "gf2_rank_before_query": 19,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 22,
+              "gf2_rank_before_query": 19,
+              "R": 1,
+              "fixed_low_bits_per_output_coordinate": 4,
+              "conditional_output_entropy_bits": 4
+            },
+            {
+              "t": 23,
+              "gf2_rank_before_query": 20,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            },
+            {
+              "t": 24,
+              "gf2_rank_before_query": 20,
+              "R": 0,
+              "fixed_low_bits_per_output_coordinate": 5,
+              "conditional_output_entropy_bits": 0
+            }
+          ],
+          "first_state_repeat_index": null,
+          "first_full_gf2_rank_query_index": 23,
+          "unique_states": 25,
+          "total_conditional_entropy_bits": 400
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+n,augmented_state_count,distinct_one_step_outputs,max_one_step_fibre_size,is_injective
+1,4,3,2,false
+2,16,14,2,false
+3,64,31,6,false
+4,256,116,8,false
+5,1024,374,12,false
+6,4096,1274,20,false
+7,16384,4190,28,false
+8,65536,13980,52,false
+9,262144,46255,76,false

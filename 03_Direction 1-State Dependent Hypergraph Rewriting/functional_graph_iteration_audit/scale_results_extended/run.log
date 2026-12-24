@@ -1,0 +1,76 @@
+
+=== k=18, N=262,144 ===
+random 1/15: image=0.63230 cycles=8 tailmax=729
+random 2/15: image=0.63258 cycles=5 tailmax=944
+random 3/15: image=0.63102 cycles=8 tailmax=815
+random 4/15: image=0.63227 cycles=4 tailmax=655
+random 5/15: image=0.63163 cycles=6 tailmax=1148
+random 6/15: image=0.63215 cycles=9 tailmax=723
+random 7/15: image=0.63206 cycles=9 tailmax=892
+random 8/15: image=0.63236 cycles=6 tailmax=492
+random 9/15: image=0.63218 cycles=7 tailmax=766
+random 10/15: image=0.63238 cycles=4 tailmax=828
+random 11/15: image=0.63069 cycles=8 tailmax=931
+random 12/15: image=0.63235 cycles=8 tailmax=937
+random 13/15: image=0.63177 cycles=11 tailmax=766
+random 14/15: image=0.63239 cycles=7 tailmax=687
+random 15/15: image=0.63167 cycles=4 tailmax=608
+lattice (3,6) 1/3: image=0.62689 cycles=6 tailmax=1340 build=0.11s
+lattice (3,6) 2/3: image=0.64377 cycles=4 tailmax=899 build=0.06s
+lattice (3,6) 3/3: image=0.64016 cycles=6 tailmax=1044 build=0.07s
+lattice (6,3) 1/3: image=0.63554 cycles=6 tailmax=688 build=0.10s
+lattice (6,3) 2/3: image=0.65289 cycles=8 tailmax=1455 build=0.08s
+lattice (6,3) 3/3: image=0.63617 cycles=6 tailmax=844 build=0.09s
+lattice (9,2) 1/3: image=0.65070 cycles=6 tailmax=580 build=0.15s
+lattice (9,2) 2/3: image=0.63154 cycles=7 tailmax=902 build=0.17s
+lattice (9,2) 3/3: image=0.65949 cycles=4 tailmax=598 build=0.23s
+lattice (2,9) 1/3: image=0.64899 cycles=5 tailmax=985 build=0.01s
+lattice (2,9) 2/3: image=0.61870 cycles=7 tailmax=852 build=0.02s
+lattice (2,9) 3/3: image=0.62630 cycles=5 tailmax=609 build=0.02s
+
+=== k=20, N=1,048,576 ===
+random 1/15: image=0.63204 cycles=9 tailmax=1141
+random 2/15: image=0.63163 cycles=8 tailmax=2625
+random 3/15: image=0.63149 cycles=10 tailmax=1417
+random 4/15: image=0.63215 cycles=10 tailmax=1259
+random 5/15: image=0.63217 cycles=8 tailmax=1079
+random 6/15: image=0.63114 cycles=7 tailmax=1355
+random 7/15: image=0.63199 cycles=4 tailmax=2622
+random 8/15: image=0.63206 cycles=8 tailmax=2201
+random 9/15: image=0.63228 cycles=11 tailmax=1954
+random 10/15: image=0.63153 cycles=4 tailmax=1041
+random 11/15: image=0.63173 cycles=2 tailmax=1419
+random 12/15: image=0.63206 cycles=9 tailmax=2461
+random 13/15: image=0.63256 cycles=9 tailmax=1776
+random 14/15: image=0.63230 cycles=5 tailmax=2593
+random 15/15: image=0.63215 cycles=12 tailmax=1260
+lattice (4,5) 1/3: image=0.64524 cycles=11 tailmax=1443 build=0.24s
+lattice (4,5) 2/3: image=0.61486 cycles=11 tailmax=985 build=0.21s
+lattice (4,5) 3/3: image=0.63943 cycles=5 tailmax=2160 build=0.25s
+lattice (5,4) 1/3: image=0.64641 cycles=6 tailmax=2969 build=0.41s
+lattice (5,4) 2/3: image=0.63406 cycles=5 tailmax=1717 build=0.32s
+lattice (5,4) 3/3: image=0.64260 cycles=10 tailmax=1872 build=0.31s
+lattice (10,2) 1/3: image=0.63189 cycles=10 tailmax=2701 build=0.59s
+lattice (10,2) 2/3: image=0.65021 cycles=13 tailmax=2286 build=0.55s
+lattice (10,2) 3/3: image=0.62843 cycles=10 tailmax=2578 build=0.53s
+lattice (2,10) 1/3: image=0.60966 cycles=8 tailmax=1701 build=0.03s
+lattice (2,10) 2/3: image=0.63360 cycles=9 tailmax=1886 build=0.03s
+lattice (2,10) 3/3: image=0.62299 cycles=10 tailmax=1021 build=0.02s
+
+=== k=22, N=4,194,304 ===
+random 1/15: image=0.63201 cycles=4 tailmax=5581
+random 2/15: image=0.63217 cycles=7 tailmax=4737
+random 3/15: image=0.63224 cycles=5 tailmax=3067
+random 4/15: image=0.63193 cycles=12 tailmax=3835
+random 5/15: image=0.63212 cycles=4 tailmax=3621
+random 6/15: image=0.63189 cycles=9 tailmax=3929
+random 7/15: image=0.63186 cycles=9 tailmax=3605
+random 8/15: image=0.63195 cycles=8 tailmax=5105
+random 9/15: image=0.63203 cycles=6 tailmax=5316
+random 10/15: image=0.63232 cycles=8 tailmax=5456
+random 11/15: image=0.63205 cycles=8 tailmax=4855
+random 12/15: image=0.63206 cycles=6 tailmax=3261
+random 13/15: image=0.63240 cycles=9 tailmax=3487
+random 14/15: image=0.63195 cycles=9 tailmax=4424
+random 15/15: image=0.63206 cycles=7 tailmax=2656
+lattice (11,2) 1/3: image=0.62825 cycles=9 tailmax=1975 build=2.31s

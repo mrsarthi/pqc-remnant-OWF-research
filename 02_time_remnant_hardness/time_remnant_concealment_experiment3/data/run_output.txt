@@ -1,0 +1,410 @@
+{
+  "experiment": "Time-remnant concealment experiment 3",
+  "seed": 20261219,
+  "routes": 6,
+  "trials": 10000,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5"
+  },
+  "tests": {
+    "A_five_signals_six_routes": {
+      "description": "Five signal-bearing routes out of six; the missing route is the original route.",
+      "attacker": "Select the only route with no signal.",
+      "result": {
+        "successes": 10000,
+        "trials": 10000,
+        "accuracy": 1.0,
+        "wilson_95_ci": [
+          0.9996160016293234,
+          1.0
+        ]
+      },
+      "interpretation": "The missing-signal pattern identifies the genuine route perfectly."
+    },
+    "B_six_exchangeable_signals": {
+      "description": "Six signals, including a cover signal on the original route; all route signals are IID from the same distribution.",
+      "attacker": "Observe all six signal features, sum the six features per route, and choose the route with the largest score.",
+      "signal_features": [
+        "timing",
+        "frequency",
+        "intensity",
+        "duration",
+        "format",
+        "noise"
+      ],
+      "feature_distribution": "All six candidates: independent Normal(0, 1) per feature.",
+      "result": {
+        "successes": 1630,
+        "trials": 10000,
+        "accuracy": 0.163,
+        "wilson_95_ci": [
+          0.15589020666643,
+          0.170368608235406
+        ]
+      },
+      "random_baseline": 0.16666666666666666,
+      "interpretation": "Near-random success is expected. Under exact exchangeability, any route-symmetric signal classifier has the same success probability as random guessing."
+    },
+    "C_repeated_observation_leakage": {
+      "description": "The genuine route stays fixed across repeated executions; each route emits a fresh signal every execution.",
+      "attacker": "Knows the signal model and accumulates a likelihood score for each route. Genuine signals have N(delta,1); decoy signals have N(0,1).",
+      "trials_per_delta": 400,
+      "observations_per_route": [
+        1,
+        10,
+        100,
+        1000,
+        10000
+      ],
+      "results_by_mean_shift_delta": {
+        "0.0": {
+          "1": {
+            "successes": 75,
+            "trials": 400,
+            "accuracy": 0.1875,
+            "wilson_95_ci": [
+              0.15228915456130324,
+              0.2286560293976321
+            ]
+          },
+          "10": {
+            "successes": 75,
+            "trials": 400,
+            "accuracy": 0.1875,
+            "wilson_95_ci": [
+              0.15228915456130324,
+              0.2286560293976321
+            ]
+          },
+          "100": {
+            "successes": 64,
+            "trials": 400,
+            "accuracy": 0.16,
+            "wilson_95_ci": [
+              0.12733275559943816,
+              0.1991356045478835
+            ]
+          },
+          "1000": {
+            "successes": 69,
+            "trials": 400,
+            "accuracy": 0.1725,
+            "wilson_95_ci": [
+              0.13863520728428091,
+              0.2125953455046833
+            ]
+          },
+          "10000": {
+            "successes": 63,
+            "trials": 400,
+            "accuracy": 0.1575,
+            "wilson_95_ci": [
+              0.1250811291822658,
+              0.19643479243672732
+            ]
+          }
+        },
+        "0.05": {
+          "1": {
+            "successes": 72,
+            "trials": 400,
+            "accuracy": 0.18,
+            "wilson_95_ci": [
+              0.14545031532583302,
+              0.22063755304811672
+            ]
+          },
+          "10": {
+            "successes": 76,
+            "trials": 400,
+            "accuracy": 0.19,
+            "wilson_95_ci": [
+              0.15457385084236502,
+              0.2313237716448988
+            ]
+          },
+          "100": {
+            "successes": 111,
+            "trials": 400,
+            "accuracy": 0.2775,
+            "wilson_95_ci": [
+              0.2358942363133194,
+              0.3233387346654426
+            ]
+          },
+          "1000": {
+            "successes": 251,
+            "trials": 400,
+            "accuracy": 0.6275,
+            "wilson_95_ci": [
+              0.5791182279031106,
+              0.6734561370416436
+            ]
+          },
+          "10000": {
+            "successes": 400,
+            "trials": 400,
+            "accuracy": 1.0,
+            "wilson_95_ci": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          }
+        },
+        "0.1": {
+          "1": {
+            "successes": 74,
+            "trials": 400,
+            "accuracy": 0.185,
+            "wilson_95_ci": [
+              0.15000697382952777,
+              0.22598577160107902
+            ]
+          },
+          "10": {
+            "successes": 104,
+            "trials": 400,
+            "accuracy": 0.26,
+            "wilson_95_ci": [
+              0.21944164704726868,
+              0.30512425423319367
+            ]
+          },
+          "100": {
+            "successes": 195,
+            "trials": 400,
+            "accuracy": 0.4875,
+            "wilson_95_ci": [
+              0.4388685044431795,
+              0.5363693029151779
+            ]
+          },
+          "1000": {
+            "successes": 386,
+            "trials": 400,
+            "accuracy": 0.965,
+            "wilson_95_ci": [
+              0.9421148604670819,
+              0.9790387058020222
+            ]
+          },
+          "10000": {
+            "successes": 400,
+            "trials": 400,
+            "accuracy": 1.0,
+            "wilson_95_ci": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          }
+        },
+        "0.25": {
+          "1": {
+            "successes": 79,
+            "trials": 400,
+            "accuracy": 0.1975,
+            "wilson_95_ci": [
+              0.1614426641926397,
+              0.23931227387960974
+            ]
+          },
+          "10": {
+            "successes": 155,
+            "trials": 400,
+            "accuracy": 0.3875,
+            "wilson_95_ci": [
+              0.34104299567214824,
+              0.43609727055306846
+            ]
+          },
+          "100": {
+            "successes": 353,
+            "trials": 400,
+            "accuracy": 0.8825,
+            "wilson_95_ci": [
+              0.8472450357843669,
+              0.9104780590498961
+            ]
+          },
+          "1000": {
+            "successes": 400,
+            "trials": 400,
+            "accuracy": 1.0,
+            "wilson_95_ci": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "10000": {
+            "successes": 400,
+            "trials": 400,
+            "accuracy": 1.0,
+            "wilson_95_ci": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          }
+        },
+        "0.5": {
+          "1": {
+            "successes": 108,
+            "trials": 400,
+            "accuracy": 0.27,
+            "wilson_95_ci": [
+              0.22883278412268437,
+              0.31554287127109204
+            ]
+          },
+          "10": {
+            "successes": 256,
+            "trials": 400,
+            "accuracy": 0.64,
+            "wilson_95_ci": [
+              0.591834465196668,
+              0.685502092389729
+            ]
+          },
+          "100": {
+            "successes": 400,
+            "trials": 400,
+            "accuracy": 1.0,
+            "wilson_95_ci": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "1000": {
+            "successes": 400,
+            "trials": 400,
+            "accuracy": 1.0,
+            "wilson_95_ci": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          },
+          "10000": {
+            "successes": 400,
+            "trials": 400,
+            "accuracy": 1.0,
+            "wilson_95_ci": [
+              0.9904877056657034,
+              0.9999999999999999
+            ]
+          }
+        }
+      },
+      "interpretation": "At delta=0 the distributions are identical. Any persistent distributional difference accumulates across repeated observations and eventually identifies the genuine route."
+    },
+    "D_source_identity_leakage": {
+      "description": "Five remnants create five decoy-route signals; one of those remnants also creates the cover signal on the genuine route.",
+      "visible_persistent_source_ids": {
+        "attacker": "Find the two routes emitted by the same remnant, then guess which member of that pair is the cover route.",
+        "result": {
+          "successes": 5018,
+          "trials": 10000,
+          "accuracy": 0.5018,
+          "wilson_95_ci": [
+            0.49200143408480224,
+            0.5115971835210633
+          ]
+        },
+        "theoretical_success": 0.5
+      },
+      "source_ids_anonymized_and_no_stable_fingerprint": {
+        "attacker": "No emitter linkage is observable; choose uniformly among six routes.",
+        "result": {
+          "successes": 1686,
+          "trials": 10000,
+          "accuracy": 0.1686,
+          "wilson_95_ci": [
+            0.16138949191454413,
+            0.1760650222055403
+          ]
+        },
+        "theoretical_success": 0.16666666666666666
+      },
+      "interpretation": "Source anonymity matters. If one remnant emits both its normal route and the extra cover signal, stable emitter identity narrows the genuine route to a pair."
+    },
+    "E_stable_fingerprint_leakage": {
+      "description": "A remnant emits both its ordinary decoy-route signal and the cover signal on the genuine route. The emitter has a persistent multi-feature fingerprint with per-signal Gaussian noise.",
+      "attacker": "Cluster the six signal fingerprints, identify the closest pair as likely coming from the same remnant, then guess which member is the cover.",
+      "trials_per_noise_level": 5000,
+      "fingerprint_dimensions": 8,
+      "per_signal_noise_standard_deviation": {
+        "0.05": {
+          "successes": 2539,
+          "trials": 5000,
+          "accuracy": 0.5078,
+          "wilson_95_ci": [
+            0.49394197903665693,
+            0.5216460448130001
+          ]
+        },
+        "0.2": {
+          "successes": 2471,
+          "trials": 5000,
+          "accuracy": 0.4942,
+          "wilson_95_ci": [
+            0.4803516666483497,
+            0.508057238694213
+          ]
+        },
+        "0.5": {
+          "successes": 2179,
+          "trials": 5000,
+          "accuracy": 0.4358,
+          "wilson_95_ci": [
+            0.4221101553287683,
+            0.44958841760097723
+          ]
+        },
+        "1.0": {
+          "successes": 1299,
+          "trials": 5000,
+          "accuracy": 0.2598,
+          "wilson_95_ci": [
+            0.2478326067392414,
+            0.2721361972751641
+          ]
+        },
+        "2.0": {
+          "successes": 899,
+          "trials": 5000,
+          "accuracy": 0.1798,
+          "wilson_95_ci": [
+            0.16940274825311713,
+            0.19068888807249745
+          ]
+        }
+      },
+      "interpretation": "Even without an explicit source-ID field, stable signal fingerprints can reveal that two routes share an emitter, potentially narrowing the genuine route to a pair."
+    },
+    "F_public_geometry_leakage": {
+      "description": "The destination and complete route geometry are public, and exactly one trajectory reaches the destination.",
+      "attacker": "Compute which route reaches the publicly specified destination.",
+      "result": {
+        "successes": 10000,
+        "trials": 10000,
+        "accuracy": 1.0,
+        "wilson_95_ci": [
+          0.9996160016293234,
+          1.0
+        ]
+      },
+      "interpretation": "Signal concealment cannot hide the original if public trajectory geometry already reveals it."
+    }
+  },
+  "limitations": [
+    "This is an abstract statistical signal simulation, not a physical attacker simulation.",
+    "The ideal six-signal control assumes exact equality of observable distributions; it does not show the particle system can implement that equality.",
+    "The repeated-observation attacker is informed of the leakage model and uses a likelihood score; results are for this specified Gaussian model.",
+    "The source-identity test assumes exactly one remnant emits both its ordinary decoy signal and the cover signal.",
+    "The public-geometry test assumes the destination and route mapping are fully observable.",
+    "No cryptographic primitive or post-quantum security claim is involved."
+  ],
+  "runtime_seconds": 2.8562967777252197
+}
+
+Wrote /mnt/data/time_remnant_concealment_experiment3/data/results.json

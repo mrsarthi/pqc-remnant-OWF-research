@@ -1,0 +1,32 @@
+{
+  "model": "Hadamard coined discrete-time quantum walk on a finite cycle",
+  "update": "U = S (I_position tensor H_coin); coin 0 shifts +1, coin 1 shifts -1",
+  "initial_state": "|x=0, coin=0>",
+  "path_enumeration_max_T": 16,
+  "path_enumeration_max_histories": 65536,
+  "max_enum_direct_error": 1.6653345369377348e-15,
+  "max_dp_direct_error": 3.3306690738754696e-16,
+  "max_reverse_error": 7.105427357601002e-15,
+  "max_mps_exact_bond_rank_observed": 8,
+  "max_mps_approx_bond_dim_1e-6_observed": 8,
+  "notes": [
+    "2^T path histories do not require 2^T work to compute the final state: exact transfer-network contraction/dynamic programming aggregates amplitudes in O(T*N) work for this finite-cycle model.",
+    "Path amplitudes interfere; coherent endpoint probabilities differ from the classical sum of path probabilities.",
+    "The full quantum state is exactly reversible because each step is unitary.",
+    "A measured endpoint is not the full quantum state. A valid path to a reachable endpoint can be found by reverse reachability DP in O(T*N) work; this is not an attack on a cryptographic problem, just a demonstration that path multiplicity does not imply hard history recovery.",
+    "MPS bond ranks are representation diagnostics for this specific state/qubit ordering, not a universal complexity measure or security estimate.",
+    "The history-tagged variant stores each coin history in fresh orthogonal environment bits. It creates exactly 2^T distinguishable history records, but the global circuit remains unitary and reversible when those records are retained.",
+    "Tracing out the history register removes interference between different histories and yields the classical path-count distribution. The history labels do not create a hard any-path search problem."
+  ],
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "rows": {
+    "path_sweep": 51,
+    "mps_sweep": 203,
+    "reversal": 7,
+    "any_path": 4
+  }
+}

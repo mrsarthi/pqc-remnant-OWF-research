@@ -1,0 +1,1615 @@
+{
+  "method": "exhaustive all matrices and all nonzero fixed starts b0 for each listed setting",
+  "cases": [
+    {
+      "b0": 1,
+      "weight": 1,
+      "b0_lsb_weight": 1,
+      "matrices": 512,
+      "empirical_mean_K": 0.875,
+      "predicted_mean_K": 0.875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 174,
+        "1": 276,
+        "2": 18,
+        "3": 43,
+        "7": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 64,
+          "mean_K": 1.75
+        },
+        "1": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "2": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "3": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "4": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "5": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "6": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "7": {
+          "count": 64,
+          "mean_K": 0.75
+        }
+      }
+    },
+    {
+      "b0": 2,
+      "weight": 1,
+      "b0_lsb_weight": 0,
+      "matrices": 512,
+      "empirical_mean_K": 0.875,
+      "predicted_mean_K": 0.875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 174,
+        "1": 276,
+        "2": 18,
+        "3": 43,
+        "7": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 64,
+          "mean_K": 1.75
+        },
+        "1": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "2": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "3": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "4": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "5": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "6": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "7": {
+          "count": 64,
+          "mean_K": 0.75
+        }
+      }
+    },
+    {
+      "b0": 3,
+      "weight": 2,
+      "b0_lsb_weight": 1,
+      "matrices": 512,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 154,
+        "1": 288,
+        "2": 22,
+        "3": 47,
+        "7": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 64,
+          "mean_K": 1.75
+        },
+        "1": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "2": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "3": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "4": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "5": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "6": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "7": {
+          "count": 64,
+          "mean_K": 0.75
+        }
+      }
+    },
+    {
+      "b0": 4,
+      "weight": 1,
+      "b0_lsb_weight": 0,
+      "matrices": 512,
+      "empirical_mean_K": 0.875,
+      "predicted_mean_K": 0.875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 174,
+        "1": 276,
+        "2": 18,
+        "3": 43,
+        "7": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 64,
+          "mean_K": 1.75
+        },
+        "1": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "2": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "3": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "4": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "5": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "6": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "7": {
+          "count": 64,
+          "mean_K": 0.75
+        }
+      }
+    },
+    {
+      "b0": 5,
+      "weight": 2,
+      "b0_lsb_weight": 1,
+      "matrices": 512,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 154,
+        "1": 288,
+        "2": 22,
+        "3": 47,
+        "7": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 64,
+          "mean_K": 1.75
+        },
+        "1": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "2": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "3": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "4": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "5": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "6": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "7": {
+          "count": 64,
+          "mean_K": 0.75
+        }
+      }
+    },
+    {
+      "b0": 6,
+      "weight": 2,
+      "b0_lsb_weight": 0,
+      "matrices": 512,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 154,
+        "1": 288,
+        "2": 22,
+        "3": 47,
+        "7": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 64,
+          "mean_K": 1.75
+        },
+        "1": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "2": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "3": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "4": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "5": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "6": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "7": {
+          "count": 64,
+          "mean_K": 0.75
+        }
+      }
+    },
+    {
+      "b0": 7,
+      "weight": 3,
+      "b0_lsb_weight": 1,
+      "matrices": 512,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 150,
+        "1": 288,
+        "2": 18,
+        "3": 55,
+        "7": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 64,
+          "mean_K": 1.75
+        },
+        "1": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "2": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "3": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "4": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "5": {
+          "count": 64,
+          "mean_K": 0.75
+        },
+        "6": {
+          "count": 64,
+          "mean_K": 1.0
+        },
+        "7": {
+          "count": 64,
+          "mean_K": 0.75
+        }
+      }
+    },
+    {
+      "b0": 1,
+      "weight": 1,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 21600,
+        "1": 33540,
+        "2": 4320,
+        "3": 5730,
+        "5": 180,
+        "7": 165,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 2,
+      "weight": 1,
+      "b0_lsb_weight": 0,
+      "matrices": 65536,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 21600,
+        "1": 33540,
+        "2": 4320,
+        "3": 5730,
+        "5": 180,
+        "7": 165,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 3,
+      "weight": 2,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20544,
+        "1": 33996,
+        "2": 4608,
+        "3": 6010,
+        "5": 204,
+        "7": 173,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 4,
+      "weight": 1,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 21600,
+        "1": 33540,
+        "2": 4320,
+        "3": 5730,
+        "5": 180,
+        "7": 165,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 5,
+      "weight": 2,
+      "b0_lsb_weight": 2,
+      "matrices": 65536,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 21600,
+        "1": 33540,
+        "2": 4320,
+        "3": 5730,
+        "5": 180,
+        "7": 165,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 6,
+      "weight": 2,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20544,
+        "1": 33996,
+        "2": 4608,
+        "3": 6010,
+        "5": 204,
+        "7": 173,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 7,
+      "weight": 3,
+      "b0_lsb_weight": 2,
+      "matrices": 65536,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20704,
+        "1": 33716,
+        "2": 4704,
+        "3": 6034,
+        "5": 196,
+        "7": 181,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 8,
+      "weight": 1,
+      "b0_lsb_weight": 0,
+      "matrices": 65536,
+      "empirical_mean_K": 0.9375,
+      "predicted_mean_K": 0.9375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 21600,
+        "1": 33540,
+        "2": 4320,
+        "3": 5730,
+        "5": 180,
+        "7": 165,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 9,
+      "weight": 2,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20544,
+        "1": 33996,
+        "2": 4608,
+        "3": 6010,
+        "5": 204,
+        "7": 173,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 10,
+      "weight": 2,
+      "b0_lsb_weight": 0,
+      "matrices": 65536,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20544,
+        "1": 33996,
+        "2": 4608,
+        "3": 6010,
+        "5": 204,
+        "7": 173,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 11,
+      "weight": 3,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.984375,
+      "predicted_mean_K": 0.984375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20256,
+        "1": 33804,
+        "2": 4896,
+        "3": 6186,
+        "5": 204,
+        "7": 189,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 12,
+      "weight": 2,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20544,
+        "1": 33996,
+        "2": 4608,
+        "3": 6010,
+        "5": 204,
+        "7": 173,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 13,
+      "weight": 3,
+      "b0_lsb_weight": 2,
+      "matrices": 65536,
+      "empirical_mean_K": 0.96875,
+      "predicted_mean_K": 0.96875,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20704,
+        "1": 33716,
+        "2": 4704,
+        "3": 6034,
+        "5": 196,
+        "7": 181,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 14,
+      "weight": 3,
+      "b0_lsb_weight": 1,
+      "matrices": 65536,
+      "empirical_mean_K": 0.984375,
+      "predicted_mean_K": 0.984375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20256,
+        "1": 33804,
+        "2": 4896,
+        "3": 6186,
+        "5": 204,
+        "7": 189,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    },
+    {
+      "b0": 15,
+      "weight": 4,
+      "b0_lsb_weight": 2,
+      "matrices": 65536,
+      "empirical_mean_K": 0.984375,
+      "predicted_mean_K": 0.984375,
+      "absolute_error": 0.0,
+      "K_histogram": {
+        "0": 20448,
+        "1": 33836,
+        "2": 4320,
+        "3": 6522,
+        "5": 204,
+        "7": 205,
+        "15": 1
+      },
+      "conditional_means_by_b1": {
+        "0": {
+          "count": 4096,
+          "mean_K": 1.875
+        },
+        "1": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "2": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "3": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "4": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "5": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "6": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "7": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "8": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "9": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "10": {
+          "count": 4096,
+          "mean_K": 1.125
+        },
+        "11": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "12": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "13": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "14": {
+          "count": 4096,
+          "mean_K": 0.875
+        },
+        "15": {
+          "count": 4096,
+          "mean_K": 0.875
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+STATE-DEPENDENT TOPOLOGY RESEARCH — TEST LOG
+Date (UTC): 2026-12-21T06:47:59Z
+Python: Python 3.13.5
+NumPy: 2.3.5
+
+UNIT TESTS
+test_bit_mask (test_model.TestToyModel.test_bit_mask) ... ok
+test_full_dynamic_transition_is_noninjective_at_n_4 (test_model.TestToyModel.test_full_dynamic_transition_is_noninjective_at_n_4) ... ok
+test_rotations_match_scalar_definition (test_model.TestToyModel.test_rotations_match_scalar_definition) ... ok
+test_small_exhaustive_result_is_stable (test_model.TestToyModel.test_small_exhaustive_result_is_stable) ... ok
+test_vector_step_matches_scalar_step_exhaustively (test_model.TestToyModel.test_vector_step_matches_scalar_step_exhaustively) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
+
+EXPERIMENT RUN
+Wrote /mnt/data/hypergraph_research_archive/data/abc_exhaustive_results.csv
+Wrote /mnt/data/hypergraph_research_archive/data/full_transition_injectivity.csv
+Wrote /mnt/data/hypergraph_research_archive/data/run_summary.json
+{
+  "A": {
+    "least_squares_slope_bits_per_n": 0.7361993977327181,
+    "least_squares_intercept_bits": -0.199278719392316
+  },
+  "B": {
+    "least_squares_slope_bits_per_n": 0.6606214877810273,
+    "least_squares_intercept_bits": -0.0557143883872282
+  },
+  "C": {
+    "least_squares_slope_bits_per_n": 0.5348480057015637,
+    "least_squares_intercept_bits": -0.050576356778909926
+  }
+}
+
+
+PLANTED LOCKED-CSP FOLLOW-UP (2026-12-21)
+Environment:
+- Python: 3.13.5
+- NumPy: 2.3.5
+- SciPy: 1.17.0
+- C++ compiler: g++ 14.2.0, C++20
+- Platform: Linux x86_64, glibc 2.41
+
+UNIT TESTS (updated suite)
+- 9 tests passed: 4 planted balanced K-in-2K checks and 5 baseline A/B/C checks.
+- Runtime: 0.174 seconds.
+
+EXACT 6-IN-12 COUNT
+- n=48, K=12, R=6, vertex degree 6, m=24.
+- Seed 120048; 24,000 successful local 2-switches; zero rejected switches.
+- GF(2) rank 23, nullity 25; 33,554,432 affine-kernel vectors enumerated.
+- Exact integer check found 8 satisfying assignments, including the planted assignment and complement.
+- C++20 run time reported by the enumerator process: approximately 0.238 seconds (excludes generation and compilation).
+- Result: data/6in12_n48_exact_solution_count.json.
+
+GF(2) RANK / NULLITY SCALING
+- Sizes n=48,60,72,84,96,108; one deterministic seed per size; 1000 successful switches per hyperedge.
+- Ranks: 23,29,35,41,47,53.
+- Nullities: 25,31,37,43,49,55 (n/2 + 1 in these samples).
+- Raw data: data/6in12_gf2_rank_scaling.csv.
+
+MILP ATTACKS
+- HiGHS MILP on 2-in-4, degree 3: found valid solutions at n=80,128,160,192; n=224 hit 20-second time limit without an incumbent. Raw data: data/milp_attack_results.csv.
+- HiGHS MILP on 6-in-12, degree 6: successful at n=48,60,72; no incumbent within 10 seconds on three n=84 seeds and single n=96,n=108 runs. Raw data: data/milp_6in12_results.csv and data/milp_6in12_n84_repeats.csv.
+- An additional n=84 run with a 60-second solver limit did not return before the outer execution timeout. It has no solver status and must not be counted as a HiGHS timeout. See data/milp_6in12_n84_60s_external_timeout.json.
+
+COMPILATION CHECK
+- `python -m compileall -q code tests` completed successfully.
+
+SWITCH-CHAIN STRUCTURAL DIAGNOSTIC
+- n=48: 8 seeds; n=84: 4 seeds; q=6 per planted colour class.
+- Incidence C4 statistic dropped from the cyclic baseline (613 at n=48; 973 at n=84) to means around 160–175 by 10–100 attempted switches per class-edge.
+- The main sampler uses about 500 attempted switches per class-edge on average.
+- This confirms decay of one simple cyclic artifact only; it does not prove rapid mixing or random-regular ensemble equivalence.
+- Raw data: data/6in12_switch_mixing_diagnostics.csv; summary: data/6in12_switch_mixing_diagnostics.summary.json.
+- CLI smoke test: K=12,n=24,12 switches, HiGHS found a valid solution in 0.0055 s.
+
+HRG WORD-ADJACENCY DIAGNOSTIC (R28-R29; 2026-12-21)
+- Exact L=1 Euler-trail mapping: 40/40 accepted instances recovered and verified over n=32,64,128,256.
+- L=2,3,4 base sweep: 120/120 independently sampled instances yielded verified paths with randomized insertion, n=32,64,128,256.
+- L=2,3,4 size extension: 30/30 independently sampled instances yielded verified paths, n=512,1024 (5 trials per size/length).
+- Combined: 150/150 heuristic successes for L>=2 through n=1024; 40/40 exact Euler recoveries for L=1.
+- L>=2 samples were not filtered on attack success. L=1 rejection sampling used the exact Euler-trail condition.
+- Raw files: data/hrg_word_adjacency_attack.csv and data/hrg_word_adjacency_attack_large.csv.
+- These are empirical tests of the reduction's semantic word-adjacency relation, not the full HRG graph encoding or all HRG sampler distributions.
+
+FULL UNIT TEST SUITE (after R29-R31 documentation)
+- Command: `python -m unittest discover -s tests -v`
+- Result: 14 tests passed.
+- Runtime: 10.546 seconds.
+- Environment: Python 3.13.5; NumPy 2.3.5.

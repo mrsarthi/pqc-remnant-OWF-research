@@ -1,0 +1,8 @@
+n,m,q,secret_domain_size,secret_space,true_secret_recovered_by_exhaustive,exhaustive_preimage_count,exhaustive_candidate_checks_to_count_all,bruteforce_any_preimage_checks,bruteforce_any_preimage_seconds,exhaustive_seconds,mitm_found_any_preimage,mitm_work_units,mitm_seconds,mitm_hash_rows,babai_bdd_success,residual_inf_norm,lll_basis_rows,lll_basis_cols,error,branch_histories_for_4_branches,distinct_branch_endpoints,branch_paths_collapse_to_one_endpoint_per_branch,branch_outputs_collapse_to_stacked_lattice_relation,intermediate_noise_sum_equals_final_error
+2,4,127,5,25,True,1,25,7,5.519299998013594e-05,0.000246951999997691,True,25,9.651499999563384e-05,2,True,1,4,4,,16,4,True,True,True
+3,6,127,5,125,True,1,125,36,0.0003306789999442117,0.0009730049999916446,True,108,0.00021408300005987257,2,True,1,6,6,,1296,4,True,True,True
+4,8,127,5,625,True,1,625,235,0.0017898259999356014,0.004735684000024776,True,125,0.00027724699998543656,2,True,1,8,8,,331776,4,True,True,True
+5,10,127,5,3125,True,1,3125,1152,0.008847348000017519,0.025706354000021747,True,290,0.0005533739999918907,2,True,1,10,10,,207360000,4,True,True,True
+6,12,127,5,15625,True,1,15625,8849,0.06862458800003424,0.11922473300001002,True,1124,0.0022787130000097022,2,True,1,12,12,,268738560000,4,True,True,True
+7,14,127,5,78125,True,1,78125,15395,0.12429000399993129,0.6288874550000401,True,4105,0.009893083999941155,2,True,1,14,14,,645241282560000,4,True,True,True
+8,16,127,5,390625,True,1,390625,51679,0.4485695079999914,3.3787810679999666,True,5048,0.011971775000006346,2,True,1,16,16,,2642908293365760000,4,True,True,True

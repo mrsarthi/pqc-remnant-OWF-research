@@ -1,0 +1,19 @@
+lambda,system,control,bruteforce_candidates,canonical_success,exhaustive_any_preimage_success,random_guess_success,table_build_seconds,attack
+6,A,none,64,1.0,1.0,1.0,0.000776599976234138,enumerate public input domain and verify forward output
+6,B,none,64,1.0,1.0,0.015625,0.010678899998310953,enumerate public input domain and verify forward output
+6,C,chaotic,64,1.0,1.0,0.078125,0.001845099963247776,enumerate public input domain and verify forward output
+6,C,fixed,64,1.0,1.0,0.5,0.0020391999860294163,enumerate public input domain and verify forward output
+6,C,public_lcg,64,1.0,1.0,0.21875,0.002366799977608025,enumerate public input domain and verify forward output
+6,C,random,64,1.0,1.0,0.375,0.002107400039676577,enumerate public input domain and verify forward output
+8,A,none,256,1.0,1.0,1.0,0.0032426000107079744,enumerate public input domain and verify forward output
+8,B,none,256,1.0,1.0,0.00390625,0.16375930001959205,enumerate public input domain and verify forward output
+8,C,chaotic,256,1.0,1.0,0.078125,0.008790499996393919,enumerate public input domain and verify forward output
+8,C,fixed,256,1.0,1.0,0.5,0.010070700023788959,enumerate public input domain and verify forward output
+8,C,public_lcg,256,1.0,1.0,0.19140625,0.009767999988980591,enumerate public input domain and verify forward output
+8,C,random,256,1.0,1.0,0.3203125,0.009403000003658235,enumerate public input domain and verify forward output
+10,A,none,1024,1.0,1.0,1.0,0.013468499993905425,enumerate public input domain and verify forward output
+10,B,none,1024,1.0,1.0,0.0009765625,2.8251078999601305,enumerate public input domain and verify forward output
+10,C,chaotic,1024,1.0,1.0,0.0712890625,0.044010200013872236,enumerate public input domain and verify forward output
+10,C,fixed,1024,1.0,1.0,0.5,0.050036099972203374,enumerate public input domain and verify forward output
+10,C,public_lcg,1024,1.0,1.0,0.1142578125,0.047653699992224574,enumerate public input domain and verify forward output
+10,C,random,1024,1.0,1.0,0.248046875,0.046471100009512156,enumerate public input domain and verify forward output

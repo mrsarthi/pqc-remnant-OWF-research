@@ -1,0 +1,356 @@
+{
+  "model": {
+    "one_genuine_route": true,
+    "decoys_list": [
+      5,
+      1000,
+      1000000,
+      1000000000,
+      1000000000000
+    ],
+    "pursuer_counts": [
+      1,
+      5,
+      1000,
+      1000000,
+      1000000000,
+      500000000000,
+      1000000000000
+    ],
+    "distinct_assignments": "q distinct routes chosen uniformly without replacement; P_escape=max(0,1-q/(D+1))",
+    "independent_choices": "each pursuer independently picks one of D+1 routes uniformly with replacement; P_escape=(1-1/(D+1))^q",
+    "repeated_sessions": "same genuine route exposed in each session to a fresh independent set of q distinct random pursuits",
+    "limitations": [
+      "This is an exact probability calculation under ideal uniform concealment, not a simulation of 10^12 materialized particles.",
+      "It assumes the pursuers choose routes uniformly and have no side information or efficient way to enumerate all candidates.",
+      "It does not establish that the remnant dynamics can generate that many distinct, indistinguishable routes.",
+      "A computational attacker may examine candidates without a physical pursuer per candidate; q must then represent computationally tested candidates, not merely physical pursuers."
+    ]
+  },
+  "scaling_rows": [
+    {
+      "decoys": 5,
+      "total_routes": 6,
+      "pursuers": 1,
+      "distinct_assignment_escape_probability": 0.8333333333333334,
+      "distinct_assignment_escape_percent": "83.3333333333%",
+      "distinct_assignment_capture_probability": 0.16666666666666663,
+      "independent_choices_escape_probability": 0.8333333333333334,
+      "independent_choices_escape_percent": "83.3333333333%"
+    },
+    {
+      "decoys": 5,
+      "total_routes": 6,
+      "pursuers": 5,
+      "distinct_assignment_escape_probability": 0.16666666666666666,
+      "distinct_assignment_escape_percent": "16.6666666667%",
+      "distinct_assignment_capture_probability": 0.8333333333333334,
+      "independent_choices_escape_probability": 0.401877572016461,
+      "independent_choices_escape_percent": "40.1877572016%"
+    },
+    {
+      "decoys": 1000,
+      "total_routes": 1001,
+      "pursuers": 1,
+      "distinct_assignment_escape_probability": 0.999000999000999,
+      "distinct_assignment_escape_percent": "99.9000999001%",
+      "distinct_assignment_capture_probability": 0.0009990009990009652,
+      "independent_choices_escape_probability": 0.999000999000999,
+      "independent_choices_escape_percent": "99.9000999001%"
+    },
+    {
+      "decoys": 1000,
+      "total_routes": 1001,
+      "pursuers": 5,
+      "distinct_assignment_escape_probability": 0.995004995004995,
+      "distinct_assignment_escape_percent": "99.5004995005%",
+      "distinct_assignment_capture_probability": 0.004995004995005048,
+      "independent_choices_escape_probability": 0.9950149650698744,
+      "independent_choices_escape_percent": "99.501496507%"
+    },
+    {
+      "decoys": 1000,
+      "total_routes": 1001,
+      "pursuers": 1000,
+      "distinct_assignment_escape_probability": 0.000999000999000999,
+      "distinct_assignment_escape_percent": "0.0999000999001%",
+      "distinct_assignment_capture_probability": 0.999000999000999,
+      "independent_choices_escape_probability": 0.36806330428878953,
+      "independent_choices_escape_percent": "36.8063304289%"
+    },
+    {
+      "decoys": 1000000,
+      "total_routes": 1000001,
+      "pursuers": 1,
+      "distinct_assignment_escape_probability": 0.999999000001,
+      "distinct_assignment_escape_percent": "99.9999000001%",
+      "distinct_assignment_capture_probability": 9.999990000508774e-07,
+      "independent_choices_escape_probability": 0.999999000001,
+      "independent_choices_escape_percent": "99.9999000001%"
+    },
+    {
+      "decoys": 1000000,
+      "total_routes": 1000001,
+      "pursuers": 5,
+      "distinct_assignment_escape_probability": 0.999995000005,
+      "distinct_assignment_escape_percent": "99.9995000005%",
+      "distinct_assignment_capture_probability": 4.999995000032342e-06,
+      "independent_choices_escape_probability": 0.9999950000149997,
+      "independent_choices_escape_percent": "99.9995000015%"
+    },
+    {
+      "decoys": 1000000,
+      "total_routes": 1000001,
+      "pursuers": 1000,
+      "distinct_assignment_escape_probability": 0.999000000999999,
+      "distinct_assignment_escape_percent": "99.9000001%",
+      "distinct_assignment_capture_probability": 0.0009999990000010284,
+      "independent_choices_escape_probability": 0.9990005003328251,
+      "independent_choices_escape_percent": "99.9000500333%"
+    },
+    {
+      "decoys": 1000000,
+      "total_routes": 1000001,
+      "pursuers": 1000000,
+      "distinct_assignment_escape_probability": 9.99999000001e-07,
+      "distinct_assignment_escape_percent": "9.99999000001e-05%",
+      "distinct_assignment_capture_probability": 0.999999000001,
+      "independent_choices_escape_probability": 0.36787962509273736,
+      "independent_choices_escape_percent": "36.7879625093%"
+    },
+    {
+      "decoys": 1000000000,
+      "total_routes": 1000000001,
+      "pursuers": 1,
+      "distinct_assignment_escape_probability": 0.999999999,
+      "distinct_assignment_escape_percent": "99.9999999%",
+      "distinct_assignment_capture_probability": 9.999999717180685e-10,
+      "independent_choices_escape_probability": 0.999999999,
+      "independent_choices_escape_percent": "99.9999999%"
+    },
+    {
+      "decoys": 1000000000,
+      "total_routes": 1000000001,
+      "pursuers": 5,
+      "distinct_assignment_escape_probability": 0.999999995,
+      "distinct_assignment_escape_percent": "99.9999995%",
+      "distinct_assignment_capture_probability": 4.999999969612645e-09,
+      "independent_choices_escape_probability": 0.9999999950000001,
+      "independent_choices_escape_percent": "99.9999995%"
+    },
+    {
+      "decoys": 1000000000,
+      "total_routes": 1000000001,
+      "pursuers": 1000,
+      "distinct_assignment_escape_probability": 0.999999000000001,
+      "distinct_assignment_escape_percent": "99.9999%",
+      "distinct_assignment_capture_probability": 9.99999999029555e-07,
+      "independent_choices_escape_probability": 0.9999990000005278,
+      "independent_choices_escape_percent": "99.9999000001%"
+    },
+    {
+      "decoys": 1000000000,
+      "total_routes": 1000000001,
+      "pursuers": 1000000,
+      "distinct_assignment_escape_probability": 0.999000000001,
+      "distinct_assignment_escape_percent": "99.9000000001%",
+      "distinct_assignment_capture_probability": 0.000999999999000023,
+      "independent_choices_escape_probability": 0.9990004998611292,
+      "independent_choices_escape_percent": "99.9000499861%"
+    },
+    {
+      "decoys": 1000000000,
+      "total_routes": 1000000001,
+      "pursuers": 1000000000,
+      "distinct_assignment_escape_probability": 9.99999999e-10,
+      "distinct_assignment_escape_percent": "9.99999999e-08%",
+      "distinct_assignment_capture_probability": 0.999999999,
+      "independent_choices_escape_probability": 0.3678794513918439,
+      "independent_choices_escape_percent": "36.7879451392%"
+    },
+    {
+      "decoys": 1000000000000,
+      "total_routes": 1000000000001,
+      "pursuers": 1,
+      "distinct_assignment_escape_probability": 0.999999999999,
+      "distinct_assignment_escape_percent": "99.9999999999%",
+      "distinct_assignment_capture_probability": 9.999778782798785e-13,
+      "independent_choices_escape_probability": 0.999999999999,
+      "independent_choices_escape_percent": "99.9999999999%"
+    },
+    {
+      "decoys": 1000000000000,
+      "total_routes": 1000000000001,
+      "pursuers": 5,
+      "distinct_assignment_escape_probability": 0.999999999995,
+      "distinct_assignment_escape_percent": "99.9999999995%",
+      "distinct_assignment_capture_probability": 5.000000413701855e-12,
+      "independent_choices_escape_probability": 0.9999999999950001,
+      "independent_choices_escape_percent": "99.9999999995%"
+    },
+    {
+      "decoys": 1000000000000,
+      "total_routes": 1000000000001,
+      "pursuers": 1000,
+      "distinct_assignment_escape_probability": 0.999999999,
+      "distinct_assignment_escape_percent": "99.9999999%",
+      "distinct_assignment_capture_probability": 9.999999717180685e-10,
+      "independent_choices_escape_probability": 0.9999999990000221,
+      "independent_choices_escape_percent": "99.9999999%"
+    },
+    {
+      "decoys": 1000000000000,
+      "total_routes": 1000000000001,
+      "pursuers": 1000000,
+      "distinct_assignment_escape_probability": 0.999999,
+      "distinct_assignment_escape_percent": "99.9999%",
+      "distinct_assignment_capture_probability": 1.0000000000287557e-06,
+      "independent_choices_escape_probability": 0.9999990000226217,
+      "independent_choices_escape_percent": "99.9999000023%"
+    },
+    {
+      "decoys": 1000000000000,
+      "total_routes": 1000000000001,
+      "pursuers": 1000000000,
+      "distinct_assignment_escape_probability": 0.999000000000001,
+      "distinct_assignment_escape_percent": "99.9%",
+      "distinct_assignment_capture_probability": 0.0009999999999990017,
+      "independent_choices_escape_probability": 0.9990005219329842,
+      "independent_choices_escape_percent": "99.9000521933%"
+    },
+    {
+      "decoys": 1000000000000,
+      "total_routes": 1000000000001,
+      "pursuers": 500000000000,
+      "distinct_assignment_escape_probability": 0.5000000000005,
+      "distinct_assignment_escape_percent": "50.0000000001%",
+      "distinct_assignment_capture_probability": 0.49999999999949996,
+      "independent_choices_escape_probability": 0.6065373685003338,
+      "independent_choices_escape_percent": "60.65373685%"
+    },
+    {
+      "decoys": 1000000000000,
+      "total_routes": 1000000000001,
+      "pursuers": 1000000000000,
+      "distinct_assignment_escape_probability": 9.99999999999e-13,
+      "distinct_assignment_escape_percent": "9.99999999999e-11%",
+      "distinct_assignment_capture_probability": 0.999999999999,
+      "independent_choices_escape_probability": 0.36788757938730976,
+      "independent_choices_escape_percent": "36.7887579387%"
+    }
+  ],
+  "repeated_session_rows": [
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 5,
+      "sessions": 1,
+      "escape_all_sessions_probability": 0.999999999995,
+      "escape_all_sessions_percent": "99.9999999995%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 5,
+      "sessions": 1000,
+      "escape_all_sessions_probability": 0.9999999949999996,
+      "escape_all_sessions_percent": "99.9999995%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 5,
+      "sessions": 1000000,
+      "escape_all_sessions_probability": 0.9999950000120863,
+      "escape_all_sessions_percent": "99.9995000012%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 5,
+      "sessions": 1000000000,
+      "escape_all_sessions_probability": 0.9950124787810314,
+      "escape_all_sessions_percent": "99.5012478781%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 5,
+      "sessions": 200000000000,
+      "escape_all_sessions_probability": 0.36787941073204244,
+      "escape_all_sessions_percent": "36.7879410732%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000,
+      "sessions": 1,
+      "escape_all_sessions_probability": 0.999999,
+      "escape_all_sessions_percent": "99.9999%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000,
+      "sessions": 1000,
+      "escape_all_sessions_probability": 0.9990004993338457,
+      "escape_all_sessions_percent": "99.9000499334%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000,
+      "sessions": 1000000,
+      "escape_all_sessions_probability": 0.36787925722106646,
+      "escape_all_sessions_percent": "36.7879257221%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000,
+      "sessions": 1000000000,
+      "escape_all_sessions_probability": 0.0,
+      "escape_all_sessions_percent": "0%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000,
+      "sessions": 200000000000,
+      "escape_all_sessions_probability": 0.0,
+      "escape_all_sessions_percent": "0%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000000,
+      "sessions": 1,
+      "escape_all_sessions_probability": 0.999000000000001,
+      "escape_all_sessions_percent": "99.9%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000000,
+      "sessions": 1000,
+      "escape_all_sessions_probability": 0.3676954247713315,
+      "escape_all_sessions_percent": "36.7695424771%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000000,
+      "sessions": 1000000,
+      "escape_all_sessions_probability": 0.0,
+      "escape_all_sessions_percent": "0%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000000,
+      "sessions": 1000000000,
+      "escape_all_sessions_probability": 0.0,
+      "escape_all_sessions_percent": "0%"
+    },
+    {
+      "decoys": 1000000000000,
+      "pursuers_per_session": 1000000000,
+      "sessions": 200000000000,
+      "escape_all_sessions_probability": 0.0,
+      "escape_all_sessions_percent": "0%"
+    }
+  ],
+  "small_model_monte_carlo_validation": {
+    "trials": 200000,
+    "seed": 20261219,
+    "observed_escape_probability": 0.16688,
+    "exact_probability": 0.16666666666666666,
+    "standard_error": 0.0008333333333333334
+  }
+}

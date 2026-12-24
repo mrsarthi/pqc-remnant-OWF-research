@@ -1,0 +1,141 @@
+{
+  "model": "16 candidates; one hidden genuine index; explicit signal and public-key controls",
+  "results": [
+    {
+      "arrangement": "fixed_genuine",
+      "delta": 0,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 0.0615,
+      "signal_only_accuracy": 0.0615,
+      "destination_distinct": 1,
+      "destination_max_frequency": 10000,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "fixed_genuine",
+      "delta": 1,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 0.0621,
+      "signal_only_accuracy": 0.0586,
+      "destination_distinct": 1,
+      "destination_max_frequency": 10000,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "fixed_genuine",
+      "delta": 2,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 0.4607,
+      "signal_only_accuracy": 0.0001,
+      "destination_distinct": 1,
+      "destination_max_frequency": 10000,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "fixed_genuine",
+      "delta": 4,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 1.0,
+      "signal_only_accuracy": 0.0,
+      "destination_distinct": 1,
+      "destination_max_frequency": 10000,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "fixed_genuine",
+      "delta": 8,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 1.0,
+      "signal_only_accuracy": 0.0,
+      "destination_distinct": 1,
+      "destination_max_frequency": 10000,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "regenerated",
+      "delta": 0,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 0.0617,
+      "signal_only_accuracy": 0.0617,
+      "destination_distinct": 64,
+      "destination_max_frequency": 180,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "regenerated",
+      "delta": 1,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 0.0611,
+      "signal_only_accuracy": 0.0641,
+      "destination_distinct": 64,
+      "destination_max_frequency": 180,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "regenerated",
+      "delta": 2,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 0.4511,
+      "signal_only_accuracy": 0.0,
+      "destination_distinct": 64,
+      "destination_max_frequency": 180,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "regenerated",
+      "delta": 4,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 1.0,
+      "signal_only_accuracy": 0.0,
+      "destination_distinct": 64,
+      "destination_max_frequency": 180,
+      "seed": 20261219
+    },
+    {
+      "arrangement": "regenerated",
+      "delta": 8,
+      "executions": 10000,
+      "candidates": 16,
+      "random_baseline": 0.0625,
+      "leakage_classifier_accuracy": 1.0,
+      "signal_only_accuracy": 0.0,
+      "destination_distinct": 64,
+      "destination_max_frequency": 180,
+      "seed": 20261219
+    }
+  ],
+  "public_verification": {
+    "executions": 10000,
+    "accuracy": 1.0,
+    "no_match": 0,
+    "multiple_matches": 0,
+    "public_interface": "enumerate candidate public keys and compare"
+  },
+  "classifier": {
+    "train_executions": 5000,
+    "test_executions": 5000,
+    "seed": 20261220,
+    "learned_threshold": 0.067,
+    "accuracy": 0.64
+  },
+  "runtime_seconds": 3.2260625999770127,
+  "limitations": "Toy statistical model; no computational indistinguishability or cryptographic security claim."
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Conditional modular-add local recurrence verification",
+  "classification": "exact Boolean recurrence verification; not a quantum circuit synthesis or security proof",
+  "recurrence": {
+    "t_i": "b AND bit_i(c)",
+    "p_i": "bit_i(s) XOR t_i",
+    "g_i": "bit_i(s) AND t_i",
+    "carry_0": "0",
+    "carry_(i+1)": "g_i XOR (p_i AND carry_i)",
+    "sum_i": "p_i XOR carry_i",
+    "result": "s + b*c mod 2^ell"
+  },
+  "rows": [
+    {
+      "ell": 1,
+      "q": 2,
+      "mode": "exhaustive",
+      "cases_checked": 8,
+      "failures": 0
+    },
+    {
+      "ell": 2,
+      "q": 4,
+      "mode": "exhaustive",
+      "cases_checked": 32,
+      "failures": 0
+    },
+    {
+      "ell": 3,
+      "q": 8,
+      "mode": "exhaustive",
+      "cases_checked": 128,
+      "failures": 0
+    },
+    {
+      "ell": 4,
+      "q": 16,
+      "mode": "exhaustive",
+      "cases_checked": 512,
+      "failures": 0
+    },
+    {
+      "ell": 5,
+      "q": 32,
+      "mode": "exhaustive",
+      "cases_checked": 2048,
+      "failures": 0
+    },
+    {
+      "ell": 6,
+      "q": 64,
+      "mode": "exhaustive",
+      "cases_checked": 8192,
+      "failures": 0
+    },
+    {
+      "ell": 7,
+      "q": 128,
+      "mode": "random",
+      "cases_checked": 10000,
+      "failures": 0
+    },
+    {
+      "ell": 8,
+      "q": 256,
+      "mode": "random",
+      "cases_checked": 10000,
+      "failures": 0
+    },
+    {
+      "ell": 9,
+      "q": 512,
+      "mode": "random",
+      "cases_checked": 10000,
+      "failures": 0
+    },
+    {
+      "ell": 10,
+      "q": 1024,
+      "mode": "random",
+      "cases_checked": 10000,
+      "failures": 0
+    },
+    {
+      "ell": 11,
+      "q": 2048,
+      "mode": "random",
+      "cases_checked": 10000,
+      "failures": 0
+    },
+    {
+      "ell": 12,
+      "q": 4096,
+      "mode": "random",
+      "cases_checked": 10000,
+      "failures": 0
+    }
+  ],
+  "limitations": [
+    "This proves the recurrence computes conditional constant addition for tested widths and all exhaustive cases.",
+    "The recurrence has two data outputs per bit position (sum and carry), which still must be embedded into single-target cascade cells.",
+    "The control bit b is shared across all bit positions and must be routed/fanned out in a full embedding.",
+    "No fixed-dimensional cascade construction is given here."
+  ]
+}

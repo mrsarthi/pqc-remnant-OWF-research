@@ -1,0 +1,333 @@
+{
+  "title": "Partial-sum/carry redundant lift exactness campaign",
+  "classification": "exhaustive finite-domain arithmetic verification; not a quantum-circuit or security proof",
+  "definition": "Lambda_A(x) = (x, all S[r,j], all carry-in bits for each conditional-add stage)",
+  "local_rule": {
+    "c": "-A[r,j] mod 2**ell",
+    "t_i": "b_j AND bit_i(c)",
+    "p_i": "s_i XOR t_i",
+    "g_i": "s_i AND t_i",
+    "carry_0": "0",
+    "carry_(i+1)": "g_i XOR (p_i AND carry_i)",
+    "sum_i": "p_i XOR carry_i",
+    "word_update": "S[r,j+1] = S[r,j] + b_j*c mod 2**ell"
+  },
+  "results": [
+    {
+      "parameters": {
+        "n": 4,
+        "ell": 2,
+        "q": 4,
+        "k": 8,
+        "instances": 10,
+        "state_space": 256,
+        "seed_base": 20261224
+      },
+      "lift_bit_count": 112,
+      "lift_size_formula": "k + n*(k+1)*ell + n*k*(ell-1) = 2*k^2 + 2*k - n*k",
+      "rows": [
+        {
+          "instance": 0,
+          "seed": 20261224,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 1,
+          "seed": 20261225,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 2,
+          "seed": 20261226,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 3,
+          "seed": 20261227,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 4,
+          "seed": 20261228,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 5,
+          "seed": 20261229,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 6,
+          "seed": 20261230,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 7,
+          "seed": 20261231,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 8,
+          "seed": 20261232,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        },
+        {
+          "instance": 9,
+          "seed": 20261233,
+          "states_checked": 256,
+          "unique_lifts": 256,
+          "endpoint_matches": 256,
+          "closure_matches": 256,
+          "source_projection_matches": 256,
+          "local_add_stages": 8192,
+          "local_add_matches": 8192
+        }
+      ],
+      "totals": {
+        "states_checked": 2560,
+        "endpoint_matches": 2560,
+        "closure_matches": 2560,
+        "local_add_stages": 81920,
+        "local_add_matches": 81920
+      }
+    },
+    {
+      "parameters": {
+        "n": 3,
+        "ell": 3,
+        "q": 8,
+        "k": 9,
+        "instances": 10,
+        "state_space": 512,
+        "seed_base": 20262224
+      },
+      "lift_bit_count": 153,
+      "lift_size_formula": "k + n*(k+1)*ell + n*k*(ell-1) = 2*k^2 + 2*k - n*k",
+      "rows": [
+        {
+          "instance": 0,
+          "seed": 20262224,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 1,
+          "seed": 20262225,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 2,
+          "seed": 20262226,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 3,
+          "seed": 20262227,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 4,
+          "seed": 20262228,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 5,
+          "seed": 20262229,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 6,
+          "seed": 20262230,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 7,
+          "seed": 20262231,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 8,
+          "seed": 20262232,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        },
+        {
+          "instance": 9,
+          "seed": 20262233,
+          "states_checked": 512,
+          "unique_lifts": 512,
+          "endpoint_matches": 512,
+          "closure_matches": 512,
+          "source_projection_matches": 512,
+          "local_add_stages": 13824,
+          "local_add_matches": 13824
+        }
+      ],
+      "totals": {
+        "states_checked": 5120,
+        "endpoint_matches": 5120,
+        "closure_matches": 5120,
+        "local_add_stages": 138240,
+        "local_add_matches": 138240
+      }
+    },
+    {
+      "parameters": {
+        "n": 4,
+        "ell": 3,
+        "q": 8,
+        "k": 12,
+        "instances": 2,
+        "state_space": 4096,
+        "seed_base": 20263224
+      },
+      "lift_bit_count": 264,
+      "lift_size_formula": "k + n*(k+1)*ell + n*k*(ell-1) = 2*k^2 + 2*k - n*k",
+      "rows": [
+        {
+          "instance": 0,
+          "seed": 20263224,
+          "states_checked": 4096,
+          "unique_lifts": 4096,
+          "endpoint_matches": 4096,
+          "closure_matches": 4096,
+          "source_projection_matches": 4096,
+          "local_add_stages": 196608,
+          "local_add_matches": 196608
+        },
+        {
+          "instance": 1,
+          "seed": 20263225,
+          "states_checked": 4096,
+          "unique_lifts": 4096,
+          "endpoint_matches": 4096,
+          "closure_matches": 4096,
+          "source_projection_matches": 4096,
+          "local_add_stages": 196608,
+          "local_add_matches": 196608
+        }
+      ],
+      "totals": {
+        "states_checked": 8192,
+        "endpoint_matches": 8192,
+        "closure_matches": 8192,
+        "local_add_stages": 393216,
+        "local_add_matches": 393216
+      }
+    }
+  ],
+  "limitations": [
+    "Including x makes the lift injective by construction; injectivity is not a hardness result.",
+    "Exact closure means the next canonical lift can be recomputed from the endpoint; it does not imply a lower-depth transition.",
+    "Each local arithmetic tile has two outputs: next partial-sum bit and next carry bit.",
+    "The input bit b_j is shared across all output rows and all accumulator bit positions; its fanout/routing must be counted.",
+    "The 2026 d-dimensional cascade extension is stated as an exercise, not a proved theorem in the cited paper.",
+    "No fixed-dimensional cascade embedding or o(T)-depth algorithm is established."
+  ]
+}

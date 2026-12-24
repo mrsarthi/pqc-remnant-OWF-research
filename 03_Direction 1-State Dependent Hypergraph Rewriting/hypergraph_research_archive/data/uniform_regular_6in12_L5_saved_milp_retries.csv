@@ -1,0 +1,2 @@
+n,K,R,degree,seed,time_limit_seconds,solver_status,solver_message,valid_solution,hamming_distance_from_plant,elapsed_seconds,mip_node_count,solution
+108,12,6,5,2026129080,30.0,1,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None),False,,30.005402,,

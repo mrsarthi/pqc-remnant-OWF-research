@@ -1,0 +1,17 @@
+L,n,trial,search_nodes,seconds,status
+2,60,0,31,0.0,solved
+2,60,1,29,0.0,solved
+2,72,0,37,0.0,solved
+2,72,1,95,0.001,solved
+3,60,0,1044,0.007,solved
+3,60,1,1048,0.006,solved
+3,72,0,33,0.0,solved
+3,72,1,34,0.0,solved
+4,60,0,5575,0.037,solved
+4,60,1,134898,0.871,solved
+4,72,0,789,0.006,solved
+4,72,1,11528,0.103,solved
+5,60,0,696843,5.0,timeout
+5,60,1,706330,5.0,timeout
+5,72,0,550967,5.0,timeout
+5,72,1,608289,5.0,timeout

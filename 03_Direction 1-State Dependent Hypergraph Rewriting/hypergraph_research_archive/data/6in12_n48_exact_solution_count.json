@@ -1,0 +1,23 @@
+{
+  "model": "planted 6-in-12 exact cardinality CSP, regular degree 6, local-switch generator",
+  "n": 48,
+  "K": 12,
+  "R": 6,
+  "degree": 6,
+  "m_edges": 24,
+  "seed": 120048,
+  "successful_switches": 24000,
+  "rejected_switches": 0,
+  "gf2_rank": 23,
+  "gf2_nullity": 25,
+  "enumerated_candidates": 33554432,
+  "exact_solution_count": 8,
+  "planted_assignment_mask": 159481985613562,
+  "complement_mask": 121992991097093,
+  "planted_and_complement_in_solutions": true,
+  "elapsed_seconds_including_process_start": 0.238278,
+  "compiler": "g++ -O3 -march=native -std=c++20",
+  "stdout": "n=48 m=24 nullity=25 candidates=33554432 exact_solutions=8\nsolution_mask=49802848220406\nsolution_mask=121992991097093\nsolution_mask=121415735271792\nsolution_mask=100819261216747\nsolution_mask=231672128490249\nsolution_mask=180655715493908\nsolution_mask=160059241438863\nsolution_mask=159481985613562\n",
+  "stderr": "",
+  "warning": "Exhaustive only within the GF(2) affine solution space; exact cardinality verified on all edges. Does not prove hardness for larger n."
+}

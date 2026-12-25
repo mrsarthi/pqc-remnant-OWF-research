@@ -625,7 +625,7 @@ I would not abandon the current L1 research. But I would also not let the TLP re
 # MASTER RESEARCH CONTEXT
 ## Speedster / Time Wrath Architecture and Mathematical Research
 
-**Document version:** 0.9  
+**Document version:** 0.10  
 **Last updated:** 25 December 2026  
 **Purpose:** Persistent research context and decision record; the governing roadmap is in Section 0.
 
@@ -1597,29 +1597,31 @@ The research must proceed through precise specifications, mathematical study, sm
 
 ## Phase 1 — Finalize the core architecture
 
-**Current priority.**
+**Status: TESTED — Remnant layer failed both hardness and delay tests (retained for reference / optional honey-layer role only).**
 
 The user explains the intended Speedster / Time Wrath construction in their own words.
 
-We must extract and confirm:
+Confirmed scope extracted: entities and their roles, creation order, parent survival, shared history, divergent futures, signals, false and genuine routes, fake needle, plane switching, decay/elimination, final survivor condition, public/secret information, and attacker capabilities. No equations or missing rules should be invented; ambiguous decisions require user confirmation.
 
-- Entities and their roles.
-- Creation order.
-- Parent survival.
-- Shared history.
-- Divergent futures.
-- Signals.
-- False and genuine routes.
-- Fake needle.
-- Plane switching.
-- Decay and elimination, if applicable.
-- Final survivor condition.
-- Public and secret information.
-- Attacker capabilities.
+### Recorded Phase 1 test failures (Point 3 / Remnant architecture)
 
-No equations or missing rules should be invented.
+1. **Test 1 — Independent hardness (`ablation_7` v1–v4, `ablation_8`, `ablation_9`, `ablation_10`; Opus audit): FAILED.**
+   - Shared key across branches (`ablation_7` v1) gave zero gain (`30,272.78` work for both `n=0` and `n=4`).
+   - Independent keys with per-branch signals (`ablation_7` v2) only grew total work linearly (`5×`) while parallel depth grew only `~1.7×` (`31,282` vs. `54,246`).
+   - Joint digest at equal `TOTAL_BITS=20` (`ablation_7` v4) produced identical search space (`2^20`), identification (`0.05`), and work (`9,716` vs. `9,805`).
+   - Fake needle (`ablation_8`) created ambiguity only (`D` accuracy `1.00 → 0.49`), not computational hardness, and reduced parallel depth `5×` under equal-sized pursuit.
+   - Chained Remnants (`ablation_10`) gave depth `500`, identical to a single `5T` TLP with zero Remnants (`A2`).
+   - **Mathematical barrier:** Depth cannot exceed the honest path; hash-only chains cannot beat parallel solvers in ROM/QROM; `n+1` Wraths cover all `n+1` candidates.
 
-The user must confirm any ambiguous architectural decision.
+2. **Test 2 — Pursuit delay (34-page formal pursuit-evasion report, 24 Dec 2026; T1–T8): FAILED (NO-GO).**
+   - No delay can be forced (`T2`, PROVEN): guessing one candidate with all Wraths guarantees baseline catch probability `≥ 1/(N+1)`.
+   - The chain creation rule leaks the genuine after the second fork (`T3`, PROVEN).
+   - `K ≥ N+1` Wraths reduce escape to `0` (`T4`, PROVEN).
+   - Reassignment delays were absorbed in all `430/430` tested two-capture plans (`EXP-SUPPORTED`).
+   - Plane switching on a flat plane gives no shortcut (`Option A`, PROVEN), and with secret gateways adding the switch to Remnants helped in `0/240` settings (`EXP-SUPPORTED`).
+   - The only surviving effect is a fragile `1/(N+1)` pinning probability at `K = N` inside the narrow band `σ − c < b·sin²(π/(N+1))` (`T7`, PROVEN at `ρ=1`; `160/1,800` settings), removed entirely by one extra Wrath.
+
+**Retained residual roles (honest scope only):** honey/deniability, cover traffic under `w ≪ k+1` pursuers, or online tripwire detection. None claim delay or cryptographic hardness beyond L1.
 
 ## Phase 2 — Formalize the mathematical specification
 
@@ -1649,22 +1651,9 @@ The attacker must be allowed to return any valid input satisfying the public ver
 
 ## Phase 3 — Study the six mathematical directions
 
-The user decided to study six mathematical directions systematically, one at a time, before choosing a mathematical foundation.
+**Status: CONDITIONAL FALLBACK — Do NOT switch to researching the other five directions unless the current first direction (L1 / exact-binary lattice TLP) fails.**
 
-For each direction:
-
-1. Understand its mathematics.
-2. Study relevant existing literature.
-3. Identify known results and limitations.
-4. Determine whether it offers a useful mechanism for the architecture.
-5. Define a precise candidate construction.
-6. Identify the strongest obvious attack.
-7. Run a small experiment where appropriate.
-8. Record the result and decide whether to continue.
-
-Do not prematurely combine all six directions.
-
-Do not assume a direction must be useful merely because it is mathematically interesting.
+The six mathematical directions remain preserved below as fallback research tracks. Only if L1 is broken or abandoned should work shift to the remaining directions, evaluated systematically one at a time using: (1) mathematics, (2) literature/prior art, (3) known results and limitations, (4) mechanism fit, (5) minimal candidate construction, (6) strongest obvious attack, (7) small experiment, and (8) record decision. Do not prematurely combine all six directions or assume a direction is useful merely because it is mathematically interesting.
 
 ## Phase 4 — Build a minimal forward model
 
@@ -6243,3 +6232,175 @@ Papercraft (2025) is a useful implemented exact-binariness lattice-VDF benchmark
 ### Seed lengths
 
 For a generic quantum brute-force seed-search target of lambda bits, a simple seed-length yardstick is `2*lambda` bits (32/48/64 bytes for 128/192/256). This is only the compact matrix description; the complete public key, proof and signature sizes still need accounting. A shared global seed means shared fixed A and matrix-specific preprocessing; per-user seed still gives Model A; a fresh seed released with x is the candidate Model B timing rule.
+
+## 39. Advanced ISD Literature and Rate-Specific Security Audit (Step 6)
+
+This update records only the advanced-ISD work completed in the December 25, 2026 batch. It supersedes any interpretation of the previous Step 6 Prange-only screen as a complete decoding-attack estimate.
+
+### 39.1 Code mapping
+
+Let `A0=A mod 2 in F2^(n x k)`, `C=ker A0`, and assume `A0` has full row rank. Then `C` is a binary `[k,k-n]` code with rate:
+
+```text
+R = 1 - 1/ell
+```
+
+The relevant distances are:
+
+```text
+d0 = min( wt(s): 0 != s in C )
+d1 = min( wt(1+s): s in C )
+```
+
+The affine set `1+C` contains zero only in the exceptional case `1 in C`, whose probability for uniform full-row-rank A0 is `(2^(k-n)-1)/(2^k-1) ~= 2^-n`. The first-moment GV threshold for distance to a fixed nonzero target vector is `delta_GV=H2^-1(1/ell)`, but that does not make its decoding distribution identical to independent-syndrome SD.
+
+### 39.2 Important decoding-distribution correction
+
+- **d0:** minimum nonzero codeword search can be reduced by coordinate shortening to standard syndrome-decoding instances: fix the first nonzero coordinate to 1 and solve on the remaining columns. The fixed column is independent of the remaining random columns. A polynomial coordinate-choice overhead is sufficient.
+- **d1:** the affine coset problem is `A0e=A0 1`. The syndrome is derived from the same public matrix; it is not literally an independently sampled random syndrome. A random-syndrome ISD exponent must not be applied without an explicit reduction or a solver analysis for this structured coset. Previous d1 ISD work factors are provisional analogies pending this proof.
+
+### 39.3 Quantum ISD literature
+
+- Kachigar-Tillich (2017) report a quantum MMT + Grover + quantum-walk GV exponent of 0.05869, but this is the **maximum over all rates**. Multiplying by k is only a coarse global envelope. It is not the rate-specific exponent and cannot certify security.
+- Li-Wang-Pan (2026), Theorem 4, report `TQ=O(2^(0.057866*N))`, `MQ=O(2^(0.026094*N))` at `R=0.454`, `delta=0.125869`. Our candidate rates are 0.5, 2/3, 0.75, 5/6, and 7/8; this single point cannot be transplanted to them.
+- The original Both-May 2018 full-distance exponent near 0.0885 is invalidated by a flaw in the analysis. Corrected BM18 full-distance exponent is around 0.0950-0.0951; BM17 is around 0.0953.
+- 2026 progressive sieving-ISD reports concrete NIST-KEM improvements but leaves worst-case full-distance asymptotics open.
+- Quantum code-sieving work reports that a natural quantum sieving-ISD construction does not beat the first quantum ISD algorithm.
+- 2026 quantum circuit improvements lower the resource count of Grover-ISD elimination oracles, but do not give a rate-specific full-distance MMT/BJMM exponent for our candidates.
+
+### 39.4 Coarse global envelope only
+
+The prior candidates and the coarse `0.05869*k` products are:
+
+| ell | q | n | k | R | GV delta | 0.05869k (bits) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 4 | 1068 | 2136 | 0.5000 | 0.110028 | 125.36 |
+| 3 | 8 | 826 | 2478 | 0.6667 | 0.061490 | 145.43 |
+| 4 | 16 | 732 | 2928 | 0.7500 | 0.041693 | 171.84 |
+| 6 | 64 | 647 | 3882 | 0.8333 | 0.024623 | 227.84 |
+| 8 | 256 | 605 | 4840 | 0.8750 | 0.017129 | 284.06 |
+
+These are not rate-specific work factors or lower bounds. The threshold `ceil(128/0.05869)=2181` (rounded to legal multiples of ell) is only an envelope bookkeeping point, **not a security recommendation**. A narrower consequence is that d0 can be shortened to standard SD, so for ell=2 this coarse Q-MMTQW envelope is only about 125.36 bits at full length k (and shortening cannot increase the length); ell=2 therefore misses a standalone 128-bit d0-discovery screen under this asymptotic algorithm estimate. That is not an endpoint break: the full directional-rank/MQ inversion step still has to be attacked. For ell>=3 the envelope is too loose to certify anything because the rate-specific attack exponent may be smaller.
+
+### 39.5 Multi-target caveat
+
+A 2026 multi-instance code-based analysis shows that multiple syndromes under one public key can enable DOOM speedups. This does not automatically break a single specified endpoint challenge. The protocol must specify whether one fixed A may be used for many challenges, whether many target syndromes are exposed, and whether the attacker may solve any one target or must solve a designated target.
+
+### 39.6 Status / next actions
+
+**Step 6 remains IN PROGRESS. No parameters are frozen.**
+
+Next:
+
+1. Numerically optimize Li-Wang-Pan's quantum BJMM/SS/NN formulas at each of our candidate rates.
+2. Rate-match Kachigar-Tillich quantum MMTQW and time-space variants.
+3. Finish a valid d0 finite-size ISD analysis and derive a direct algorithm/reduction for d1's structured coset.
+4. Compare logical qubits, Toffoli count/depth, memory and time-space tradeoffs.
+5. Reassess multi-target fixed-A exposure and then combine decoding with the full mod-4 MQ inversion cost.
+
+Evidence labels:
+
+- d0 shortening reduction **PROVEN** under the random full-row-rank model.
+- d1 random-syndrome equivalence **UNRESOLVED**.
+- Published exponents are attack-algorithm estimates, never lower bounds.
+- No candidate has 128-bit endpoint or decoding security established.
+
+
+---
+
+# 40. Rate-Specific Quantum ISD Optimization and Exact d0/d1 Shortening Reduction
+
+**Date:** 2026-12-25  
+**Roadmap:** Step 6 — parameter selection, still **IN PROGRESS**.  
+**Scope:** current rate-optimization batch only. No historical archives are included in its ZIP.
+
+## 40.1 Exact reduction of both low-weight direction problems
+
+Let \(A_0=A\bmod2\in\mathbb F_2^{n\times k}\), \(k>n\),
+\[
+C=\ker A_0,\qquad d_0=\min_{0\ne s\in C}\operatorname{wt}(s),
+\qquad d_1=\min_{s\in C}\operatorname{wt}(\mathbf1+s).
+\]
+For each coordinate \(j\), let \(a_j\) be column \(j\) of \(A_0\), and let \(H_j\) be \(A_0\) with column \(j\) deleted. Define
+\[
+\mu(H,t)=\min\{\operatorname{wt}(z):Hz=t\},
+\]
+with \(+\infty\) if unsolvable. Then the exact identities are
+\[
+\boxed{d_0=1+\min_j\mu(H_j,a_j)},\qquad
+\boxed{d_1=\min_j\mu(H_j,A_0\mathbf1)}.
+\]
+The proofs are algebraic and included in `proof_d0_d1_shortening.md`.
+
+For iid-uniform \(A_0\), each fixed \(H_j\) is independent of its deleted column \(a_j\). Thus \((H_j,a_j)\) is exactly a random parity-check matrix and independent uniform syndrome. Since
+\[
+A_0\mathbf1=H_j\mathbf1+a_j,
+\]
+conditioned on \(H_j\), the \(d_1\) syndrome is also uniform and independent. This resolves the earlier concern that the \(d_1\) target might be structurally unsuitable for a random-syndrome-decoding estimate.
+
+**Important:** the \(k\) punctured instances are correlated with one another. The exact result concerns each fixed-coordinate marginal distribution. It does not rule out a joint algorithm exploiting all puncturings at once. Conditioning the original ensemble on full row rank changes the iid distribution by at most the negligible rank-failure probability \(<2^{n-k}\); the corresponding punctured-matrix rank-failure probability is \(<2^{n-k+1}\).
+
+## 40.2 Exhaustive validation
+
+The implementation enumerates every full-row-rank binary matrix for:
+- \(n=1,k=3\): 7 matrices;
+- \(n=2,k=4\): 210 matrices.
+
+Both shortening identities pass all 217 checks with zero mismatches. The algebraic proof is the basis of the theorem; the exhaustive test checks the implementation.
+
+## 40.3 Quantum ISD algorithms optimized at the actual code rates
+
+For \(k=n\ell\), the shortened syndrome-decoding instance has length \(N=k-1\), redundancy \(n\), and asymptotic rate
+\[
+R=1-\frac1\ell.
+\]
+The optimizer compares:
+1. Grover–Prange;
+2. Kachigar–Tillich quantum MMTQW, using their rate-specific constrained expression (not the global worst-rate exponent as if it applied to every rate);
+3. Li–Wang–Pan quantum subset-sum plus quantum nearest-neighbor formulas.
+
+The Li–Wang–Pan values at \(R\in\{0.5,2/3,3/4,5/6,7/8\}\) are formula-driven optimizations performed in this project. Their paper gives a numerical example at \(R=0.454\); our implementation reproduces its published time and memory exponents to rounding precision. The results at our rates are not tabulated values copied from the paper.
+
+| \(\ell\) | \(R\) | GV weight | Grover–Prange time exponent | KT MMTQW time exponent | LWP derived time exponent | LWP memory exponent |
+|---:|---:|---:|---:|---:|---:|---:|
+| 2 | 0.5000 | 0.110028 | 0.059933 | 0.058272 | 0.056529 | 0.032193 |
+| 3 | 0.6667 | 0.061490 | 0.051706 | 0.050179 | 0.047987 | 0.029908 |
+| 4 | 0.7500 | 0.041693 | 0.043717 | 0.042316 | 0.040197 | 0.026233 |
+| 6 | 0.8333 | 0.024623 | 0.032987 | 0.031780 | 0.029995 | 0.020460 |
+| 8 | 0.8750 | 0.017129 | 0.026475 | 0.025404 | 0.023914 | 0.016627 |
+
+Exponents are asymptotic log-time/log-memory rates per shortened code length \(N\). The LWP formula optimizer found lower time exponents than the two other included algorithm families at all five rates. This is a comparison among these included algorithms only—not proof that LWP is globally optimal or that no better quantum ISD attack exists.
+
+## 40.4 Illustrative direction-discovery size screen
+
+Using the LWP derived time exponent, finite shortened rate \(R'=(k-1-n)/(k-1)\), and rounding \(k\) to a multiple of \(\ell\), the illustrative 128-bit direction-discovery screen is:
+
+| \(\ell\) | \(n\) | \(k\) | \(N=k-1\) | Explicit full \(A\) storage |
+|---:|---:|---:|---:|---:|
+| 2 | 1,133 | 2,266 | 2,265 | 641,845 bytes |
+| 3 | 890 | 2,670 | 2,669 | 891,113 bytes |
+| 4 | 797 | 3,188 | 3,187 | 1,270,418 bytes |
+| 6 | 712 | 4,272 | 4,271 | 2,281,248 bytes |
+| 8 | 670 | 5,360 | 5,359 | 3,591,200 bytes |
+
+Full explicit \(A\) storage is \(k^2/8\) bytes. The package also contains 192-bit and 256-bit screens.
+
+These values target only the low-weight direction-discovery decoding subproblem under the selected algorithm/formula. They are not security parameters for the complete \(F_A^T\) endpoint function, are not lower bounds, and do not imply that an attacker who finds a direction can invert \(F_A\) or fast-forward it.
+
+## 40.5 Status and limitations
+
+- **PROVEN:** exact \(d_0,d_1\) puncturing identities.
+- **PROVEN:** for iid-uniform \(A_0\), each fixed-coordinate punctured instance has the random-syndrome distribution, including the \(d_1\) instance.
+- **EXPERIMENTALLY CHECKED:** 217 exhaustive small full-rank matrices, zero identity mismatches.
+- **DERIVED / NUMERICALLY OPTIMIZED:** formula-based rate-specific exponents for three included quantum ISD families; LWP formula checked against its published numerical point.
+- **UNRESOLVED:** joint exploitation of the correlated \(k\) puncturings; quantum lifting of 2026 progressive-sieving ISD; full multi-challenge fixed-\(A\) / DOOM analysis; circuit-level logical-qubit and depth accounting; end-to-end cost after directional-rank/MQ elimination.
+
+Step 6 remains **IN PROGRESS**. Do not freeze parameters and do not move to Step 7.
+
+## 40.6 Next work
+
+1. Analyze the correlation and potential joint decoding speedup across the \(k\) punctured instances.
+2. Audit the 2026 progressive-sieving ISD framework and determine what is known, or plausibly possible, for a quantum adaptation.
+3. Analyze multi-challenge / decoding-one-out-of-many attacks for fixed public \(A\).
+4. Combine direction-discovery cost with the subsequent directional-rank/MQ solver to obtain an end-to-end inversion estimate.
+5. Translate abstract attack exponents into circuit-level time, logical qubits, and memory where source formulas support it.

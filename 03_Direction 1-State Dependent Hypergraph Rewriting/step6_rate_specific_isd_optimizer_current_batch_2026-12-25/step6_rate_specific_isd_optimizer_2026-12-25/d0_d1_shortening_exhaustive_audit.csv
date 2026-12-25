@@ -1,0 +1,3 @@
+n,k,total_matrices,full_rank_matrices,tested_fullrank,d0_identity_pass,d1_identity_pass,d0_max_abs_mismatch,d1_max_abs_mismatch
+1,3,8,7,7,7,7,0,0
+2,4,256,210,210,210,210,0,0

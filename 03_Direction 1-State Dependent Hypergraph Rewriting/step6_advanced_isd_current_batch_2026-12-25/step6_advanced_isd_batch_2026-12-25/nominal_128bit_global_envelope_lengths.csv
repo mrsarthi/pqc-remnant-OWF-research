@@ -1,0 +1,6 @@
+ell,q,minimum_k_from_global_envelope_only,legal_k_rounded_to_multiple_of_ell,n,nominal_KT_global_envelope_bits,ideal_packed_A_bytes,warning
+2,4,2181,2182,1091,128.062,595141,not a security recommendation; actual fixed-rate exponent may be lower
+3,8,2181,2181,727,128.003,594596,not a security recommendation; actual fixed-rate exponent may be lower
+4,16,2181,2184,546,128.179,596232,not a security recommendation; actual fixed-rate exponent may be lower
+6,64,2181,2184,364,128.179,596232,not a security recommendation; actual fixed-rate exponent may be lower
+8,256,2181,2184,273,128.179,596232,not a security recommendation; actual fixed-rate exponent may be lower

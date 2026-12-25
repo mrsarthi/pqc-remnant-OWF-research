@@ -1,0 +1,6 @@
+ell,q,n,code_length_k,binary_kernel_rate_R,GV_relative_distance_delta,rounded_GV_weight_t,KT2017_global_worst_rate_quantum_exponent,KT2017_global_envelope_work_bits,ideal_packed_A_bytes,Li2026_point_rate_match,Li2026_exponent_not_applied,interpretation
+2,4,1068,2136,0.500000000,0.110027864,235,0.05869,125.362,570312,NO (paper point R=0.454),0.057866,global max-over-rate exponent envelope only; NOT rate-matched security
+3,8,826,2478,0.666666667,0.061490470,152,0.05869,145.434,767561,NO (paper point R=0.454),0.057866,global max-over-rate exponent envelope only; NOT rate-matched security
+4,16,732,2928,0.750000000,0.041692690,122,0.05869,171.844,1071648,NO (paper point R=0.454),0.057866,global max-over-rate exponent envelope only; NOT rate-matched security
+6,64,647,3882,0.833333333,0.024623482,96,0.05869,227.835,1883741,NO (paper point R=0.454),0.057866,global max-over-rate exponent envelope only; NOT rate-matched security
+8,256,605,4840,0.875000000,0.017128655,83,0.05869,284.060,2928200,NO (paper point R=0.454),0.057866,global max-over-rate exponent envelope only; NOT rate-matched security

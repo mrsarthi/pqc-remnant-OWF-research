@@ -1,0 +1,2 @@
+{'n': 1, 'k': 3, 'all_matrices': 8, 'full_row_rank_matrices_tested': 7, 'd0_identity_passes': 7, 'd1_identity_passes': 7, 'mismatches': 0}
+{'n': 2, 'k': 4, 'all_matrices': 256, 'full_row_rank_matrices_tested': 210, 'd0_identity_passes': 210, 'd1_identity_passes': 210, 'mismatches': 0}

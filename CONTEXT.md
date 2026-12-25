@@ -621,7 +621,7 @@ I would not abandon the current L1 research. But I would also not let the TLP re
 # MASTER RESEARCH CONTEXT
 ## Speedster / Time Wrath Architecture and Mathematical Research
 
-**Document version:** 0.6  
+**Document version:** 0.7  
 **Last updated:** 25 December 2026  
 **Purpose:** Persistent research context and decision record; the governing roadmap is in Section 0.
 
@@ -5855,3 +5855,192 @@ with polynomial total resources and non-negligible success probability.
 Until this audit is completed:
 
 **Exact-binary sequentiality remains an open research question.**
+
+## 31. Directional Rank of the Mod-4 Preimage MQ System and Coding-Theory Connection
+
+The full derivation, code, CSVs, and experimental methodology are in `step4_mod4_directional_rank_research_2026-12-25.md`.
+
+### 31.1 Setting
+
+For a fixed matrix
+
+\[
+A=A_0+2A_1\pmod4,
+\qquad A_0,A_1\in\mathbb F_2^{n\times k},
+\]
+
+preimage search first solves
+
+\[
+A_0b=y_0\pmod2.
+\]
+
+When A0 has full row rank and k=2n, choose a public particular solution b0 and a basis V for ker(A0). Every mod-2 candidate is
+
+\[
+b=b_0+Vz\pmod2,
+\qquad z\in\mathbb F_2^n.
+\]
+
+The remaining mod-4 constraints become a planted system of n quadratic Boolean equations:
+
+\[
+f_1(z)=\cdots=f_n(z)=0.
+\]
+
+### 31.2 Basis-invariant directional rank
+
+Let Pi be the alternating polar matrix of the quadratic part of equation fi. For nonzero v in F2^n, define
+
+\[
+r(v)=\operatorname{rank}_{\mathbb F_2}
+\begin{bmatrix}
+P_1v&P_2v&\cdots&P_nv
+\end{bmatrix}.
+\]
+
+This rank is invariant under invertible changes of equation basis.
+
+If r(v)=r, an equation-basis change makes n-r independent combinations invariant under translation z -> z+v. Only r combinations retain a nonzero directional polar derivative.
+
+### 31.3 Exact identity with a matroid cut
+
+The quadratic structure satisfies
+
+\[
+P_c=V^T\operatorname{Diag}(A_0^Tc)V
+\]
+
+for equation combination c.
+
+Put
+
+\[
+s=Vv\in\ker A_0,
+\qquad S=\operatorname{supp}(s).
+\]
+
+The image of the map c -> P_c v is exactly
+
+\[
+\operatorname{col}(A_{0,S})
+\cap
+\operatorname{col}(A_{0,\bar S})
+\]
+\]
+
+Therefore:
+
+\[
+\boxed{
+r(v)=
+\operatorname{rank}(A_{0,S})
++
+\operatorname{rank}(A_{0,\bar S})-n.
+}
+\]
+
+Since A0s=0, the columns in A0,S sum to zero. Thus
+
+\[
+r(v)\leq
+\min(\operatorname{wt}(s)-1,\ k-\operatorname{wt}(s)).
+\]
+
+Define
+
+\[
+d_0=\min_{0\ne s\in\ker A_0}\operatorname{wt}(s),
+\]
+
+\[
+d_1=\min_{s\in\ker A_0}
+\operatorname{wt}(\mathbf1+s).
+\]
+
+Then
+
+\[
+\boxed{
+\min_{v\ne0}r(v)\leq\min(d_0-1,d_1).
+}
+\]
+
+**Do not promote this upper bound to equality.** Equality held in all sampled finite matrices, but it is not proved for arbitrary full-rank A0. The exact theorem is the matroid-cut rank identity.
+
+### 31.4 Finite exhaustive results
+
+All nonzero directions were enumerated for each sampled matrix.
+
+| n | k=2n | Matrices | Mean minimum directional rank |
+|---:|---:|---:|---:|
+| 8 | 16 | 30 | 1.57 |
+| 10 | 20 | 20 | 1.90 |
+| 12 | 24 | 12 | 2.42 |
+| 14 | 28 | 8 | 3.13 |
+| 16 | 32 | 8 | 3.13 |
+| 18 | 36 | 8 | 4.13 |
+| 20 | 40 | 4 | 4.00 |
+
+The direct directional rank agreed with the matroid-cut formula with zero mismatches.
+
+The sampled minimum directional rank also equalled min(d0-1,d1) in all 90 cases. This remains experimental, not a general theorem.
+
+### 31.5 Candidate versus generic random quadratic controls
+
+Mean minimum directional rank:
+
+| n | Candidate | Random MQ control |
+|---:|---:|---:|
+| 8 | 1.43 | 4.83 |
+| 10 | 1.95 | 6.50 |
+| 12 | 2.33 | 8.00 |
+| 14 | 3.00 | 10.00 |
+| 16 | 3.50 | 11.75 |
+| 18 | 4.00 | 14.00 |
+| 20 | 5.00 | 15.00 |
+
+The candidate's MQ quadratic forms have unusually low-directional-rank directions compared with generic random alternating-form controls.
+
+This is an experimentally supported algebraic structure, not evidence of a forward fast-forwarding algorithm.
+
+### 31.6 Elimination check and limitation
+
+For 45 small public-target MQ instances with n=5 through 10:
+
+- The derivative map had exactly 2^r(v) branches.
+- Derivative fibres had the predicted equal sizes.
+- The one-coordinate elimination procedure recovered exactly the original root set.
+- There were no roots in the zero-derivative branch in these planted test instances.
+
+This was a correctness check, not a faster solver. The validator still enumerated all 2^(n-1) lines.
+
+Eliminating one coordinate leaves a quadratic system in n-1 variables. No asymptotic solving improvement has been demonstrated.
+
+Low-weight equation bases also had common radicals that shrank to zero after enough independent equations.
+
+### 31.7 Status
+
+- **PROVEN:** Basis-invariant directional-rank definition and exact matroid-cut formula.
+- **PROVEN:** Codeword-weight upper bound.
+- **EXPERIMENTALLY VERIFIED:** Zero identity mismatches in the exhaustive finite datasets.
+- **EXPERIMENTALLY VERIFIED:** Sampled equality with min(d0-1,d1) in all 90 matrices.
+- **EXPERIMENTALLY SUPPORTED:** Candidate MQ forms have lower directional ranks than generic random alternating-form controls in the tested dimensions.
+- **NOT PROVEN:** General equality with code distances.
+- **NOT PROVEN:** An efficient method to find and use these directions at cryptographic dimensions.
+- **NOT PROVEN:** Any asymptotic inversion improvement.
+- **NOT FOUND:** Any o(T) forward endpoint algorithm for F_A^T(x).
+
+This is an inversion/preimage result, not a forward fast-forwarding result.
+
+### 31.8 Next Step 4 task
+
+Investigate:
+
+1. Asymptotic minimum distances of ker(A0) and 1+ker(A0) for k=2n.
+2. Classical and quantum decoding costs to find low-rank directions.
+3. Whether multiple directions can eliminate a growing-dimensional subspace.
+4. The resulting solver cost for the public-target mod-4 MQ system, including direction-finding cost.
+5. Whether any inversion improvement can help reverse-graph preprocessing.
+
+**Step 4 remains IN PROGRESS.**

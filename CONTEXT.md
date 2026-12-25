@@ -82,7 +82,7 @@ We have already resolved the orientation relationship algebraically. We must pre
 
 **Completion condition:** An independent implementation can reproduce the exact mathematical function and its test vectors.
 
-### **Step 2 — Freeze the quantum attacker model**
+### **Step 2 — Freeze the quantum attacker model — DONE**
 
 The attacker must be assumed to know the construction and all public parameters.
 
@@ -107,6 +107,8 @@ with a fresh random \(A\) per puzzle and \(A\) preserved through the iteration.
 We still need to audit this against the actual reusable TLP construction. It is a way to address fixed-matrix preprocessing, not an established security result.
 
 **Completion condition:** A formal security game specifies exactly what the attacker receives, when it receives it, and what counts as a successful shortcut.
+
+**Status:** DONE — frozen as Section 35.1–35.3. Model A and Model B are explicitly defined, along with attacker capabilities, resource accounting, and the criterion for a quantum shortcut.
 
 ### **Step 3 — Finish the complete reversible quantum-circuit representation**
 
@@ -460,7 +462,7 @@ NIST Publications+1
 
 That comparison shows how demanding our size goal is. Matching Ed25519's compactness while achieving post-quantum security is not something we should assume will be possible.
 
-### **Step 17 — Establish explicit size targets**
+### **Step 17 — Establish explicit size targets — DONE**
 
 Our aspirational target should be:
 
@@ -485,6 +487,8 @@ Every byte must be counted, including:
 We cannot claim a 32-byte public key if the verifier also needs a large uncounted public parameter file.
 
 If exact Ed25519 sizes prove infeasible, we should publish the smallest defensible alternative rather than quietly changing the target.
+
+**Status:** DONE — the aspirational targets are frozen as 32-byte private seed, 32-byte public key, and 64-byte signature. Any public parameters or verifier inputs must be counted separately.
 
 ### **Step 18 — Optimize and benchmark**
 
@@ -617,8 +621,8 @@ I would not abandon the current L1 research. But I would also not let the TLP re
 # MASTER RESEARCH CONTEXT
 ## Speedster / Time Wrath Architecture and Mathematical Research
 
-**Document version:** 0.4  
-**Last updated:** 24 December 2026  
+**Document version:** 0.6  
+**Last updated:** 25 December 2026  
 **Purpose:** Persistent research context and decision record; the governing roadmap is in Section 0.
 
 ---
@@ -5098,3 +5102,756 @@ The strongest honest outcomes are:
 The goal of the final stretch is therefore not merely to “find no
 attack.” It is to determine which of these four categories the
 exact-binary iteration can legitimately occupy.
+
+## 35. Frozen Quantum Attacker Model v1.0 + Complete History-Preserving Reversible Computation
+
+### 35.1 Frozen quantum attacker model
+
+The current mathematical candidate is
+
+\[
+F_A(x)=-A\,G^{-1}(x)\pmod q,
+\qquad q=2^\ell,\quad k=n\ell,
+\]
+
+with
+
+\[
+x\in\mathbb Z_q^n,\qquad A\in\mathbb Z_q^{n\times k}.
+\]
+
+The attack target is endpoint computation only:
+
+\[
+y=F_A^T(x).
+\]
+
+The attacker does **not** need to recover the intermediate execution trace. This is deliberately the weaker endpoint-only security requirement.
+
+Two attacker models are frozen.
+
+#### Model A — fixed-A preprocessing
+
+1. The attacker receives \(A\) before the challenge input \(x\).
+2. Arbitrary classical and quantum preprocessing depending on \(A\) is allowed.
+3. The attacker may retain classical data and quantum advice/state.
+4. After preprocessing, a fresh challenge \(x\) is supplied.
+5. The attacker must compute \(F_A^T(x)\).
+6. The same preprocessing may be reused across multiple challenge inputs for the same \(A\).
+
+Question:
+
+\[
+\text{Can matrix-dependent preprocessing substantially reduce the online sequential depth?}
+\]
+
+This is a stress-test model.
+
+#### Model B — fresh-(A,x) challenge
+
+This is the primary intended model.
+
+1. The attacker knows the complete construction and public parameters.
+2. Arbitrary preprocessing independent of the fresh challenge is allowed.
+3. A fresh random pair \((A,x)\) is then supplied.
+4. Computation depending on the actual \(A\) or \(x\) begins counting as online work.
+5. The attacker must compute \(F_A^T(x)\).
+6. The matrix \(A\) remains unchanged through all \(T\) iterations.
+7. Fresh matrices are intended for separate puzzles/instances and should not be reused across them.
+
+Equivalent instance-carried formulation:
+
+\[
+g(A,x)=(A,F_A(x)),
+\]
+
+so that
+
+\[
+g^T(A,x)=(A,F_A^T(x)).
+\]
+
+Important distinction:
+
+The mathematical endpoint game gives the attacker \((A,x)\) as challenge input. The eventual TLP/SRE wrapper may hide these values, but that hiding cannot itself be treated as proof that the endpoint assumption holds. The relationship between the endpoint game and the actual TLP must be proved separately.
+
+### 35.2 Attacker capabilities
+
+The attacker is assumed to be very strong.
+
+Allowed:
+
+- Full knowledge of the algorithm.
+- Full knowledge of public parameters.
+- Classical preprocessing.
+- Quantum preprocessing.
+- Quantum advice and stored quantum states.
+- Entanglement.
+- Arbitrary reversible quantum computation.
+- Large classical/quantum parallelism subject to explicit resource accounting.
+- Adaptive computation after receiving the challenge.
+- Time-space trade-offs.
+- Reuse of preprocessing where the attacker model permits it.
+- Any known or future algorithmic technique consistent with the resource model.
+
+The analysis must explicitly account for:
+
+- Preprocessing time.
+- Preprocessing memory.
+- Quantum advice.
+- Online circuit size.
+- Online circuit depth.
+- Ancilla qubits.
+- Classical workspace.
+- Parallelism.
+- Success probability.
+
+### 35.3 What counts as a quantum shortcut
+
+Ordinary sequential evaluation has approximately
+
+\[
+D_{\mathrm{ordinary}}=T D_F
+\]
+
+depth, where \(D_F\) is the depth of one reversible evaluation of \(F_A\).
+
+The central attack target is an algorithm with polynomial total resources and meaningful/non-negligible success probability whose online sequential depth satisfies
+
+\[
+D_{\mathrm{online}}(T)=o(T)
+\]
+
+in the number of iterations.
+
+The analysis must distinguish:
+
+1. Faster evaluation of one \(F_A\) iteration.
+2. Genuine reduction in the number of sequential dependencies across the \(T\) iterations.
+
+Only the second is a fast-forwarding attack against the sequentiality assumption.
+
+Guessing attacks must also be considered. If the endpoint distribution becomes sufficiently concentrated that an attacker can guess the answer with non-negligible probability, that is a genuine weakness.
+
+---
+
+## 35.4 Complete history-preserving reversible computation of \(F_A^T\)
+
+A fixed-width reversible map
+
+\[
+|x\rangle\mapsto|F_A(x)\rangle
+\]
+
+cannot in general be used because \(F_A\) may be non-injective.
+
+Therefore a valid quantum implementation must preserve the input and/or sufficient history.
+
+The target endpoint oracle is
+
+\[
+O_{F_A^T}:
+|x\rangle|z\rangle
+\longrightarrow
+|x\rangle|z\oplus F_A^T(x)\rangle.
+\]
+
+### 35.4.1 One iteration
+
+Let
+
+\[
+b=G^{-1}(x)\in\{0,1\}^k.
+\]
+
+For output coordinate \(r\),
+
+\[
+F_A(x)_r
+=
+\sum_{j=0}^{k-1}c_{rj}b_j\pmod q,
+\qquad
+c_{rj}=-A_{rj}\pmod q.
+\]
+
+A reversible computation can construct the terms
+
+\[
+W_{rj}=b_jc_{rj}
+\]
+
+in \(nk\) \(\ell\)-bit work registers, followed by balanced modular-addition trees.
+
+There are
+
+\[
+nk\ell=k^2
+\]
+
+term-work bits.
+
+A reversible modular addition can be represented as
+
+\[
+\operatorname{ADD}(a,b):
+(a,b)\mapsto(a,a+b\bmod q),
+\]
+
+with inverse subtraction.
+
+After the balanced addition tree, one root register per output coordinate contains
+
+\[
+F_A(x).
+\]
+
+The arithmetic workspace can then be uncomputed.
+
+### 35.4.2 Clean one-step oracle
+
+The resulting clean reversible oracle has the form
+
+\[
+U_{F_A}:
+|x\rangle|z\rangle|0^w\rangle
+\longrightarrow
+|x\rangle|z\oplus F_A(x)\rangle|0^w\rangle.
+\]
+
+Conceptually,
+
+\[
+U_{F_A}
+=
+E_A^\dagger\,
+\operatorname{CNOT}_{\mathrm{output}}\,
+E_A,
+\]
+
+where \(E_A\) computes the arithmetic workspace and the output is copied into \(z\) before the workspace is uncomputed.
+
+This is valid even when \(F_A\) is non-injective because \(x\) is preserved.
+
+---
+
+## 35.5 Complete T-iteration history construction
+
+Allocate state registers
+
+\[
+X_0,X_1,\ldots,X_T
+\]
+
+with each \(X_i\) containing \(k\) bits.
+
+Initially,
+
+\[
+X_0=x,\qquad X_1=\cdots=X_T=0.
+\]
+
+Compute sequentially:
+
+\[
+U_{F_A}(X_0,X_1),
+\]
+
+\[
+U_{F_A}(X_1,X_2),
+\]
+
+and so on until
+
+\[
+U_{F_A}(X_{T-1},X_T).
+\]
+
+The registers then contain
+
+\[
+X_i=F_A^i(x),
+\]
+
+so in particular
+
+\[
+X_T=F_A^T(x).
+\]
+
+Copy the endpoint into the external output register:
+
+\[
+Z\leftarrow Z\oplus X_T.
+\]
+
+Then uncompute the history by applying the same reversible iteration oracles in reverse order.
+
+The final transformation is
+
+\[
+\boxed{
+|x\rangle|z\rangle|0^{Tk+w}\rangle
+\longrightarrow
+|x\rangle|z\oplus F_A^T(x)\rangle|0^{Tk+w}\rangle
+}
+\]
+
+and therefore gives a valid clean reversible implementation of the complete endpoint function.
+
+This construction also works on arbitrary quantum superpositions.
+
+---
+
+## 35.6 Resource accounting
+
+Let a reversible modular adder use
+
+- \(S_{\rm add}(\ell)\) gates,
+- \(D_{\rm add}(\ell)\) depth,
+- \(a_{\rm add}(\ell)\) temporary qubits.
+
+For one arithmetic computation:
+
+- Term registers: \(k^2\) bits.
+- Number of modular additions: \(n(k-1)\).
+- Balanced tree depth: \(O(\log k)\).
+
+A generic one-iteration depth estimate is therefore
+
+\[
+O\!\left(\log k\,(1+D_{\rm add}(\ell))\right).
+\]
+
+With a conventional ripple-carry implementation,
+
+\[
+D_{\rm total}=O(T\ell\log k).
+\]
+
+With the previously investigated faster carry-cascade implementation, the candidate estimate is
+
+\[
+D_{\rm total}=O(T\log k\log\ell),
+\]
+
+subject to exact gate-level applicability verification.
+
+The history construction requires
+
+\[
+O(Tk)
+\]
+
+bits for the \(T\) state registers plus the arithmetic workspace, giving peak workspace approximately
+
+\[
+\boxed{Q_{\rm total}=O(Tk+k^2)}
+\]
+
+when the matrix is treated as an input/read-only object.
+
+The matrix itself contains
+
+\[
+k^2
+\]
+
+bits and must be counted in the eventual protocol/resource analysis.
+
+---
+
+## 35.7 What has been established
+
+### PROVEN
+
+1. \(F_A\) can be computed reversibly while preserving its input.
+2. A complete \(T\)-iteration endpoint oracle can be constructed while preserving sufficient history.
+3. The history can be uncomputed after copying the final endpoint.
+4. The resulting clean oracle implements
+
+   \[
+   |x\rangle|z\rangle
+   \mapsto
+   |x\rangle|z\oplus F_A^T(x)\rangle.
+   \]
+
+5. The explicit construction has depth linear in \(T\).
+
+### NOT PROVEN
+
+The following do **not** follow from the construction:
+
+\[
+\boxed{
+\text{Every possible quantum circuit for }F_A^T
+\text{ requires }\Omega(T)\text{ depth.}
+}
+\]
+
+In particular, we have **not** proved that:
+
+- Quantum preprocessing cannot compress the computation.
+- Another representation cannot compute \(F_A^T(x)\) in \(o(T)\) depth.
+- A sublinear-depth quantum algorithm cannot exist.
+- The exact-binary candidate is quantum-secure.
+
+The linear-depth result applies only to the explicit history-preserving circuit we constructed.
+
+---
+
+## 35.8 Important correction to the fresh-A attacker model
+
+For Model B, the attacker must be allowed to inspect the actual sampled matrix \(A\) after receiving the challenge and construct an \(A\)-dependent computation.
+
+We must not artificially forbid this.
+
+Correct rule:
+
+- **Model A:** matrix-dependent preprocessing occurs before \(x\) is supplied.
+- **Model B:** \(A\) and \(x\) arrive together; all computation dependent on the actual \(A\) or \(x\) counts as online work.
+- The attacker may exploit the actual values of \(A\).
+- The algorithm must remain uniform; we do not restrict the attacker to a preselected circuit independent of \(A\).
+
+This prevents accidentally weakening the adversary.
+
+---
+
+## 35.9 Immediate next research task
+
+The complete reversible construction is now frozen as the baseline implementation.
+
+The next task is a **dependency-graph / cascade audit of the complete \(T\)-iteration computation**.
+
+The central structure is
+
+\[
+X_0
+\rightarrow
+F_A
+\rightarrow
+X_1
+\rightarrow
+F_A
+\rightarrow
+X_2
+\rightarrow\cdots\rightarrow
+X_T.
+\]
+
+We must determine whether this block cascade can be reorganized using polynomial resources through:
+
+1. Quantum cascade/preprocessing techniques.
+2. Reversible pebbling and history compression.
+3. Block composition.
+4. Alternative representations of \(F_A^T\).
+5. Higher-dimensional predecessor/cascade structures.
+6. Quantum preprocessing specific to fixed \(A\).
+7. Any other method yielding
+
+\[
+D_{\mathrm{online}}(T)=o(T).
+\]
+
+Previously investigated isolated arithmetic attacks should **not** be repeated unless the complete dependency graph reveals a new applicability route.
+
+### Current central unresolved question
+
+\[
+\boxed{
+\text{Can the complete history-preserving computation of }F_A^T(x)
+\text{ be parallelized with polynomial resources to }o(T)\text{ depth?}
+}
+\]
+
+Current status:
+
+\[
+\boxed{\text{UNRESOLVED}}
+\]
+
+No successful sublinear-depth quantum attack has been demonstrated so far, but no matching lower bound has been proved.
+
+## 36. Quantum Fast-Forwarding / Composition-Growth Audit
+
+This section records the work completed after the construction of the attacker model and the complete history-preserving reversible circuit.
+
+### 36.1 Cascade-parallelization audit
+
+Known quantum cascade-parallelization results were compared against the complete T-iteration structure:
+
+```text
+X_0 -> F_A -> X_1 -> F_A -> ... -> X_T
+```
+
+The published cascade results do **not** directly apply to our dense k-bit-to-k-bit iteration block.
+
+In particular:
+
+- The 2025 cascade result for general controlled-unitary cascades does not produce an o(T) bound for our setting.
+- The 2026 result achieving logarithmic-depth behavior applies to a much more restricted multicontrolled-single-qubit cascade structure.
+- Our `F_A` iteration is a dense arithmetic transformation whose output bits depend on many input bits through modular arithmetic.
+
+Therefore: **known quantum cascade-parallelization results do not currently provide an o(T) attack.**
+
+Status: **REJECTED as a direct attack / no applicability established.**
+
+This does not prove that no other circuit representation of `F_A^T` can be parallelized.
+
+---
+
+### 36.2 Quantum Dynamic Programming audit
+
+Quantum Dynamic Programming (QDP) techniques were checked as a possible way to bypass the iteration chain.
+
+The required QDP structure involves state-dependent recursion operators and additional spectral/convergence conditions. Our construction uses the same fixed classical map `F_A` at every iteration, with the difficulty arising from the sequential dependence:
+
+```text
+x -> F_A(x) -> F_A^2(x) -> ...
+```
+
+The required QDP structure has not been identified for `F_A`.
+
+Therefore: **no direct QDP fast-forwarding route has been identified.**
+
+Status: **REJECTED as a direct attack.**
+
+---
+
+### 36.3 Generic iterated-function composition
+
+Generic quantum composition results do not automatically yield sublinear-depth evaluation of `F_A^T`.
+
+Known composition algorithms can have complexity that grows with the composition depth and do not provide a polynomial-resource o(T) method for this specific family.
+
+Therefore no generic quantum composition theorem currently gives the desired fast-forwarding attack.
+
+Status: **NO ATTACK FOUND.**
+
+---
+
+### 36.4 Repeated-squaring closure test
+
+A major remaining possibility was:
+
+```text
+F_A^(2^i) = F_(A_i)
+```
+
+or some equivalent compact closure under composition.
+
+This was tested explicitly.
+
+For the small case:
+
+```text
+n = 1
+ell = 2
+```
+
+one example gives:
+
+```text
+F_A = [0, 3, 3, 2]
+F_A^2 = [0, 2, 2, 3]
+```
+
+Every function in the original `F_B` family satisfies the corresponding binary-representation relation:
+
+```text
+f(3) = f(1) + f(2) mod 4
+```
+
+but:
+
+```text
+F_A^2(3) = 3
+F_A^2(1) + F_A^2(2) = 2 + 2 = 0 mod 4
+```
+
+Therefore `F_A^2 != F_B` for every `B` in this instance.
+
+Exhaustive closure testing for `n=1, ell=4` gave:
+
+```text
+1902 / 65536 ~= 2.90%
+```
+
+of sampled/original-family maps whose square remained representable by another member of the same `F_B` family.
+
+Thus the simple repeated-squaring strategy:
+
+```text
+F_A -> F_A^2 -> F_A^4 -> ...
+```
+
+does not remain inside the original compact matrix family.
+
+Status: **REJECTED for the simple family-closure strategy.**
+
+Important limitation: this does **not** rule out a different compact representation of `F_A^(2^i)` outside the original `F_B` family.
+
+---
+
+### 36.5 Algebraic-composition growth
+
+Exact small-instance composition was examined at the Boolean level through Algebraic Normal Form (ANF).
+
+For representative k=8 instances (`n=2, ell=4`), the observed average ANF structure became much denser with repeated composition.
+
+Representative trend:
+
+| Iteration | Mean ANF monomial density | Mean degree |
+|---|---:|---:|
+| T=1 | ~0.115 | ~2.96 |
+| T=2 | ~0.384 | ~6.42 |
+| T=4 | ~0.463 | ~7.38 |
+
+For `n=2, ell=3`, a similar trend was observed:
+
+```text
+T=1: 0.128
+T=2: 0.331
+T=4: 0.445
+```
+
+Thus repeated composition rapidly destroys the low-degree/simple Boolean structure visible in a single iteration.
+
+This is evidence that compact ANF-like representation is not obviously preserved under iteration.
+
+However, **dense ANF does not constitute a circuit lower bound.** A dense ANF may still admit a different compact or structured circuit representation.
+
+Status: **EXPERIMENTALLY SUPPORTED structural complexity growth.**
+
+---
+
+### 36.6 Generic functional-graph fast-forwarding
+
+Any finite function `f: [N] -> [N]` can be fast-forwarded using sufficiently large preprocessing/storage by representing its functional graph and using pointer-jumping or table-based methods.
+
+For our domain:
+
+```text
+N = 2^k
+```
+
+Therefore a generic unrestricted fast-forwarding strategy requires approximately `2^k` scale preprocessing/storage in the natural representation.
+
+This is exponential in the security parameter and therefore outside the intended polynomial-resource attacker model.
+
+This establishes an important boundary:
+
+```text
+Exponential preprocessing => generic fast-forwarding is possible
+```
+
+but it does **not** establish:
+
+```text
+Polynomial preprocessing => fast-forwarding is impossible
+```
+
+The latter remains one of the core open questions.
+
+Status: **PROVEN generic upper-bound observation; not a security proof.**
+
+---
+
+### 36.7 Hidden-conjugacy / easy-map audit
+
+Another possible fast-forwarding mechanism is that a complicated-looking function may be conjugate to a very simple map, for example `z -> z+1`, making large iterates easy to compute.
+
+The current `F_A` family does not exhibit the obvious structural characteristics of those simple permutation/conjugacy constructions:
+
+- `F_A` is generally non-injective.
+- Its functional graphs experimentally resemble random mappings in several global statistics.
+- Repeated composition quickly leaves the original `F_A` family.
+- No explicit conjugating map to a simple closed-form dynamical system has been identified.
+
+Therefore no simple conjugacy-based fast-forwarding route is currently known.
+
+Status: **NO APPLICABLE ROUTE FOUND.**
+
+This is not a proof that no hidden conjugacy exists.
+
+---
+
+## 36.8 Current fast-forwarding status
+
+The following major representation-level routes have now been investigated:
+
+- Grover
+- Quantum walks
+- MITM
+- Repeated squaring in original `F_A` family
+- Cascade parallelization
+- Quantum Dynamic Programming
+- Generic composition
+- ANF / low-degree structure
+- Fixed-width reversible embedding
+- Partial-sum / carry representations
+- Simple conjugacy to an easy map
+
+No demonstrated polynomial-resource o(T) quantum endpoint algorithm has been found.
+
+However, this remains **UNRESOLVED** because absence of a known attack is not an Omega(T) lower bound.
+
+---
+
+## 36.9 The current main unresolved attack
+
+The next major unresolved case is **fixed-A quantum preprocessing**.
+
+The attacker receives `A` well before receiving `x`, and may perform arbitrary polynomial-time classical/quantum preprocessing depending on `A`.
+
+The central question is:
+
+```text
+How much of the F_A functional graph/dynamics can a polynomial-resource
+quantum attacker precompute?
+```
+
+and, more importantly:
+
+```text
+Can that preprocessing reduce the online depth of computing F_A^T(x)
+below o(T)?
+```
+
+The attacker is allowed to exploit the actual value of `A`, retain classical/quantum advice, and use time-space trade-offs.
+
+The generic full-graph solution is exponential in `k`, so the relevant question is specifically whether a **polynomial-resource** compressed representation or preprocessing method exists.
+
+### Current status
+
+- No known polynomial-resource fixed-A fast-forwarding attack.
+- No proof that such an attack is impossible.
+
+---
+
+## 36.10 Immediate next research task
+
+The next research phase should focus on:
+
+### Fixed-A quantum preprocessing and time-space trade-offs
+
+Investigate whether an attacker can:
+
+1. Precompute compressed representations of the functional graph of `F_A`.
+2. Precompute selected powers `F_A^(2^i)` without exponential storage.
+3. Build quantum advice states useful for repeated endpoint evaluation.
+4. Use meet-in-the-middle structures with polynomial memory.
+5. Precompute local/block transformations that compose across iterations.
+6. Exploit graph structure, collisions, cycles, or basins of attraction.
+7. Obtain sublinear online depth while keeping total preprocessing and storage polynomial.
+
+The target attack remains:
+
+```text
+D_online(T) = o(T)
+```
+
+with polynomial total resources and non-negligible success probability.
+
+Until this audit is completed:
+
+**Exact-binary sequentiality remains an open research question.**

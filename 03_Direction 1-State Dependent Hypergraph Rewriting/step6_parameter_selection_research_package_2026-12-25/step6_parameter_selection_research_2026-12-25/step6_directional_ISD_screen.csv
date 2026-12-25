@@ -1,0 +1,4 @@
+target_exponent_bits,ell,q,n,k,code_length_N,code_rate,GV_relative_distance,GV_minimum_weight_estimate,quantum_ISD_exponent_estimate,explicit_A_storage_bytes,matrix_MiB,coefficient_additions_per_iteration,bit_operation_proxy_per_iteration,warning
+128,2,4,1098,2196,2196,0.5,0.11002786443835955,241.62119030663757,128.083896,602802,0.5748767852783203,2411208,4822416,Heuristic attack-cost screening for low-weight kernel-vector search only; does not imply an endpoint attack.
+192,2,4,1646,3292,3292,0.5,0.11002786443835955,362.21172973107963,192.009192,1354658,1.2919025421142578,5418632,10837264,Heuristic attack-cost screening for low-weight kernel-vector search only; does not imply an endpoint attack.
+256,2,4,2195,4390,4390,0.5,0.11002786443835955,483.0223248843984,256.05114000000003,2409012,2.2974133491516113,9636050,19272100,Heuristic attack-cost screening for low-weight kernel-vector search only; does not imply an endpoint attack.

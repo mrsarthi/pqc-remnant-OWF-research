@@ -1,0 +1,10 @@
+target_generic_quantum_preimage_bits,k_state_bits,ell,q,n_rows,matrix_entries_n_times_k,explicit_A_storage_bytes,coefficient_additions_per_iteration,bit_operation_proxy_per_iteration,generic_Grover_preimage_work_bits,binary_kernel_code_rate,GV_relative_distance_estimate,GV_weight_estimate,quantum_full_distance_ISD_exponent_bits_ell2_only,status
+128,256,2,4,128,32768,8192,32768,65536,128.0,0.5,0.11002786443835955,28.167133296220044,14.931456,screening only; not a security proof
+128,256,4,16,64,16384,8192,16384,65536,128.0,0.75,0.041692690273656685,10.673328710056111,,screening only; not a security proof
+128,256,8,256,32,8192,8192,8192,65536,128.0,0.875,0.017128655076726555,4.384935699641998,,screening only; not a security proof
+192,384,2,4,192,73728,18432,73728,147456,192.0,0.5,0.11002786443835955,42.250699944330066,22.397184000000003,screening only; not a security proof
+192,384,4,16,96,36864,18432,36864,147456,192.0,0.75,0.041692690273656685,16.009993065084167,,screening only; not a security proof
+192,384,8,256,48,18432,18432,18432,147456,192.0,0.875,0.017128655076726555,6.577403549462997,,screening only; not a security proof
+256,512,2,4,256,131072,32768,131072,262144,256.0,0.5,0.11002786443835955,56.33426659244009,29.862912,screening only; not a security proof
+256,512,4,16,128,65536,32768,65536,262144,256.0,0.75,0.041692690273656685,21.346657420112223,,screening only; not a security proof
+256,512,8,256,64,32768,32768,32768,262144,256.0,0.875,0.017128655076726555,8.769871399283996,,screening only; not a security proof

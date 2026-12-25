@@ -1,0 +1,8 @@
+ell,q,code_rate_ker_A0,GV_relative_distance,GV_weight_fraction_per_n,interpretation
+2,4,0.5,0.11002786443835955,0.2200557288767191,"As ell grows, ker(A mod 2) rate rises and its expected relative minimum distance falls."
+3,8,0.6666666666666667,0.06149047007872416,0.18447141023617247,"As ell grows, ker(A mod 2) rate rises and its expected relative minimum distance falls."
+4,16,0.75,0.041692690273656685,0.16677076109462674,"As ell grows, ker(A mod 2) rate rises and its expected relative minimum distance falls."
+6,64,0.8333333333333334,0.024623482056792247,0.1477408923407535,"As ell grows, ker(A mod 2) rate rises and its expected relative minimum distance falls."
+8,256,0.875,0.017128655076726555,0.13702924061381244,"As ell grows, ker(A mod 2) rate rises and its expected relative minimum distance falls."
+16,65536,0.9375,0.007327140428471631,0.11723424685554609,"As ell grows, ker(A mod 2) rate rises and its expected relative minimum distance falls."
+32,4294967296,0.96875,0.003214504040245536,0.10286412928785715,"As ell grows, ker(A mod 2) rate rises and its expected relative minimum distance falls."

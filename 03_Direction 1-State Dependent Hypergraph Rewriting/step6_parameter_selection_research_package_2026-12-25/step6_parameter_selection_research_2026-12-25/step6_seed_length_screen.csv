@@ -1,0 +1,4 @@
+target_generic_quantum_preimage_bits,seed_bits,seed_bytes,generic_Grover_seed_search_bits,note
+128,256,32,128.0,A compact matrix-description seed only; not the full public-key/signature size.
+192,384,48,192.0,A compact matrix-description seed only; not the full public-key/signature size.
+256,512,64,256.0,A compact matrix-description seed only; not the full public-key/signature size.

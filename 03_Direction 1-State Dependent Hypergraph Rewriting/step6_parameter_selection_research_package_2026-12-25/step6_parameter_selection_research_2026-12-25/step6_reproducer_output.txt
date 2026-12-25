@@ -1,0 +1,12 @@
+lambda_floor=128 ell= 2 q=4        n=128   k=256   A_bytes=8192      adds/round=32768      GV_wt=   28.17 ISD_bits=      14.931456
+lambda_floor=128 ell= 4 q=16       n=64    k=256   A_bytes=8192      adds/round=16384      GV_wt=   10.67 ISD_bits=  not-estimated
+lambda_floor=128 ell= 8 q=256      n=32    k=256   A_bytes=8192      adds/round=8192       GV_wt=    4.38 ISD_bits=  not-estimated
+lambda_floor=192 ell= 2 q=4        n=192   k=384   A_bytes=18432     adds/round=73728      GV_wt=   42.25 ISD_bits=22.397184000000003
+lambda_floor=192 ell= 4 q=16       n=96    k=384   A_bytes=18432     adds/round=36864      GV_wt=   16.01 ISD_bits=  not-estimated
+lambda_floor=192 ell= 8 q=256      n=48    k=384   A_bytes=18432     adds/round=18432      GV_wt=    6.58 ISD_bits=  not-estimated
+lambda_floor=256 ell= 2 q=4        n=256   k=512   A_bytes=32768     adds/round=131072     GV_wt=   56.33 ISD_bits=      29.862912
+lambda_floor=256 ell= 4 q=16       n=128   k=512   A_bytes=32768     adds/round=65536      GV_wt=   21.35 ISD_bits=  not-estimated
+lambda_floor=256 ell= 8 q=256      n=64    k=512   A_bytes=32768     adds/round=32768      GV_wt=    8.77 ISD_bits=  not-estimated
+ISD_target=128 bits -> ell=2: n=1098, k=2196, A_bytes=602802, estimated_exponent=128.084
+ISD_target=192 bits -> ell=2: n=1646, k=3292, A_bytes=1354658, estimated_exponent=192.009
+ISD_target=256 bits -> ell=2: n=2195, k=4390, A_bytes=2409012, estimated_exponent=256.051

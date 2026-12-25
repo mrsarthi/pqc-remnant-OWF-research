@@ -1,0 +1,11 @@
+delta_GV = 0.1100278644383596
+d/N coefficient = 0.1100278644383596
+d/n coefficient for N=2n = 0.2200557288767192
+quantum Prange exponent per N = 0.05993268770052507
+quantum Prange exponent per n = 0.11986537540105013
+alpha=0.110027864, count exponent/N=0.000000000
+alpha=0.120000000, count exponent/N=0.029360865
+alpha=0.150000000, count exponent/N=0.109840305
+alpha=0.180000000, count exponent/N=0.180077046
+alpha=0.200000000, count exponent/N=0.221928095
+alpha=0.250000000, count exponent/N=0.311278124

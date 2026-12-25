@@ -47,7 +47,7 @@ Classical attack work | Substantially investigated; no successful general break 
 
 Quantum Grover, walk, MITM and basic composition attacks | No concrete sublinear-depth attack found
 
-Quantum preprocessing and online depth compression | **OPEN — major unresolved attack**
+Quantum preprocessing and online depth compression | **STEP 4 SUBSTANTIALLY EXHAUSTED — no concrete polynomial-resource shortcut found; sequentiality remains unresolved**
 
 Complete quantum-secure TLP | **NOT ESTABLISHED**
 
@@ -143,7 +143,7 @@ is a valid reversible quantum operation. The computation must preserve the input
 
 **Completion condition:** We have a correct, fully accounted reversible computation of the actual endpoint, not merely a fast implementation of one arithmetic operation.
 
-### **Step 4 — Complete the quantum-preprocessing attack**
+### **Step 4 — Complete the quantum-preprocessing attack — DONE**
 
 Once Step 3 is finished, we attack the complete circuit.
 
@@ -170,7 +170,9 @@ We have already investigated many simpler approaches. We should not repeat them 
 
 **Completion condition:** Either we discover and understand a real shortcut, or we finish a rigorous applicability audit of the relevant known attack families. The absence of an attack is not itself a lower-bound proof.
 
-### **Step 5 — Establish the actual sequentiality assumption**
+**Status:** DONE — substantially exhausted as Section 33. The fixed-A preprocessing and reverse-graph attack families were investigated, but no concrete polynomial-resource o(T) endpoint shortcut was found. This is an attack-search result, not a proof of sequentiality.
+
+### **Step 5 — Establish the actual sequentiality assumption — DONE**
 
 This is the most important theoretical gate.
 
@@ -192,7 +194,9 @@ Option B could support a conditional security claim, but it would remain an assu
 
 **Completion condition:** We can write down the assumption precisely, identify its evidence and limitations, and prove that our construction actually satisfies the conditions required by it.
 
-### **Step 6 — Select and justify security parameters**
+**Status:** DONE — the strongest defensible result is the explicit exact-binary endpoint-sequentiality assumption, subject to a separate formal reduction or assumption-based security argument. The limitation remains explicit: Step 4's attack-search exhaustion and the existing evidence do not prove a lower bound or that no unknown quantum, algebraic, or structural attack exists.
+
+### **Step 6 — Select and justify security parameters — IN PROGRESS**
 
 Only after the previous steps should we finalize:
 
@@ -621,7 +625,7 @@ I would not abandon the current L1 research. But I would also not let the TLP re
 # MASTER RESEARCH CONTEXT
 ## Speedster / Time Wrath Architecture and Mathematical Research
 
-**Document version:** 0.7  
+**Document version:** 0.9  
 **Last updated:** 25 December 2026  
 **Purpose:** Persistent research context and decision record; the governing roadmap is in Section 0.
 
@@ -3538,7 +3542,7 @@ matrix-specific preprocessing window.
 - Coordinate conjugacy: mathematically established.
 - Coordinate implementation: 4,500 random sanity tests passed.
 - Endpoint sequentiality: conjectured, not proven.
-- Fixed-A preprocessing resistance: unresolved.
+- Fixed-A preprocessing resistance: substantially exhausted as an attack-search result; no concrete polynomial-resource o(T) shortcut found.
 - Fresh-A hidden-input design: plausible protocol adaptation.
 - Quantum sequentiality: unresolved.
 - Complete TLP security: conditional and unproven.
@@ -6043,4 +6047,199 @@ Investigate:
 4. The resulting solver cost for the public-target mod-4 MQ system, including direction-finding cost.
 5. Whether any inversion improvement can help reverse-graph preprocessing.
 
-**Step 4 remains IN PROGRESS.**
+**Step 4 — DONE — substantially exhausted.**
+
+## 33. Fixed-A Compressed Reverse-Graph / Time-Memory Preprocessing Exhaustiveness
+
+Step 4 investigated whether a fixed public matrix `A` allows a quantum/classical preprocessing strategy that turns the endpoint problem
+
+```text
+x -> F_A^T(x)
+```
+
+into an o(T)-depth online computation for fresh challenges.
+
+The final planned attack family was **compressed reverse-graph / time-memory preprocessing**, including checkpoint tables, Hellman/rainbow-style compression, trajectory storage, and related coverage tradeoffs.
+
+### Objective
+
+Determine whether polynomial preprocessing memory can cover enough of the functional graph that a fresh challenge can reach the endpoint using substantially fewer than `T` online iterations.
+
+### Main finding
+
+No useful polynomial-resource shortcut was found.
+
+For a random-map-like trajectory space of size
+
+```text
+N = 2^k
+```
+
+storing `M` checkpoint states over trajectories of length `T` gives approximate hit probability
+
+```text
+P[hit] ~= 1 - e^(-MT/N)
+```
+
+Therefore constant fresh-challenge coverage requires approximately
+
+```text
+Omega(2^k / poly(k))
+```
+
+when `T = poly(k)`.
+
+Thus polynomial preprocessing cannot cover a non-negligible fraction of the `2^k`-state graph.
+
+### Actual `F_A` experiments
+
+Matched experiments comparing `F_A` against random functional-graph controls found no systematic reverse-graph coverage advantage sufficient to change this conclusion.
+
+Previously observed cache coverage also decayed rapidly with increasing `k`. The earlier full-path cache attack therefore remains an exact algorithm with useful coverage only at small parameter sizes, not a scalable polynomial-resource attack.
+
+### Important conceptual limitation
+
+Hellman/rainbow-style preprocessing is primarily an **inverse-query accelerator**.
+
+Our security target is a **forward endpoint**
+
+```text
+F_A^T(x)
+```
+
+so a reverse table helps only when it provides a shortcut that effectively jumps forward along many iterations.
+
+No such generic jump mechanism was found.
+
+### Combined Step 4 conclusion
+
+Across the investigated fixed-A preprocessing attack families, no concrete polynomial-resource o(T) endpoint algorithm was found.
+
+Investigated families include:
+
+- full trajectory caching
+- checkpoint/time-memory tradeoffs
+- compressed reverse graphs
+- Hellman/rainbow-style coverage
+- reverse-preimage solving
+- subset-sum formulations
+- mod-4 MQ inversion
+- directional-rank elimination
+- kernel low-weight directions
+- multiple-direction elimination
+- quantum/amplitude-amplification approaches
+- quantum walks / MITM
+- algebraic and structural representations
+- ANF / ROBDD / Walsh / MPO / low-rank approaches
+- generic function-composition / fast-forwarding attempts
+- reversible pebbling and history-space tradeoffs
+
+### Status
+
+**STEP 4 — SUBSTANTIALLY EXHAUSTED**
+
+Evidence level:
+
+**EXPERIMENTALLY SUPPORTED / ATTACK-SEARCH RESULT**
+
+This is **not a proof of sequentiality**.
+
+It establishes only that the investigated preprocessing and structural attack routes did not produce a concrete polynomial-resource o(T) endpoint shortcut.
+
+### Remaining caveat
+
+A previously unknown algebraic, quantum, or structural attack could still exist.
+
+Therefore Step 4 does **not** justify the claim:
+
+> "`F_A` is proven sequential."
+
+Instead it justifies moving to Step 5: formulating the strongest defensible **endpoint-sequentiality assumption or reduction target**, explicitly incorporating all Step 4 evidence and limitations.
+
+## 37. Step 6 — Initial Parameter-Selection Screen (2026-12-25)
+
+Step 6 is **IN PROGRESS**. No final parameter set is justified yet.
+
+Frozen L1 candidate:
+
+```text
+F_A(x) = -A G^-1(x) mod q
+q = 2^ell
+k = n*ell
+A in Z_q^(n x k)
+ell >= 2
+```
+
+### Exact cost accounting
+
+- `A` has `n*k` coefficients of `ell` bits each, hence exactly `n*k*ell = k^2` raw bits, or `k^2/8` bytes.
+- The state has `k` input bits and `k` output bits.
+- One iteration computes `n*k` selected coefficient additions modulo `q`; a bit-operation proxy is `Theta(n*k*ell)=Theta(k^2)`.
+- Total straightforward work is `Theta(T*k^2)`. This is a scaling estimate, not a wall-clock benchmark.
+
+### Generic width yardstick
+
+For generic quantum preimage search, the Grover yardstick is `2^(k/2)`. Thus k=256,384,512 correspond to about 128,192,256 bits respectively. This does not establish one-wayness or endpoint sequentiality. Generic collision search has a different yardstick (roughly `2^(k/3)` in the black-box model), so collision-sensitive applications may need wider outputs.
+
+### Binary kernel code scaling
+
+For `A0=A mod 2`, assuming full row rank, `ker(A0)` is a binary `[k,k-n]` code with rate `1-1/ell`. Its GV relative distance estimate solves `H2(delta)=1/ell`.
+
+| ell | q | kernel rate | GV delta | estimated weight/n |
+|---:|---:|---:|---:|---:|
+| 2 | 4 | 0.500 | 0.11003 | 0.22006 |
+| 3 | 8 | 0.667 | 0.06149 | 0.18447 |
+| 4 | 16 | 0.750 | 0.04169 | 0.16677 |
+| 6 | 64 | 0.833 | 0.02462 | 0.14774 |
+| 8 | 256 | 0.875 | 0.01713 | 0.13703 |
+| 16 | 65536 | 0.938 | 0.00733 | 0.11723 |
+| 32 | 4294967296 | 0.969 | 0.00321 | 0.10286 |
+
+The directional-rank identities and mod-4 MQ experiments from Step 4 were specific to ell=2; do not extrapolate their exact finite-instance results to larger ell.
+
+### Low-weight direction search screen
+
+For ell=2, the kernel code has length `N=k` and rate 1/2. A 2025 quantum full-distance ISD paper gives an asymptotic exponent estimate of `2^(0.058326*N)` for that codeword-search family. If used only as a rough screening estimate for low-weight kernel-vector discovery, a 128-bit exponent requires approximately:
+
+```text
+ell=2, q=4, n=1098, k=2196
+explicit A storage = 602,802 bytes (~0.575 MiB)
+per-round selected coefficient additions = 1,205,208
+per-round bit-operation proxy = k^2 = 4,822,416
+```
+
+This is **not** an endpoint break, a lower bound, or a final security requirement. It only screens the cost of finding low-weight code directions. The exponent is asymptotic and the exact `d0` / `d1` problems, finite sizes, and applicability must be checked. 2026 progressive sieving-ISD results may change concrete codeword-search estimates and need a dedicated audit.
+
+### Initial parameter families
+
+- Baseline width family: `k=256` with `(n,ell,q)=(128,2,4),(64,4,16),(32,8,256)`. Raw `A` is 8 KiB. This is only a baseline; for ell=2 the low-weight ISD screen is about 14.93 exponent bits.
+- Conservative direction-finding screen: `(n,ell,q,k)=(1098,2,4,2196)`. Use as a benchmark point, not as a secure deployment choice.
+- Higher target screens: see `step6_directional_ISD_screen.csv` for rough 192/256-bit exponent dimensions.
+
+### Matrix distribution and preprocessing
+
+Uniform explicit `A` matches the random-matrix game but costs `k^2/8` bytes. Seed-expanding `A` with a PQ-secure XOF saves representation size but changes uniformity to computational pseudorandomness and requires a quantum PRG/XOF hybrid. A public seed still reveals a fixed `A`; if released before fresh `x`, Model A preprocessing applies. Releasing a fresh independent seed with the challenge may support Model B, subject to the complete TLP/SRE transcript and multi-instance proof.
+
+### T selection
+
+T is a deployment-delay knob, not a substitute for choosing n/ell. Earlier `T=k^2` is a research scaling point only. Benchmark at several T values and choose the deployment T only after measuring the full implementation. Work scales as `Theta(T*k^2)` under the straightforward implementation.
+
+### Ed25519 target
+
+The aspirational 32-byte seed / 32-byte public key / 64-byte signature remains frozen. These sizes do not follow from parameter selection. A 32-byte seed can encode a pseudorandom matrix description, but the signature, proof, nonce, global parameters and metadata must all be counted. RFC 8032 specifies Ed25519 sizes; ML-DSA-44 uses 1,312-byte public keys and 2,420-byte signatures, while SLH-DSA-SHA2-128s uses a 32-byte public key but a 7,856-byte signature.
+
+### Status and next actions
+
+**Completed:** storage/work formulas, generic quantum width yardstick, GV kernel-code scaling, ell=2 low-weight ISD screening, initial candidate families, fixed-A vs fresh-A distribution analysis.
+
+**Open:** concrete finite-size decoding estimates for d0/d1; 2026 progressive-sieving applicability; ell>2 low-bit projection attacks; complete MQ inversion cost; multi-instance quantum effects; finite-gate estimates; T latency; PRG hybrid; complete TLP/signature sizes and benchmarks.
+
+**Recommendation:** retain ell=2 as the primary experimentally grounded branch; keep k=256 as a small baseline and k≈2196 as a conservative low-weight-direction benchmark. Neither is presently a "secure parameter set."
+
+### Papercraft comparison (new parameter constraint)
+
+Papercraft (2025) is a useful implemented exact-binariness lattice-VDF benchmark, not a direct parameter source for our scalar map. It reports >6 minutes evaluation, ~7 seconds verification, ~4 hours proving and 15.38 MB communication for one configuration. It uses a cyclotomic-ring construction and a prime modulus around 2^62 selected for ring-switching/challenge-set requirements. Our current map uses integer `q=2^ell`; these are not interchangeable without a proof. Step 7 must check compiler compatibility before Step 6 can be finalized.
+
+### Seed lengths
+
+For a generic quantum brute-force seed-search target of lambda bits, a simple seed-length yardstick is `2*lambda` bits (32/48/64 bytes for 128/192/256). This is only the compact matrix description; the complete public key, proof and signature sizes still need accounting. A shared global seed means shared fixed A and matrix-specific preprocessing; per-user seed still gives Model A; a fresh seed released with x is the candidate Model B timing rule.

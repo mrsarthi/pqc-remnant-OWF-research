@@ -1,0 +1,2 @@
+# setting k=44 N=17592186044416 B=k^3=85184 T=k^2=1936 dmax=32 Q=5000000 sample_path_upper=2811072
+kind,k,sample,d,coverage,unique_states,preproc_F_evals,raw_cache_entries,raw_cache_bytes,collisions,queries

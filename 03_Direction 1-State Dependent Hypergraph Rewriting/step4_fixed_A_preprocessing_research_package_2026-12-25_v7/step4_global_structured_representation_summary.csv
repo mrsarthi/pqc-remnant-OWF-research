@@ -1,0 +1,254 @@
+audit,n,ell,k,T,map_type,cases,metric,value,normalizer,detail
+OBDD_ROABP_partition_rank,2,6,12,1,candidate,6,mean_best_selected_bit_min_partition_rank,13.333333333333334,64,partitions=924; exhaustive=True
+OBDD_ROABP_partition_rank,2,6,12,1,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,61.333333333333336,64,partitions=924; exhaustive=True
+OBDD_ROABP_partition_rank,2,6,12,2,candidate,6,mean_best_selected_bit_min_partition_rank,56.16666666666666,64,partitions=924; exhaustive=True
+OBDD_ROABP_partition_rank,2,6,12,2,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,61.5,64,partitions=924; exhaustive=True
+OBDD_ROABP_partition_rank,2,6,12,3,candidate,6,mean_best_selected_bit_min_partition_rank,56.16666666666666,64,partitions=924; exhaustive=True
+OBDD_ROABP_partition_rank,2,6,12,3,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,61.0,64,partitions=924; exhaustive=True
+OBDD_ROABP_partition_rank,2,8,16,1,candidate,6,mean_best_selected_bit_min_partition_rank,76.83333333333333,256,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,2,8,16,1,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,254.66666666666663,256,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,2,8,16,2,candidate,6,mean_best_selected_bit_min_partition_rank,254.83333333333331,256,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,2,8,16,2,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,254.66666666666663,256,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,2,8,16,3,candidate,6,mean_best_selected_bit_min_partition_rank,254.66666666666663,256,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,2,8,16,3,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,254.83333333333331,256,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,2,10,20,1,candidate,3,mean_best_selected_bit_min_partition_rank,357.6666666666667,1024,partitions=4; exhaustive=False
+OBDD_ROABP_partition_rank,2,10,20,1,random_fixed_zero,3,mean_best_selected_bit_min_partition_rank,1022.6666666666666,1024,partitions=4; exhaustive=False
+OBDD_ROABP_partition_rank,2,10,20,2,candidate,3,mean_best_selected_bit_min_partition_rank,1018.0,1024,partitions=4; exhaustive=False
+OBDD_ROABP_partition_rank,2,10,20,2,random_fixed_zero,3,mean_best_selected_bit_min_partition_rank,1023.0,1024,partitions=4; exhaustive=False
+OBDD_ROABP_partition_rank,2,10,20,3,candidate,3,mean_best_selected_bit_min_partition_rank,1018.0,1024,partitions=4; exhaustive=False
+OBDD_ROABP_partition_rank,2,10,20,3,random_fixed_zero,3,mean_best_selected_bit_min_partition_rank,1023.0,1024,partitions=4; exhaustive=False
+OBDD_ROABP_partition_rank,3,6,18,1,candidate,6,mean_best_selected_bit_min_partition_rank,33.0,512,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,3,6,18,1,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,511.0,512,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,3,6,18,2,candidate,6,mean_best_selected_bit_min_partition_rank,509.6666666666667,512,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,3,6,18,2,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,510.5,512,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,3,6,18,3,candidate,6,mean_best_selected_bit_min_partition_rank,509.6666666666667,512,partitions=8; exhaustive=False
+OBDD_ROABP_partition_rank,3,6,18,3,random_fixed_zero,6,mean_best_selected_bit_min_partition_rank,510.6666666666667,512,partitions=8; exhaustive=False
+transition_operator_singular,2,6,12,1,candidate,8,rank_fraction,0.61590576171875,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,candidate,8,max_fiber,5.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,candidate,8,operator_norm,2.3195049141188395,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,candidate,8,frob_rank_90,2113.75,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,candidate,8,frob_rank_99,2482.75,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,random_fixed_zero,8,rank_fraction,0.6322021484375,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,random_fixed_zero,8,max_fiber,6.25,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,random_fixed_zero,8,operator_norm,2.498555134853531,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,random_fixed_zero,8,frob_rank_90,2180.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,1,random_fixed_zero,8,frob_rank_99,2549.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,candidate,8,rank_fraction,0.454864501953125,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,candidate,8,max_fiber,10.875,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,candidate,8,operator_norm,3.2565228662992736,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,candidate,8,frob_rank_90,1455.0,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,candidate,8,frob_rank_99,1823.125,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,random_fixed_zero,8,rank_fraction,0.4696044921875,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,random_fixed_zero,8,max_fiber,10.625,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,random_fixed_zero,8,operator_norm,3.253023717627499,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,random_fixed_zero,8,frob_rank_90,1514.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,2,random_fixed_zero,8,frob_rank_99,1883.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,candidate,8,rank_fraction,0.363922119140625,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,candidate,8,max_fiber,15.0,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,candidate,8,operator_norm,3.8327680739144934,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,candidate,8,frob_rank_90,1094.0,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,candidate,8,frob_rank_99,1450.625,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,random_fixed_zero,8,rank_fraction,0.3763427734375,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,random_fixed_zero,8,max_fiber,15.375,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,random_fixed_zero,8,operator_norm,3.9119153415051415,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,random_fixed_zero,8,frob_rank_90,1132.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,3,random_fixed_zero,8,frob_rank_99,1501.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,candidate,8,rank_fraction,0.3038330078125,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,candidate,8,max_fiber,20.625,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,candidate,8,operator_norm,4.4803789437235455,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,candidate,8,frob_rank_90,877.75,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,candidate,8,frob_rank_99,1204.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,random_fixed_zero,8,rank_fraction,0.314361572265625,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,random_fixed_zero,8,max_fiber,20.125,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,random_fixed_zero,8,operator_norm,4.4604353403797,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,random_fixed_zero,8,frob_rank_90,906.25,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,4,random_fixed_zero,8,frob_rank_99,1247.625,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,candidate,8,rank_fraction,0.2615966796875,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,candidate,8,max_fiber,25.125,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,candidate,8,operator_norm,4.923743409708427,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,candidate,8,frob_rank_90,747.875,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,candidate,8,frob_rank_99,1031.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,random_fixed_zero,8,rank_fraction,0.2701416015625,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,random_fixed_zero,8,max_fiber,25.5,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,random_fixed_zero,8,operator_norm,4.9833138698721555,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,random_fixed_zero,8,frob_rank_90,770.875,,mean over exact finite-map cases
+transition_operator_singular,2,6,12,5,random_fixed_zero,8,frob_rank_99,1066.5,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,candidate,8,rank_fraction,0.6229705810546875,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,candidate,8,max_fiber,6.875,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,candidate,8,operator_norm,2.616434309075987,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,candidate,8,frob_rank_90,34274.0,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,candidate,8,frob_rank_99,40172.0,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,random_fixed_zero,8,rank_fraction,0.6318950653076172,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,random_fixed_zero,8,max_fiber,7.25,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,random_fixed_zero,8,operator_norm,2.689722045160014,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,random_fixed_zero,8,frob_rank_90,34858.875,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,1,random_fixed_zero,8,frob_rank_99,40756.875,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,candidate,8,rank_fraction,0.45914268493652344,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,candidate,8,max_fiber,13.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,candidate,8,operator_norm,3.6492096162697383,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,candidate,8,frob_rank_90,23537.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,candidate,8,frob_rank_99,29435.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,random_fixed_zero,8,rank_fraction,0.46800804138183594,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,random_fixed_zero,8,max_fiber,14.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,random_fixed_zero,8,operator_norm,3.7873667945705574,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,random_fixed_zero,8,frob_rank_90,24118.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,2,random_fixed_zero,8,frob_rank_99,30016.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,candidate,8,rank_fraction,0.365386962890625,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,candidate,8,max_fiber,18.0,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,candidate,8,operator_norm,4.234053955532087,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,candidate,8,frob_rank_90,17425.5,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,candidate,8,frob_rank_99,23291.0,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,random_fixed_zero,8,rank_fraction,0.37325096130371094,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,random_fixed_zero,8,max_fiber,18.75,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,random_fixed_zero,8,operator_norm,4.327942153001535,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,random_fixed_zero,8,frob_rank_90,17908.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,3,random_fixed_zero,8,frob_rank_99,23806.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,candidate,8,rank_fraction,0.30414772033691406,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,candidate,8,max_fiber,22.75,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,candidate,8,operator_norm,4.7601121592083295,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,candidate,8,frob_rank_90,14028.5,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,candidate,8,frob_rank_99,19277.625,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,random_fixed_zero,8,rank_fraction,0.31150054931640625,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,random_fixed_zero,8,max_fiber,23.75,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,random_fixed_zero,8,operator_norm,4.868199049618763,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,random_fixed_zero,8,frob_rank_90,14379.0,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,4,random_fixed_zero,8,frob_rank_99,19759.5,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,candidate,8,rank_fraction,0.26076316833496094,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,candidate,8,max_fiber,30.0,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,candidate,8,operator_norm,5.461086455540526,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,candidate,8,frob_rank_90,11894.125,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,candidate,8,frob_rank_99,16434.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,random_fixed_zero,8,rank_fraction,0.26762962341308594,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,random_fixed_zero,8,max_fiber,28.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,random_fixed_zero,8,operator_norm,5.317588276834295,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,random_fixed_zero,8,frob_rank_90,12239.375,,mean over exact finite-map cases
+transition_operator_singular,2,8,16,5,random_fixed_zero,8,frob_rank_99,16884.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,candidate,8,rank_fraction,0.6330552101135254,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,candidate,8,max_fiber,7.125,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,candidate,8,operator_norm,2.666887568449814,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,candidate,8,frob_rank_90,139737.625,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,candidate,8,frob_rank_99,163330.625,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,random_fixed_zero,8,rank_fraction,0.631894588470459,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,random_fixed_zero,8,max_fiber,8.0,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,random_fixed_zero,8,operator_norm,2.8270392574427166,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,random_fixed_zero,8,frob_rank_90,139433.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,1,random_fixed_zero,8,frob_rank_99,163026.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,candidate,8,rank_fraction,0.4697389602661133,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,candidate,8,max_fiber,14.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,candidate,8,operator_norm,3.7824548333835044,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,candidate,8,frob_rank_90,96925.25,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,candidate,8,frob_rank_99,120518.25,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,random_fixed_zero,8,rank_fraction,0.4681682586669922,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,random_fixed_zero,8,max_fiber,13.625,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,random_fixed_zero,8,operator_norm,3.6888838938584785,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,random_fixed_zero,8,frob_rank_90,96513.5,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,2,random_fixed_zero,8,frob_rank_99,120106.5,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,candidate,8,rank_fraction,0.37531089782714844,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,candidate,8,max_fiber,20.5,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,candidate,8,operator_norm,4.516551189318283,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,candidate,8,frob_rank_90,72171.5,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,candidate,8,frob_rank_99,95764.5,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,random_fixed_zero,8,rank_fraction,0.3736090660095215,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,random_fixed_zero,8,max_fiber,20.5,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,random_fixed_zero,8,operator_norm,4.525000935651199,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,random_fixed_zero,8,frob_rank_90,71725.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,3,random_fixed_zero,8,frob_rank_99,95318.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,candidate,8,rank_fraction,0.3132023811340332,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,candidate,8,max_fiber,26.125,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,candidate,8,operator_norm,5.100791858801525,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,candidate,8,frob_rank_90,57919.0,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,candidate,8,frob_rank_99,79483.125,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,random_fixed_zero,8,rank_fraction,0.3115663528442383,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,random_fixed_zero,8,max_fiber,25.875,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,random_fixed_zero,8,operator_norm,5.080145859957472,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,random_fixed_zero,8,frob_rank_90,57573.5,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,4,random_fixed_zero,8,frob_rank_99,79054.25,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,candidate,8,rank_fraction,0.26927709579467773,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,candidate,8,max_fiber,32.0,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,candidate,8,operator_norm,5.65017202893417,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,candidate,8,frob_rank_90,49372.875,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,candidate,8,frob_rank_99,67968.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,random_fixed_zero,8,rank_fraction,0.26744890213012695,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,random_fixed_zero,8,max_fiber,32.375,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,random_fixed_zero,8,operator_norm,5.680034510613034,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,random_fixed_zero,8,frob_rank_90,48965.75,,mean over exact finite-map cases
+transition_operator_singular,2,9,18,5,random_fixed_zero,8,frob_rank_99,67489.125,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,candidate,8,rank_fraction,0.6363682746887207,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,candidate,8,max_fiber,7.375,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,candidate,8,operator_norm,2.71116865456674,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,candidate,8,frob_rank_90,140606.125,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,candidate,8,frob_rank_99,164199.125,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,random_fixed_zero,8,rank_fraction,0.6321330070495605,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,random_fixed_zero,8,max_fiber,8.0,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,random_fixed_zero,8,operator_norm,2.8270392574427166,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,random_fixed_zero,8,frob_rank_90,139495.875,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,1,random_fixed_zero,8,frob_rank_99,163088.875,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,candidate,8,rank_fraction,0.47321176528930664,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,candidate,8,max_fiber,13.875,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,candidate,8,operator_norm,3.7161969143775186,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,candidate,8,frob_rank_90,97835.625,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,candidate,8,frob_rank_99,121428.625,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,random_fixed_zero,8,rank_fraction,0.4685821533203125,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,random_fixed_zero,8,max_fiber,14.875,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,random_fixed_zero,8,operator_norm,3.851046552243592,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,random_fixed_zero,8,frob_rank_90,96622.0,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,2,random_fixed_zero,8,frob_rank_99,120215.0,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,candidate,8,rank_fraction,0.37848472595214844,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,candidate,8,max_fiber,19.5,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,candidate,8,operator_norm,4.410571015634163,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,candidate,8,frob_rank_90,73003.5,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,candidate,8,frob_rank_99,96596.5,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,random_fixed_zero,8,rank_fraction,0.37424278259277344,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,random_fixed_zero,8,max_fiber,20.5,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,random_fixed_zero,8,operator_norm,4.527006166039879,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,random_fixed_zero,8,frob_rank_90,71891.5,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,3,random_fixed_zero,8,frob_rank_99,95484.5,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,candidate,8,rank_fraction,0.3161425590515136,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,candidate,8,max_fiber,25.25,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,candidate,8,operator_norm,5.01841755310466,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,candidate,8,frob_rank_90,58457.125,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,candidate,8,frob_rank_99,80253.875,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,random_fixed_zero,8,rank_fraction,0.31238555908203125,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,random_fixed_zero,8,max_fiber,27.375,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,random_fixed_zero,8,operator_norm,5.227818047449798,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,random_fixed_zero,8,frob_rank_90,57771.0,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,4,random_fixed_zero,8,frob_rank_99,79269.0,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,candidate,8,rank_fraction,0.27190732955932617,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,candidate,8,max_fiber,33.25,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,candidate,8,operator_norm,5.762328372652344,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,candidate,8,frob_rank_90,49881.875,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,candidate,8,frob_rank_99,68657.875,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,random_fixed_zero,8,rank_fraction,0.2684192657470703,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,random_fixed_zero,8,max_fiber,33.375,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,random_fixed_zero,8,operator_norm,5.7638192893702165,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,random_fixed_zero,8,frob_rank_90,49211.375,,mean over exact finite-map cases
+transition_operator_singular,3,6,18,5,random_fixed_zero,8,frob_rank_99,67743.5,,mean over exact finite-map cases
+walsh_displacement,2,5,10,1,candidate,3,walsh_density,0.6141885121663412,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,1,candidate,3,comm_rank_fraction,0.5961588541666667,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,1,random_fixed_zero,3,walsh_density,0.9742279052734375,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,1,random_fixed_zero,3,comm_rank_fraction,0.8411458333333334,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,2,candidate,3,walsh_density,0.8080911636352539,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,2,candidate,3,comm_rank_fraction,0.5806966145833333,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,2,random_fixed_zero,3,walsh_density,0.9741249084472656,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,2,random_fixed_zero,3,comm_rank_fraction,0.7069986979166667,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,3,candidate,3,walsh_density,0.8091850280761719,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,3,candidate,3,comm_rank_fraction,0.5033203125,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,3,random_fixed_zero,3,walsh_density,0.9740715026855469,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,5,10,3,random_fixed_zero,3,comm_rank_fraction,0.60693359375,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,1,candidate,3,walsh_density,0.9476672410964966,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,1,candidate,3,comm_rank_fraction,0.7144097222222222,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,1,random_fixed_zero,3,walsh_density,0.9873090585072836,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,1,random_fixed_zero,3,comm_rank_fraction,0.8378160264756945,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,2,candidate,3,walsh_density,0.9866705139478048,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,2,candidate,3,comm_rank_fraction,0.7134874131944445,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,2,random_fixed_zero,3,walsh_density,0.9872738718986511,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,2,random_fixed_zero,3,comm_rank_fraction,0.705837673611111,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,3,candidate,3,walsh_density,0.987115720907847,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,3,candidate,3,comm_rank_fraction,0.6266547309027778,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,3,random_fixed_zero,3,walsh_density,0.9873430530230204,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+walsh_displacement,2,6,12,3,random_fixed_zero,3,comm_rank_fraction,0.6039225260416666,1.0,mean over finite maps; k=10 includes disclosed degenerate zero-column sample
+block_encoding_identity_check,,,4,1,constant,1,basis_state_success_probability,0.0625,1.0,N=16; alpha=4.0; max identity error=4.44e-16
+block_encoding_identity_check,,,4,1,identity,1,basis_state_success_probability,0.0625,1.0,N=16; alpha=4.0; max identity error=0
+block_encoding_identity_check,,,4,1,cycle,1,basis_state_success_probability,0.0625,1.0,N=16; alpha=4.0; max identity error=0
+block_encoding_identity_check,,,4,1,random_fixed_zero,1,basis_state_success_probability,0.0625,1.0,N=16; alpha=4.0; max identity error=2.22e-16
+block_encoding_identity_check,,,4,1,candidate_n2_ell2,1,basis_state_success_probability,0.0625,1.0,N=16; alpha=4.0; max identity error=2.22e-16

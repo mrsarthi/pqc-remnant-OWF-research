@@ -1,0 +1,6 @@
+map_type,N,k,rank,max_fiber,operator_norm,min_nonzero_singular,ppT_identity_max_error,svd_fiber_formula_max_error,uniform_projection_identity_max_error,naive_block_encoding_alpha,basis_state_success_prob
+constant,16,4,1,16,4.0,3.9999999999999996,0.0,4.440892098500626e-16,6.938893903907228e-18,4.0,0.0625
+identity,16,4,16,1,1.0,1.0,0.0,0.0,0.0,4.0,0.0625
+cycle,16,4,16,1,1.0,1.0,0.0,0.0,0.0,4.0,0.0625
+random_fixed_zero,16,4,10,3,1.7320508075688772,0.9999999999999998,0.0,2.220446049250313e-16,0.0,4.0,0.0625
+candidate_n2_ell2,16,4,12,2,1.4142135623730951,1.0,0.0,2.220446049250313e-16,0.0,4.0,0.0625

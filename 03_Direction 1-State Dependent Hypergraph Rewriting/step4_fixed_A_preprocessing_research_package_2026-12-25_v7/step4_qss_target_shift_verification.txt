@@ -1,0 +1,3 @@
+PASS: 500 target-specific checks; D_v,2 and D_v,4 stayed byte-for-byte identical for fixed A,p,v. Target-dependent residue/checker values were evaluated for 500 distinct (target,q,tuple) selections.
+Seed=20261225; p=101; list size=5; |S2|=|S4|=12.
+This verifies the algebraic dependency split only; it does not simulate the quantum walk, QRAQM, or a multi-target quantum speedup.

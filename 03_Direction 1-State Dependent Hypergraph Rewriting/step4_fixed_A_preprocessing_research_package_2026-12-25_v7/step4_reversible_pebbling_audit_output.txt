@@ -1,0 +1,9 @@
+PASS: 216 recursive/full-history cases; seed=20261225; trials/r=20
+Wrote 6 trade-off rows to /mnt/data/step4_reversible_pebbling_tradeoff.csv
+r,l,pebbles,calls,calls/T
+1,1048576,1048576,2097151,2.000
+2,1024,2047,4190209,3.996
+4,32,125,15752961,15.023
+5,16,76,28629151,27.303
+10,4,31,282475249,269.389
+20,2,21,3486784401,3325.257

@@ -1,0 +1,8 @@
+PASS: 64 distinct target vectors checked for one fixed A.
+n=2, ell=3, k=6, q=8, encoded item count M=12, p=19.
+DP table built once; all 19 residue-bin counts and all subset ranks exhaustively verified.
+All target vectors reused the exact same encoded item weights and DP table.
+Target residues exercised: 19 of 19.
+This verifies the classical DP/rank-query dependency split only. It does not implement
+coherent RAM, Grover search, or a batched quantum algorithm.
+Seed=20261225.

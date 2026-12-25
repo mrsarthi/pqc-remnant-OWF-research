@@ -1,0 +1,8 @@
+k,n,ell,B,T,prefix_horizon_a,online_horizon_b,pairs_or_runs,queries_per_pair,candidate_coverage_percent,control_coverage_percent,control_type,candidate_control_ratio,notes
+20,2,10,8000,400,32,32,32,exact/full-domain,98.19808,98.20789,true uniform random mapping conditioned f(0)=0,0.9999,exact/full small-domain evaluation
+24,2,12,13824,576,32,32,12,exact/full-domain,54.10552,54.50728,true uniform random mapping conditioned f(0)=0,0.992631,exact/full small-domain evaluation
+28,2,14,21952,784,32,32,8,500000,8.4821,8.41718,SplitMix64-style pseudorandom control with f(0)=0,1.007716,matched seeds
+32,2,16,32768,1024,32,32,6,500000,0.82343,0.8289,SplitMix64-style pseudorandom control with f(0)=0,0.993407,matched seeds
+36,2,18,46656,1296,32,32,11,500000,0.07611,0.07385,SplitMix64-style pseudorandom control with f(0)=0,1.030602,validated runs only; invalid initial smoke excluded
+40,2,20,64000,1600,32,32,4,500000,0.00645,0.00545,SplitMix64-style pseudorandom control with f(0)=0,1.183486,small hit counts; noisy estimate
+44,2,22,85184,1936,32,32,3,weighted 5000000,0.0006,0.00058,SplitMix64-style pseudorandom control with f(0)=0,1.0344827586206895,"30 candidate and 29 control hits in 5 million challenges; sparse counts, noisy estimate"

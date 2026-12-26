@@ -6820,3 +6820,302 @@ The following unpacked directories replace the referenced missing `.zip` archive
 
 - Removed tracked `__pycache__/dense_precomputation_attack.cpython-313.pyc` from `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_preprocessing_dense_attack/`.
 - Added `.gitignore` ignoring `__pycache__/` and `*.py[cod]`.
+
+## 52. Low-Rank Quadratic Pencil, Row-Space Codes, and Joint-Radical Attack (2026-12-26)
+
+### 52.1 Research objective
+
+Investigate whether the first quadratic layer of the mod-4 preimage MQ system has exploitable low-rank structure.
+
+The objective is not merely to identify low-rank quadratic forms. It is to determine whether an attacker can exploit them to solve the complete preimage problem faster than the existing generic quantum search estimates.
+
+The temporary candidate remains:
+
+`n=320, ell=2, k=640, q=4`
+
+No parameters are frozen, and no end-to-end 128-bit security claim is established.
+
+### 52.2 Exact quadratic-pencil representation
+
+Let
+
+`H=A0 in F2^(n x k)`
+
+and define
+
+`C=ker(H)`
+
+and
+
+`D=Row(H)=C^\perp`.
+
+Let `V` be a `k x n` basis matrix for `C`.
+
+After solving the low-bit equation and parameterizing the remaining binary variables, the first quadratic layer consists of polynomials
+
+`p1(z), ..., pn(z)`.
+
+For a coefficient vector `s in F2^n`, define `P_s` as the polar matrix of `sum_i s_i p_i`.
+
+The exact identity is
+
+`P_s = V^T diag(H^T s) V`.
+
+Consequently, the quadratic matrix pencil is directly related to the binary row-space code `D`.
+
+This is a MinRank-type structure: low-rank combinations of quadratic equations correspond to low-weight or otherwise structurally special codewords in `D`.
+
+**Status: PROVEN.**
+
+### 52.3 General rank identity
+
+For a nonzero codeword
+
+`c=H^T s in D`,
+
+define:
+
+- `S=support(c)`
+- `w=wt(c)`
+- `D_S={d in D : support(d) subset of S}`
+- `gamma=dim(D_S)`
+- `delta=dim(D_S intersection D_S^\perp)`
+
+Let `U` be the projection of `C` onto the coordinates in `S`.
+
+The exact orthogonality relation is
+
+`U^\perp=D_S`.
+
+Therefore,
+
+`rank(P_s)=w-gamma-delta`.
+
+For a minimum-weight nonzero codeword, `gamma=1`. Its self-orthogonality depends on its weight parity, giving
+
+- `rank(P_s)=w-1` if `w` is odd
+- `rank(P_s)=w-2` if `w` is even
+
+For non-minimum codewords, larger supported subcodes and their self-orthogonality may reduce the rank further. This remains important when searching for the complete rank spectrum.
+
+**Status: PROVEN.**
+
+### 52.4 Probability of the minimum supported-codeword case
+
+For a uniformly random binary `[640,320]` code, an ordered-pair counting argument considers distinct nonzero codewords `c,d` satisfying
+
+`wt(c)<=75`
+
+and
+
+`support(d) subset of support(c)`.
+
+The expected number of such offending pairs is bounded by approximately `2^-235.67`.
+
+By Markov's inequality,
+
+`Pr[exists c,d violating gamma=1] <= 2^-235.67`.
+
+Thus, in the stated random-code model, with probability at least `1-2^-235.67`, every nonzero row-space codeword of weight at most 75 has `gamma=1`.
+
+Consequently, its polar rank follows the parity-dependent formula in Section 52.3.
+
+**Status: PROVEN probabilistically under the random-code model.**
+
+### 52.5 Expected number of low-weight row-space codewords
+
+For a uniformly random binary `[640,320]` code, the expected number of nonzero codewords of weight at most 75 is
+
+`((2^320-1)/(2^640-1)) * sum(j=1..75, C(640,j)) ~= 692.08`.
+
+The expected number of exact-weight-75 codewords is approximately `600.58`.
+
+The membership indicators for distinct nonzero vectors in a uniformly random fixed-dimensional subspace are pairwise negatively correlated. Therefore,
+
+`Var(Z)<=E[Z]`.
+
+Chebyshev's inequality gives
+
+`Pr[Z<512] <= E[Z]/(E[Z]-512)^2 ~= 0.02135`.
+
+A binary vector space of dimension 9 contains only 511 nonzero vectors. Hence,
+
+`Pr[lambda_10(D)<=75] >= 97.86%`.
+
+Here `lambda_r(D)` denotes the smallest weight threshold whose codewords span a subspace of dimension at least `r`.
+
+This establishes a likely supply of multiple independent low-rank equation combinations, not a complete low-rank basis.
+
+**Status: PROVEN probabilistic bound under the random-code model.**
+
+### 52.6 Independent low-rank combinations
+
+A separate dependency count considers exact-weight-75 codewords.
+
+Because every such word has odd Hamming weight, any binary linear dependency among distinct such words must contain an even number of terms.
+
+The reported expected counts for minimal dependencies of sizes four and six are approximately
+
+`2^-27.93`
+
+and
+
+`2^-81.17`,
+
+respectively.
+
+Together with the fact that a dependency among seven distinct words must contain a minimal even dependency of size at most six, these estimates support the existence of at least seven independent exact-weight-75 words with high probability.
+
+The previous analytical screen reported a conservative probability exceeding 99.8%.
+
+The detailed expectation calculations should be retained with the reproducibility artifacts and independently rechecked before using this figure in a formal security argument.
+
+**Status: PROBABILISTIC / ANALYTICAL SCREEN; arithmetic audit required.**
+
+### 52.7 Joint-radical identity for seven forms
+
+Let `c1,...,c7` be seven independent exact-weight-75 row-space codewords, and let
+
+`Si=support(ci)`
+
+and
+
+`U=union(Si)`.
+
+Since each codeword has odd weight, the radical of its polar form has the exact coordinate characterization
+
+`v|Si=lambda_i 1`.
+
+For `v in C=D^\perp`,
+
+`ci dot v=75 lambda_i=0`
+
+implies `lambda_i=0`.
+
+Therefore,
+
+`Rad(p1,...,p7) subset of C intersection F2^(U^c)`,
+
+and the joint-radical direction must vanish on the union of all seven supports.
+
+This is stronger than simply measuring the individual ranks. Seven forms of rank 74 can have individual radicals of dimension 246, while their joint radical can be trivial.
+
+**Status: PROVEN, conditional on the seven selected codewords being independent and having odd weight.**
+
+### 52.8 Support-union experiment
+
+A support-distribution experiment sampled 20,000 sets of seven independent uniformly chosen 75-coordinate supports from a 640-coordinate universe.
+
+Reported results:
+
+- Mean union size: approximately 372.5.
+- Smallest observed union: 343.
+
+These are support-sampling results, not a complete sampling of actual independent weight-75 codewords in a random binary code. The distinction must be retained.
+
+Conditional on a selected seven-dimensional codeword span `L` with union support `U`, the code `C=D^\perp` is modeled as a uniformly random 320-dimensional subspace of the 633-dimensional space `L^\perp`.
+
+The coordinate subspace supported on `U^c` has dimension
+
+`d=640-|U|`.
+
+The exact probability of a nonzero intersection is
+
+`1 - 2^(dK) * GaussianBinomial(M-d,K)/GaussianBinomial(M,K)`,
+
+where
+
+`M=633`, `K=320`,
+
+and `GaussianBinomial(a,b)_2` denotes a Gaussian binomial coefficient.
+
+At the smallest observed union size 343, the calculated probability is approximately `1.526 x 10^-5`.
+
+At the mean union size, it is approximately `2^-45`.
+
+These estimates support the conclusion that the obvious common-radical elimination is unlikely under the stated support model. They do not prove that all possible joint algebraic attacks fail.
+
+**Status: EXPERIMENTALLY SUPPORTED + EXACT CONDITIONAL SUBSPACE FORMULA.**
+
+### 52.9 Equation-basis transformation does not automatically simplify MQ solving
+
+For the full system
+
+`p(z)=t`,
+
+an invertible equation transformation
+
+`p'(z)=M p(z)`
+
+and
+
+`t'=M t`
+
+preserves the polynomial ideal:
+
+`<p1-t1, ..., pn-tn>`.
+
+Therefore, merely expressing the system in a basis of low-rank quadratic forms does not change its solution set or generic ideal invariants.
+
+A specialized algorithm may still exploit the matrix-pencil structure, but that requires a concrete solver and a demonstrated complexity improvement.
+
+This is a key distinction: low-rank equations are an attack lead, not an inversion result.
+
+**Status: PROVEN algebraically.**
+
+### 52.10 Relation to MinRank and code-distortion algorithms
+
+The low-rank pencil naturally connects the inversion problem to MinRank and successive-minima problems in binary linear codes.
+
+The 2026 MinRank literature warns that generic Hilbert-series estimates may fail to predict specialized Macaulay behavior. Therefore, the existence of low-rank equation combinations must be tested with actual solvers rather than dismissed using generic MQ heuristics.
+
+A generic successive-minima method with `O*(2^K)` complexity is still exponential for `K=320`. It does not establish a practical method for finding a complete low-rank basis at our candidate dimensions.
+
+**Status: LITERATURE CONNECTION; NO COMPLETE ATTACK ESTABLISHED.**
+
+### 52.11 Security implications
+
+The new result corrects the earlier impression that the quadratic pencil has no significant low-rank structure.
+
+What we now know:
+
+1. Low-weight row-space words produce genuinely low-rank quadratic forms.
+2. Multiple independent low-rank forms are likely available.
+3. The obvious shared-radical attack is weakened substantially when combining seven such forms.
+4. An invertible equation-basis transformation alone does not simplify the underlying ideal.
+5. A specialized MinRank/MQ solver exploiting the full pencil remains possible.
+
+What we do not know:
+
+- Whether low-weight words span a large fraction or the entirety of the row space at the target parameters.
+- Whether the attacker can find a useful low-rank basis efficiently.
+- Whether a specialized Grobner, XL, SAT, MinRank, or quantum solver exploits that basis.
+- Whether such a solver improves complete one-step inversion.
+- Whether it can improve the endpoint computation `F_A^T(x)` in sublinear depth.
+
+**No inversion break or endpoint fast-forwarding algorithm has been demonstrated.**
+
+### 52.12 Correct status and next work
+
+Step 6 remains IN PROGRESS.
+
+No 128-bit end-to-end security claim is established. The temporary candidate
+
+`(n,ell,k,q)=(320,2,640,4)`
+
+is not frozen.
+
+Next research tasks:
+
+1. Construct actual toy instances with a known low-rank equation basis.
+2. Compare Grobner, XL, SAT, and MinRank-style solving against planted-random MQ controls.
+3. Preserve and exploit the linear terms, not only polar ranks.
+4. Study successive minima for increasing `r`, especially near `r=n=320`.
+5. Determine whether a useful low-rank basis can be found efficiently.
+6. Recalculate the full inversion cost only if an actual solver improvement is established.
+
+The governing distinction remains:
+
+`low-rank discovery != MQ inversion != endpoint fast-forwarding`.
+
+No changes to the original roadmap completion criteria are authorized by this result.

@@ -1,0 +1,5 @@
+family,rng_seed,n,m,gamma,prefixes_exhausted,global_solutions,prefixes_inconsistent_degree2,prefixes_inconsistent_degree3,prefixes_inconsistent_degree4plus
+structured_A0_A1_reduced,20261225,20,20,0.2,65536,3,65476,57,0
+uniform_random_planted_MQ_control,20261225,20,20,0.2,65536,2,65471,63,0
+structured_A0_A1_reduced,20261226,20,20,0.2,65536,3,65473,60,0
+uniform_random_planted_MQ_control,20261226,20,20,0.2,65536,2,65476,58,0

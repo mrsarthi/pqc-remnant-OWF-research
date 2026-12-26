@@ -1,0 +1,7 @@
+ell,n,k,label,residual_search_bits,grover_work_exponent_bits,quantum_MQ_0462_exponent_if_ell2_and_strong_semiregular,matrix_A_bytes_explicit,matrix_A_KiB_explicit
+2,128,256,earlier k=256 baseline,128,64.0,59.136,8192,8.0
+2,1133,2266,previous 128-bit directional-ISD screen,1133,566.5,523.446,641845,626.80126953125
+3,890,2670,previous 128-bit directional-ISD screen,1780,890.0,,891113,870.22705078125
+4,797,3188,previous 128-bit directional-ISD screen,2391,1195.5,,1270418,1240.642578125
+6,712,4272,previous 128-bit directional-ISD screen,3560,1780.0,,2281248,2227.78125
+8,670,5360,previous 128-bit directional-ISD screen,4690,2345.0,,3591200,3507.03125

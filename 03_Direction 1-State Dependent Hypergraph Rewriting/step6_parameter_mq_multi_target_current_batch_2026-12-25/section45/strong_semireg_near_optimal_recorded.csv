@@ -1,0 +1,7 @@
+family,seed,n,m,fixed_variables,free_variables,gamma,sampled_prefixes,no_degree2_certificate_prefixes,prefixes_with_roots,inconsistent_degree3,inconsistent_degree4plus_or_unresolved
+structured_A0_A1_reduced,20261228,30,30,25,5,0.16666666666666666,20000,2,1,1,0
+uniform_random_planted_MQ_control,20261228,30,30,25,5,0.16666666666666666,20000,1,1,0,0
+structured_A0_A1_reduced,20261230,30,30,25,5,0.16666666666666666,10000,1,1,0,0
+uniform_random_planted_MQ_control,20261230,30,30,25,5,0.16666666666666666,10000,2,1,1,0
+structured_A0_A1_reduced,20261231,30,30,25,5,0.16666666666666666,10000,1,1,0,0
+uniform_random_planted_MQ_control,20261231,30,30,25,5,0.16666666666666666,10000,1,1,0,0

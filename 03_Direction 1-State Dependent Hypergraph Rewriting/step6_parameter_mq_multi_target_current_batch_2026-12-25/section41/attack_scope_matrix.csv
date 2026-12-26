@@ -1,0 +1,10 @@
+Attack_or_result,Applies_to_d0,Applies_to_d1,Directly_applies_to_k_puncturings,Quantum_result,Status
+Fixed-puncture random-SD marginal,yes,yes,per-instance only,no,PROVEN
+Direct low-weight-codeword / MinDist solver,yes,no,yes as one global object,no specific quantum bound,RELEVANT
+Single affine-coset / syndrome decoder,no,yes,yes as one global object,quantum ISD estimates apply to random marginal,RELEVANT
+Sendrier DOOM common-H many syndromes,not directly,not directly,no,not established,NOT DIRECTLY APPLICABLE
+2026 progressive SievingISD DOOM,no direct transfer,no direct transfer,no,none established,UNRESOLVED
+2024 RPC-opt / Hash-opt full-distance SievingISD,yes,possible through SD form,not a DOOM factor,not quantum,CLASSICAL ATTACK FAMILY
+Quantum SievingISD (Engelberts et al.),low-weight code / SD variants,possible,not a puncture DOOM factor,not better than quantum Prange in natural SievingISD analogue,NO NEW BREAK
+2026 multi-instance code-KEM DOOM,many syndromes only,many syndromes only,no direct endpoint reduction,not automatically transferable,MODEL WARNING
+Multi-target fixed-A endpoint/MQ inversion,not just d0/d1,not just d0/d1,separate challenge family,unresolved,OPEN

@@ -6404,3 +6404,62 @@ Step 6 remains **IN PROGRESS**. Do not freeze parameters and do not move to Step
 3. Analyze multi-challenge / decoding-one-out-of-many attacks for fixed public \(A\).
 4. Combine direction-discovery cost with the subsequent directional-rank/MQ solver to obtain an end-to-end inversion estimate.
 5. Translate abstract attack exponents into circuit-level time, logical qubits, and memory where source formulas support it.
+
+## 45. Multi-target MQ, corrected one-step inversion, and residual degree profile
+
+### 45.1 Section-independent target-variation rank
+
+For full-row-rank `A0 in F2^{n x k}`, let `V` span `ker(A0)` and `R` be any linear right inverse (`A0 R=I`). The target-dependent linear term in the mod-4 reduced MQ system is
+
+`L_R(y0)=(V^T P_i R y0)_i`,
+
+where `P_i` are the alternating polar matrices of the row quadratic forms.
+
+Define `W={u : V^T P_i u=0 for every i}`. Exact theorem: `W` consists of indicator vectors of unions of connected components of the binary column matroid of `A0`; `dim(W)` is the number of components. For every linear right inverse,
+
+`rank(L_R) >= n-rank(A0(W))`.
+
+If the column matroid is connected, `W=span{1}` and `rank(L_R)>=n-1`. Thus no single linear section makes all targets share one MQ polynomial differing only by constants. This does not exclude nonlinear sections or a general batch solver.
+
+Under the uniform random-matrix/full-row-rank model with `k=2n`, a union bound on matroid disconnection is at most `2.37e-2` at n=12, `1.526e-4` at n=20, `5.96e-8` at n=32, and `2.78e-17` at n=64. These are rigorous upper bounds from a union bound, not estimated true probabilities.
+
+### 45.2 Correct one-step inversion cost
+
+For a known image point `y`, solve `A0 b=-y mod2`. If `rank(A0)=n`, the candidates form an affine space `b=b0+Vz` with `k-n=n(ell-1)` free bits. Checking the full map with Grover gives
+
+`O(2^((k-n)/2) poly(k,ell))`.
+
+At `ell=2`, the residual inverse system is square Boolean MQ in `n` variables; the generic Grover exponent is `n/2`. Thus `n=128,k=256` gives 64 bits, not the earlier incorrectly assumed 128 bits. This is a one-step inverse algorithmic upper bound, not a forward endpoint shortcut.
+
+Faugere et al.'s expected `2^((0.462+eps)n)` quantum BooleanSolve algorithm requires 0.17-strong semi-regularity. Their deterministic 0.47 exponent requires a separate 0.13-strong condition. We have not proved either condition for the structured system.
+
+### 45.3 General residual Boolean degree theorem
+
+Let `d=k-n=n(ell-1)` be the free variables after low-bit elimination. For each row's integer linear form `S(b)=sum_j a_j b_j`, the bit-r of `S mod2^(r+1)` equals `binom(S,2^r) mod2`. Expanding `(1+X)^{S(b)}=product_j[1+b_j((1+X)^{a_j}-1)]` shows that the coefficient of `X^(2^r)` has Boolean degree at most `2^r`. Negation adds only the OR of lower bits, whose degree is at most `2^r-1`. Affine substitution `b=b0+Vz` cannot increase degree.
+
+Therefore each residual output bit r has degree at most `min(d,2^r)`. The complete residual system has `d` variables and `d` constraints, with layers of increasing degree:
+
+- ell=2: square quadratic MQ;
+- ell=3: square mixed-degree system, including quartic constraints;
+- ell=4: includes degree-8 constraints;
+- general ell: top bit has degree bounded by `min(d,2^(ell-1))`.
+
+Exact ANF enumeration (five small independent matrices per ell) observed maximum degrees 2, 4, 8, 11, 15 for ell=2,3,4,5,6 respectively. This supports the bound but the theorem is the proof.
+
+### 45.4 Strong semi-regularity finite diagnostics
+
+For ell=2, two independent structured instances and two planted-random MQ controls were checked exhaustively over all `2^16` specializations, with four variables remaining free. The structured systems had 117 degree-3-prefix failures out of 131,072; controls had 121; neither had degree-4+ failures.
+
+At n=30, gamma=1/6, 40,000 specializations per family were sampled across three structured instances and three controls. Both families had four prefixes without a degree-2 certificate: three root prefixes and one inconsistent degree-3 prefix. This is finite evidence only. The theorem's allowed bad-prefix bound at epsilon zero is about 2.72 million of 33.55 million prefixes; sampling 40,000 cannot prove the global condition.
+
+Therefore the 0.462n quantum MQ estimate remains conditional/unresolved for our family.
+
+### 45.5 Fixed-A endpoint low-bit distribution
+
+For T=1, the low bits are exactly uniform whenever `rank(A0)=n`, because the low input bits are uniform and `A0` is surjective. For T>=2, exact finite full-state enumeration (correct negative sign) found low-bit collision ratios close to uniform: for six n=12 matrices, mean ratio was approximately 1.00019 at T=2, 1.00069 at T=4, and 1.00167 at T=8. One n=12 matrix had ratio 1.00709 at T=32 and 1.01455 at T=64. A random-map control at T=32 had ratio 1.00794. This is not an asymptotic proof.
+
+An earlier run accidentally used `+A G^{-1}`. It is invalidated and must not be cited; only the corrected negative-sign scripts/data are authoritative.
+
+### 45.6 Step 6 status
+
+Step 6 remains **IN PROGRESS**. No parameters are frozen. Next: staged higher-bit inversion for ell>=3, larger structured semi-regularity tests, general batch MQ solving for target-linear variants, and a joint attack-cost screen that keeps one-step inversion separate from forward endpoint computation.

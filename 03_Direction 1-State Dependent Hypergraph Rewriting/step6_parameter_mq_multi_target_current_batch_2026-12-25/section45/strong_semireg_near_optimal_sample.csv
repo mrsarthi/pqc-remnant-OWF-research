@@ -1,0 +1,3 @@
+family,n,m,fixed_variables,free_variables,gamma,sampled_prefixes,degree2_certificate_count,no_degree2_certificate_count,no_degree2_certificate_fraction,no_degree2_certificate_prefixes_with_roots,no_degree2_certificate_prefixes_inconsistent_degree3,sampled_root_count_total,planted_prefix_included,rng_seed
+structured_A0_A1_reduced,30,30,25,5,0.16666666666666666,20000,19998,2,0.0001,1,1,1,True,20261228
+uniform_random_planted_MQ_control,30,30,25,5,0.16666666666666666,20000,19999,1,5e-05,1,0,1,True,20261228

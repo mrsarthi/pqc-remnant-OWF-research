@@ -1,0 +1,12 @@
+n,k,full_row_rank_probability,disconnected_union_bound_conditioned_full_rank,log2_union_bound,bound_is_nontrivial,notes
+4,8,0.9424672275781631,1.0,0.0,False,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+6,12,0.9846965836210879,1.0,0.0,False,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+8,16,0.9961140328420444,0.2827987682571412,-1.8221522584500365,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+10,20,0.9990247080909956,0.08107193790282001,-3.6246535608357737,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+12,24,0.9997559388326184,0.023698324128646028,-5.39907114992453,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+16,32,0.9999847415213746,0.001954944925779804,-8.998656319801349,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+20,40,0.9999990463268962,0.00015259909656969257,-12.677965958519094,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+24,48,0.9999999403953599,1.1444155234546755e-05,-16.415029502055262,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+32,64,0.9999999997671695,5.960464651011405e-08,-23.99999995801205,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+48,96,0.9999999999999966,1.3642420526603037e-12,-39.41503749927788,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.
+64,128,1.0,2.7755575615628883e-17,-55.0,True,Union bound over nontrivial coordinate partitions; S and complement are double-counted.

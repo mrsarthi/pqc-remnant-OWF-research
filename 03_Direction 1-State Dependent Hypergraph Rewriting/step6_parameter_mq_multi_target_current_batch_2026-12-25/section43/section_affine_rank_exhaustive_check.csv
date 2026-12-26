@@ -1,0 +1,4 @@
+n,k,matrices_checked,sections_checked,min_observed_rank_slack,zero_section_found
+1,2,3,6,0,4
+2,4,210,3360,0,600
+3,6,40,20480,0,8

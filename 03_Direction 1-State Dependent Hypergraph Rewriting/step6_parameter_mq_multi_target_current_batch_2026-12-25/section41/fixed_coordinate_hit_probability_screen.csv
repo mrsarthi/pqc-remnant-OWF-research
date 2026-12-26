@@ -1,0 +1,11 @@
+ell,GV_relative_weight_delta,problem,approx_coordinate_hit_probability,approx_distinct_coordinate_tries_95pct_with_replacement_model,approx_tries_99pct_with_replacement_model
+2,0.11002786443835955,d0_fixed_coordinate_hits_min_codeword,0.11002786443835955,26,40
+2,0.11002786443835955,d1_fixed_coordinate_hits_min_coset_rep,0.8899721355616405,2,3
+3,0.06149047007872416,d0_fixed_coordinate_hits_min_codeword,0.06149047007872416,48,73
+3,0.06149047007872416,d1_fixed_coordinate_hits_min_coset_rep,0.9385095299212758,2,2
+4,0.041692690273656685,d0_fixed_coordinate_hits_min_codeword,0.041692690273656685,71,109
+4,0.041692690273656685,d1_fixed_coordinate_hits_min_coset_rep,0.9583073097263433,1,2
+6,0.024623482056792247,d0_fixed_coordinate_hits_min_codeword,0.024623482056792247,121,185
+6,0.024623482056792247,d1_fixed_coordinate_hits_min_coset_rep,0.9753765179432078,1,2
+8,0.017128655076726555,d0_fixed_coordinate_hits_min_codeword,0.017128655076726555,174,267
+8,0.017128655076726555,d1_fixed_coordinate_hits_min_coset_rep,0.9828713449232734,1,2

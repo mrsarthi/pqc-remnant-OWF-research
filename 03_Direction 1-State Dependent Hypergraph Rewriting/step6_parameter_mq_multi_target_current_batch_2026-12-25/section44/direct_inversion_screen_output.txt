@@ -1,0 +1,14 @@
+Candidate screen:
+{'ell': 2, 'n': 128, 'k': 256, 'label': 'earlier k=256 baseline', 'residual_search_bits': 128, 'grover_work_exponent_bits': 64.0, 'quantum_MQ_0462_exponent_if_ell2_and_strong_semiregular': 59.136, 'matrix_A_bytes_explicit': 8192, 'matrix_A_KiB_explicit': 8.0}
+{'ell': 2, 'n': 1133, 'k': 2266, 'label': 'previous 128-bit directional-ISD screen', 'residual_search_bits': 1133, 'grover_work_exponent_bits': 566.5, 'quantum_MQ_0462_exponent_if_ell2_and_strong_semiregular': 523.446, 'matrix_A_bytes_explicit': 641845, 'matrix_A_KiB_explicit': 626.80126953125}
+{'ell': 3, 'n': 890, 'k': 2670, 'label': 'previous 128-bit directional-ISD screen', 'residual_search_bits': 1780, 'grover_work_exponent_bits': 890.0, 'quantum_MQ_0462_exponent_if_ell2_and_strong_semiregular': '', 'matrix_A_bytes_explicit': 891113, 'matrix_A_KiB_explicit': 870.22705078125}
+{'ell': 4, 'n': 797, 'k': 3188, 'label': 'previous 128-bit directional-ISD screen', 'residual_search_bits': 2391, 'grover_work_exponent_bits': 1195.5, 'quantum_MQ_0462_exponent_if_ell2_and_strong_semiregular': '', 'matrix_A_bytes_explicit': 1270418, 'matrix_A_KiB_explicit': 1240.642578125}
+{'ell': 6, 'n': 712, 'k': 4272, 'label': 'previous 128-bit directional-ISD screen', 'residual_search_bits': 3560, 'grover_work_exponent_bits': 1780.0, 'quantum_MQ_0462_exponent_if_ell2_and_strong_semiregular': '', 'matrix_A_bytes_explicit': 2281248, 'matrix_A_KiB_explicit': 2227.78125}
+{'ell': 8, 'n': 670, 'k': 5360, 'label': 'previous 128-bit directional-ISD screen', 'residual_search_bits': 4690, 'grover_work_exponent_bits': 2345.0, 'quantum_MQ_0462_exponent_if_ell2_and_strong_semiregular': '', 'matrix_A_bytes_explicit': 3591200, 'matrix_A_KiB_explicit': 3507.03125}
+Grover thresholds:
+{'ell': 2, 'minimum_n_for_128bit_Grover_screen': 256, 'k': 512, 'residual_bits': 256, 'Grover_exponent_bits': 128.0, 'explicit_A_bytes': 32768, 'explicit_A_KiB': 32.0008544921875}
+{'ell': 3, 'minimum_n_for_128bit_Grover_screen': 128, 'k': 384, 'residual_bits': 256, 'Grover_exponent_bits': 128.0, 'explicit_A_bytes': 18432, 'explicit_A_KiB': 18.0008544921875}
+{'ell': 4, 'minimum_n_for_128bit_Grover_screen': 86, 'k': 344, 'residual_bits': 258, 'Grover_exponent_bits': 129.0, 'explicit_A_bytes': 14792, 'explicit_A_KiB': 14.4461669921875}
+{'ell': 6, 'minimum_n_for_128bit_Grover_screen': 52, 'k': 312, 'residual_bits': 260, 'Grover_exponent_bits': 130.0, 'explicit_A_bytes': 12168, 'explicit_A_KiB': 11.8836669921875}
+{'ell': 8, 'minimum_n_for_128bit_Grover_screen': 37, 'k': 296, 'residual_bits': 259, 'Grover_exponent_bits': 129.5, 'explicit_A_bytes': 10952, 'explicit_A_KiB': 10.6961669921875}
+Conditional MQ threshold: {'ell': 2, 'n_min_for_128bit_conditional_MQ_screen': 278, 'k': 556, 'MQ_exponent_bits': 128.436, 'Grover_exponent_bits': 139.0, 'explicit_A_bytes': 38642, 'explicit_A_KiB': 37.7371826171875}

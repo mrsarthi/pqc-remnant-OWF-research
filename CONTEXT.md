@@ -7119,3 +7119,103 @@ The governing distinction remains:
 `low-rank discovery != MQ inversion != endpoint fast-forwarding`.
 
 No changes to the original roadmap completion criteria are authorized by this result.
+
+
+# 53. Low-Rank Attack Follow-Up: MinRank Literature and Quantum-ISD Benchmarks (2026-12-26)
+
+## 53.1 Purpose
+
+This section records the follow-up literature cross-check and quantitative benchmark analysis prompted by Section 52.
+
+The key question remains unchanged:
+
+`low-rank discovery != MQ inversion != endpoint fast-forwarding`.
+
+The presence of low-rank quadratic combinations is now established/probabilistically expected under the stated code model. The unresolved question is whether an attacker can exploit them to obtain a materially cheaper complete preimage solver, and whether that solver can translate into sublinear online depth for `F_A^T`.
+
+## 53.2 2026 MinRank literature strengthens the need for concrete solver testing
+
+The 2026 paper **Cryptanalysis of MinRank 2.0** (Aragon, Bros, Perlner, Smith-Tone, Verbel, Cryptology ePrint Archive 2026/2733) is directly relevant to the Section 52 attack lead.
+
+The paper reports:
+
+- Improved kernel-search techniques that lower costs by 3--6 bits on the reported Mirath parameters and Courtois challenges, with further improvement in some hybrid variants.
+- A solution of Courtois challenge D over `F_2` with 19x19 matrices, 81 unknowns, and target rank 10, using 11,434 CPU-days and an estimated `2^61` bit operations.
+- Evidence that generic Hilbert-series assumptions can fail to predict the actual ranks of Macaulay matrices arising in Kipnis--Shamir attacks.
+- Corrected Kipnis--Shamir complexity estimates that are 1--24 bits above the best competing attack on the reported Mirath parameter sets.
+- Extensions of Support-Minors and Minors modelings with field equations that substantially change estimates over small fields.
+- Rank predictions for the algebraic estimates are treated as assumptions and checked experimentally rather than accepted as automatic consequences of generic heuristics.
+
+This does **not** give an attack on the present construction. It does establish that dismissing the Section 52 pencil using generic MQ/Hilbert-series intuition would be methodologically unsafe.
+
+**Status: LITERATURE CONFIRMATION; NO ATTACK ON THE PRESENT INSTANCE.**
+
+Reference:
+https://eprint.iacr.asia/2026/2733
+
+## 53.3 Quantum-ISD benchmark for finding low-weight row-space words
+
+For the temporary random-code model `D = Row(H)` with parameters `[640,320]`, the expected number of exact-weight-75 codewords is approximately
+
+`2^9.23 ~= 600.6`.
+
+The expected number of nonzero codewords of weight at most 75 is approximately
+
+`2^9.43 ~= 692.1`.
+
+These values are already recorded in Section 52 and are model expectations, not measurements of the concrete candidate matrix.
+
+A simple quantum-Prange-style benchmark for finding a weight-75 codeword gives
+
+`(1/2) [ log2(C(640,320)) - log2(C(565,320)) ] ~= 41.05`
+
+quantum search iterations in the idealized square-root-search model.
+
+This `2^41.05` figure is **only a rough benchmark** for one low-weight-word discovery task. It is not the complexity of a complete MinRank attack, not the complexity of MQ inversion, and not an estimate of endpoint fast-forwarding.
+
+The broader quantum-ISD literature confirms that quantum search/walk techniques can substantially reduce generic low-weight-codeword/decoding search exponents. Kachigar--Tillich reported an improvement from Bernstein's `2^(0.06035 n)` quantum ISD exponent to `2^(0.05869 n)` for their best algorithm. Later work continues to optimize quantum ISD circuits and tradeoffs.
+
+Therefore, low-weight row-space codewords should be treated as potentially discoverable at a much lower cost than the full preimage search, which makes the subsequent specialized-solver experiment more important rather than less.
+
+References:
+- https://opencryptology.org/2017/213
+- https://opencryptology.org/2026/1411
+
+**Status: BENCHMARK + LITERATURE SUPPORT; NOT A COMPLETE ATTACK.**
+
+## 53.4 Security interpretation
+
+The combined evidence changes the attack priority but does not change the current security classification.
+
+What is now better supported:
+
+1. Low-rank quadratic combinations are a genuine structural property of the first layer.
+2. Under the random-code model, many weight-75 combinations are expected.
+3. At least some low-rank combinations may be much cheaper to discover than a generic 320-bit preimage.
+4. Current MinRank literature demonstrates that specialized combinatorial and algebraic behavior can differ materially from generic MQ estimates.
+5. Consequently, actual solver experiments are required before assigning a security cost to the low-rank pencil.
+
+What remains unestablished:
+
+- An efficient method to obtain a useful low-rank basis for the concrete candidate.
+- A complete inversion algorithm exploiting that basis.
+- A demonstrated reduction in one-step inversion complexity.
+- A demonstrated sublinear-depth algorithm for `F_A^T`.
+- A quantum attack that beats the current sequentiality assumption.
+
+The correct research posture is therefore **attack-first, not heuristic-dismissal**: construct concrete solver experiments, compare against planted-random MQ controls, preserve the linear terms, and measure whether low-rank structure produces an actual end-to-end advantage.
+
+## 53.5 Next experiments
+
+Priority order:
+
+1. Implement/reproduce small MinRank-style kernel-search, Kipnis--Shamir, Support-Minors/Minors, Grobner/XL, and SAT baselines on controlled toy systems.
+2. Use planted low-rank systems and matched random MQ controls so that any observed speedup can be attributed to the pencil structure.
+3. Test whether retaining the linear terms changes the attack substantially.
+4. Measure successive minima `lambda_r(D)` for increasing `r`, rather than focusing only on the first few low-weight words.
+5. Test whether a collection of low-rank forms can be converted into an efficient basis or reduced instance.
+6. Only after a concrete inversion improvement is measured, propagate that cost into the full `F_A^T` endpoint analysis.
+
+**Step 6 remains IN PROGRESS.**
+
+No 128-bit end-to-end security claim is established, and the temporary candidate `(n,ell,k,q)=(320,2,640,4)` remains unfrozen.

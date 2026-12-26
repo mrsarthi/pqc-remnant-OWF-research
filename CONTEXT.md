@@ -6768,3 +6768,51 @@ Optional variant:
 Important implementation rule:
 
 - Do not derive the key from only low bits of z without an independent extraction/hardcore-bit theorem.
+
+
+---
+
+# 51. Re-Audit Remediation & Evidence-Label Reconciliation (2026-12-26)
+
+This section resolves the P1–P3 audit findings without deleting historical text.
+
+## 51.1 P1 — Missing Sources & Quarantine Status
+
+- **`step6_directional_ISD_screen.csv`:** **`UNREPRODUCED — DO NOT CITE`**. The generating source (`step6_directional_ISD_screen.c`) and its compile/run command are missing from the repository. Also quarantined in `03_Direction 1-State Dependent Hypergraph Rewriting/step6_parameter_selection_research_package_2026-12-25/step6_parameter_selection_research_2026-12-25/README.md`.
+- **`nested_lattice_tlp_chain_pilot` (Section 28):** **Archived / missing from repository**. Both `nested_lattice_tlp_chain_pilot.py` and `nested_lattice_tlp_chain_pilot_report.md` are absent and should not be cited as active reproducible artifacts.
+- **Step 8 KDF harness:** Added `03_Direction 1-State Dependent Hypergraph Rewriting/step8_multibit_key_release_current_batch_2026-12-26/test_kdf.py` (deterministic SHAKE256 KAT for `K = SHAKE256("D1-KDF-v1" || sid || A_id || x || z)[0:32]`, domain-separation checks on `sid`, `A_id`, `x`, `z`, and exact 32-byte length). Updated `SHA256SUMS.txt` (`67f929dc6960177d38af2df9a6718164574f52a0c0b618c678005dea403e88d9`).
+
+## 51.2 P2 — Step 7 Test Rigor & Scope
+
+All changes in `03_Direction 1-State Dependent Hypergraph Rewriting/step7_tlp_compatibility_current_batch_2026-12-26/`:
+- **`f4_reference.py`:** Removed dead `if False else 0` expression in `build_masks`; `__main__` now loads and verifies SHA-256 digests of `kat_A_packed.bin`, `kat_x_packed.bin`, `kat_y_packed.bin`, tests `f_naive` vs. `f_masked` across sequential rounds `T = 1..100`, and writes `kat_multi.txt` (`T = 1, 2, 10, 100`).
+- **`verify_kat.cpp`:** Verifies `T = 1` byte-exact against `kat_y_packed.bin` and verifies `T = 1, 2, 10, 100` checkpoints against `kat_multi.txt`.
+- **`bench_q4.cpp`:** Runs `verify_against_kat()` using bit-sliced `m1/m2/m3` against `kat_A_packed.bin`, `kat_x_packed.bin`, `kat_y_packed.bin` and exits non-zero on mismatch before the 20,000-iteration timing loop.
+- **`tlp_interface.py`:** Strictly a shape/interface check (`toy_psolve` ignores `endpoint`); **not** cryptographic TLP testing. Recorded in `REPORT.md`.
+- **`Makefile` and `run_tests.sh`:** Single command to compile both C++ targets with `-O2 -Wall -Wextra -std=c++20` and run `f4_reference.py`, `tlp_interface.py`, `verify_kat`, and `bench_q4`.
+
+## 51.3 P3 — Strict Evidence Labels (Reconciling Section 0)
+
+| Step | Evidence Label | Notes |
+|---|---|---|
+| Step 1 | `SPEC-FROZEN` | Problem definition & attacker model frozen. |
+| Step 2 | `SPEC-FROZEN` | Not yet tested end-to-end. |
+| Step 3 | `CONDITIONAL-PROVED` / pointer to Sec. 35.4–35.6 | Reconciles Section 0 with the history-preserving reversible construction in Sec. 35.4–35.6. |
+| Step 4 | `EXHAUSTED-SEARCH` / `TESTED-REPRODUCIBLE` | Explicitly **not** a lower-bound proof. |
+| Step 5 | `ASSUMED/CONJECTURAL` | Exact-binary sequentiality is **not** proved. |
+| Step 6 | `IN PROGRESS` | Reconciles Sec. 0 with Sec. 48; `step6_directional_ISD_screen.csv` is quarantined (`UNREPRODUCED — DO NOT CITE`). |
+| Step 7 | `CONDITIONAL-PROVED` (interface only) + `TESTED-REPRODUCIBLE` | After P2 harness fixes above; `tlp_interface.py` is shape-only. |
+| Step 8 | `CONDITIONAL-PROVED` (QROM O2H only) | Standard-model unresolved; linked to `test_kdf.py`. |
+| Step 17 | `TARGET-FROZEN` | Aspirational target only. |
+
+## 51.4 Corrected Paths for Sections 31.10 and 32.9
+
+The following unpacked directories replace the referenced missing `.zip` archives (`quantum_preprocessing_audit.zip`, `quantum_preprocessing_dense_attack.zip`, `quantum_arithmetic_2d_cascade_audit.zip`, `quantum_cascade_boundary_audit.zip` — archives no longer present):
+- `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_arithmetic_test/`
+- `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_preprocessing_dense_attack/`
+- `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_cascade_boundary_audit/`
+
+## 51.5 Repo Hygiene
+
+- Removed tracked `__pycache__/dense_precomputation_attack.cpython-313.pyc` from `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_preprocessing_dense_attack/`.
+- Added `.gitignore` ignoring `__pycache__/` and `*.py[cod]`.

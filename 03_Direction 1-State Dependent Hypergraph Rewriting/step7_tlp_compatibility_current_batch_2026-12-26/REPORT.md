@@ -200,3 +200,6 @@ as three disjoint bit-mask popcount sums for coefficients 1, 2, and 3. This pres
 STEP 7 — COMPATIBILITY PROVED AT THE COMPILER-INTERFACE / REDUCTION LEVEL; CONCRETE INSTANTIATION REMAINS OPEN.
 
 This is enough to proceed to Step 8, while carrying the above explicit caveats.
+
+
+> **Scope warning (`tlp_interface.py`):** `toy_psolve` ignores `endpoint` and is strictly a shape/interface check. Do **not** cite `tlp_interface.py` as cryptographic TLP testing in `CONTEXT.md` or any external summary.

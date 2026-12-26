@@ -2,6 +2,7 @@
 #include <chrono>
 #include <cstdint>
 #include <cstdio>
+#include <fstream>
 #include <random>
 #include <vector>
 #include <bit>
@@ -30,7 +31,46 @@ static inline std::array<uint8_t,N> f_masks(const std::vector<RowMasks>& rows, c
     return y;
 }
 
+static bool verify_against_kat() {
+    std::vector<uint8_t> A((N*K+3)/4), xb((N+3)/4), yb((N+3)/4);
+    auto rd=[&](const char* p, std::vector<uint8_t>& v){
+        std::ifstream f(p, std::ios::binary);
+        f.read(reinterpret_cast<char*>(v.data()), v.size());
+        return f.good() || f.eof();
+    };
+    if(!rd("kat_A_packed.bin", A) || !rd("kat_x_packed.bin", xb) || !rd("kat_y_packed.bin", yb)){
+        std::fprintf(stderr, "KAT ERROR: failed to read KAT .bin files\n");
+        return false;
+    }
+    std::vector<RowMasks> krows(N);
+    for(int r=0;r<N;r++){
+        for(int j=0;j<K;j++){
+            int a=(A[(r*K+j)>>2]>>(2*((r*K+j)&3)))&3;
+            if(a==1) krows[r].m1[j>>6] |= Word(1)<<(j&63);
+            if(a==2) krows[r].m2[j>>6] |= Word(1)<<(j&63);
+            if(a==3) krows[r].m3[j>>6] |= Word(1)<<(j&63);
+        }
+    }
+    std::array<uint8_t,K> kbits{};
+    for(int i=0;i<N;i++){
+        int v=(xb[i>>2]>>(2*(i&3)))&3;
+        kbits[i]=uint8_t(v&1);
+        kbits[N+i]=uint8_t((v>>1)&1);
+    }
+    auto ky=f_masks(krows, kbits);
+    for(int i=0;i<N;i++){
+        int exp=(yb[i>>2]>>(2*(i&3)))&3;
+        if(ky[i]!=exp){
+            std::fprintf(stderr, "KAT FAIL i=%d got=%d exp=%d\n", i, ky[i], exp);
+            return false;
+        }
+    }
+    std::printf("bench_q4 KAT PASS (bit-sliced m1/m2/m3 matches kat_y_packed.bin)\n");
+    return true;
+}
+
 int main(){
+    if(!verify_against_kat()) return 1;
     std::mt19937_64 rng(0x7e7e2026ULL);
     std::uniform_int_distribution<int> dA(0,3), db(0,1);
     std::vector<RowMasks> rows(N);

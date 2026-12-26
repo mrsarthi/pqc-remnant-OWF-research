@@ -45,11 +45,6 @@ def build_masks(A: list[list[int]]) -> list[tuple[list[int],list[int],list[int]]
     words=(K+63)//64
     masks=[]
     for r in range(N):
-        m=[0,0,0]
-        for j,a in enumerate(A[r]):
-            if a:
-                m[a-1] |= 1<<(j&63) << (64*(0)) if False else 0
-        # build cleanly by word
         mm=[[0]*words for _ in range(3)]
         for j,a in enumerate(A[r]):
             if a:
@@ -74,11 +69,48 @@ def f_masked(masks, blob: bytes) -> bytes:
         y[r]=(-s)&3
     return encode_state(y)
 
+def unpack_q4_vec(blob: bytes, count: int) -> list[int]:
+    return [(blob[i >> 2] >> (2 * (i & 3))) & 3 for i in range(count)]
+
+def pack_q4_vec(vals: list[int]) -> bytes:
+    out = bytearray((len(vals) + 3) // 4)
+    for i, v in enumerate(vals):
+        out[i >> 2] |= (v & 3) << (2 * (i & 3))
+    return bytes(out)
+
+def load_kat(base: str = ".") -> tuple[list[list[int]], list[int], list[int]]:
+    import hashlib
+    from pathlib import Path
+    p = Path(base)
+    Ab = (p / "kat_A_packed.bin").read_bytes()
+    xb = (p / "kat_x_packed.bin").read_bytes()
+    yb = (p / "kat_y_packed.bin").read_bytes()
+    assert hashlib.sha256(Ab).hexdigest() == "d1f62a4013079a20915eedcc64fa97d462e7f3fde9bfe9888aa6c60707fe6076"
+    assert hashlib.sha256(xb).hexdigest() == "0060e5105c7aa70cba37e8fa1bbfbaaf555457d077186f5a688f8674f1d893b9"
+    assert hashlib.sha256(yb).hexdigest() == "b76d8c3acaf1d3bc909008d6aa9446331ea2a9969f86bed8036cdb359ebf8eb6"
+    A_flat = unpack_q4_vec(Ab, N * K)
+    A = [A_flat[r * K:(r + 1) * K] for r in range(N)]
+    return A, unpack_q4_vec(xb, N), unpack_q4_vec(yb, N)
+
 if __name__=='__main__':
-    A=sample_A(); x=[secrets.randbelow(Q) for _ in range(N)]
-    y1=f_naive(A,x)
-    masks=build_masks(A)
-    xb=encode_state(x)
-    y2=decode_state(f_masked(masks,xb))
-    assert y1==y2
-    print('PASS', N, ELL, K, Q, 'input_bytes=',len(xb))
+    import hashlib
+    from pathlib import Path
+    base = Path(__file__).resolve().parent
+    A, x0, y1_exp = load_kat(str(base))
+    masks = build_masks(A)
+    cur_naive = list(x0)
+    cur_masked_blob = encode_state(x0)
+    checkpoints = {1, 2, 10, 100}
+    lines = ["Step 7 multi-round q=4 KAT", f"N={N}", f"K={K}", f"Q={Q}"]
+    for t in range(1, 101):
+        cur_naive = f_naive(A, cur_naive)
+        cur_masked_blob = f_masked(masks, cur_masked_blob)
+        cur_masked = decode_state(cur_masked_blob)
+        assert cur_naive == cur_masked, f"Mismatch at round T={t}"
+        if t == 1:
+            assert cur_naive == y1_exp, "Round T=1 mismatch against kat_y_packed.bin"
+        if t in checkpoints:
+            pb = pack_q4_vec(cur_naive)
+            lines.append(f"T={t} sha256={hashlib.sha256(pb).hexdigest()} sum={sum(cur_naive)}")
+    (base / "kat_multi.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print("PASS", N, ELL, K, Q, "KAT T=1,2,10,100 verified; wrote kat_multi.txt")

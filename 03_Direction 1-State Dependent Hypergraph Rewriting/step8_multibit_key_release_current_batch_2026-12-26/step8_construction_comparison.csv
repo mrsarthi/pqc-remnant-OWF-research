@@ -1,0 +1,4 @@
+construction,sequential instances,pre-release security argument,multi-target exposure,recommended
+256 independent locks,256,complicated / many-instance,high,no
+single endpoint + SHAKE256 QROM KDF,1,O2H -> endpoint,low,yes
+single endpoint + domain-separated subkeys,1,same O2H -> endpoint,low,yes

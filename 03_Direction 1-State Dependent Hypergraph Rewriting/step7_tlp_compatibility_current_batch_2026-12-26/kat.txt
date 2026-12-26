@@ -1,0 +1,11 @@
+Step 7 q=4 KAT
+N=320
+K=640
+Q=4
+A entries packed row-major, 2 bits/entry, 4 entries/byte
+x packed q-ary state, 2 bits/value
+y = F_A(x) packed q-ary state
+seed=step7-q4-kat-2026-12-26
+A_sha256=d1f62a4013079a20915eedcc64fa97d462e7f3fde9bfe9888aa6c60707fe6076
+x_sha256=0060e5105c7aa70cba37e8fa1bbfbaaf555457d077186f5a688f8674f1d893b9
+y_sha256=b76d8c3acaf1d3bc909008d6aa9446331ea2a9969f86bed8036cdb359ebf8eb6

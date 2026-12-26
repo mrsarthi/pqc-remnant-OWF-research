@@ -1,5 +1,7 @@
 # 0. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
 
+**Superseded by Section 51 audit table (2026-12-26).** Use Section 51.3 for reconciled Step statuses and Section 51.4 for corrected reproducibility paths.
+
 This section is the current governing roadmap for all remaining mathematical, cryptographic, implementation, and publication work. It takes priority over older assumptions and prototyping goals. Any claim or priority that conflicts with this section must be marked unresolved or corrected.
 
 # **Roadmap: from the current construction to a quantum-secure Ed25519 alternative**
@@ -4235,6 +4237,7 @@ sublinear online depth and polynomial total resources under the stated
 adversary model.
 
 ## 31.10 Reproducibility artifacts
+**See Section 51.4 for corrected unpacked paths.**
 
 The reversible arithmetic audit package contains:
 
@@ -4668,6 +4671,7 @@ Do not treat local arithmetic parallelization as a full sequentiality
 break.
 
 ## 32.9 Reproducibility artifacts
+**See Section 51.4 for corrected unpacked paths.**
 
 Relevant research packages:
 
@@ -6786,7 +6790,7 @@ This section resolves the P1–P3 audit findings without deleting historical tex
 
 All changes in `03_Direction 1-State Dependent Hypergraph Rewriting/step7_tlp_compatibility_current_batch_2026-12-26/`:
 - **`f4_reference.py`:** Removed dead `if False else 0` expression in `build_masks`; `__main__` now loads and verifies SHA-256 digests of `kat_A_packed.bin`, `kat_x_packed.bin`, `kat_y_packed.bin`, tests `f_naive` vs. `f_masked` across sequential rounds `T = 1..100`, and writes `kat_multi.txt` (`T = 1, 2, 10, 100`).
-- **`verify_kat.cpp`:** Verifies `T = 1` byte-exact against `kat_y_packed.bin` and verifies `T = 1, 2, 10, 100` checkpoints against `kat_multi.txt`.
+- **`verify_kat.cpp`:** Verifies `T = 1` byte-exact against `kat_y_packed.bin` and verifies `T = 1, 2, 10, 100` checkpoint sums and packed q=4 buffers against `kat_multi.txt`.
 - **`bench_q4.cpp`:** Runs `verify_against_kat()` using bit-sliced `m1/m2/m3` against `kat_A_packed.bin`, `kat_x_packed.bin`, `kat_y_packed.bin` and exits non-zero on mismatch before the 20,000-iteration timing loop.
 - **`tlp_interface.py`:** Strictly a shape/interface check (`toy_psolve` ignores `endpoint`); **not** cryptographic TLP testing. Recorded in `REPORT.md`.
 - **`Makefile` and `run_tests.sh`:** Single command to compile both C++ targets with `-O2 -Wall -Wextra -std=c++20` and run `f4_reference.py`, `tlp_interface.py`, `verify_kat`, and `bench_q4`.

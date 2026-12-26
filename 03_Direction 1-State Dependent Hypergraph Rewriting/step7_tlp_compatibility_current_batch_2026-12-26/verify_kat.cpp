@@ -1,4 +1,5 @@
 #include <array>
+#include <cctype>
 #include <cstdint>
 #include <cstdio>
 #include <fstream>
@@ -34,11 +35,27 @@ int main(){
 
   // Multi-round checkpoint check against kat_multi.txt
   std::unordered_map<int,int> exp_sums;
+  std::unordered_map<int,std::vector<uint8_t>> exp_packed;
   std::ifstream mf("kat_multi.txt");
   std::string line;
   while(std::getline(mf, line)){
-    int t=0, s=0;
-    if(std::sscanf(line.c_str(), "T=%d %*s sum=%d", &t, &s)==2) exp_sums[t]=s;
+    int t=0;
+    char sha[65]={};
+    char packed_hex[161]={};
+    int s=0;
+    if(std::sscanf(line.c_str(), "T=%d sha256=%64s packed=%160s sum=%d", &t, sha, packed_hex, &s)==4){
+      exp_sums[t]=s;
+      std::vector<uint8_t> decoded((N+3)/4);
+      bool valid=true;
+      for(size_t i=0;i<decoded.size();i++){
+        int hi=std::tolower(packed_hex[2*i]); int lo=std::tolower(packed_hex[2*i+1]);
+        auto hex=[](int c){ if(c>='0'&&c<='9') return c-'0'; if(c>='a'&&c<='f') return c-'a'+10; return -1; };
+        int h=hex(hi), l=hex(lo);
+        if(h<0||l<0){valid=false;break;}
+        decoded[i]=uint8_t((h<<4)|l);
+      }
+      if(valid) exp_packed[t]=decoded;
+    }
   }
   std::array<int,N> cur = y;
   for(int t=1;t<=100;t++){
@@ -47,6 +64,14 @@ int main(){
     if(it!=exp_sums.end()){
       int got=0; for(int v:cur) got+=v;
       if(got!=it->second){std::fprintf(stderr,"FAIL T=%d got_sum=%d exp_sum=%d\n",t,got,it->second); return 1;}
+      auto packed=exp_packed.find(t);
+      if(packed!=exp_packed.end()){
+        for(int i=0;i<N;i++){
+          int got_q=(cur[i]&3);
+          int exp_q=(packed->second[i>>2]>>(2*(i&3)))&3;
+          if(got_q!=exp_q){std::fprintf(stderr,"FAIL T=%d i=%d got=%d exp=%d\n",t,i,got_q,exp_q); return 1;}
+        }
+      }
     }
   }
   std::printf("KAT PASS N=%d ell=2 q=4 state=%d bits, A=%zu bytes (T=1 exact + T=1,2,10,100 checkpoints)\n",N,K,A.size());

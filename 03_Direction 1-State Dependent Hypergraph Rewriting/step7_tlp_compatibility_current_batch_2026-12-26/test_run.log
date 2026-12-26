@@ -1,0 +1,6 @@
+=== Running f4_reference.py ===
+PASS 320 2 640 4 KAT T=1,2,10,100 verified; wrote kat_multi.txt
+=== Running tlp_interface.py ===
+PASS: toy TLP interface correctness; NOT cryptographically secure
+=== C++ status ===
+NOT RUN: no C++ compiler (g++, clang++, cl) is available in this environment.

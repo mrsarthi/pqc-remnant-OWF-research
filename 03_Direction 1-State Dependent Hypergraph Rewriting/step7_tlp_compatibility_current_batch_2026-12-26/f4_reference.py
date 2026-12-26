@@ -111,6 +111,6 @@ if __name__=='__main__':
             assert cur_naive == y1_exp, "Round T=1 mismatch against kat_y_packed.bin"
         if t in checkpoints:
             pb = pack_q4_vec(cur_naive)
-            lines.append(f"T={t} sha256={hashlib.sha256(pb).hexdigest()} sum={sum(cur_naive)}")
+            lines.append(f"T={t} sha256={hashlib.sha256(pb).hexdigest()} packed={pb.hex()} sum={sum(cur_naive)}")
     (base / "kat_multi.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("PASS", N, ELL, K, Q, "KAT T=1,2,10,100 verified; wrote kat_multi.txt")

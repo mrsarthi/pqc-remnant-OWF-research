@@ -15,10 +15,10 @@ We have made progress on the first job, but we have not completed it. And even a
 
 The central unresolved mathematical question is still:
 
-\[
+$$
 \boxed{\text{Can a quantum attacker compute }F_A^T(x)\text{ in }o(T)
 \text{ online depth, with polynomial resources?}}
-\]
+$$
 
 We have not found such an attack, but we also have not proved that one cannot exist. That distinction must remain explicit.
 
@@ -26,10 +26,10 @@ We have not found such an attack, but we also have not proved that one cannot ex
 
 The current L1 candidate is:
 
-\[
+$$
 F_A(x)=-A\,G^{-1}(x)\pmod{2^\ell},
 \qquad q=2^\ell,\quad k=n\ell.
-\]
+$$
 
 The work has established some useful facts, but not quantum security:
 
@@ -53,7 +53,7 @@ Complete quantum-secure TLP | **NOT ESTABLISHED**
 
 Complete digital-signature scheme | **NOT YET DESIGNED or established**
 
-The next quantum attack is not simply “try another adder.” We need to analyze the *complete reversible computation*, including the history and workspace required because \(F_A\) is not assumed to be injective. The earlier arithmetic work did not establish a sublinear-depth attack or a lower bound.
+The next quantum attack is not simply “try another adder.” We need to analyze the *complete reversible computation*, including the history and workspace required because $F_A$ is not assumed to be injective. The earlier arithmetic work did not establish a sublinear-depth attack or a lower bound.
 
 CONTEXT(1).md
 
@@ -69,13 +69,13 @@ These are the remaining steps for the current L1 candidate, in order.
 
 We need one unambiguous specification containing:
 
-- The domains and dimensions of \(A\) and \(x\).
-- How \(A\) is sampled and how it is represented.
-- The exact binary decomposition \(G^{-1}\).
-- The modulus \(q=2^\ell\).
-- The iteration count \(T\).
+- The domains and dimensions of $A$ and $x$.
+- How $A$ is sampled and how it is represented.
+- The exact binary decomposition $G^{-1}$.
+- The modulus $q=2^\ell$.
+- The iteration count $T$.
 - The exact input and output of the sequential function.
-- The permitted parameter ranges, excluding degenerate cases such as \(\ell=1\).
+- The permitted parameter ranges, excluding degenerate cases such as $\ell=1$.
 - The security parameter and input distribution.
 
 We have already resolved the orientation relationship algebraically. We must preserve that result, but it does not establish sequentiality.
@@ -98,11 +98,11 @@ The model must explicitly allow:
 
 Our preferred direction is the instance-carried matrix construction:
 
-\[
+$$
 g(A,x)=(A,F_A(x)),
-\]
+$$
 
-with a fresh random \(A\) per puzzle and \(A\) preserved through the iteration.
+with a fresh random $A$ per puzzle and $A$ preserved through the iteration.
 
 We still need to audit this against the actual reusable TLP construction. It is a way to address fixed-matrix preprocessing, not an established security result.
 
@@ -116,12 +116,12 @@ This is our next major mathematical task.
 
 The target is:
 
-\[
+$$
 O_{F_A^T}:
 |x\rangle|z\rangle
 \longmapsto
 |x\rangle|z\oplus F_A^T(x)\rangle.
-\]
+$$
 
 We must construct and account for the complete circuit, including:
 
@@ -135,9 +135,9 @@ We must construct and account for the complete circuit, including:
 
 The non-injectivity issue matters: we cannot simply assume that
 
-\[
+$$
 |x\rangle\longmapsto |F_A(x)\rangle
-\]
+$$
 
 is a valid reversible quantum operation. The computation must preserve the input or retain enough history.
 
@@ -156,13 +156,13 @@ The investigation should cover:
 5. Block composition and intermediate transformations.
 6. Quantum time-space trade-offs.
 7. Multi-instance and shared-parameter attacks.
-8. Any technique that could produce a sublinear-in-\(T\) online computation.
+8. Any technique that could produce a sublinear-in-$T$ online computation.
 
 The decisive attack target remains:
 
-\[
+$$
 D_{\mathrm{online}}(T)=o(T)
-\]
+$$
 
 with polynomial circuit size, preprocessing, storage and a meaningful success probability.
 
@@ -200,7 +200,7 @@ Option B could support a conditional security claim, but it would remain an assu
 
 Only after the previous steps should we finalize:
 
-- \(n,\ell,q,T\).
+- $n,\ell,q,T$.
 - Matrix distributions.
 - Per-puzzle randomness.
 - Classical preprocessing costs.
@@ -258,14 +258,14 @@ This is a separate and essential proof.
 
 Our intended architecture is:
 
-\[
+$$
 \text{Stage}_1
 \rightarrow
 \text{Stage}_2
 \rightarrow
 \text{Stage}_3
 \rightarrow \cdots
-\]
+$$
 
 Each stage reveals the information needed to access the next stage.
 
@@ -322,7 +322,7 @@ A time-lock puzzle delays access to information. A digital signature proves that
 
 Those are different cryptographic functions.
 
-Even proving that \(F_A^T(x)\) is quantum-sequential would not automatically give us:
+Even proving that $F_A^T(x)$ is quantum-sequential would not automatically give us:
 
 - A private signing key.
 - A public verification key.
@@ -336,15 +336,15 @@ This is a substantial design stage that remains ahead of us.
 
 We need to design three algorithms:
 
-\[
+$$
 \operatorname{KeyGen}(1^\lambda)\rightarrow(pk,sk)
-\]
-\[
+$$
+$$
 \operatorname{Sign}(sk,m)\rightarrow\sigma
-\]
-\[
+$$
+$$
 \operatorname{Verify}(pk,m,\sigma)\rightarrow\{0,1\}.
-\]
+$$
 
 We must determine precisely:
 
@@ -380,11 +380,11 @@ This is the central signature-theory requirement.
 
 We need a reduction of the form:
 
-\[
+$$
 \text{Successful quantum forger}
 \Longrightarrow
 \text{Successful solver of the underlying hard problem}.
-\]
+$$
 
 The underlying problem could involve our lattice construction, an appropriate SIS-style relation, or another well-defined problem. We must not assume that the sequentiality assumption alone provides this result.
 
@@ -5102,22 +5102,22 @@ exact-binary iteration can legitimately occupy.
 
 The current mathematical candidate is
 
-\[
+$$
 F_A(x)=-A\,G^{-1}(x)\pmod q,
 \qquad q=2^\ell,\quad k=n\ell,
-\]
+$$
 
 with
 
-\[
+$$
 x\in\mathbb Z_q^n,\qquad A\in\mathbb Z_q^{n\times k}.
-\]
+$$
 
 The attack target is endpoint computation only:
 
-\[
+$$
 y=F_A^T(x).
-\]
+$$
 
 The attacker does **not** need to recover the intermediate execution trace. This is deliberately the weaker endpoint-only security requirement.
 
@@ -5125,18 +5125,18 @@ Two attacker models are frozen.
 
 #### Model A — fixed-A preprocessing
 
-1. The attacker receives \(A\) before the challenge input \(x\).
-2. Arbitrary classical and quantum preprocessing depending on \(A\) is allowed.
+1. The attacker receives $A$ before the challenge input $x$.
+2. Arbitrary classical and quantum preprocessing depending on $A$ is allowed.
 3. The attacker may retain classical data and quantum advice/state.
-4. After preprocessing, a fresh challenge \(x\) is supplied.
-5. The attacker must compute \(F_A^T(x)\).
-6. The same preprocessing may be reused across multiple challenge inputs for the same \(A\).
+4. After preprocessing, a fresh challenge $x$ is supplied.
+5. The attacker must compute $F_A^T(x)$.
+6. The same preprocessing may be reused across multiple challenge inputs for the same $A$.
 
 Question:
 
-\[
+$$
 \text{Can matrix-dependent preprocessing substantially reduce the online sequential depth?}
-\]
+$$
 
 This is a stress-test model.
 
@@ -5146,27 +5146,27 @@ This is the primary intended model.
 
 1. The attacker knows the complete construction and public parameters.
 2. Arbitrary preprocessing independent of the fresh challenge is allowed.
-3. A fresh random pair \((A,x)\) is then supplied.
-4. Computation depending on the actual \(A\) or \(x\) begins counting as online work.
-5. The attacker must compute \(F_A^T(x)\).
-6. The matrix \(A\) remains unchanged through all \(T\) iterations.
+3. A fresh random pair $(A,x)$ is then supplied.
+4. Computation depending on the actual $A$ or $x$ begins counting as online work.
+5. The attacker must compute $F_A^T(x)$.
+6. The matrix $A$ remains unchanged through all $T$ iterations.
 7. Fresh matrices are intended for separate puzzles/instances and should not be reused across them.
 
 Equivalent instance-carried formulation:
 
-\[
+$$
 g(A,x)=(A,F_A(x)),
-\]
+$$
 
 so that
 
-\[
+$$
 g^T(A,x)=(A,F_A^T(x)).
-\]
+$$
 
 Important distinction:
 
-The mathematical endpoint game gives the attacker \((A,x)\) as challenge input. The eventual TLP/SRE wrapper may hide these values, but that hiding cannot itself be treated as proof that the endpoint assumption holds. The relationship between the endpoint game and the actual TLP must be proved separately.
+The mathematical endpoint game gives the attacker $(A,x)$ as challenge input. The eventual TLP/SRE wrapper may hide these values, but that hiding cannot itself be treated as proof that the endpoint assumption holds. The relationship between the endpoint game and the actual TLP must be proved separately.
 
 ### 35.2 Attacker capabilities
 
@@ -5203,24 +5203,24 @@ The analysis must explicitly account for:
 
 Ordinary sequential evaluation has approximately
 
-\[
+$$
 D_{\mathrm{ordinary}}=T D_F
-\]
+$$
 
-depth, where \(D_F\) is the depth of one reversible evaluation of \(F_A\).
+depth, where $D_F$ is the depth of one reversible evaluation of $F_A$.
 
 The central attack target is an algorithm with polynomial total resources and meaningful/non-negligible success probability whose online sequential depth satisfies
 
-\[
+$$
 D_{\mathrm{online}}(T)=o(T)
-\]
+$$
 
 in the number of iterations.
 
 The analysis must distinguish:
 
-1. Faster evaluation of one \(F_A\) iteration.
-2. Genuine reduction in the number of sequential dependencies across the \(T\) iterations.
+1. Faster evaluation of one $F_A$ iteration.
+2. Genuine reduction in the number of sequential dependencies across the $T$ iterations.
 
 Only the second is a fast-forwarding attack against the sequentiality assumption.
 
@@ -5228,75 +5228,75 @@ Guessing attacks must also be considered. If the endpoint distribution becomes s
 
 ---
 
-## 35.4 Complete history-preserving reversible computation of \(F_A^T\)
+## 35.4 Complete history-preserving reversible computation of $F_A^T$
 
 A fixed-width reversible map
 
-\[
+$$
 |x\rangle\mapsto|F_A(x)\rangle
-\]
+$$
 
-cannot in general be used because \(F_A\) may be non-injective.
+cannot in general be used because $F_A$ may be non-injective.
 
 Therefore a valid quantum implementation must preserve the input and/or sufficient history.
 
 The target endpoint oracle is
 
-\[
+$$
 O_{F_A^T}:
 |x\rangle|z\rangle
 \longrightarrow
 |x\rangle|z\oplus F_A^T(x)\rangle.
-\]
+$$
 
 ### 35.4.1 One iteration
 
 Let
 
-\[
+$$
 b=G^{-1}(x)\in\{0,1\}^k.
-\]
+$$
 
-For output coordinate \(r\),
+For output coordinate $r$,
 
-\[
+$$
 F_A(x)_r
 =
 \sum_{j=0}^{k-1}c_{rj}b_j\pmod q,
 \qquad
 c_{rj}=-A_{rj}\pmod q.
-\]
+$$
 
 A reversible computation can construct the terms
 
-\[
+$$
 W_{rj}=b_jc_{rj}
-\]
+$$
 
-in \(nk\) \(\ell\)-bit work registers, followed by balanced modular-addition trees.
+in $nk$ $\ell$-bit work registers, followed by balanced modular-addition trees.
 
 There are
 
-\[
+$$
 nk\ell=k^2
-\]
+$$
 
 term-work bits.
 
 A reversible modular addition can be represented as
 
-\[
+$$
 \operatorname{ADD}(a,b):
 (a,b)\mapsto(a,a+b\bmod q),
-\]
+$$
 
 with inverse subtraction.
 
 After the balanced addition tree, one root register per output coordinate contains
 
-\[
+$$
 F_A(x).
-\]
+$$
 
 The arithmetic workspace can then be uncomputed.
 
@@ -5304,26 +5304,26 @@ The arithmetic workspace can then be uncomputed.
 
 The resulting clean reversible oracle has the form
 
-\[
+$$
 U_{F_A}:
 |x\rangle|z\rangle|0^w\rangle
 \longrightarrow
 |x\rangle|z\oplus F_A(x)\rangle|0^w\rangle.
-\]
+$$
 
 Conceptually,
 
-\[
+$$
 U_{F_A}
 =
 E_A^\dagger\,
 \operatorname{CNOT}_{\mathrm{output}}\,
 E_A,
-\]
+$$
 
-where \(E_A\) computes the arithmetic workspace and the output is copied into \(z\) before the workspace is uncomputed.
+where $E_A$ computes the arithmetic workspace and the output is copied into $z$ before the workspace is uncomputed.
 
-This is valid even when \(F_A\) is non-injective because \(x\) is preserved.
+This is valid even when $F_A$ is non-injective because $x$ is preserved.
 
 ---
 
@@ -5331,63 +5331,63 @@ This is valid even when \(F_A\) is non-injective because \(x\) is preserved.
 
 Allocate state registers
 
-\[
+$$
 X_0,X_1,\ldots,X_T
-\]
+$$
 
-with each \(X_i\) containing \(k\) bits.
+with each $X_i$ containing $k$ bits.
 
 Initially,
 
-\[
+$$
 X_0=x,\qquad X_1=\cdots=X_T=0.
-\]
+$$
 
 Compute sequentially:
 
-\[
+$$
 U_{F_A}(X_0,X_1),
-\]
+$$
 
-\[
+$$
 U_{F_A}(X_1,X_2),
-\]
+$$
 
 and so on until
 
-\[
+$$
 U_{F_A}(X_{T-1},X_T).
-\]
+$$
 
 The registers then contain
 
-\[
+$$
 X_i=F_A^i(x),
-\]
+$$
 
 so in particular
 
-\[
+$$
 X_T=F_A^T(x).
-\]
+$$
 
 Copy the endpoint into the external output register:
 
-\[
+$$
 Z\leftarrow Z\oplus X_T.
-\]
+$$
 
 Then uncompute the history by applying the same reversible iteration oracles in reverse order.
 
 The final transformation is
 
-\[
+$$
 \boxed{
 |x\rangle|z\rangle|0^{Tk+w}\rangle
 \longrightarrow
 |x\rangle|z\oplus F_A^T(x)\rangle|0^{Tk+w}\rangle
 }
-\]
+$$
 
 and therefore gives a valid clean reversible implementation of the complete endpoint function.
 
@@ -5399,55 +5399,55 @@ This construction also works on arbitrary quantum superpositions.
 
 Let a reversible modular adder use
 
-- \(S_{\rm add}(\ell)\) gates,
-- \(D_{\rm add}(\ell)\) depth,
-- \(a_{\rm add}(\ell)\) temporary qubits.
+- $S_{\rm add}(\ell)$ gates,
+- $D_{\rm add}(\ell)$ depth,
+- $a_{\rm add}(\ell)$ temporary qubits.
 
 For one arithmetic computation:
 
-- Term registers: \(k^2\) bits.
-- Number of modular additions: \(n(k-1)\).
-- Balanced tree depth: \(O(\log k)\).
+- Term registers: $k^2$ bits.
+- Number of modular additions: $n(k-1)$.
+- Balanced tree depth: $O(\log k)$.
 
 A generic one-iteration depth estimate is therefore
 
-\[
+$$
 O\!\left(\log k\,(1+D_{\rm add}(\ell))\right).
-\]
+$$
 
 With a conventional ripple-carry implementation,
 
-\[
+$$
 D_{\rm total}=O(T\ell\log k).
-\]
+$$
 
 With the previously investigated faster carry-cascade implementation, the candidate estimate is
 
-\[
+$$
 D_{\rm total}=O(T\log k\log\ell),
-\]
+$$
 
 subject to exact gate-level applicability verification.
 
 The history construction requires
 
-\[
+$$
 O(Tk)
-\]
+$$
 
-bits for the \(T\) state registers plus the arithmetic workspace, giving peak workspace approximately
+bits for the $T$ state registers plus the arithmetic workspace, giving peak workspace approximately
 
-\[
+$$
 \boxed{Q_{\rm total}=O(Tk+k^2)}
-\]
+$$
 
 when the matrix is treated as an input/read-only object.
 
 The matrix itself contains
 
-\[
+$$
 k^2
-\]
+$$
 
 bits and must be counted in the eventual protocol/resource analysis.
 
@@ -5457,34 +5457,34 @@ bits and must be counted in the eventual protocol/resource analysis.
 
 ### PROVEN
 
-1. \(F_A\) can be computed reversibly while preserving its input.
-2. A complete \(T\)-iteration endpoint oracle can be constructed while preserving sufficient history.
+1. $F_A$ can be computed reversibly while preserving its input.
+2. A complete $T$-iteration endpoint oracle can be constructed while preserving sufficient history.
 3. The history can be uncomputed after copying the final endpoint.
 4. The resulting clean oracle implements
 
-   \[
+   $$
    |x\rangle|z\rangle
    \mapsto
    |x\rangle|z\oplus F_A^T(x)\rangle.
-   \]
+   $$
 
-5. The explicit construction has depth linear in \(T\).
+5. The explicit construction has depth linear in $T$.
 
 ### NOT PROVEN
 
 The following do **not** follow from the construction:
 
-\[
+$$
 \boxed{
 \text{Every possible quantum circuit for }F_A^T
 \text{ requires }\Omega(T)\text{ depth.}
 }
-\]
+$$
 
 In particular, we have **not** proved that:
 
 - Quantum preprocessing cannot compress the computation.
-- Another representation cannot compute \(F_A^T(x)\) in \(o(T)\) depth.
+- Another representation cannot compute $F_A^T(x)$ in $o(T)$ depth.
 - A sublinear-depth quantum algorithm cannot exist.
 - The exact-binary candidate is quantum-secure.
 
@@ -5494,16 +5494,16 @@ The linear-depth result applies only to the explicit history-preserving circuit 
 
 ## 35.8 Important correction to the fresh-A attacker model
 
-For Model B, the attacker must be allowed to inspect the actual sampled matrix \(A\) after receiving the challenge and construct an \(A\)-dependent computation.
+For Model B, the attacker must be allowed to inspect the actual sampled matrix $A$ after receiving the challenge and construct an $A$-dependent computation.
 
 We must not artificially forbid this.
 
 Correct rule:
 
-- **Model A:** matrix-dependent preprocessing occurs before \(x\) is supplied.
-- **Model B:** \(A\) and \(x\) arrive together; all computation dependent on the actual \(A\) or \(x\) counts as online work.
-- The attacker may exploit the actual values of \(A\).
-- The algorithm must remain uniform; we do not restrict the attacker to a preselected circuit independent of \(A\).
+- **Model A:** matrix-dependent preprocessing occurs before $x$ is supplied.
+- **Model B:** $A$ and $x$ arrive together; all computation dependent on the actual $A$ or $x$ counts as online work.
+- The attacker may exploit the actual values of $A$.
+- The algorithm must remain uniform; we do not restrict the attacker to a preselected circuit independent of $A$.
 
 This prevents accidentally weakening the adversary.
 
@@ -5513,11 +5513,11 @@ This prevents accidentally weakening the adversary.
 
 The complete reversible construction is now frozen as the baseline implementation.
 
-The next task is a **dependency-graph / cascade audit of the complete \(T\)-iteration computation**.
+The next task is a **dependency-graph / cascade audit of the complete $T$-iteration computation**.
 
 The central structure is
 
-\[
+$$
 X_0
 \rightarrow
 F_A
@@ -5529,38 +5529,38 @@ F_A
 X_2
 \rightarrow\cdots\rightarrow
 X_T.
-\]
+$$
 
 We must determine whether this block cascade can be reorganized using polynomial resources through:
 
 1. Quantum cascade/preprocessing techniques.
 2. Reversible pebbling and history compression.
 3. Block composition.
-4. Alternative representations of \(F_A^T\).
+4. Alternative representations of $F_A^T$.
 5. Higher-dimensional predecessor/cascade structures.
-6. Quantum preprocessing specific to fixed \(A\).
+6. Quantum preprocessing specific to fixed $A$.
 7. Any other method yielding
 
-\[
+$$
 D_{\mathrm{online}}(T)=o(T).
-\]
+$$
 
 Previously investigated isolated arithmetic attacks should **not** be repeated unless the complete dependency graph reveals a new applicability route.
 
 ### Current central unresolved question
 
-\[
+$$
 \boxed{
 \text{Can the complete history-preserving computation of }F_A^T(x)
 \text{ be parallelized with polynomial resources to }o(T)\text{ depth?}
 }
-\]
+$$
 
 Current status:
 
-\[
+$$
 \boxed{\text{UNRESOLVED}}
-\]
+$$
 
 No successful sublinear-depth quantum attack has been demonstrated so far, but no matching lower bound has been proved.
 
@@ -5857,40 +5857,40 @@ The full derivation, code, CSVs, and experimental methodology are in `step4_mod4
 
 For a fixed matrix
 
-\[
+$$
 A=A_0+2A_1\pmod4,
 \qquad A_0,A_1\in\mathbb F_2^{n\times k},
-\]
+$$
 
 preimage search first solves
 
-\[
+$$
 A_0b=y_0\pmod2.
-\]
+$$
 
 When A0 has full row rank and k=2n, choose a public particular solution b0 and a basis V for ker(A0). Every mod-2 candidate is
 
-\[
+$$
 b=b_0+Vz\pmod2,
 \qquad z\in\mathbb F_2^n.
-\]
+$$
 
 The remaining mod-4 constraints become a planted system of n quadratic Boolean equations:
 
-\[
+$$
 f_1(z)=\cdots=f_n(z)=0.
-\]
+$$
 
 ### 31.2 Basis-invariant directional rank
 
 Let Pi be the alternating polar matrix of the quadratic part of equation fi. For nonzero v in F2^n, define
 
-\[
+$$
 r(v)=\operatorname{rank}_{\mathbb F_2}
 \begin{bmatrix}
 P_1v&P_2v&\cdots&P_nv
 \end{bmatrix}.
-\]
+$$
 
 This rank is invariant under invertible changes of equation basis.
 
@@ -5900,64 +5900,64 @@ If r(v)=r, an equation-basis change makes n-r independent combinations invariant
 
 The quadratic structure satisfies
 
-\[
+$$
 P_c=V^T\operatorname{Diag}(A_0^Tc)V
-\]
+$$
 
 for equation combination c.
 
 Put
 
-\[
+$$
 s=Vv\in\ker A_0,
 \qquad S=\operatorname{supp}(s).
-\]
+$$
 
 The image of the map c -> P_c v is exactly
 
-\[
+$$
 \operatorname{col}(A_{0,S})
 \cap
 \operatorname{col}(A_{0,\bar S})
-\]
-\]
+$$
+$$
 
 Therefore:
 
-\[
+$$
 \boxed{
 r(v)=
 \operatorname{rank}(A_{0,S})
 +
 \operatorname{rank}(A_{0,\bar S})-n.
 }
-\]
+$$
 
 Since A0s=0, the columns in A0,S sum to zero. Thus
 
-\[
+$$
 r(v)\leq
 \min(\operatorname{wt}(s)-1,\ k-\operatorname{wt}(s)).
-\]
+$$
 
 Define
 
-\[
+$$
 d_0=\min_{0\ne s\in\ker A_0}\operatorname{wt}(s),
-\]
+$$
 
-\[
+$$
 d_1=\min_{s\in\ker A_0}
 \operatorname{wt}(\mathbf1+s).
-\]
+$$
 
 Then
 
-\[
+$$
 \boxed{
 \min_{v\ne0}r(v)\leq\min(d_0-1,d_1).
 }
-\]
+$$
 
 **Do not promote this upper bound to equality.** Equality held in all sampled finite matrices, but it is not proved for arbitrary full-rank A0. The exact theorem is the matroid-cut rank identity.
 
@@ -6316,52 +6316,52 @@ Evidence labels:
 
 ## 40.1 Exact reduction of both low-weight direction problems
 
-Let \(A_0=A\bmod2\in\mathbb F_2^{n\times k}\), \(k>n\),
-\[
+Let $A_0=A\bmod2\in\mathbb F_2^{n\times k}$, $k>n$,
+$$
 C=\ker A_0,\qquad d_0=\min_{0\ne s\in C}\operatorname{wt}(s),
 \qquad d_1=\min_{s\in C}\operatorname{wt}(\mathbf1+s).
-\]
-For each coordinate \(j\), let \(a_j\) be column \(j\) of \(A_0\), and let \(H_j\) be \(A_0\) with column \(j\) deleted. Define
-\[
+$$
+For each coordinate $j$, let $a_j$ be column $j$ of $A_0$, and let $H_j$ be $A_0$ with column $j$ deleted. Define
+$$
 \mu(H,t)=\min\{\operatorname{wt}(z):Hz=t\},
-\]
-with \(+\infty\) if unsolvable. Then the exact identities are
-\[
+$$
+with $+\infty$ if unsolvable. Then the exact identities are
+$$
 \boxed{d_0=1+\min_j\mu(H_j,a_j)},\qquad
 \boxed{d_1=\min_j\mu(H_j,A_0\mathbf1)}.
-\]
+$$
 The proofs are algebraic and included in `proof_d0_d1_shortening.md`.
 
-For iid-uniform \(A_0\), each fixed \(H_j\) is independent of its deleted column \(a_j\). Thus \((H_j,a_j)\) is exactly a random parity-check matrix and independent uniform syndrome. Since
-\[
+For iid-uniform $A_0$, each fixed $H_j$ is independent of its deleted column $a_j$. Thus $(H_j,a_j)$ is exactly a random parity-check matrix and independent uniform syndrome. Since
+$$
 A_0\mathbf1=H_j\mathbf1+a_j,
-\]
-conditioned on \(H_j\), the \(d_1\) syndrome is also uniform and independent. This resolves the earlier concern that the \(d_1\) target might be structurally unsuitable for a random-syndrome-decoding estimate.
+$$
+conditioned on $H_j$, the $d_1$ syndrome is also uniform and independent. This resolves the earlier concern that the $d_1$ target might be structurally unsuitable for a random-syndrome-decoding estimate.
 
-**Important:** the \(k\) punctured instances are correlated with one another. The exact result concerns each fixed-coordinate marginal distribution. It does not rule out a joint algorithm exploiting all puncturings at once. Conditioning the original ensemble on full row rank changes the iid distribution by at most the negligible rank-failure probability \(<2^{n-k}\); the corresponding punctured-matrix rank-failure probability is \(<2^{n-k+1}\).
+**Important:** the $k$ punctured instances are correlated with one another. The exact result concerns each fixed-coordinate marginal distribution. It does not rule out a joint algorithm exploiting all puncturings at once. Conditioning the original ensemble on full row rank changes the iid distribution by at most the negligible rank-failure probability $<2^{n-k}$; the corresponding punctured-matrix rank-failure probability is $<2^{n-k+1}$.
 
 ## 40.2 Exhaustive validation
 
 The implementation enumerates every full-row-rank binary matrix for:
-- \(n=1,k=3\): 7 matrices;
-- \(n=2,k=4\): 210 matrices.
+- $n=1,k=3$: 7 matrices;
+- $n=2,k=4$: 210 matrices.
 
 Both shortening identities pass all 217 checks with zero mismatches. The algebraic proof is the basis of the theorem; the exhaustive test checks the implementation.
 
 ## 40.3 Quantum ISD algorithms optimized at the actual code rates
 
-For \(k=n\ell\), the shortened syndrome-decoding instance has length \(N=k-1\), redundancy \(n\), and asymptotic rate
-\[
+For $k=n\ell$, the shortened syndrome-decoding instance has length $N=k-1$, redundancy $n$, and asymptotic rate
+$$
 R=1-\frac1\ell.
-\]
+$$
 The optimizer compares:
 1. Grover–Prange;
 2. Kachigar–Tillich quantum MMTQW, using their rate-specific constrained expression (not the global worst-rate exponent as if it applied to every rate);
 3. Li–Wang–Pan quantum subset-sum plus quantum nearest-neighbor formulas.
 
-The Li–Wang–Pan values at \(R\in\{0.5,2/3,3/4,5/6,7/8\}\) are formula-driven optimizations performed in this project. Their paper gives a numerical example at \(R=0.454\); our implementation reproduces its published time and memory exponents to rounding precision. The results at our rates are not tabulated values copied from the paper.
+The Li–Wang–Pan values at $R\in\{0.5,2/3,3/4,5/6,7/8\}$ are formula-driven optimizations performed in this project. Their paper gives a numerical example at $R=0.454$; our implementation reproduces its published time and memory exponents to rounding precision. The results at our rates are not tabulated values copied from the paper.
 
-| \(\ell\) | \(R\) | GV weight | Grover–Prange time exponent | KT MMTQW time exponent | LWP derived time exponent | LWP memory exponent |
+| $\ell$ | $R$ | GV weight | Grover–Prange time exponent | KT MMTQW time exponent | LWP derived time exponent | LWP memory exponent |
 |---:|---:|---:|---:|---:|---:|---:|
 | 2 | 0.5000 | 0.110028 | 0.059933 | 0.058272 | 0.056529 | 0.032193 |
 | 3 | 0.6667 | 0.061490 | 0.051706 | 0.050179 | 0.047987 | 0.029908 |
@@ -6369,13 +6369,13 @@ The Li–Wang–Pan values at \(R\in\{0.5,2/3,3/4,5/6,7/8\}\) are formula-driven
 | 6 | 0.8333 | 0.024623 | 0.032987 | 0.031780 | 0.029995 | 0.020460 |
 | 8 | 0.8750 | 0.017129 | 0.026475 | 0.025404 | 0.023914 | 0.016627 |
 
-Exponents are asymptotic log-time/log-memory rates per shortened code length \(N\). The LWP formula optimizer found lower time exponents than the two other included algorithm families at all five rates. This is a comparison among these included algorithms only—not proof that LWP is globally optimal or that no better quantum ISD attack exists.
+Exponents are asymptotic log-time/log-memory rates per shortened code length $N$. The LWP formula optimizer found lower time exponents than the two other included algorithm families at all five rates. This is a comparison among these included algorithms only—not proof that LWP is globally optimal or that no better quantum ISD attack exists.
 
 ## 40.4 Illustrative direction-discovery size screen
 
-Using the LWP derived time exponent, finite shortened rate \(R'=(k-1-n)/(k-1)\), and rounding \(k\) to a multiple of \(\ell\), the illustrative 128-bit direction-discovery screen is:
+Using the LWP derived time exponent, finite shortened rate $R'=(k-1-n)/(k-1)$, and rounding $k$ to a multiple of $\ell$, the illustrative 128-bit direction-discovery screen is:
 
-| \(\ell\) | \(n\) | \(k\) | \(N=k-1\) | Explicit full \(A\) storage |
+| $\ell$ | $n$ | $k$ | $N=k-1$ | Explicit full $A$ storage |
 |---:|---:|---:|---:|---:|
 | 2 | 1,133 | 2,266 | 2,265 | 641,845 bytes |
 | 3 | 890 | 2,670 | 2,669 | 891,113 bytes |
@@ -6383,25 +6383,25 @@ Using the LWP derived time exponent, finite shortened rate \(R'=(k-1-n)/(k-1)\),
 | 6 | 712 | 4,272 | 4,271 | 2,281,248 bytes |
 | 8 | 670 | 5,360 | 5,359 | 3,591,200 bytes |
 
-Full explicit \(A\) storage is \(k^2/8\) bytes. The package also contains 192-bit and 256-bit screens.
+Full explicit $A$ storage is $k^2/8$ bytes. The package also contains 192-bit and 256-bit screens.
 
-These values target only the low-weight direction-discovery decoding subproblem under the selected algorithm/formula. They are not security parameters for the complete \(F_A^T\) endpoint function, are not lower bounds, and do not imply that an attacker who finds a direction can invert \(F_A\) or fast-forward it.
+These values target only the low-weight direction-discovery decoding subproblem under the selected algorithm/formula. They are not security parameters for the complete $F_A^T$ endpoint function, are not lower bounds, and do not imply that an attacker who finds a direction can invert $F_A$ or fast-forward it.
 
 ## 40.5 Status and limitations
 
-- **PROVEN:** exact \(d_0,d_1\) puncturing identities.
-- **PROVEN:** for iid-uniform \(A_0\), each fixed-coordinate punctured instance has the random-syndrome distribution, including the \(d_1\) instance.
+- **PROVEN:** exact $d_0,d_1$ puncturing identities.
+- **PROVEN:** for iid-uniform $A_0$, each fixed-coordinate punctured instance has the random-syndrome distribution, including the $d_1$ instance.
 - **EXPERIMENTALLY CHECKED:** 217 exhaustive small full-rank matrices, zero identity mismatches.
 - **DERIVED / NUMERICALLY OPTIMIZED:** formula-based rate-specific exponents for three included quantum ISD families; LWP formula checked against its published numerical point.
-- **UNRESOLVED:** joint exploitation of the correlated \(k\) puncturings; quantum lifting of 2026 progressive-sieving ISD; full multi-challenge fixed-\(A\) / DOOM analysis; circuit-level logical-qubit and depth accounting; end-to-end cost after directional-rank/MQ elimination.
+- **UNRESOLVED:** joint exploitation of the correlated $k$ puncturings; quantum lifting of 2026 progressive-sieving ISD; full multi-challenge fixed-$A$ / DOOM analysis; circuit-level logical-qubit and depth accounting; end-to-end cost after directional-rank/MQ elimination.
 
 Step 6 remains **IN PROGRESS**. Do not freeze parameters and do not move to Step 7.
 
 ## 40.6 Next work
 
-1. Analyze the correlation and potential joint decoding speedup across the \(k\) punctured instances.
+1. Analyze the correlation and potential joint decoding speedup across the $k$ punctured instances.
 2. Audit the 2026 progressive-sieving ISD framework and determine what is known, or plausibly possible, for a quantum adaptation.
-3. Analyze multi-challenge / decoding-one-out-of-many attacks for fixed public \(A\).
+3. Analyze multi-challenge / decoding-one-out-of-many attacks for fixed public $A$.
 4. Combine direction-discovery cost with the subsequent directional-rank/MQ solver to obtain an end-to-end inversion estimate.
 5. Translate abstract attack exponents into circuit-level time, logical qubits, and memory where source formulas support it.
 
@@ -6463,3 +6463,308 @@ An earlier run accidentally used `+A G^{-1}`. It is invalidated and must not be 
 ### 45.6 Step 6 status
 
 Step 6 remains **IN PROGRESS**. No parameters are frozen. Next: staged higher-bit inversion for ell>=3, larger structured semi-regularity tests, general batch MQ solving for target-linear variants, and a joint attack-cost screen that keeps one-step inversion separate from forward endpoint computation.
+
+## 46. Step 6 — Staged Inversion Test
+
+The one-step inversion problem was tested as a staged system after solving the low output bit.
+
+For full-rank `A0`, the first low-bit equation `A0 b = y0` leaves
+
+`d = k-n = n(ell-1)`
+
+binary residual variables. The first higher output bit is an `n`-equation Boolean quadratic system in these `d` variables; later output bits have degree at most `min(d,2^r)`.
+
+### Results
+
+1. **Candidate-space pruning**
+Exhaustive small-state experiments show that each additional output bit prunes approximately `n` bits of candidate entropy. No early layer collapsed the candidate space substantially more than the random-like expectation.
+
+2. **First-layer structure**
+The first quadratic layer is not a generic independent random MQ distribution. Its quadratic polars are generated from the common public `A0`, and the equations are correlated.
+
+3. **Common radical**
+The quadratic polar matrices exhibit a noticeably larger common radical at small `n` than independent random quadratic controls. The average radical dimension decreases rapidly as `n` grows in the tested ranges. Most of the radical coordinates are constrained by the linear terms, so the apparent low-rank structure has not produced a scalable free-variable attack.
+
+4. **Square restriction**
+Fixing `d-n` variables and leaving an `n x n` quadratic system produced root counts close to random planted-MQ controls in the tested small cases. No strong finite-size collapse was observed.
+
+5. **Conditional staged quantum attack**
+Direct Grover over the residual space costs `2^{n(ell-1)/2}`. A speculative staged strategy using a square-MQ solver with exponent `0.462n` plus coherent amplitude amplification over the remaining stages would cost about
+
+`2^{0.462n + (ell-2)n/2}`
+
+if its strong extra assumptions held. This is only `0.038n` exponent improvement over direct Grover. The coherent state-preparation step is not presently available as a proved reusable algorithm for our system.
+
+6. **Briaud et al. 2026 quantum advantage**
+Their polynomial-time quantum solver applies to specific underdetermined polynomial distributions satisfying shift-invariance, 2-wise independence, and independent polynomial sampling. We have not established these hypotheses for our correlated first-layer system. Therefore the result is **not currently an applicable attack**.
+
+### Status
+
+**NO CONCRETE STAGED-INVERSION BREAK FOUND.**
+
+- candidate pruning: EXPERIMENTALLY SUPPORTED
+- first-layer degree bound: PROVEN
+- common-radical behavior: EXPERIMENTALLY SUPPORTED
+- scalable low-rank exploit: UNRESOLVED
+- coherent staged solver: SPECULATIVE
+- direct quantum polynomial-time underdetermined-MQ attack: UNRESOLVED
+
+### Next Step 6 task
+
+Formally derive the coefficient distribution of the first-stage quadratic system from `(A0,A1,b0,V)`, and test/attempt to prove or disprove the structural hypotheses needed by underdetermined-MQ quantum algorithms (especially shift invariance and 2-wise independence), followed by a dedicated search for a joint solver exploiting the shared `A0` correlation.
+
+Do not freeze parameters yet.
+
+## 47. First Quadratic Layer: Exact Distribution and Applicability of Modern Quantum MQ Algorithms
+
+We tested the modern quantum underdetermined-polynomial avenue against the first higher-bit inversion layer.
+
+### Exact distribution result
+
+For `A=A0+2A1 mod 4`, `rank(A0)=n`, nonzero low-bit target `y0`, and
+
+\[
+A_0b_0=y_0,\qquad b=b_0+Vz,\qquad V:\mathbb F_2^d	o\ker A_0,\ d=k-n,
+\]
+
+the first higher-bit equation for each row has the form
+
+\[
+p_i(z)=q_i(z)+\ell_i(z)+c_i,
+\]
+
+where `q_i` is fixed by `A0,V,b0` and the random part comes from the uniformly random row of `A1`.
+
+Because `y0 != 0`, `b0` is outside `ker(A0)`, so `[V b0]` has rank `d+1`. Thus
+
+\[
+a_{1,i}\mapsto(a_{1,i}V,\ a_{1,i}b_0)
+\]
+
+is surjective, giving a uniform affine component.
+
+Therefore, conditional on `A0,y0 != 0`:
+
+- each row-polynomial distribution is exactly shift-invariant;
+- each row-polynomial distribution is exactly 2-wise independent;
+- rows are independently sampled because the rows of `A1` are independent.
+
+The exceptional `y0=0` case occurs with probability `2^{-n}` for a uniform random low-bit target and must still be handled separately for worst-case security.
+
+Exact exhaustive `n=2,k=4` checks over all full-row-rank `A0`, every nonzero `y0`, every possible `A1` row, and every pair of distinct evaluation points produced zero violations.
+
+### Modern quantum MQ applicability
+
+Briaud et al.'s SODA 2026 quantum polynomial-solving theorem accepts shift-invariant and 2-wise independent polynomial distributions, but the construction/theorem also relies on a specific global linear-code architecture:
+
+- polynomial equations are placed on disjoint variable blocks;
+- a dense extension-field Reed–Solomon / generalized Reed–Solomon code couples the blocks.
+
+Our first-stage system does not have this architecture:
+
+- all row polynomials share the same residual variables;
+- the natural binary linear relation `A0 b=y0` has already been eliminated by parameterizing `b=b0+Vz`;
+- there is no matching extension-field RS code constraint.
+
+Therefore the published polynomial-time quantum algorithm **does not directly apply** to our inversion system.
+
+### Quadratic polar-rank screen
+
+Finite samples of individual first-layer quadratic polar ranks increase toward the ambient dimension:
+
+`n=4 ~1.8`, `6 ~3.6`, `8 ~5.4`, `10 ~7.4`, `12 ~9.3`, `16 ~13.2`, `20 ~17.0`, `24 ~21.0`, `32 ~28.8`.
+
+This means low quadratic rank is not the obvious reason the modern framework fails to transfer. A custom adaptation would need to exploit the shared-variable / missing-code structure.
+
+### Literature caution
+
+The 2024 quadratic precursor was withdrawn after the authors reported being informed of a classical attack. The current relevant source is the revised degree-general SODA 2026 paper. A secondary web critique flags possible issues in its decoding proof; this is not treated as established invalidity because no author correction/retraction was found.
+
+### Status
+
+- polynomial-side shift invariance: PROVEN (conditional on nonzero `y0`)
+- polynomial-side 2-wise independence: PROVEN (conditional on nonzero `y0`)
+- row independence: PROVEN (conditional on `A0,y0`)
+- direct application of Briaud et al. quantum solver: REJECTED
+- custom adaptation to shared-variable system: UNRESOLVED
+- new quantum break: NONE FOUND
+
+### Next Step 6 attack
+
+Investigate whether `A0 b=y0` can be retained in a mathematically equivalent formulation that supplies the kind of global code constraint needed by the Briaud framework, without changing the original inversion problem. If not, attack the shared-variable quadratic family directly using Fourier/root-state methods.
+
+## 48. 128-bit Security Gate Before Step 7
+
+Before moving to Step 7, a dedicated 128-bit screening was performed against the concrete attack families established through Steps 4-6.
+
+### Candidate family
+
+The cleanest conservative family is ell=2, so
+
+q=4, k=2n.
+
+For ell=2, one-step inversion after the exact low-bit linear reduction becomes a square Boolean MQ system in n residual variables.
+
+### Why n=256 is insufficient for a conservative 128-bit gate
+
+Generic Grover inversion costs about
+
+2^(n/2).
+
+Thus n=256 gives 128 bits.
+
+However, Faugere et al. give a Las-Vegas quantum square-MQ algorithm with average complexity
+
+O(2^(0.462 n))
+
+under a natural algebraic assumption. Therefore n=256 gives only about 118.27 bits under that known attack model.
+
+### Threshold
+
+The 0.462 exponent reaches 128 bits at
+
+n >= ceil(128/0.462) = 278.
+
+### Working conservative parameter set
+
+The next-stage working candidate is
+
+n=320,
+ell=2,
+k=640,
+q=4.
+
+This gives:
+
+- generic Grover inversion: 160 bits;
+- 0.462 square-MQ estimate: 147.84 bits;
+- explicit matrix size: k^2 bits = 409,600 bits = 51,200 bytes = 50 KiB.
+
+A compact 32-byte seed for A remains an aspirational representation, not yet a proven compact-public-key construction.
+
+### Important caveats
+
+The 0.462 MQ result is conditional on its algebraic assumption and is not a lower bound. We have no proof that the structured MQ family generated by the construction satisfies that assumption asymptotically.
+
+The quantum ISD estimate for low-weight kernel directions is only a subproblem cost. No full inversion or endpoint attack from that direction-finding procedure has been established, so it must not be treated as the security level of F_A.
+
+ell>=3 remains less attractive for the conservative gate because the first higher-bit layer is underdetermined and modern quantum algorithms for certain underdetermined polynomial distributions create an additional unresolved attack surface.
+
+### Decision
+
+Step 6 can be considered complete enough to enter Step 7 using (n,ell,k,q)=(320,2,640,4) as the working research candidate.
+
+This does NOT mean the construction is proven 128-bit secure or that its sequentiality is proven. It means the current known concrete attack screen clears 128 bits with margin under the stated assumptions.
+
+## 49. Step 7 — Exact-Binary F_A Compatibility with the Lattice TLP Compiler
+
+### Working parameters
+
+For Step 7 the temporary research candidate is:
+
+- n=320
+- ell=2
+- q=4
+- k=n*ell=640
+- A in Z_4^(320 x 640)
+- state encoding = 640 bits = 80 bytes
+
+These parameters are not yet a final security selection.
+
+### Exact compiler-compatible encoding
+
+Let Enc_2 map each q=4 coordinate to its unique 2-bit binary representation. Then
+
+Enc_2 : Z_4^320 -> {0,1}^640
+
+and define
+
+f_A = Enc_2 o F_A o Enc_2^{-1}.
+
+Therefore
+
+f_A^T(Enc_2(x)) = Enc_2(F_A^T(x)).
+
+The generic lattice-TLP compiler of Agrawal–Malavolta–Zhang requires only an efficiently computable sequential function f:X->X; it does not require their listed candidate f_A(x)=G^{-1}(Ax). Hence the earlier orientation mismatch is not a compiler incompatibility.
+
+### Output-only security match
+
+The compiler defines sequentiality as hardness of computing f^T(x) itself in o(T) depth for random x. This directly matches the Step-5 endpoint-only sequentiality assumption for F_A.
+
+The compiler proof uses an endpoint reduction; it does not require a full binary trace to be recovered by the attacker.
+
+### Conditional TLP composition
+
+With a secure reusable rGC/SRE (or the paper's plain-model sublinear randomized encoding), the generic theorem gives:
+
+  endpoint sequentiality of f_A
+
+- encoding/garbling security
+=> secure TLP.
+
+For the quantum claim, every encoding/garbling assumption must be instantiated against QPT adversaries; the word "lattice" alone is insufficient.
+
+### Two deployment modes
+
+**Fixed-A reusable mode:** A is part of the public circuit and is reused. This is the natural match for reusable setup and corresponds to Model A, so multi-challenge/preprocessing security must be included in the endpoint assumption.
+
+**Fresh-A plain mode:** A changes per puzzle. This better matches Model B but does not allow one reusable setup to cover all distinct circuits. A plain/sublinear-encoding instantiation is the cleaner route.
+
+### Parameterization caveat
+
+The compiler paper uses one symbol lambda for both the cryptographic security parameter and f's input length. Our candidate has a 128-bit cryptographic target but a 640-bit function state. The final theorem should therefore be restated with separate parameters kappa=128 and L=640=5*kappa. This is a formal parameterization cleanup, but must be written explicitly.
+
+### Implementation validation
+
+A deterministic 320x640 q=4 KAT passed using both the direct definition and a packed bit-mask implementation.
+
+The packed C++ implementation measured approximately 33.9 microseconds per one-step iteration on the available container over 20,000 iterations. This is not a user's-machine benchmark and carries no cryptographic performance/security claim.
+
+### Status
+
+**STEP 7 — COMPATIBILITY PROVED AT INTERFACE/REDUCTION LEVEL.**
+
+Step 7 does not yet justify calling the complete TLP quantum-secure because the concrete SRE/rGC instantiation, quantum assumptions, parameterization, and setup model remain to be finalized.
+
+Next roadmap step: **Step 8 — complete multi-bit key release**, with explicit multi-instance/quantum analysis.
+
+## 50. Step 8 — Multi-Bit Key Release
+
+Goal: derive a 256-bit key from the single delayed endpoint without running 256 independent sequential chains.
+
+Recommended construction:
+
+```text
+z = F_A^T(x)
+K = SHAKE256(
+    "D1-KDF-v1" || sid || A_id || x || z
+)[0:32]
+```
+
+The preferred design is one 640-bit endpoint (temporary Step-7 candidate n=320, ell=2, q=4, k=640) followed by a domain-separated 256-bit SHAKE output.
+
+Security reasoning:
+
+- Do NOT claim that ordinary one-wayness/sequentiality alone makes H(z) pseudorandom in the standard model.
+- In the QROM, use a One-Way-to-Hiding (O2H) reduction.
+- If a pre-release quantum adversary distinguishes H(context||z) from a random 256-bit string, O2H yields an algorithm that recovers/queries the hidden input context||z with related non-negligible success.
+- Therefore a successful early key distinguisher gives a successful early endpoint-finding algorithm, contradicting the Step-5 endpoint-sequentiality assumption.
+
+Classification:
+
+- Single endpoint -> 256-bit key: PROVEN by construction.
+- QROM key hiding from endpoint sequentiality: PROVEN CONDITIONALLY via O2H.
+- Standard-model extractor security: UNRESOLVED.
+- 256-bit key does NOT imply 256-bit overall security; overall target remains 128-bit under Step-6 screening.
+
+Rejected preferred design:
+
+- 256 independent sequential locks. It multiplies sequential instances and creates unnecessary multi-target/preprocessing complexity.
+
+Optional variant:
+
+- Domain-separated subkeys K_i from the same endpoint use the same QROM/O2H argument.
+
+Important implementation rule:
+
+- Do not derive the key from only low bits of z without an independent extraction/hardcore-bit theorem.

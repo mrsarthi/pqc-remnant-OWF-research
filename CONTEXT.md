@@ -7219,3 +7219,96 @@ Priority order:
 **Step 6 remains IN PROGRESS.**
 
 No 128-bit end-to-end security claim is established, and the temporary candidate `(n,ell,k,q)=(320,2,640,4)` remains unfrozen.
+
+
+# 54. Low-Rank Rank-Decomposition / Branching Solver Experiment (2026-12-27)
+
+## 54.1 Purpose
+
+This experiment tests the next attack hypothesis from Section 53:
+
+`low-rank quadratic form -> canonical rank decomposition -> fewer solving branches`.
+
+The question is not whether low-rank forms exist. Section 52/53 already establishes that they do. The question is whether the rank structure itself gives a measurable inversion advantage when the attacker actually solves the resulting quadratic system.
+
+The experiment used fresh random full-rank `A0 in F2^(n x 2n)`, random `A1`, a planted binary preimage `b`, exact mod-4 output `y=(A0+2A1)b mod 4`, and the exact first-layer quadratic system obtained after solving `A0 b = y0` and writing `b=b0+Vz`.
+
+Small dimensions were used so that the complete solution set could be enumerated exactly.
+
+**Status: EXPERIMENTALLY TESTED; TOY-SCALE ONLY.**
+
+## 54.2 Rank-guided single-equation test
+
+For each quadratic equation, its polar matrix was computed and the equation was ordered by increasing quadratic rank.
+
+The important observation is that canonical decomposition of a rank-`2m` Boolean quadratic form does not by itself shrink its zero set. The exact zero-set size was therefore measured rather than inferring a branch reduction from the rank.
+
+Representative fresh-instance results:
+
+| n | z variables | minimum quadratic rank | zero assignments of a minimum-rank equation | all assignments |
+|---:|---:|---:|---:|---:|
+| 5 | 5 | 2 | 16 | 32 |
+| 6 | 6 | 2 | 32 | 64 |
+| 7 | 7 | 4 | 64 | 128 |
+| 8 | 8 | 4 | 128 | 256 |
+| 9 | 9 | 2 | 256 | 512 |
+| 10 | 10 | 4 | 512 | 1024 |
+
+Thus the lowest-rank equation still leaves approximately one half of the assignments. Rank alone did not produce a sub-half branching factor.
+
+**Status: EXPERIMENTALLY SUPPORTED.**
+
+## 54.3 Sequential equation filtering
+
+The next test applied the equations one by one, ordering the structured system by increasing quadratic-term support, and compared the surviving assignments with a planted-random quadratic control having the same number of variables and equations.
+
+Exact survivor counts were:
+
+| n | Structured survivors, including initial state | Random planted control |
+|---:|---|---|
+| 8 | 256, 128, 80, 42, 22, 11, 7, 3, 3 | 256, 128, 72, 34, 11, 5, 4, 3, 2 |
+| 10 | 1024, 512, 272, 132, 74, 39, 21, 13, 6, 3, 2 | 1024, 544, 280, 148, 74, 41, 27, 15, 9, 7, 4 |
+| 12 | 4096, 2048, 992, 496, 236, 106, 61, 35, 18, 10, 6, 4, 2 | 4096, 2016, 1008, 520, 264, 130, 60, 38, 17, 5, 3, 1, 1 |
+
+The structured systems therefore do not exhibit a systematic branch-count advantage over matched random quadratic systems. Some prefixes retain fewer candidates than the control and some retain more.
+
+This is a stronger negative result than simply observing that the equations have low rank: the low-rank ordering did not create a consistently smaller search tree in these exact toy instances.
+
+**Status: EXPERIMENTALLY SUPPORTED; NO SOLVER ADVANTAGE OBSERVED.**
+
+## 54.4 Interpretation
+
+The experiment does not prove that no specialized low-rank solver exists.
+
+It does establish the following narrower point:
+
+`low-rank discovery != low-rank branching advantage`.
+
+In particular:
+
+1. Canonicalizing a low-rank quadratic form does not automatically reduce its solution set.
+2. Choosing the lowest-rank equations first does not produce a consistent reduction versus matched random MQ controls.
+3. The observed low-rank pencil therefore cannot currently be converted into an inversion shortcut merely by rank decomposition and equation ordering.
+4. The result is compatible with the Section 52 algebraic observation that an invertible equation-basis transformation preserves the polynomial ideal.
+
+The main unresolved attack possibilities remain specialized MinRank/Kipnis--Shamir methods, Gröbner/XL behavior at higher degree, SAT/XOR methods, code-decoding-assisted attacks, and quantum algorithms.
+
+**Status: EXPERIMENTALLY SUPPORTED; ATTACK LEAD NARROWED, NOT ELIMINATED.**
+
+## 54.5 Security consequence
+
+This experiment does **not** justify increasing or freezing the candidate security level.
+
+The temporary candidate remains:
+
+`(n,ell,k,q)=(320,2,640,4)`.
+
+No 128-bit end-to-end security claim is established.
+
+The result does, however, reduce the immediate priority of the simplest rank-decomposition/branching hypothesis. The next solver work should concentrate on attacks that use the low-rank pencil in a genuinely algorithm-specific way rather than merely changing its basis.
+
+The governing distinction remains:
+
+`low-rank discovery != MQ inversion != endpoint fast-forwarding`.
+
+**Step 6 remains IN PROGRESS.**

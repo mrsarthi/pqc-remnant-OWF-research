@@ -7462,3 +7462,141 @@ Priority order:
 
 **Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen.**
 
+
+# 56. Actual Stern-Style Toy Search and Multiplicity Audit (2026-12-27)
+
+## 56.1 Purpose
+
+Section 55 corrected the conceptual error in the old 2^41.05 benchmark, but its Section 55.3 screen was still only analytic. This section performs an actual Stern-style zero-syndrome low-weight-codeword search on random toy binary codes and uses the experiment to audit the role of low-weight-codeword multiplicity.
+
+A small numerical correction is also recorded: in Section 55.3, for p=8 the list exponent is 43.020 bits, not 44.020 bits. Therefore the fixed-support work proxy is 2^69.675, not 2^70.675. The probability exponent 26.655 was correct.
+
+**Status: CORRECTED + EXPERIMENTALLY TESTED.**
+
+## 56.2 Implemented toy attack
+
+For a random full-rank binary parity-check matrix H of size n x 2n, the experiment:
+
+1. Randomly chooses an information set I of n coordinates and complementary set J of n coordinates.
+2. Rejects the round if H_I is singular.
+3. Splits J into two halves J1,J2 of n/2 coordinates.
+4. Enumerates all p-subsets of J1 and J2 and computes their syndromes.
+5. Combines pairs of partial supports and solves the unique H_I system for the information-set portion.
+6. Accepts a nonzero weight-w codeword when the recovered information-set vector has weight w-2p.
+
+This is a genuine zero-syndrome codeword-search experiment, rather than a syndrome-decoding calculation with a fixed nonzero target.
+
+The implementation was tested on random toy instances where exhaustive enumeration can independently verify that weight-w codewords exist.
+
+## 56.3 Measured toy results
+
+The following measurements report the number of random information-set rounds until a weight-w codeword was found.
+
+| n | N=2n | w | p | samples | mean rounds | median rounds |
+|---:|---:|---:|---:|---:|---:|---:|
+| 10 | 20 | 4 | 1 | 10 | 4.1 | 4.5 |
+| 12 | 24 | 6 | 2 | 40 | 3.55 | 2.0 |
+| 16 | 32 | 6 | 2 | 40 | 3.325 | 2.5 |
+| 20 | 40 | 8 | 3 | 40 | 3.175 | 2.0 |
+
+The probability that a random n x n binary matrix is invertible approaches the product of (1-2^-i), approximately 0.288788.
+
+Thus roughly 1.79 bits of expected-round overhead arise solely from rejecting singular information sets. The observed round counts are consistent with this structural overhead and with the presence of multiple low-weight codewords.
+
+## 56.4 Multiplicity is real and must be included
+
+For a uniformly random [2n,n] code, the expected number of weight-w codewords is
+
+E[A_w] = C(2n,w) / 2^n
+
+up to the negligible finite-subspace correction.
+
+For the target [640,320] model at w=75,
+
+log2 E[A_75] ~= 9.230
+
+and therefore
+
+E[A_75] ~= 600.58.
+
+For a fixed target support, the p=8 Stern pattern probability is
+
+log2 P_fixed ~= -26.655.
+
+The corresponding list-construction exponent is
+
+log2 C(160,8) ~= 43.020.
+
+Hence the fixed-support proxy is
+
+43.020 + 26.655 = 69.675 bits
+
+before accounting for memory, matching cost, Gaussian work, information-set rejection, and other ISD overheads.
+
+However, the actual attack target is any weight-75 codeword, not one preselected support. To first order, the expected number of codewords matching one Stern pattern is multiplied by the expected number of weight-75 codewords, reducing the round exponent by approximately
+
+log2(600.58) ~= 9.230 bits.
+
+This gives an exploratory multiplicity-adjusted proxy of approximately
+
+69.675 - 9.230 = 60.445 bits
+
+before the additional implementation and algorithmic costs above.
+
+This 60.445-bit figure is not a best-known ISD estimate and must not be treated as a security bound. It is a useful correction to the question being measured: the attack searches for any low-weight word in a code that is expected to contain hundreds of such words.
+
+## 56.5 Why the toy experiment matters
+
+The toy measurements reproduce the qualitative effect predicted by the multiplicity calculation.
+
+For example, at n=20, w=8, p=3, the expected number of weight-8 codewords is about 73.34. The expected number matching a single Stern pattern is about 2.61 before conditioning on information-set invertibility. The empirical search therefore often succeeds after only a few random rounds, despite the fact that a fixed-support calculation would predict a much smaller per-round probability.
+
+This is not an accidental implementation artifact: it is the expected consequence of searching for any codeword rather than one designated codeword.
+
+## 56.6 Successive-minima connection
+
+The earlier exhaustive toy experiments found full-span thresholds:
+
+| n | observed full-span threshold examples |
+|---:|---|
+| 12 | 6, 6, 6, 6, 6 |
+| 14 | 6, 6, 6, 7, 6 |
+| 16 | 6, 7, 6, 7, 6 |
+| 18 | 7, 7, 7, 7, 7 |
+| 20 | 8, 8, 8 |
+
+These measurements reinforce the reason for tracking the successive-minima function lambda_r(D): low-weight words may be plentiful enough to generate the entire code, even though the cost of finding those words is still the critical issue.
+
+At the target dimensions, however, the toy evidence does not establish that the approximately 600 expected weight-75 words span a large fraction of the 320-dimensional row space. That remains an untested scaling question.
+
+## 56.7 Security interpretation
+
+The attack picture has changed in an important but still limited way:
+
+1. The old 2^41.05 number remains inappropriate as a direct low-weight-codeword complexity.
+2. The corrected simple Stern fixed-support proxy is about 2^69.7 classical work.
+3. Because the target code is expected to contain about 600 weight-75 words, an attacker searching for any such word may obtain roughly a 9.23-bit multiplicity advantage in the first-order model.
+4. This motivates a rough multiplicity-adjusted screen around 2^60.4 classical work, not a 2^69.7 fixed-target search.
+5. Actual toy Stern searches exhibit the predicted multiplicity effect.
+6. None of this demonstrates one-step MQ inversion, and still less an endpoint fast-forwarding attack.
+
+The correct attack chain remains:
+
+low-weight discovery -> independent low-rank basis -> specialized MQ/MinRank solver -> one-step inversion -> endpoint attack.
+
+No 128-bit end-to-end claim is established.
+
+## 56.8 Next research action
+
+The next experiment should use the actual Stern search repeatedly on toy codes and track the rank of the accumulated low-weight codewords:
+
+- cost to obtain 1 independent word;
+- cost to obtain 2, 4, 8, ... independent words;
+- fraction of discoveries that are linearly dependent;
+- threshold weight required to reach full rank;
+- comparison with exhaustive lambda_r(D) results;
+- then feed the recovered low-rank forms into the quadratic solver experiment.
+
+This directly measures whether the structural low-rank pencil can be turned into a useful attacker basis.
+
+**Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen.**

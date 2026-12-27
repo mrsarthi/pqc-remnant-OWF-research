@@ -7312,3 +7312,153 @@ The governing distinction remains:
 `low-rank discovery != MQ inversion != endpoint fast-forwarding`.
 
 **Step 6 remains IN PROGRESS.**
+
+# 55. Correction of Low-Weight-Codeword Benchmark and Stern/Span Follow-Up (2026-12-27)
+
+## 55.1 Purpose
+
+This section corrects a methodological issue identified in Section 53.3 and records the next low-rank attack experiment.
+
+The previous Section 53.3 described
+
+(1/2)[log2(C(640,320))-log2(C(565,320))] ~= 41.05
+
+as a rough "quantum-Prange-style benchmark for finding a weight-75 row-space codeword."
+
+That interpretation was too strong and is superseded by this section.
+
+## 55.2 Benchmark correction
+
+A standard Prange-style information-set probability is naturally a syndrome-decoding quantity. In syndrome decoding one is given
+
+H e = s, wt(e)=w
+
+for a generally nonzero target syndrome. The basic information-set argument does not transfer unchanged to the zero-syndrome low-weight-codeword problem
+
+H c = 0, c != 0, wt(c)=w.
+
+For the latter problem, the nonzero codeword is itself the object being discovered. A naive choice of a square parity-check submatrix can be nonsingular and therefore have only the zero kernel vector. Consequently, the previous 41.05-bit expression is not a justified direct complexity estimate for low-weight row-space-word discovery.
+
+The correction is important because the Section 52 MinRank lead concerns exactly this low-weight-codeword problem.
+
+The literature confirms that Stern's algorithm was originally designed to search for codewords of a given weight and that the decoding formulation can be specialized to the zero-codeword target. It therefore provides a legitimate starting point for this attack class, but its combinatorial parameters must be analyzed explicitly rather than replaced by the basic Prange success probability.
+
+Reference:
+https://eprint.iacr.org/2009/589.pdf
+
+**Status: CORRECTED.**
+
+## 55.3 Simplified Stern/Lee-Brickell attack screen
+
+A first quantitative screen was performed using the standard Stern geometry:
+
+- code length N=640;
+- code dimension K=320;
+- target weight w=75;
+- information set of size N-K=320;
+- redundant set of size K=320, split into two 160-coordinate halves;
+- p selected positions in each half;
+- optional L zero-tested positions in the information set.
+
+For a fixed target support, the idealized success probability of one round is
+
+P = C(160,p)^2 C(320-L,w-2p) / C(640,w).
+
+The per-round list-construction scale was approximated by
+
+C(160,p).
+
+Optimizing only this simplified work model gives:
+
+- p=8;
+- L=0;
+- log2(1/P) ~= 26.655;
+- log2(list work) ~= 44.020;
+- combined classical work proxy ~= 2^70.675.
+
+This is not a state-of-the-art ISD complexity, not a lower bound, and not a quantum complexity. It is an explicit attack screen showing why the previous 2^41.05 figure cannot simply be reused.
+
+The L=0 optimum also shows that this simplified objective is effectively selecting a generalized Lee-Brickell-style branch rather than demonstrating an advantage from Stern's collision filter. A serious estimate must optimize the complete cost model, including list matching, Gaussian work, memory, and the best available ISD variants.
+
+**Status: DERIVED TOY/ASYMPTOTIC SCREEN; NOT A SECURITY BOUND.**
+
+## 55.4 Direct meet-in-the-middle sanity check
+
+A separate direct low-weight-codeword search splits the 640 coordinates into two 320-coordinate halves and searches for weight-37 and weight-38 partial vectors whose syndromes cancel.
+
+The dominant list sizes are
+
+C(320,37) ~= 2^161.484
+
+and
+
+C(320,38) ~= 2^164.381.
+
+Thus this elementary meet-in-the-middle construction is far too expensive to threaten the candidate at the classical level, and an idealized square-root quantumization would still be on the order of 2^82 list-search scale before accounting for the substantial memory/oracle costs.
+
+This result is only a sanity check. It does not rule out Stern, Dumer, MMT, BJMM, progressive-sieving, or other ISD families.
+
+**Status: BASELINE ONLY.**
+
+## 55.5 Empirical successive-minima / low-rank-basis experiment
+
+The next question is not merely whether low-weight words exist, but whether the low-weight words can span the entire binary row-space code.
+
+For random full-rank [2n,n] binary codes, exhaustive enumeration was used at toy dimensions n=12,14,16,18,20. The threshold at which the span of all codewords up to that weight reached the full dimension n was measured.
+
+Representative results from 3 samples:
+
+| n | minimum threshold for full span |
+|---:|---|
+| 12 | 5, 6, 6 |
+| 14 | 6, 6, 7 |
+| 16 | 7, 7, 7 |
+
+A larger 20-sample run gave:
+
+| n | observed full-span threshold range | mean |
+|---:|---:|---:|
+| 16 | 6--7 | 6.85 |
+| 18 | 7 | 7.00 |
+| 20 | 7--8 | 7.45 |
+
+These experiments are small enough for complete codeword enumeration and therefore measure the actual code, not a heuristic count.
+
+The important observation is that, in these toy random codes, the minimum-weight codewords do not merely exist: low-weight words can rapidly span the entire code.
+
+This does not establish the same property at [640,320]. It does establish that the correct target is the successive-minima profile lambda_r(D) rather than merely the minimum distance or the number of low-weight words.
+
+**Status: EXPERIMENTALLY SUPPORTED AT TOY SCALE.**
+
+## 55.6 Security interpretation
+
+The research picture is now sharper:
+
+1. The low-rank pencil is a genuine structural feature.
+2. The earlier 41.05-bit "quantum-Prange" number must not be used as the direct cost of finding a low-weight row-space word.
+3. A legitimate low-weight-codeword attack should use an actual codeword-search algorithm such as Stern/Lee-Brickell/related ISD families.
+4. A simplified Stern/Lee-Brickell screen gives a classical work proxy around 2^70.7 for one weight-75 word at [640,320], but this is not a best-known-attack estimate.
+5. Toy exhaustive experiments show that low-weight words can span the full code at surprisingly small relative weights.
+6. Therefore, the next critical question is whether an attacker can obtain a large independent low-rank basis efficiently at the target dimensions.
+
+The attack chain remains:
+
+low-weight discovery -> independent low-rank basis -> specialized MQ/MinRank solver -> one-step inversion -> endpoint attack.
+
+No link in this chain beyond the first structural correspondence has yet produced a complete inversion attack.
+
+**No 128-bit end-to-end claim is established.**
+
+## 55.7 Next research actions
+
+Priority order:
+
+1. Implement a complete Stern low-weight-codeword solver on toy codes and compare measured work with the analytic screen.
+2. Extend to Dumer/MMT/BJMM-style codeword-search formulations where applicable.
+3. Measure lambda_r(D) for r=1,2,4,8,...,n in the largest exhaustively enumerable toy codes.
+4. Determine whether low-weight words are unusually linearly dependent or instead rapidly generate the full code.
+5. Test whether the resulting low-rank basis materially changes Gröbner/XL/SAT/MinRank solving.
+6. Only then propagate any measured solver improvement into the one-step inversion and endpoint-sequentiality analysis.
+
+**Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen.**
+

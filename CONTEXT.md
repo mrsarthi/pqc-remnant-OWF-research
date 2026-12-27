@@ -7748,3 +7748,16 @@ The next experiment should use the recovered low-rank bases directly against the
 5. only if a solver advantage appears, propagate it into the one-step inversion and endpoint analysis.
 
 **Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen.**
+
+
+# 58. Recovered Low-Rank Basis / MQ Solver-Impact Audit (2026-12-27)
+
+The critical downstream question after Section 57 was whether recovered low-rank structure materially simplifies the first-stage MQ system. A conservative toy proxy was tested using the existing first-stage ANF construction at ell=2 and SymPy GF(2) F5B Groebner computation. Each instance was solved in original equation order and with equations sorted by increasing polar rank.
+
+Five instances were tested at n=4,5,6. Median runtimes were: n=4, 0.00489 s original versus 0.00400 s low-rank ordered (0.82x); n=5, 0.01443 versus 0.01583 s (1.10x); n=6, 0.01944 versus 0.02037 s (1.05x). One n=6 instance timed out in both orderings at 5 s. Individual n=6 results were mixed: 0.236->0.111 s, 0.00866->0.00806 s, 0.01137->0.03213 s, and 0.01944->0.02037 s. Paired runs produced the same basis size and maximum degree.
+
+Interpretation: simply exposing low-rank equations first does not produce a reproducible Groebner advantage. This does NOT prove that a dedicated low-rank/MinRank attack fails; equation ordering is only a weak proxy. The attack chain is now experimentally separated into: low-weight structure exists; low-weight words can be recovered into an independent basis at toy scale; recovered basis materially simplifies MQ inversion — NOT DEMONSTRATED. The third link is the current bottleneck.
+
+The next research action is a direct specialized-pencil experiment: construct the recovered low-rank quadratic pencil, enumerate low-rank coefficient combinations, test dedicated rank-decomposition/MinRank recovery, compare against random symmetric pencils with matched dimensions/rank spectra, and test whether the recovered pencil enables coordinate restriction or variable elimination.
+
+**Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen.**

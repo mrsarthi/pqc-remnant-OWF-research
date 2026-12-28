@@ -7161,3 +7161,172 @@ Step 6 remains IN PROGRESS. Candidate (n,ell,k,q)=(320,2,640,4) remains UNFROZEN
 
 Reproducibility artifacts:
 03_Direction 1-State Dependent Hypergraph Rewriting/step6_multisolution_stern_list_reuse_current_batch_2026-12-28/
+
+
+# 67. L1 Frozen / Transition to L2 (2026-12-28)
+
+## 67.1 Decision
+
+**L1 is now FROZEN as a research specimen and is not a deployment candidate.**
+
+This is a research-status decision, not a claim that an explicit inversion or endpoint fast-forwarding algorithm has been found.
+
+The accumulated evidence is sufficient to stop spending the main research budget on L1:
+
+- the first quadratic layer has a provable low-rank pencil tied to low-weight row-space codewords;
+- target-scale random-code analysis predicts a substantial supply of low-weight words;
+- repeated toy Stern experiments show that low-weight words can accumulate into independent bases;
+- direct variable-elimination and treewidth attacks do not break the construction, but they also do not remove the structural anomaly;
+- specialized low-rank/MQ experiments show finite-size solver effects, although the effect weakens with dimension;
+- no complete one-step inversion algorithm has been demonstrated;
+- no o(T) endpoint fast-forwarding algorithm has been demonstrated;
+- exact-binary sequentiality itself remains unproved.
+
+Therefore the correct status is:
+
+> **L1: FROZEN / RESEARCH SPECIMEN / NOT A SECURITY CANDIDATE.**
+
+The repository should preserve L1, all attack artifacts, corrections, and negative results. Do not delete or rewrite history to make the candidate look cleaner.
+
+## 67.2 What is frozen
+
+The following are frozen for L1:
+
+1. The candidate construction and its current mathematical definitions.
+2. The evidence ledger and attacker model.
+3. All reproducible attack experiments and their evidence labels.
+4. The distinction between structural weakness, low-rank discovery, MQ inversion, and endpoint fast-forwarding.
+5. The prohibition on interpreting heuristic attack exponents as security levels.
+6. The current conclusion that L1 has no demonstrated inversion break, but lacks the evidence required for deployment.
+
+No further parameter tuning of L1 should be treated as an attempt to rescue it unless a genuinely new theorem or attack result changes the decision.
+
+## 67.3 Why L1 is frozen
+
+The decision is based on risk asymmetry, not on a claimed break.
+
+A candidate intended to support a new one-wayness assumption should not require the researcher to repeatedly explain why a growing family of algebraic anomalies is probably harmless. The burden of evidence is reversed: the replacement candidate should make the relevant structure difficult to exploit by construction.
+
+The strongest lesson from L1 is therefore not that mod-4 state-dependent rewriting is broken. The narrower lesson is:
+
+> **The particular algebraic encoding used by L1 exposes a structured quadratic pencil whose low-rank spectrum is coupled to low-weight code structure. That leakage is too important to carry forward into a new security candidate without a fresh hardness argument.**
+
+## 67.4 L2 design objective
+
+L2 must not be L1 with larger parameters.
+
+L2 should preserve the desirable research property—iterated state-dependent transformation with no demonstrated cheap classical or quantum shortcut—while removing the specific algebraic leakage identified in L1.
+
+The first L2 objective is:
+
+[Certain] Design a candidate whose observable algebraic representation does not expose a useful low-rank code/pencil correspondence.
+
+The second objective is:
+
+[Certain] Establish a concrete sequentiality/hardness hypothesis before designing the signature layer.
+
+The third objective is:
+
+[Certain] Attack L2 from the beginning with the L1 attack suite, rather than adding attacks after parameters are chosen.
+
+## 67.5 L2 design principles
+
+### Principle A — Separate sequentiality from the algebraic encoding
+
+Do not assume that an efficient sequential iteration remains hard merely because each round looks nonlinear. The construction must be analyzed as a reversible computation/state transition, and the attacker must be given the best algebraic representation available.
+
+### Principle B — Remove linear-code leakage
+
+L2 must avoid a construction in which coefficient combinations naturally map to sparse codewords whose supports directly control polar rank. In particular, do not reuse the L1 pattern P_s = V^T diag(H^T s)V without a new argument showing why its low-rank spectrum is harmless.
+
+### Principle C — Avoid relying on a hidden low-weight basis
+
+L2 security must not depend on an assumption that the attacker cannot find many special equations if the construction itself creates them.
+
+### Principle D — Attack-first parameter selection
+
+Before selecting a final parameter set, L2 must pass small-scale attacks including low-rank/MinRank spectrum, low-weight codeword discovery, treewidth / induced width, variable elimination, Groebner / XL at increasing degree, SAT/CP-style encodings where applicable, differential/state-collision structure, meet-in-the-middle and composition attacks, and reversible-circuit / quantum fast-forwarding screens.
+
+### Principle E — No signature layer until the primitive survives
+
+The signature construction is downstream. First establish a credible one-way/sequential core. Do not let protocol complexity hide weaknesses in the mathematical primitive.
+
+## 67.6 L2 research phases
+
+### Phase L2-0 — Requirements and failure-mode freeze
+
+Write down the exact properties L2 must satisfy: public evaluation; compact description; efficient honest iteration; explicit quantum attacker model; whether the goal is OWF, TLP, or both; allowed preprocessing; whether A/state is public or hidden; required iteration count T; target resource model.
+
+Exit criterion: attacker model and security claim are precise enough that an attack can falsify them.
+
+### Phase L2-1 — Encoding redesign
+
+Generate several independent construction families rather than one immediate candidate. The primary design constraint is to break the L1 correspondence between sparse codewords and low-rank quadratic forms. Candidate directions should be compared on algebraic transparency, reversibility, iteration cost, and attack surface before parameters are selected.
+
+Exit criterion: at least 2–3 materially different candidate families survive basic structural screening.
+
+### Phase L2-2 — Structural red-team gate
+
+For every candidate, immediately compute polar-rank spectrum, coefficient-space rank distribution, low-weight-codeword correspondence if any, common-radical dimension, quadratic-support graph, treewidth/induced width, low-degree Macaulay rank growth, low-weight/ISD analogue, and obvious state-collision or decomposition structure.
+
+Kill candidates that reproduce the L1 structural fingerprint.
+
+Exit criterion: no candidate proceeds because it merely looks nonlinear.
+
+### Phase L2-3 — Small-scale inversion
+
+Use deliberately attackable dimensions where exhaustive or near-exhaustive inversion is possible. For each candidate, measure actual inversion cost rather than proxy statistics. Compare against matched random controls and record scaling with dimension.
+
+Exit criterion: empirical scaling must remain consistent with the intended hardness hypothesis over multiple independent sizes.
+
+### Phase L2-4 — Quantum audit
+
+Only after classical attacks are characterized, test Groverization of the best classical search, quantum walk / collision variants, reversible evaluation depth, meet-in-the-middle quantum composition, preprocessing-amortized quantum attacks, and any special algebraic quantum algorithm suggested by the representation.
+
+The key question remains whether an attacker can compute the endpoint in o(T) online depth with polynomial resources.
+
+Exit criterion: no concrete polynomial-resource sublinear-depth attack is found, and the remaining quantum cost can be stated as a defensible assumption rather than intuition.
+
+### Phase L2-5 — Parameter selection
+
+Select parameters only after the attack curves exist. Do not start from 128 bits and back-solve a parameter set.
+
+Use: construction -> attacks -> scaling model -> conservative parameters -> repeat attacks.
+
+Exit criterion: security margin is derived from measured/analysed attack costs plus explicit assumptions.
+
+### Phase L2-6 — Primitive specification
+
+Freeze the mathematical primitive independently of the signature layer. Specify domain/range, public parameters, evaluation algorithm, reversible implementation requirements, iteration semantics, failure/collision behavior, security game, attacker preprocessing model, and quantum resource accounting.
+
+Exit criterion: an independent researcher can implement and attack the same primitive without interpreting undocumented assumptions.
+
+### Phase L2-7 — Signature layer
+
+Only after the primitive survives the preceding gates: choose a standard-compatible signature architecture where possible; specify Fiat-Shamir / transcript binding; define key generation, signing, verification; prove the reduction that is actually available; analyze QROM issues explicitly; benchmark concrete sizes.
+
+## 67.7 L2 kill criteria
+
+L2 should be abandoned immediately if any of the following recur without a compelling counterargument: a large low-rank spectrum tied to a simple linear-code object; an efficiently recoverable sparse/low-weight basis; a low-degree elimination attack whose scaling improves with dimension; a concrete one-step inversion shortcut; an o(T) endpoint algorithm; a preprocessing attack that destroys the intended asymptotic model; or a quantum algorithm with a materially better exponent than the intended security estimate.
+
+A candidate is not saved by increasing parameters if the attack scales structurally with those parameters.
+
+## 67.8 L2 evidence policy
+
+L2 inherits the stricter evidence policy established during L1:
+
+- exact algebraic identities are labeled PROVEN;
+- computational observations are labeled EXPERIMENTAL / TESTED-REPRODUCIBLE;
+- heuristic complexity estimates are labeled ATTACK SCREEN / HEURISTIC;
+- conjectured sequentiality is labeled CONJECTURAL until proved;
+- no heuristic exponent is called a security level;
+- every negative result states what attack family was actually tested.
+
+## 67.9 Transition status
+
+- **L1:** FROZEN / RESEARCH SPECIMEN / NOT A SECURITY CANDIDATE.
+- **L2:** DESIGN PHASE NOT YET STARTED.
+- **Step 6 for L1:** closed for active candidate development; retained as historical attack record.
+- **Signature layer:** blocked until L2 primitive passes its structural and inversion gates.
+
+The next active research task is therefore **L2-0: define the primitive requirements and construct multiple materially different algebraic encodings whose first-order representation does not reproduce L1's low-rank leakage.**

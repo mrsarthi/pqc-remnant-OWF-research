@@ -7847,6 +7847,67 @@ A future candidate would need a state space exponentially large in the compact s
 Reproducibility artifact: research/L2_03_noncommutative_permutation_action_baseline_2026-12-28.md.
 
 
+## 44.15 L1×L2 Hybrid State-Dependent Algebraic Audit (2026-12-28)
+
+**Status: EXPERIMENTAL-TESTED-REPRODUCIBLE / HYBRID FALSIFICATION RESULT**
+
+A targeted hybrid experiment tested whether L2-style state evolution can repair L1's low-rank/code structural weakness by changing the L1 algebraic instance over time.
+
+Tested classes:
+1. Static L1: A_t=A_0.
+2. Invertible row-state transformation: A_t=R_t A_0.
+3. Coordinate permutation state: A_t=A_0 Pi_t.
+4. State-dependent additive perturbation: A_t=A_0 XOR B_t.
+5. Fresh independent full-row-rank random A_t as a control.
+
+Toy parameters: n=8, k=16; 20 independent trials; 8 state steps; exact enumeration of all 255 nonzero coefficient vectors; exact binary rank computation.
+
+### 44.15.1 Representation-only state changes fail
+
+Invertible row operations and coordinate permutations preserved the complete rank-spectrum multiset exactly.
+
+Across all 20 trials x 8 states:
+- total-variation distance from the initial rank spectrum = 0.0 for row operations;
+- total-variation distance = 0.0 for coordinate permutations;
+- low-rank counts and row-space minimum distance were unchanged.
+
+Therefore an L2 state that merely changes the algebraic representation does not repair L1.
+
+### 44.15.2 Instance-changing state changes alter the spectrum but do not prove hardness
+
+For additive state changes, the exact rank spectrum was no longer invariant.
+
+| Model | Pr[d_min <= 2] | mean # rank<=2 | mean # rank<=4 | mean rank |
+|---|---:|---:|---:|---:|
+| Static / row / permutation | 0.500 | 12.4 | 88.1 | 5.458 |
+| Additive state | 0.375 | 14.4 | 87.7 | 5.433 |
+| Fresh random control | 0.463 | 13.1 | 84.5 | 5.490 |
+
+Rank-spectrum total-variation distance from the initial state:
+- row operations: mean/median/max = 0.000/0.000/0.000;
+- coordinate permutations: 0.000/0.000/0.000;
+- additive state: 0.096/0.071/0.549;
+- fresh random: 0.100/0.071/0.376.
+
+The additive mechanism therefore destroys exact persistence of the initial spectrum in the toy setting, but its low-rank statistics remain broadly comparable to a fresh random control. This is evidence of structural change, not evidence of cryptographic hardness.
+
+### 44.15.3 Hybrid attack surface
+
+A viable hybrid must survive:
+1. state recovery;
+2. state MITM when the state is a finite public transition system;
+3. algebraic elimination of state variables when A_t=Phi(A_0,S_t) has a compact algebraic description.
+
+The required condition is that hybrid inversion not reduce to L1 inversion plus L2 inversion, and not collapse into one efficiently attackable algebraic system.
+
+### 44.15.4 Decision
+
+**L1×L2 HYBRID: NOT VALIDATED.**
+
+Representation-only state changes do not repair L1. Instance-changing state changes alter L1's structural spectrum, but no hardness advantage has been demonstrated. L2 does not become an independent hardness source merely because it controls changing L1 instances. L1 remains frozen; L2 remains rejected as an independent hardness paradigm.
+
+Reproducibility artifact: research/L1_L2_hybrid_state_dependent_algebraic_audit_2026-12-28.
+
 # 45. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**

@@ -7422,7 +7422,6 @@ L1 is preserved as a complete research specimen, including positive results, neg
 
 # 42. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
 
-# 43. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
 
 **Status: ACTIVE RESEARCH DIRECTION — DESIGN PHASE**
 

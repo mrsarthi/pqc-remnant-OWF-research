@@ -8024,3 +8024,42 @@ The coefficient-to-polar map showed no persistent large kernel for n>=10 in the 
 Conclusion: structural MinRank weakness is supported, but no independent target-scale inversion shortcut has been found. The next serious attack is hybrid low-rank-normal-form + partial elimination, followed by degree-4/5 Macaulay rank-growth.
 
 **Step 6 remains IN PROGRESS. Candidate (n,ell,k,q)=(320,2,640,4) remains UNFROZEN. No 128-bit claim is established.**
+
+
+# 63. Hybrid Low-Rank Normal Form + Partial Elimination Audit (2026-12-28)
+
+The next attack after the MinRank audit tested whether a small recovered set of low-rank first-stage quadratic forms can be used in a joint-radical normal form to eliminate variables without increasing quadratic degree.
+
+The experiment uses the exact structured polar pencil from Sections 47 and 52,
+
+P_s = V^T diag(H^T s) V,
+
+with independent uniform affine coefficients, matching the documented Section 47 affine distribution conditional on a nonzero low-bit target. Rank-matched random alternating quadratic controls were used.
+
+For t=4 recovered low-rank forms, the structured system showed a finite-size joint-radical elimination advantage:
+
+| d | structured eliminated | control eliminated | structured remaining vars | control remaining vars | degree-4 columns structured/control | log2(control/structured) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 8 | 2.0 | 1.6 | 6.0 | 6.4 | 65.6 / 85.2 | 0.38 |
+| 10 | 2.6 | 2.0 | 7.4 | 8.0 | 129.7 / 168.8 | 0.38 |
+| 12 | 3.4 | 2.6 | 8.6 | 9.4 | 234.5 / 342.2 | 0.55 |
+| 14 | 3.2 | 1.8 | 10.8 | 12.2 | 538.0 / 908.7 | 0.76 |
+| 16 | 3.0 | 0.83 | 13.0 | 15.17 | 1119.3 / 2054.7 | 0.88 |
+| 18 | 3.5 | 2.17 | 14.5 | 15.83 | 1723.7 / 2441.2 | 0.50 |
+
+For t=8, the advantage largely disappeared because the joint radical was already near zero. The degree-4 column-space log2 advantage was only 0.06, 0.21, 0.23, 0.13, 0.06, and 0.15 bits for d=8,10,12,14,16,18 respectively.
+
+A smaller degree-5 check at d=8,10,12 with t=4 was mixed: the log2 column-space differences were -0.13, 0.50, and 0.00 bits.
+
+Interpretation:
+
+- The joint-radical elimination mechanism is algebraically valid and does not increase quadratic degree.
+- A real finite-size structured signal exists beyond marginal polar-rank matching.
+- The degree-4 advantage is small and unstable, and degree-5 does not reproduce it persistently.
+- The experiment starts after low-weight-form recovery and therefore does not reduce the target-scale ISD/basis-recovery bottleneck.
+- This is not an inversion break and cannot be converted into a security exponent.
+
+**Step 6 remains IN PROGRESS. Candidate (n,ell,k,q)=(320,2,640,4) remains UNFROZEN. No 128-bit claim is established.**
+
+The reproducibility artifacts are in:
+03_Direction 1-State Dependent Hypergraph Rewriting/step6_hybrid_low_rank_partial_elimination_current_batch_2026-12-28/

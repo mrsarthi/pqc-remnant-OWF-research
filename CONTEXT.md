@@ -8103,3 +8103,50 @@ Step 6 remains IN PROGRESS. Candidate (320,2,640,4) remains UNFROZEN. The decisi
 
 Reproducibility artifacts:
 03_Direction 1-State Dependent Hypergraph Rewriting/step6_lowweight_basis_cost_current_batch_2026-12-28/
+
+# 65. Randomized Low-Weight-Basis Hybrid Audit and Section 63 Correction (2026-12-28)
+
+Section 63's algebraic joint-radical observation remains valid, but its solver-impact implementation was incomplete: it retained only the U-U quadratic block for remaining equations rather than fully substituting eliminated radical variables. Therefore the Section 63 degree-4/5 solver-impact numbers are withdrawn as solver evidence.
+
+A corrected experiment was run with:
+- four independent low-weight forms selected by random permutation among all nonzero codewords of weight <= max(4,floor(d/2)), avoiding selection of the globally lowest-weight four;
+- full adapted basis x=Uu+Rv;
+- actual affine substitution of pivot radical variables into every remaining quadratic equation over F2;
+- degree-4 and degree-5 Macaulay linearization;
+- rank-matched alternating quadratic controls.
+
+Toy results:
+
+| d | reps | structured eliminated | control eliminated | structured vars | control vars | D4 rank structured/control | D5 rank structured/control |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 8 | 6 | 2.50 | 1.17 | 5.50 | 6.83 | 45.3 / 86.2 | 51.2 / 109.3 |
+| 10 | 6 | 1.00 | 0.00 | 9.00 | 10.00 | 239.7 / 315.0 | 402.7 / 624.3 |
+| 12 | 6 | 1.17 | 0.17 | 10.83 | 11.83 | 474.0 / 580.0 | 979.3 / 1478.0 |
+| 14 | 5 | 0.80 | 0.00 | 13.20 | 14.00 | 895.2 / 1005.0 | 2647.2 / 3458.6 |
+| 16 | 4 | 1.00 | 0.00 | 15.00 | 16.00 | 1380.0 / 1566.0 | 5172.0 / 6870.0 |
+| 18 | 3 | 0.33 | 0.00 | 17.67 | 18.00 | 2219.0 / 2303.0 | 11020.3 / 11837.0 |
+
+Monomial-column counts:
+
+| d | D4 structured/control | D5 structured/control |
+|---:|---:|---:|
+| 8 | 48.5 / 95.7 | 54.3 / 117.5 |
+| 10 | 268.3 / 386.0 | 413.0 / 638.0 |
+| 12 | 542.0 / 755.3 | 989.0 / 1492.3 |
+| 14 | 1184.4 / 1471.0 | 2658.4 / 3473.0 |
+| 16 | 1994.0 / 2517.0 | 5179.0 / 6885.0 |
+| 18 | 3770.0 / 4048.0 | 11544.7 / 12616.0 |
+
+Interpretation:
+- [Certain] Section 63 solver-impact numbers are superseded.
+- [Certain] Corrected randomized low-weight bases still produce more radical elimination than rank-matched controls at tested dimensions.
+- [Likely] Actual substitution preserves a finite-size structured solver signal, with lower D4/D5 Macaulay ranks.
+- [Likely] The signal weakens strongly with dimension; eliminated variables are a small fraction of d by d=18.
+- [Certain] A d=20 exact Macaulay-rank attempt timed out and is not evidence.
+
+The hybrid route remains a finite-size structural signal, not a demonstrated scalable inversion path. Priority returns to target-scale independent low-weight-basis recovery, advanced ISD/list reuse, and asymptotic behavior of the four-form radical dimension.
+
+Step 6 remains IN PROGRESS. Candidate (320,2,640,4) remains UNFROZEN. No 128-bit security claim is established.
+
+Reproducibility artifacts:
+03_Direction 1-State Dependent Hypergraph Rewriting/step6_hybrid_randomized_basis_corrected_current_batch_2026-12-28/

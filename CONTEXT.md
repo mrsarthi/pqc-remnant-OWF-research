@@ -4,13 +4,13 @@ This document is the project source of truth. The research program is organized 
 
 # 1. THE SIX MATHEMATICAL DIRECTIONS — L1 TO L6
 
-# L1–L6: Six Mathematical Research Directions
+# 2. L1–L6: Six Mathematical Research Directions
 
 The user wants to investigate six directions systematically before selecting a mathematical foundation.
 
 The purpose is to understand the mathematics, identify existing results, and discover whether any direction contains a useful mechanism for the research.
 
-## L1 — State-dependent hypergraph / causal rewriting
+## 2.1. — State-dependent hypergraph / causal rewriting
 
 Study:
 
@@ -26,7 +26,7 @@ Main question:
 
 Can local, state-dependent structural changes produce an output whose valid history is difficult to reconstruct?
 
-## L2 — Chemical reaction networks / Petri-net dynamics
+## 2.2. — Chemical reaction networks / Petri-net dynamics
 
 Study:
 
@@ -41,7 +41,7 @@ Main question:
 
 Can constrained reaction histories produce a useful any-valid-preimage problem?
 
-## L3 — Causal sets / partial-order history reconstruction
+## 2.3. — Causal sets / partial-order history reconstruction
 
 Study:
 
@@ -55,7 +55,7 @@ Main question:
 
 Can a final causal structure conceal the sequence of events that generated it?
 
-## L4 — Non-confluent dynamic rewriting
+## 2.4. — Non-confluent dynamic rewriting
 
 Study:
 
@@ -70,7 +70,7 @@ Main question:
 
 Can dynamic competition between rewrite rules produce a useful reconstruction problem?
 
-## L5 — Automatically evolved dynamical systems
+## 2.5. — Automatically evolved dynamical systems
 
 Study:
 
@@ -84,7 +84,7 @@ Main question:
 
 Can the update mechanism itself evolve in a way that creates a useful mathematical obstruction to inversion?
 
-## L6 — Meta-complexity / computational depth
+## 2.6. — Meta-complexity / computational depth
 
 Study:
 
@@ -98,7 +98,7 @@ Main question:
 
 Can the difficulty of reconstructing an output be tied to a deeper computational-complexity property?
 
-## Research discipline for all six directions
+## 2.7. Research discipline for all six directions
 
 Do not confuse mathematical richness with cryptographic hardness.
 
@@ -114,11 +114,11 @@ For every direction, identify:
 
 ---
 
-## Speedster / Remnant analogy and architectural history
+## 2.8. Speedster / Remnant analogy and architectural history
 
-# 2. SPEEDSTER / TIME REMNANT ARCHITECTURE AND TIME WRATH ATTACKER MODEL
+# 3. SPEEDSTER / TIME REMNANT ARCHITECTURE AND TIME WRATH ATTACKER MODEL
 
-## 2.1 Inspiration
+## 3.1. Inspiration
 
 The architecture is inspired by the Time Remnants from the DCTV show *The Flash*.
 
@@ -134,7 +134,7 @@ The **Time Remnants** are intended to mislead the **Time Wraths** (attackers), w
 
 The analogy is inspiration only. The mathematical construction must have exact rules and a demonstrable computational property.
 
-## 2.2 Initial paths
+## 3.2. Initial paths
 
 Define:
 
@@ -149,7 +149,7 @@ This allows it to create the Time Remnants before escaping towards D.
 
 The exact mathematical representation of P and F has not been finalized.
 
-## 2.3 Sequential creation of Time Remnants
+## 3.3. Sequential creation of Time Remnants
 
 The creation process follows a chain:
 
@@ -177,7 +177,7 @@ The number of required Time Remnants has not been decided. We need a mathematica
 
 An earlier illustration used one original and five Time Remnants. Five is illustrative, not a finalized parameter.
 
-## 2.4 Shared history and divergent futures
+## 3.4. Shared history and divergent futures
 
 This is one of the defining properties of the architecture.
 
@@ -199,7 +199,7 @@ Whether the common history should be hidden, partially revealed, or publicly rep
 
 We must not assume that hiding history is necessarily useful. We need to evaluate what an attacker can reconstruct from any information we publish.
 
-## 2.5 Signals and false identities
+## 3.5. Signals and false identities
 
 Every apparent candidate sends a signal claiming:
 
@@ -220,19 +220,19 @@ Requirements:
 
 The exact signal mechanism has not been decided.
 
-## 2.6 Needle-in-a-haystack strategy
+## 3.6. Needle-in-a-haystack strategy
 
 We have discussed two related concealment approaches.
 
 They are intended to work together.
 
-### Strategy A — Disguise the genuine needle as a strand of hay
+### 3.6.1. Strategy A — Disguise the genuine needle as a strand of hay
 
 The genuine Speedster should be indistinguishable from the apparent ordinary candidates.
 
 The attacker should not be able to identify the original simply by inspecting the visible candidates or their signals.
 
-### Strategy B — Plant a fake needle
+### 3.6.2. Strategy B — Plant a fake needle
 
 We deliberately create a convincing false candidate that the attacker believes is the genuine Speedster.
 
@@ -246,7 +246,7 @@ The fake therefore provides a false conclusion to the attacker's search.
 
 The exact mechanism for constructing and identifying this fake needle has not been decided. It may be one of the Time Remnants, but this needs to be specified.
 
-### Combined strategy — Confirmed intention
+### 3.6.3. Combined strategy — Confirmed intention
 
 Both strategies are intended to work together:
 
@@ -258,7 +258,7 @@ Both strategies are intended to work together:
 
 The particularly interesting possibility is that the original is no longer present in the 2D candidate space when the attacker completes its search.
 
-## 2.7 Plane switching and escape
+## 3.7. Plane switching and escape
 
 After the required number of Time Remnants has been created, the original changes course:
 
@@ -273,7 +273,7 @@ The attackers should be occupied with the apparent candidates and false target w
 
 The intended concealment is stronger than merely hiding the original among the 2D candidates: the original eventually leaves that candidate space altogether.
 
-### Security requirement
+### 3.7.1. Security requirement
 
 The mathematical rules must prevent the attacker from identifying or reproducing the plane transition in time to intercept the original.
 
@@ -283,7 +283,7 @@ We need to investigate whether there is a genuine mathematical asymmetry, rather
 
 The exact plane-switching equations have not been recovered or finalized.
 
-## 2.8 Attacker model
+## 3.8. Attacker model
 
 Assume the attacker:
 
@@ -297,7 +297,7 @@ We must not rely on the attacker having fewer pursuers than there are decoys.
 
 If the architecture is intended for post-quantum cryptography, appropriate quantum attacks must also be considered later.
 
-## 2.9 Desired final outcome
+## 3.9. Desired final outcome
 
 The intended outcome is:
 
@@ -312,7 +312,7 @@ The ideal mathematical outcome is exactly one genuine survivor reaching D, with 
 
 The precise mathematical meaning of capture, elimination, and survival must be defined in the final model.
 
-## 2.10 Confirmed architecture rules
+## 3.10. Confirmed architecture rules
 
 The following are confirmed conceptual decisions:
 
@@ -332,7 +332,7 @@ The following are confirmed conceptual decisions:
 
 These rules define the conceptual architecture, not a finalized mathematical implementation.
 
-## 2.11 Unresolved architecture questions
+## 3.11. Unresolved architecture questions
 
 - How many Time Remnants are required?
 - How should that number be determined?
@@ -354,7 +354,7 @@ These rules define the conceptual architecture, not a finalized mathematical imp
 These questions must be answered before the architecture is considered a complete mathematical construction.
 
 
-### 2.12 Exact-copy creation and globally distinct futures
+### 3.11.1. Exact-copy creation and globally distinct futures
 
 **CONFIRMED WORKING ARCHITECTURAL RULE**
 
@@ -375,7 +375,7 @@ The mechanism must also guarantee globally distinct, non-colliding trajectories.
 
 The precise mathematical definition of a path collision (same position, same full state, or another condition) and the mechanism guaranteeing its impossibility remain to be formalized.
 
-### 2.13 Computational security objective
+### 3.11.2. Computational security objective
 
 **PRIMARY SECURITY GOAL**
 
@@ -399,13 +399,13 @@ The ultimate objective is to establish a precise any-valid-preimage problem for 
 
 Do not claim that brute force is the only possible attack merely because experiments have failed to find another one.
 
-### 2.14 Remnant hardness failure and architectural redirection
+### 3.11.3. Remnant hardness failure and architectural redirection
 
 **Date:** 2026-12-24
 
 **Source:** Independent audit by Claude Opus 5.5
 
-#### Executive decision
+#### 3.11.3.1. Executive decision
 
 The current Speedster / Time Remnant construction has failed to establish
 an independent computational-hardness contribution.
@@ -432,7 +432,7 @@ A separate objective is now investigated:
 This is a pursuit-evasion and deception problem, not a
 computational-hardness problem.
 
-#### L2 terminology and architecture
+#### 3.11.3.2. terminology and architecture
 
 - **Speedster:** the original genuine particle.
 - **Time Remnants:** copies created by the Speedster or its descendants.
@@ -462,7 +462,7 @@ Existing construction assumptions:
 The exact dynamics and security semantics of the plane switch remain
 unspecified.
 
-#### Public computation can be reproduced
+#### 3.11.3.3. Public computation can be reproduced
 
 Suppose the legitimate party obtains destination `D` by executing a public
 procedure `H`.
@@ -479,7 +479,7 @@ If the opener possesses no secret unavailable to the attacker, the
 attacker can execute the same `H`. It obtains `D` in depth `S`. The
 Remnant layer does not add independent computational hardness.
 
-#### Candidate uncertainty by secret guessing
+#### 3.11.3.4. Candidate uncertainty by secret guessing
 
 If identifying the genuine candidate requires guessing a secret with
 min-entropy `k`, the attacker can enumerate candidates in parallel.
@@ -513,7 +513,7 @@ candidate-generation, and attacker-resource assumptions. It does not
 constitute a universal impossibility theorem for every pursuit-evasion
 architecture.
 
-#### If no candidate is distinguishable
+#### 3.11.3.5. If no candidate is distinguishable
 
 If the attacker has no reliable differentiating information, its best
 single-candidate guess is governed by the posterior probability of the
@@ -523,7 +523,7 @@ Apparent ambiguity does not automatically imply computational delay.
 At best, it can provide anonymity or cover traffic under appropriate
 observation and resource constraints.
 
-#### Why branching failed as a hardness mechanism
+#### 3.11.3.6. Why branching failed as a hardness mechanism
 
 A central observation from the audit is:
 
@@ -536,7 +536,7 @@ make the shared past computationally more expensive.
 The attacker can also reassign resources to candidates according to its
 optimal strategy.
 
-##### Pursuer-count result
+##### 3.11.3.6.1. Pursuer-count result
 
 If there are `N + 1` candidates and `N + 1` Wraths, with every Wrath
 assigned to one candidate:
@@ -553,7 +553,7 @@ research.
 
 Do not silently apply the `N + 1`-pursuer result to the `N`-pursuer case.
 
-##### Chained puzzles
+##### 3.11.3.6.2. Chained puzzles
 
 Abadi–Kiayias C-TLP provides a serial-disclosure scheduling mechanism:
 future puzzles are revealed through previous puzzle solutions.
@@ -564,7 +564,7 @@ number of sequential links, not by the existence of decoy branches.
 It is prior art, not evidence that the Remnant construction independently
 creates hardness.
 
-#### Empirical findings reported by Opus
+#### 3.11.3.7. Empirical findings reported by Opus
 
 Opus classified the following previous experimental observations as
 experimentally supported:
@@ -588,13 +588,13 @@ The original experiment files and raw results should remain archived.
 Do not treat these summaries as independent reproducibility verification
 without inspecting those artifacts.
 
-#### Remaining legitimate uses of L2
+#### 3.11.3.8. Remaining legitimate uses of L2
 
 Opus recommended dropping L2's independent-hardness claim.
 
 It identified three possible residual roles:
 
-##### A. Honey ambiguity
+##### 3.11.3.8.1. A. Honey ambiguity
 
 Plausible decoys can create uncertainty about which candidate is genuine.
 
@@ -606,7 +606,7 @@ This requires:
 
 This is an ambiguity property, not additional computational hardness.
 
-##### B. Tripwire / detection
+##### 3.11.3.8.2. B. Tripwire / detection
 
 Decoys may reveal that an attacker has interacted with a monitored
 candidate.
@@ -614,7 +614,7 @@ candidate.
 This provides detection, not prevention, and does not stop an offline
 attacker.
 
-##### C. Cover traffic
+##### 3.11.3.8.3. C. Cover traffic
 
 Apparent candidates can obscure the genuine trajectory from an observer
 with limited tracking resources.
@@ -625,7 +625,7 @@ protection against an attacker capable of tracking all candidates.
 None of these three properties currently has a proven contribution in
 the present architecture.
 
-#### Rejected and open claims
+#### 3.11.3.9. Rejected and open claims
 
 | Claim | Status |
 |---|---|
@@ -642,11 +642,11 @@ the present architecture.
 The existing construction should not be deleted. Its failure results
 remain valuable negative research evidence.
 
-#### L1 corrections from the audit
+#### 3.11.3.10. corrections from the audit
 
 The following findings remain separate from the Remnant conclusion.
 
-##### Orientation equivalence
+##### 3.11.3.10.1. Orientation equivalence
 
 Define:
 
@@ -665,7 +665,7 @@ This may resolve the apparent orientation mismatch, subject to explicit
 domains and parameter assumptions. It is not a claim that the exact
 iteration is established as sequential.
 
-##### Endpoint versus trace security
+##### 3.11.3.10.2. Endpoint versus trace security
 
 The TLP endpoint-sequentiality question and the SIS-Seq
 witness/trace-finding question are distinct security games.
@@ -673,14 +673,14 @@ witness/trace-finding question are distinct security games.
 Do not treat hardness of recovering a full binary trace as an automatic
 proof of endpoint-only sequentiality.
 
-##### Lattice preprocessing and quantum resistance
+##### 3.11.3.10.3. Lattice preprocessing and quantum resistance
 
 Both remain unresolved for the exact-binary candidate.
 
 The Remnant failure does not invalidate L1, and L1's survival does not
 repair the failure of the Remnant hardness claim.
 
-##### Literature venue corrections reported by Opus
+##### 3.11.3.10.4. Literature venue corrections reported by Opus
 
 - Lai–Malavolta: CRYPTO 2023; ePrint 2024/540 is a major revision.
 - Agrawal–Malavolta–Zhang: CRYPTO 2024; ePrint 2025/047 is a minor
@@ -688,7 +688,7 @@ repair the failure of the Remnant hardness claim.
 - Papercraft: IEEE S&P 2025.
 - Peikert–Tang: CRYPTO 2024.
 
-#### Architectural redirection — new research objective
+#### 3.11.3.11. Architectural redirection — new research objective
 
 The original question was:
 
@@ -721,7 +721,7 @@ The plane-switching mechanism must also be precisely defined. An
 additional geometric dimension does not automatically provide a shortcut
 or prevent an attacker from following.
 
-##### Required new research
+##### 3.11.3.11.1. Required new research
 
 1. Formalize the pursuit-evasion game.
 2. Model the genuine Speedster, Remnants, and Wraths.
@@ -745,7 +745,7 @@ rejected independent-hardness claim.
 failure archive, and investigate L2 as a possible diversion and
 pursuit-delay mechanism.
 
-### 2.15 Time Remnant pursuit-delay audit (2026-12-24)
+### 3.11.4. Time Remnant pursuit-delay audit (2026-12-24)
 
 **Status:** NO-GO as a guaranteed pursuit-delay mechanism.
 
@@ -756,7 +756,7 @@ Claude/Opus completed a formal pursuit-evasion audit titled
 using the stated adversarial model, mathematical proofs, literature
 review, and 1,800 Scenario-P settings plus 240 Scenario-S settings.
 
-#### Core conclusion
+#### 3.11.4.1. Core conclusion
 
 The current Time Remnant architecture does not provide a guaranteed
 positive pursuit-delay window against an optimal attacker with the
@@ -771,7 +771,7 @@ The important distinction is:
 - **Physical interference by Remnants:** none; Remnants only alter
   information/identity uncertainty.
 
-#### Main results
+#### 3.11.4.2. Main results
 
 **T1 — Remnants act only through information [PROVEN].**
 
@@ -907,7 +907,7 @@ O(1 / (N + 1))
 Thus increasing the number of Remnants does not scale into a useful delay
 mechanism.
 
-#### Experimental results
+#### 3.11.4.3. Experimental results
 
 Scenario P contained 1,800 parameter settings.
 
@@ -926,7 +926,7 @@ tested settings.
 These numerical results are geometry- and parameter-specific rather than
 universal proofs.
 
-#### Important limitations
+#### 3.11.4.4. Important limitations
 
 The report explicitly states:
 
@@ -944,7 +944,7 @@ The report explicitly states:
 - The report's strongest universal conclusions are T1–T3. T4–T5 require
   their stated capture/exchangeability premises; T6–T7 are fan-specific.
 
-#### Research decision
+#### 3.11.4.5. Research decision
 
 **REJECTED:** Time Remnants as a mechanism whose purpose is to create a
 guaranteed positive pursuit delay against an optimal attacker.
@@ -962,7 +962,7 @@ This is concealment probability, not pursuit delay.
 The specified chain creation rule additionally fails to realize even this
 ideal because it leaks which branch is genuine.
 
-#### Recommended research status
+#### 3.11.4.6. Recommended research status
 
 Do not spend further work trying to make ordinary Remnant
 branching/pruning create an additive interception-time advantage.
@@ -981,13 +981,13 @@ pursuit-delay hypothesis.
 ---
 
 
-# 3. HISTORICAL REMNANT AND PARTICLE EXPERIMENTS
+# 4. HISTORICAL REMNANT AND PARTICLE EXPERIMENTS
 
 This section is especially important because several mathematical prototypes were explored under similar names.
 
 They must not be confused with the current Speedster / Time Remnant architecture, whose decoys are Time Remnants and whose attackers are Time Wraths.
 
-## 7.1 Möbius construction
+## 4.1. Möbius construction
 
 **REJECTED AS A SOURCE OF CRYPTOGRAPHIC HARDNESS.**
 
@@ -999,7 +999,7 @@ The December 16 research status explicitly classified Möbius geometry and side-
 
 Do not use the Möbius ladder as the current Speedster architecture.
 
-## 7.2 Other rejected mechanisms
+## 4.2. Other rejected mechanisms
 
 The following specific mechanisms did not demonstrate useful computational hardness:
 
@@ -1022,7 +1022,7 @@ More than 30 variants were investigated across geometry, velocity, branching, de
 
 The common failure was that complicated dynamics or information loss did not create a demonstrated hard any-preimage problem.
 
-## 7.3 Logistic chaotic pruning
+## 4.3. Logistic chaotic pruning
 
 This was one of the more interesting dynamical mechanisms.
 
@@ -1040,7 +1040,7 @@ Classification:
 
 Preserve it as a possible dynamical component, not as a proven cryptographic foundation.
 
-## 7.4 Historical Stage 9I frozen logistic branching model
+## 4.4. Historical Stage 9I frozen logistic branching model
 
 Gemini identified:
 
@@ -1121,7 +1121,7 @@ No finalized cryptographic security parameter or seed-to-initial-state encoding 
 
 **Status:** Historical prototype only. Do not silently merge it into the Speedster / Time Remnant architecture.
 
-## 7.5 Historical compact-population interaction model
+## 4.5. Historical compact-population interaction model
 
 A separate sibling prototype used a four-value state:
 
@@ -1151,7 +1151,7 @@ Whether a mixed survivor counts as a successful original escape must be explicit
 
 The audit was reconstructed from documented rules and is not proof that this is the exact source implementation.
 
-## 7.6 Independent-lineage factorization
+## 4.6. Independent-lineage factorization
 
 One important structural failure in the independent-particle models was:
 
@@ -1169,9 +1169,9 @@ Merely adding interactions is not enough.
 
 ---
 
-# 4. HISTORICAL PLANE-SWITCHING EXPERIMENTS
+# 5. HISTORICAL PLANE-SWITCHING EXPERIMENTS
 
-## 8.1 Simple public 2D-to-3D gateway
+## 5.1. Simple public 2D-to-3D gateway
 
 A previous experiment added a public gateway:
 
@@ -1190,7 +1190,7 @@ MITM successfully defeated the tested gateway.
 
 The simple public gateway is rejected.
 
-## 8.2 Important lesson
+## 5.2. Important lesson
 
 A fictional restriction that pursuers cannot leave the 2D plane is not a mathematical security property.
 
@@ -1202,11 +1202,11 @@ The exact intended transition equations need to be specified independently.
 
 ---
 
-# 5. SIGNAL-CONCEALMENT AND DIVERSION EXPERIMENTS
+# 6. SIGNAL-CONCEALMENT AND DIVERSION EXPERIMENTS
 
 These experiments tested the information-leakage layer, not the full particle dynamics.
 
-## 9.1 Six-route illustration
+## 6.1. Six-route illustration
 
 One illustration used:
 
@@ -1219,7 +1219,7 @@ The original took route A, while the Time Remnants took routes B, C, D, E, and F
 
 The intended purpose was to see whether the original could remain concealed while the attacker pursued the decoys.
 
-## 9.2 Pursuer-count result
+## 6.2. Pursuer-count result
 
 If there are R decoys and one genuine trajectory, there are R+1 possible trajectories.
 
@@ -1235,7 +1235,7 @@ It does not protect against an attacker who can identify the genuine route compu
 
 Therefore, simply increasing the number of Time Remnants is not sufficient.
 
-## 9.3 Missing-signal leakage
+## 6.3. Missing-signal leakage
 
 If five Wraths emit signals and the original emits none, the sixth silent route identifies the genuine particle.
 
@@ -1243,7 +1243,7 @@ This is a direct failure.
 
 The original must not be identifiable through the absence of a signal.
 
-## 9.4 Ideal exchangeable signals
+## 6.4. Ideal exchangeable signals
 
 An idealized control gave all six routes statistically identical signals.
 
@@ -1253,7 +1253,7 @@ This is a mathematical concealment condition, not proof that the particle system
 
 Repeated observations, timing, stable identity, route metadata, and other side channels must also be tested.
 
-## 9.5 Diversion and false-target lesson
+## 6.5. Diversion and false-target lesson
 
 A false target can mislead a naive pursuer.
 
@@ -1265,7 +1265,7 @@ No successful mathematical implementation of this property has yet been demonstr
 
 ---
 
-# 6. PREVIOUS CSP + REMNANT COUPLING PILOT
+# 7. PREVIOUS CSP + REMNANT COUPLING PILOT
 
 A separate sandbox experiment tested whether a locked CSP could be combined with a simplified single-survivor remnant mechanism.
 
@@ -1273,7 +1273,7 @@ This was a new toy prototype reconstructed from high-level notes.
 
 It was NOT the exact historical remnant model and NOT the final Speedster / Time Remnant architecture.
 
-## 10.1 Toy model
+## 7.1. Toy model
 
 The prototype used one initial particle and exactly one final survivor.
 
@@ -1311,7 +1311,7 @@ The plane and coordinates were then updated using one of three determinant-1 aff
 
 The public output was the final state of the sole survivor.
 
-## 10.2 Results
+## 7.2. Results
 
 Four small instances were tested:
 
@@ -1340,7 +1340,7 @@ The remnant representation also had at most:
 
 possible input-dependent outputs for fixed n, approximately 33.58 bits.
 
-## 10.3 Verdict
+## 7.3. Verdict
 
 - Target binding reduced CSP solution multiplicity: **EXPERIMENTALLY SUPPORTED** in four small samples.
 - The toy remnant resisted inversion: **DISPROVEN** by the MITM attack.
@@ -1351,7 +1351,7 @@ Do not integrate this toy into the intended architecture or treat its results as
 
 ---
 
-# 7. OTHER FAILED COUPLING APPROACH
+# 8. OTHER FAILED COUPLING APPROACH
 
 A separate experiment tried global coupling with chaotic pruning and a subset-sum output.
 
@@ -1394,59 +1394,59 @@ The fact that the particle decisions are globally coupled does not help if the o
 
 ---
 
-# 8. RECURRING CRYPTOGRAPHIC ATTACKS AND FAILURE MODES
+# 9. RECURRING CRYPTOGRAPHIC ATTACKS AND FAILURE MODES
 
 Keep these failure modes in mind whenever a new model is proposed.
 
-## Alternative valid histories
+## 9.1. Alternative valid histories
 
 The attacker needs any valid history, not necessarily the planted original.
 
 A construction can hide the exact original and still fail if another valid history is easy to find.
 
-## Meet-in-the-middle
+## 9.2. Meet-in-the-middle
 
 If a process can be divided into a searchable prefix and suffix, the attacker can match intermediate states.
 
-## State compression
+## 9.3. State compression
 
 A huge number of histories may map to a small number of distinct states.
 
 The attacker searches distinct states, not the number of histories.
 
-## Independent-lineage factorization
+## 9.4. Independent-lineage factorization
 
 If particles evolve independently, the population problem can reduce to separate single-particle problems.
 
-## Ancestry loss
+## 9.5. Ancestry loss
 
 If the final output loses ancestry, it may be impossible to distinguish original-only, remnant-only, and mixed survivors.
 
 The desired success condition must be mathematically precise.
 
-## Public deterministic transitions
+## 9.6. Public deterministic transitions
 
 A rule that lets the original perform a transition also lets the attacker simulate it unless a genuine computational asymmetry exists.
 
-## Signal leakage
+## 9.7. Signal leakage
 
 Differences in timing, route identity, survivor count, repeated observations, missing signals, or stable fingerprints can reveal the genuine particle.
 
-## Output leakage
+## 9.8. Output leakage
 
 An apparently compact output may expose additive, subset-sum, or other structure that makes reconstruction efficient.
 
-## Many-to-one maps
+## 9.9. Many-to-one maps
 
 Loss of information does not itself establish one-wayness. A map may have many preimages but still admit an easy method of finding one.
 
 ---
 
-# 9. CURRENT RESEARCH POSITION
+# 10. CURRENT RESEARCH POSITION
 
 As of 22 December 2026:
 
-## Core architecture
+## 10.1. Core architecture
 
 - The user has restated the original Speedster / Time Remnant concept.
 - The sequential parent-child creation chain is confirmed.
@@ -1459,7 +1459,7 @@ As of 22 December 2026:
 - The genuine particle is intended to leave the 2D haystack.
 - The exact mathematical rules are not yet finalized.
 
-## Historical construction
+## 10.2. Historical construction
 
 - Möbius geometry was rejected as a hardness source.
 - Stage 9I is a historical prototype, not the current intended architecture.
@@ -1467,7 +1467,7 @@ As of 22 December 2026:
 - The simple public 2D-to-3D gateway was defeated by MITM.
 - The plane-switching idea remains unresolved.
 
-## Mathematical directions
+## 10.3. Mathematical directions
 
 The user wants to investigate all six directions systematically:
 
@@ -1478,7 +1478,7 @@ The user wants to investigate all six directions systematically:
 5. Automatically evolved dynamical systems.
 6. Meta-complexity / computational depth.
 
-## Hypergraph / CSP
+## 10.4. Hypergraph / CSP
 
 - Degree-5 regular 6-in-12 locked CSP is the current benchmark.
 - It is known prior art, not a new primitive.
@@ -1487,7 +1487,7 @@ The user wants to investigate all six directions systematically:
 - n=108 tests had not started in Luna's latest report.
 - A capped n=108 campaign was recommended but remains a pending decision.
 
-## Combined construction
+## 10.5. Combined construction
 
 - A simplified CSP + single-survivor toy was tested.
 - It showed target binding can reduce solution multiplicity.
@@ -1495,7 +1495,7 @@ The user wants to investigate all six directions systematically:
 - No hardness amplification was demonstrated.
 - The exact intended Speedster / Time Remnant construction has not yet been combined with the hypergraph in a faithful experiment.
 
-## Overall conclusion
+## 10.6. Overall conclusion
 
 No new post-quantum one-way function or signature construction has been established.
 
@@ -1503,7 +1503,7 @@ The research remains exploratory.
 
 ---
 
-# 10. IMMEDIATE PRIORITIES AND NEXT STEPS
+# 11. IMMEDIATE PRIORITIES AND NEXT STEPS
 
 The immediate priorities are:
 
@@ -1524,7 +1524,7 @@ Every experiment should answer a specific question and have a clear failure cond
 
 ---
 
-# 11. DOCUMENT MAINTENANCE RULES
+# 12. DOCUMENT MAINTENANCE RULES
 
 This document is intended to be the persistent source of truth across future conversations.
 
@@ -1541,7 +1541,7 @@ Whenever a materially new finding, equation, construction change, or research de
 9. Record exact equations, parameter choices, test seeds, and relevant artifact names when they matter.
 10. Keep detailed experiment data in the research folder and summarize only the durable findings here.
 
-## Source-of-truth hierarchy
+## 12.1. Source-of-truth hierarchy
 
 When reconstructing the research context, use this priority:
 
@@ -1559,9 +1559,9 @@ The assistant must ask the user when a material architectural detail is ambiguou
 
 
 
-# 12. Terminology and Architecture Corrections
+# 13. Terminology and Architecture Corrections
 
-## 16.1 Correct terminology
+## 13.1. Correct terminology
 
 The following terminology is authoritative:
 
@@ -1571,7 +1571,7 @@ The following terminology is authoritative:
 
 Earlier sections that refer to Time Wraths as decoys should be interpreted as referring to Time Remnants.
 
-## 16.2 Exact-copy creation
+## 13.2. Exact-copy creation
 
 A new Time Remnant begins as an exact copy of its creator's complete mathematical state.
 
@@ -1587,7 +1587,7 @@ Identical initial states under identical deterministic rules produce identical f
 
 The mechanism must not reveal which particle is the genuine Speedster.
 
-## 16.3 Collision definition
+## 13.3. Collision definition
 
 The user selected the following interpretation:
 
@@ -1605,7 +1605,7 @@ Their geometric paths may cross at different times, provided the particles do no
 
 This is an architectural requirement, not yet a proven property of a mathematical model.
 
-## 16.4 Computational security objective
+## 13.4. Computational security objective
 
 The desired objective is for exhaustive search to be the attacker's only viable approach.
 
@@ -1627,9 +1627,9 @@ Generic quantum search can provide a quadratic speedup over brute force. Paramet
 
 ---
 
-# 13. New Direction — Future-Specific Computational Challenges
+# 14. New Direction — Future-Specific Computational Challenges
 
-## 17.1 The original timing idea
+## 14.1. The original timing idea
 
 The user proposed introducing a mathematical challenge that is known to be breakable but requires a meaningful amount of computation.
 
@@ -1644,7 +1644,7 @@ The purpose is to exploit the time between successive Remnant creations.
 Three seconds is illustrative only. No fixed delay has been selected.
 Actual cryptographic delays are computational properties, not guaranteed wall-clock durations.
 
-## 17.2 Shared-history problem
+## 14.2. Shared-history problem
 
 All descendants share their ancestral history.
 
@@ -1662,7 +1662,7 @@ We therefore considered three possible challenge targets:
 
 Identity-revealing challenges were rejected as the primary approach because learning which candidate is genuine directly defeats the concealment architecture.
 
-## 17.3 Future-specific challenges
+## 14.3. Future-specific challenges
 
 Every particle develops a different future.
 
@@ -1679,7 +1679,7 @@ Intended properties:
 
 This is a research hypothesis, not a finalized cryptographic design.
 
-## 17.4 Parallelism problem
+## 14.4. Parallelism problem
 
 Independent challenges can be solved simultaneously.
 
@@ -1691,9 +1691,9 @@ We began investigating sequential dependencies between future disclosures.
 
 ---
 
-# 14. VDFs, Time-Lock Puzzles and PaperCraft
+# 15. VDFs, Time-Lock Puzzles and PaperCraft
 
-## 18.1 Bitcoin-style Proof of Work
+## 15.1. Bitcoin-style Proof of Work
 
 We considered using the mathematics used by cryptocurrency miners.
 
@@ -1710,7 +1710,7 @@ Reasons:
 
 Retain it only as a comparison, not as a candidate mechanism.
 
-## 18.2 VDFs
+## 15.2. VDFs
 
 A Verifiable Delay Function has three important properties:
 
@@ -1726,7 +1726,7 @@ However, independent VDFs can still be evaluated concurrently.
 
 A VDF does not automatically hide a particle's future or prevent an attacker from tracking its currently visible position.
 
-## 18.3 Time-Lock Puzzles
+## 15.3. Time-Lock Puzzles
 
 A Time-Lock Puzzle encrypts information so that it becomes accessible only after a prescribed amount of sequential computation.
 
@@ -1741,7 +1741,7 @@ The intended use:
 
 We should encrypt a compact future seed rather than an entire trajectory whenever a seed can efficiently generate the trajectory.
 
-## 18.4 PaperCraft
+## 15.4. PaperCraft
 
 **PaperCraft: Lattice-based Verifiable Delay Function Implemented**
 
@@ -1770,7 +1770,7 @@ The published implementation is an academic proof of concept, not production-rea
 
 **Decision:** Keep PaperCraft as a major candidate for investigation, but do not assume its existing implementation is practical for our architecture.
 
-## 18.5 Lattice-based Time-Lock Puzzles
+## 15.5. Lattice-based Time-Lock Puzzles
 
 **Time-Lock Puzzles from Lattices**
 
@@ -1803,7 +1803,7 @@ A complete 256-bit future seed would therefore require an appropriate multi-bit 
 
 A formal security argument for that extension and its use in our nested architecture remains necessary.
 
-## 18.6 Important correction: sequential-function compatibility
+## 15.6. Important correction: sequential-function compatibility
 
 Two related mathematical functions appeared in our research:
 
@@ -1831,9 +1831,9 @@ Lai and Malavolta formulate an exact-binary sequential relation and provide evid
 
 ---
 
-# 15. Chained Time-Lock Puzzles — Important Prior Art
+# 16. Chained Time-Lock Puzzles — Important Prior Art
 
-## 19.1 Discovery
+## 16.1. Discovery
 
 Abadi and Kiayias introduced:
 
@@ -1851,7 +1851,7 @@ Their construction hides the next stage's random generator inside the current st
 
 After solving one stage, the next generator becomes available.
 
-## 19.2 Important precomputation attack
+## 16.2. Important precomputation attack
 
 The paper explicitly describes an insecure naive chaining approach.
 
@@ -1863,7 +1863,7 @@ The lesson is:
 
 **The entire next challenge must remain hidden, not merely its final message.**
 
-## 19.3 Security limitation
+## 16.3. Security limitation
 
 The concrete C-TLP construction uses RSA unknown-order groups, factoring hardness, and sequential modular squaring.
 
@@ -1875,7 +1875,7 @@ Our research question is whether its next-generator-privacy principle can be imp
 
 ---
 
-# 16. Multi-Remnant TLP Pilot
+# 17. Multi-Remnant TLP Pilot
 
 A first architecture/scheduling simulation tested independent future challenges, reused challenges, and nested dependencies.
 
@@ -1919,7 +1919,7 @@ Classification: **Architecture pilot, not cryptographic evidence.**
 
 ---
 
-# 17. Nested Future-Disclosure Experiment
+# 18. Nested Future-Disclosure Experiment
 
 A second prototype used:
 
@@ -1955,15 +1955,15 @@ SHA-256 iteration is not a lattice VDF or a formally established Time-Lock Puzzl
 
 ---
 
-# 18. Proposed Post-Quantum Chained TLP
+# 19. Proposed Post-Quantum Chained TLP
 
-## 22.1 Objective
+## 19.1. Objective
 
 Build a chained future-disclosure mechanism using a lattice-based Time-Lock Puzzle rather than RSA repeated squaring.
 
 The entire next-stage puzzle must remain encrypted until the previous stage unlocks.
 
-## 22.2 Candidate protocol
+## 19.2. Candidate protocol
 
 For each stage i:
 
@@ -1989,7 +1989,7 @@ The Speedster already knows its future information and does not need to solve th
 
 This is a research proposal, not a proven construction.
 
-## 22.3 Why the entire next puzzle must be hidden
+## 19.3. Why the entire next puzzle must be hidden
 
 Every later stage's encoded input, masks, metadata, and puzzle description must remain inaccessible until the previous key is recovered.
 
@@ -1999,7 +1999,7 @@ Every stage must use fresh, unpredictable challenge inputs.
 
 Repeated or publicly predictable inputs allow computation reuse or precomputation.
 
-## 22.4 Multi-bit key extension
+## 19.4. Multi-bit key extension
 
 The base lattice TLP syntax hides one bit.
 
@@ -2015,7 +2015,7 @@ A formal multi-instance/hybrid security argument is required.
 
 The base paper's reusable construction is relevant, but it does not automatically prove security of our complete correlated, nested protocol.
 
-## 22.5 Shared setup versus fresh setup
+## 19.5. Shared setup versus fresh setup
 
 Two versions remain under consideration:
 
@@ -2034,7 +2034,7 @@ Two versions remain under consideration:
 
 No final decision has been made.
 
-## 22.6 Security assumptions and proof obligations
+## 19.6. Security assumptions and proof obligations
 
 The proposed construction needs:
 
@@ -2055,7 +2055,7 @@ Do not claim post-quantum security merely because the construction uses lattices
 
 ---
 
-# 19. Post-Quantum Chained TLP Toy Pilot
+# 20. Post-Quantum Chained TLP Toy Pilot
 
 A further prototype tested the proposed wrapper.
 
@@ -2091,9 +2091,9 @@ The prototype validates the wrapper's intended dependency structure, not cryptog
 
 ---
 
-# 20. What the Candidate Construction Would and Would Not Provide
+# 21. What the Candidate Construction Would and Would Not Provide
 
-## Intended benefit
+## 21.1. Intended benefit
 
 A true nested chain can delay disclosure of later futures.
 
@@ -2101,7 +2101,7 @@ The attacker cannot begin solving a later puzzle if its complete description is 
 
 This can create a sequential information-release schedule.
 
-## Limitations
+## 21.2. Limitations
 
 1. Independent branches can still be investigated in parallel if their challenges are exposed.
 2. A linear puzzle chain does not automatically represent the branching parent-child future tree.
@@ -2115,11 +2115,11 @@ The chain does not yet guarantee that the attacker will pursue the fake needle o
 
 ---
 
-# 21. Standalone Hypergraph/CSP Campaign — Final n=108 Results
+# 22. Standalone Hypergraph/CSP Campaign — Final n=108 Results
 
 Luna completed the previously assigned capped n=108 attack campaign.
 
-## 25.1 Instance integrity
+## 22.1. Instance integrity
 
 Four independent instances:
 
@@ -2140,7 +2140,7 @@ All four passed integrity checks:
 - GF(2) rank = 45.
 - GF(2) nullity = 63 = 7n/12.
 
-## 25.2 Solver results
+## 22.2. Solver results
 
 | Instance | Configuration | Seed 1 | Seed 2 | Seed 3 |
 |---|---|---|---|---|
@@ -2168,7 +2168,7 @@ The checkpoint was successfully recovered after a clean restart.
 
 No extended 300-second tests or n=120 tests were run.
 
-## 25.3 Comparison and decision
+## 22.3. Comparison and decision
 
 At n=96, all four independent instances were eventually solved by CryptoMiniSat, with successful runtimes ranging from approximately 37 to 283 seconds.
 
@@ -2186,7 +2186,7 @@ Do not continue increasing n without a specific research question.
 
 ---
 
-# 22. Current Research Decisions
+# 23. Current Research Decisions
 
 The following decisions are now authoritative:
 
@@ -2215,7 +2215,7 @@ The following decisions are now authoritative:
 
 ---
 
-# 23. Immediate Next Steps
+# 24. Immediate Next Steps
 
 1. Resolve the exact sequential-function compatibility issue between PaperCraft and the lattice TLP.
 2. Determine whether the selected lattice function satisfies the output-only sequentiality requirement.
@@ -2233,9 +2233,9 @@ No finalized equations for the complete Speedster architecture exist yet.
 
 ---
 
-# 24. Supporting Research Papers and Artifacts
+# 25. Supporting Research Papers and Artifacts
 
-## Primary literature
+## 25.1. Primary literature
 
 1. Osadnik et al., *Papercraft: Lattice-based Verifiable Delay Function Implemented* (2025).  
    https://eprint.iacr.org/2025/879
@@ -2249,7 +2249,7 @@ No finalized equations for the complete Speedster architecture exist yet.
 4. Abadi and Kiayias, *Multi-instance Publicly Verifiable Time-lock Puzzle and its Applications* (2021).  
    https://doi.org/10.1007/978-3-662-64331-0_28
 
-## Local experiment artifacts
+## 25.2. Local experiment artifacts
 
 - `remnant_tlp_multibranch_pilot.py`
 - `remnant_tlp_multibranch_pilot_report.md`
@@ -2261,7 +2261,7 @@ No finalized equations for the complete Speedster architecture exist yet.
 - `post_quantum_chained_tlp_pilot/report.md`
 - `post_quantum_chained_tlp_pilot/CANDIDATE_PROTOCOL.md`
 
-## Luna's completed CSP campaign
+## 25.3. Luna's completed CSP campaign
 
 - `n108_final_checkpoint.json`
 - `n108_final_results.csv`
@@ -2270,13 +2270,13 @@ No finalized equations for the complete Speedster architecture exist yet.
 
 These remain in the existing locked-CSP project folder.
 
-## RESEARCH UPDATE — EXACT-BINARY SEQUENTIALITY ATTACK AUDIT
+## 25.4. RESEARCH UPDATE — EXACT-BINARY SEQUENTIALITY ATTACK AUDIT
 
-### Status: KEEP — no break found, but sequentiality remains unproven
+### 25.4.1. Status: KEEP — no break found, but sequentiality remains unproven
 
 We specifically attacked the **exact-binary lattice sequentiality mechanism** that underlies the current chained-TLP direction.
 
-### Attack directions tested
+### 25.4.2. Attack directions tested
 
 1. **Published parallel/trapdoor attack**
    - The known attack obtains useful low-depth solutions only after relaxing the exact-binary constraint.
@@ -2294,14 +2294,14 @@ We specifically attacked the **exact-binary lattice sequentiality mechanism** th
    - No known quantum method was found that converts the exact-binary relation into sublinear sequential depth.
    - This remains an open assumption, not a proven lower bound.
 
-### Current classification
+### 25.4.3. Current classification
 
 - **Published relaxed attack:** does not break exact-binary variant.
 - **Exact-binary parallel shortcut:** no break found in our tested attack classes.
 - **Quantum sequentiality:** unresolved.
 - **Overall:** **plausible / experimentally supported, not proven secure**.
 
-### Important unresolved issue
+### 25.4.4. Important unresolved issue
 
 The exact function used by the lattice-TLP paper,
 
@@ -2313,7 +2313,7 @@ must still be formally reconciled with the related function analyzed by Lai–Ma
 
 They must **not** be treated as equivalent without a proof.
 
-### Research decision
+### 25.4.5. Research decision
 
 Do **not** discard the lattice sequentiality mechanism.
 
@@ -2325,9 +2325,9 @@ The next proof-oriented task is:
 
 This is still a **research candidate**, not yet a cryptographic foundation.
 
-## RESEARCH PLAN — REQUIREMENTS FOR A DEFENSIBLE SECURITY CONCLUSION
+## 25.5. RESEARCH PLAN — REQUIREMENTS FOR A DEFENSIBLE SECURITY CONCLUSION
 
-### Current position
+### 25.5.1. Current position
 
 The exact-binary lattice iteration remains our leading sequentiality candidate.
 
@@ -2339,7 +2339,7 @@ The exact-binary lattice iteration remains our leading sequentiality candidate.
 
 We may continue designing around this iteration conditionally, but must not describe it as a proven secure foundation.
 
-### What we need to establish
+### 25.5.2. What we need to establish
 
 Five requirements must be addressed:
 
@@ -2375,7 +2375,7 @@ Five requirements must be addressed:
    - Verify encryption and metadata concealment.
    - Analyze the complete construction against quantum attackers.
 
-### Immediate next task — Requirement 1
+### 25.5.3. Immediate next task — Requirement 1
 
 Formalize the attacker model before doing more implementation.
 
@@ -2395,7 +2395,7 @@ The central question:
 
 Do not treat solver timeouts or failed experiments as security proofs.
 
-### Research discipline
+### 25.5.4. Research discipline
 
 Every conclusion must be labelled:
 
@@ -2411,9 +2411,9 @@ Do not discard the entire Speedster/Time Remnant construction merely because thi
 
 **Current status: Requirement 1 is pending user approval.**
 
-## RESEARCH UPDATE — OUTPUT-ONLY SEQUENTIALITY AND MATRIX PREPROCESSING
+## 25.6. RESEARCH UPDATE — OUTPUT-ONLY SEQUENTIALITY AND MATRIX PREPROCESSING
 
-### Correction: endpoint hardness versus trace hardness
+### 25.6.1. Correction: endpoint hardness versus trace hardness
 
 Lai–Malavolta formulate two distinct conjectures:
 
@@ -2433,7 +2433,7 @@ Papercraft. We have no reduction from SIS-Seq to the
 endpoint-only claim, and do not need to claim one if we
 rely directly on the exact sequential-function conjecture.
 
-### Fixed-matrix preprocessing
+### 25.6.2. Fixed-matrix preprocessing
 
 The LM paper describes an offline preprocessing attack
 against the relaxed-norm SIS-Seq relation when A is fixed.
@@ -2442,7 +2442,7 @@ That attack does not directly satisfy exact binariness.
 Nevertheless, fixed-A endpoint security with a separate
 preprocessing window remains insufficiently established.
 
-### Proposed construction: instance-carried matrix
+### 25.6.3. Proposed construction: instance-carried matrix
 
 Define:
 
@@ -2472,7 +2472,7 @@ This allows us to rely on the LM random-(A,x) endpoint
 sequentiality conjecture without granting an attacker a
 matrix-specific preprocessing window.
 
-### Current classifications
+### 25.6.4. Current classifications
 
 - Coordinate conjugacy: mathematically established.
 - Coordinate implementation: 4,500 random sanity tests passed.
@@ -2482,7 +2482,7 @@ matrix-specific preprocessing window.
 - Quantum sequentiality: unresolved.
 - Complete TLP security: conditional and unproven.
 
-### Next research targets
+### 25.6.5. Next research targets
 
 1. Audit the instance-carried matrix construction against
    the complete reusable TLP proof.
@@ -2494,13 +2494,13 @@ matrix-specific preprocessing window.
 
    ## RESEARCH UPDATE — AEAD COMPOSITION AUDIT
 
-### Result: Individual-link composition conditionally supported
+### 25.6.6. Result: Individual-link composition conditionally supported
 
 We investigated whether encrypting the next-stage puzzle bundle
 using a key whose bits are individually protected by lattice TLP
 puzzles exposes a shortcut through candidate-key verification.
 
-### Construction
+### 25.6.7. Construction
 
 For each stage i:
 
@@ -2515,7 +2515,7 @@ Where:
 - M_i includes the next-stage puzzle bundle B_(i+1).
 - M_i must be independently generated from K_i.
 
-### Attack considered
+### 25.6.8. Attack considered
 
 The attacker receives:
 - All public TLP parameters.
@@ -2526,7 +2526,7 @@ The attacker receives:
 The attacker may perform preprocessing and test candidate keys
 using the AEAD ciphertext.
 
-### Hybrid proof sketch
+### 25.6.9. Hybrid proof sketch
 
 Define hybrids that progressively replace the AEAD key bits
 with independent random bits.
@@ -2558,7 +2558,7 @@ Proof target:
         + Adv_AEAD
         + negligible(lambda)
 
-### Classification
+### 25.6.10. Classification
 
 - Candidate-key verification: covered by the proposed hybrid
   reduction for message confidentiality.
@@ -2570,7 +2570,7 @@ Proof target:
   of K_i.
 - Full chained serial composition: unresolved.
 
-### Required implementation constraints
+### 25.6.11. Required implementation constraints
 
 1. Fresh independent 256-bit key per stage.
 2. Exactly one independently randomized TLP puzzle per key bit.
@@ -2581,7 +2581,7 @@ Proof target:
 7. Use a key-committing AEAD.
 8. Evaluate classical and quantum generic key-search costs.
 
-### Important limitation
+### 25.6.12. Important limitation
 
 This result covers an individual TLP-plus-AEAD link.
 
@@ -2589,7 +2589,7 @@ It does NOT prove that a chain of such links preserves additive
 sequential depth against an attacker who preprocesses earlier
 ciphertexts before later puzzle bundles are revealed.
 
-### Next research target
+### 25.6.13. Next research target
 
 Prove the complete chained composition:
 
@@ -2600,17 +2600,17 @@ the sequential depth required to unlock later stages?
 Do not claim total delay L*T until this is established.
 
 
-# 25. L1 — COMPLETE RESEARCH RECORD
+# 26. L1 — COMPLETE RESEARCH RECORD
 
-## 2.1 L1 original mathematical benchmark
+## 26.1. L1 original mathematical benchmark
 
-# 26. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
+# 27. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
 
 This is the current concrete hypergraph investigation.
 
 It is a benchmark and experimental research track, not a claim of a newly discovered cryptographic primitive.
 
-## 6.1 Current CSP construction
+## 27.1. Current CSP construction
 
 The chosen benchmark is a planted regular locked CSP.
 
@@ -2634,7 +2634,7 @@ sum of z_i over i in e = 6.
 
 The attacker does not need to recover the planted assignment.
 
-## 6.2 Sampler
+## 27.2. Sampler
 
 The recorded sampler uses a stub-shuffle configuration procedure:
 
@@ -2655,7 +2655,7 @@ Every generated instance must pass integrity checks:
 - Every factor has exactly six selected variables.
 - The serialized instance agrees with its SAT/CNF encoding.
 
-## 6.3 Prior art
+## 27.3. Prior art
 
 This is not a novel CSP family.
 
@@ -2669,7 +2669,7 @@ Its results do not provide a cryptographic lower bound for our exact sampler.
 
 The benchmark is being retained to evaluate attacks, not to claim a new cryptographic assumption.
 
-## 6.4 Algebraic structure
+## 27.4. Algebraic structure
 
 Every exact constraint has integer sum 6.
 
@@ -2703,7 +2703,7 @@ Examples:
 
 These values are recorded for specific sampled instances. The observed rank pattern must not be promoted to a universal theorem without proof.
 
-## 6.5 CryptoMiniSat environment
+## 27.5. CryptoMiniSat environment
 
 The user installed CryptoMiniSat 5.18.1 through the `pycryptosat` Python package.
 
@@ -2720,7 +2720,7 @@ Local environment:
 - `pycryptosat` 5.18.1.
 - Project directory: `C:\Users\wfors\Desktop\Scripts\mobius-research`.
 
-## 6.6 n=96 attack results
+## 27.6. n=96 attack results
 
 The independent-instance campaign tested four n=96 hypergraphs.
 
@@ -2745,7 +2745,7 @@ Additional observations:
 - Timeouts remain UNKNOWN, not UNSAT.
 - Explicit XOR was not consistently better than CNF-only.
 
-### Interpretation
+### 27.6.1. Interpretation
 
 The CSP is not trivially solved by the tested solver at n=96.
 
@@ -2753,7 +2753,7 @@ However, all four tested instances were eventually solved by CryptoMiniSat.
 
 This is evidence about a particular solver and sampler, not a proof of asymptotic hardness or cryptographic security.
 
-## 6.7 n=108 campaign status
+## 27.7. n=108 campaign status
 
 Luna reported that no n=108 tests had been started as of the latest report.
 
@@ -2773,15 +2773,15 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 
 ---
 
-## 2.2 General research roadmap and standards
+## 27.8. General research roadmap and standards
 
-# 27. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
+# 28. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
 
 **Superseded by Section 51 audit table (2026-12-26).** Use Section 51.3 for reconciled Step statuses and Section 51.4 for corrected reproducibility paths.
 
 This section is the current governing roadmap for all remaining mathematical, cryptographic, implementation, and publication work. It takes priority over older assumptions and prototyping goals. Any claim or priority that conflicts with this section must be marked unresolved or corrected.
 
-# **Roadmap: from the current construction to a quantum-secure Ed25519 alternative**
+# 29. **Roadmap: from the current construction to a quantum-secure Ed25519 alternative**
 
 Our original goal was not merely to invent a map that appears sequential. It was to build a **complete digital-signature scheme** that aims for the practical simplicity, compactness, and speed of Ed25519, while remaining secure against quantum-capable attackers.
 
@@ -2801,7 +2801,7 @@ $$
 
 We have not found such an attack, but we also have not proved that one cannot exist. That distinction must remain explicit.
 
-## **1. Where the research actually stands**
+## 29.1. Where the research actually stands**
 
 The current L1 candidate is:
 
@@ -2840,11 +2840,11 @@ One important separation: the Time Remnant/L2 mechanism has been rejected as an 
 
 CONTEXT(1).md
 
-## **2. Finish the mathematical foundation**
+## 29.2. Finish the mathematical foundation**
 
 These are the remaining steps for the current L1 candidate, in order.
 
-### **Step 1 — Freeze the exact mathematical construction**
+### 29.2.1. **Step 1 — Freeze the exact mathematical construction**
 
 We need one unambiguous specification containing:
 
@@ -2861,7 +2861,7 @@ We have already resolved the orientation relationship algebraically. We must pre
 
 **Completion condition:** An independent implementation can reproduce the exact mathematical function and its test vectors.
 
-### **Step 2 — Freeze the quantum attacker model — DONE**
+### 29.2.2. **Step 2 — Freeze the quantum attacker model — DONE**
 
 The attacker must be assumed to know the construction and all public parameters.
 
@@ -2889,7 +2889,7 @@ We still need to audit this against the actual reusable TLP construction. It is 
 
 **Status:** DONE — frozen as Section 35.1–35.3. Model A and Model B are explicitly defined, along with attacker capabilities, resource accounting, and the criterion for a quantum shortcut.
 
-### **Step 3 — Finish the complete reversible quantum-circuit representation**
+### 29.2.3. **Step 3 — Finish the complete reversible quantum-circuit representation**
 
 This is our next major mathematical task.
 
@@ -2922,7 +2922,7 @@ is a valid reversible quantum operation. The computation must preserve the input
 
 **Completion condition:** We have a correct, fully accounted reversible computation of the actual endpoint, not merely a fast implementation of one arithmetic operation.
 
-### **Step 4 — Complete the quantum-preprocessing attack — DONE**
+### 29.2.4. **Step 4 — Complete the quantum-preprocessing attack — DONE**
 
 Once Step 3 is finished, we attack the complete circuit.
 
@@ -2951,7 +2951,7 @@ We have already investigated many simpler approaches. We should not repeat them 
 
 **Status:** DONE — substantially exhausted as Section 33. The fixed-A preprocessing and reverse-graph attack families were investigated, but no concrete polynomial-resource o(T) endpoint shortcut was found. This is an attack-search result, not a proof of sequentiality.
 
-### **Step 5 — Establish the actual sequentiality assumption — DONE**
+### 29.2.5. **Step 5 — Establish the actual sequentiality assumption — DONE**
 
 This is the most important theoretical gate.
 
@@ -2975,7 +2975,7 @@ Option B could support a conditional security claim, but it would remain an assu
 
 **Status:** DONE — the strongest defensible result is the explicit exact-binary endpoint-sequentiality assumption, subject to a separate formal reduction or assumption-based security argument. The limitation remains explicit: Step 4's attack-search exhaustion and the existing evidence do not prove a lower bound or that no unknown quantum, algebraic, or structural attack exists.
 
-### **Step 6 — Select and justify security parameters — IN PROGRESS**
+### 29.2.6. **Step 6 — Select and justify security parameters — IN PROGRESS**
 
 Only after the previous steps should we finalize:
 
@@ -2992,13 +2992,13 @@ We need to account for the strongest known attacks, not just the cost of directl
 
 **Completion condition:** A concrete parameter set has a defensible security estimate, with assumptions and attack costs documented.
 
-## **3. Finish the post-quantum chained TLP**
+## 29.3. Finish the post-quantum chained TLP**
 
 This is the construction we have actually been developing around L1. It is a time-lock/future-disclosure mechanism, not yet a signature algorithm.
 
 The remaining protocol work is:
 
-### **Step 7 — Prove compatibility with the TLP construction**
+### 29.3.1. **Step 7 — Prove compatibility with the TLP construction**
 
 We need to show that the exact-binary sequential function satisfies the output-only sequentiality requirement of the selected lattice TLP compiler.
 
@@ -3013,7 +3013,7 @@ We must separately analyze:
 
 The sequentiality of a mathematical function does not automatically prove the security of the compiler that uses it.
 
-### **Step 8 — Complete multi-bit key release**
+### 29.3.2. **Step 8 — Complete multi-bit key release**
 
 The current proposal uses independently randomized one-bit lattice puzzles to protect a stage key.
 
@@ -3031,7 +3031,7 @@ The existing individual-link TLP-plus-AEAD proof sketch is conditional. It does 
 
 CONTEXT(1).md
 
-### **Step 9 — Prove the complete chain remains sequential**
+### 29.3.3. **Step 9 — Prove the complete chain remains sequential**
 
 This is a separate and essential proof.
 
@@ -3060,7 +3060,7 @@ We must show that an attacker cannot obtain a later stage through:
 
 We must prove the next puzzle bundle remains hidden until its preceding stage unlocks.
 
-### **Step 10 — Prove the complete cryptographic composition**
+### 29.3.4. **Step 10 — Prove the complete cryptographic composition**
 
 The complete chain needs a security argument covering:
 
@@ -3075,7 +3075,7 @@ The complete chain needs a security argument covering:
 
 The key question is whether the complete composed protocol preserves the intended sequential delay—not merely whether one individual link is secure.
 
-### **Step 11 — Implement and independently validate the TLP**
+### 29.3.5. **Step 11 — Implement and independently validate the TLP**
 
 We then need a complete prototype with:
 
@@ -3091,7 +3091,7 @@ We then need a complete prototype with:
 
 We could not yet call it an Ed25519 alternative.
 
-## **4. The missing major step: create an actual signature scheme**
+## 29.4. The missing major step: create an actual signature scheme**
 
 This is where I need to be especially clear.
 
@@ -3111,7 +3111,7 @@ Even proving that $F_A^T(x)$ is quantum-sequential would not automatically give 
 
 This is a substantial design stage that remains ahead of us.
 
-### **Step 12 — Define the signature architecture**
+### 29.4.1. **Step 12 — Define the signature architecture**
 
 We need to design three algorithms:
 
@@ -3138,7 +3138,7 @@ We must determine precisely:
 
 Most importantly, **the signing operation must not require solving the TLP's expensive sequential puzzle every time**, unless we can demonstrate that the resulting signing speed is still practical.
 
-### **Step 13 — Define the signature security game**
+### 29.4.2. **Step 13 — Define the signature security game**
 
 The scheme must resist existential forgery under chosen-message attacks.
 
@@ -3153,7 +3153,7 @@ We must establish security against both classical and quantum attackers.
 
 The proof must account for adaptive queries to the signing algorithm, multiple users, and any quantum random-oracle assumptions if we use hash functions in that way.
 
-### **Step 14 — Connect forgery resistance to the mathematical hardness**
+### 29.4.3. **Step 14 — Connect forgery resistance to the mathematical hardness**
 
 This is the central signature-theory requirement.
 
@@ -3177,7 +3177,7 @@ The reduction must identify:
 
 A signature scheme can be based on a quantum-hard mathematical problem without that problem being our sequential function. What matters is that the scheme's forgery security has a correct proof.
 
-### **Step 15 — Complete cryptographic correctness and safety analysis**
+### 29.4.4. **Step 15 — Complete cryptographic correctness and safety analysis**
 
 Before considering the signature scheme finished, we need to check:
 
@@ -3197,7 +3197,7 @@ Before considering the signature scheme finished, we need to check:
 
 We also need to prove that the secret key cannot be recovered from public information or signatures using the relevant classical and quantum attacks.
 
-### **Step 16 — Decide whether L1 is actually useful to the signature scheme**
+### 29.4.5. **Step 16 — Decide whether L1 is actually useful to the signature scheme**
 
 There are three possible outcomes:
 
@@ -3209,11 +3209,11 @@ There are three possible outcomes:
 
 We must be willing to choose C. The original goal is a practical signature algorithm, not forcing every research discovery into one construction.
 
-## **5. Achieve the Ed25519-like size and speed**
+## 29.5. Achieve the Ed25519-like size and speed**
 
 This is a separate engineering and optimization target, not something a security proof automatically gives us.
 
-### **The baseline we are trying to match**
+### 29.5.1. **The baseline we are trying to match**
 
 **Ed25519**
 
@@ -3245,7 +3245,7 @@ NIST Publications+1
 
 That comparison shows how demanding our size goal is. Matching Ed25519's compactness while achieving post-quantum security is not something we should assume will be possible.
 
-### **Step 17 — Establish explicit size targets — DONE**
+### 29.5.2. **Step 17 — Establish explicit size targets — DONE**
 
 Our aspirational target should be:
 
@@ -3273,7 +3273,7 @@ If exact Ed25519 sizes prove infeasible, we should publish the smallest defensib
 
 **Status:** DONE — the aspirational targets are frozen as 32-byte private seed, 32-byte public key, and 64-byte signature. Any public parameters or verifier inputs must be counted separately.
 
-### **Step 18 — Optimize and benchmark**
+### 29.5.3. **Step 18 — Optimize and benchmark**
 
 We need separate measurements for:
 
@@ -3297,7 +3297,7 @@ At minimum, benchmark against:
 
 The primary question is not whether one microbenchmark looks fast. It is whether the complete signing scheme is practically competitive.
 
-### **Step 19 — Optimize without weakening security**
+### 29.5.4. **Step 19 — Optimize without weakening security**
 
 Only after the construction and its assumptions are fixed should we optimize:
 
@@ -3312,9 +3312,9 @@ Only after the construction and its assumptions are fixed should we optimize:
 
 Any optimization that changes the mathematical relation must be revalidated. We cannot trade away security to reach a size or speed target.
 
-## **6. Independent verification and final security claim**
+## 29.6. Independent verification and final security claim**
 
-### **Step 20 — Independent cryptanalysis**
+### 29.6.1. **Step 20 — Independent cryptanalysis**
 
 Before making a serious post-quantum claim, the construction needs scrutiny beyond our own experiments.
 
@@ -3331,7 +3331,7 @@ We should have independent reviewers try to:
 
 The reviewers should receive a complete specification and reproducible artifacts—not just our conclusions.
 
-### **Step 21 — Formal proof and reproducibility package**
+### 29.6.2. **Step 21 — Formal proof and reproducibility package**
 
 The final research package should contain:
 
@@ -3348,29 +3348,29 @@ The final research package should contain:
 
 Negative results must stay in the record. We should not erase attacks that were ruled out or experiments that invalidated earlier claims.
 
-### **Step 22 — Peer review and standardization consideration**
+### 29.6.3. **Step 22 — Peer review and standardization consideration**
 
 A serious cryptographic construction needs independent expert scrutiny and publication.
 
 Standardization is not a mathematical prerequisite for a conditional security theorem, but it is an important step toward broad trust and adoption.
 
-## **7. What would let us claim success?**
+## 29.7. What would let us claim success?**
 
 There are three separate milestones. We should not merge them.
 
-## **Milestone A — Quantum-resistant mathematical core**
+## 29.8. **Milestone A — Quantum-resistant mathematical core**
 
 Not achieved
 
 We have an exact candidate and meaningful attack work, but exact-binary quantum sequentiality remains conjectural. We need the formal attacker model, preprocessing audit, and a defensible assumption or reduction.
 
-## **Milestone B — Quantum-resistant chained TLP**
+## 29.9. **Milestone B — Quantum-resistant chained TLP**
 
 Not achieved
 
 We need the compiler compatibility proof, multi-bit and AEAD composition, complete chain-sequentiality proof, and quantum security analysis.
 
-## **Milestone C — Ed25519-class post-quantum signature**
+## 29.10. **Milestone C — Ed25519-class post-quantum signature**
 
 Not achieved
 
@@ -3382,7 +3382,7 @@ The strongest honest final security statement would look something like:
 
 That is a meaningful cryptographic claim. It does not mean we have mathematically proved that no quantum algorithm could ever break the assumption. Cryptographic security claims normally depend on carefully stated hardness assumptions.
 
-## **My recommended order from here**
+## 29.11. **My recommended order from here**
 
 I would keep the work in this order:
 
@@ -3402,7 +3402,7 @@ I would not abandon the current L1 research. But I would also not let the TLP re
 ---
 
 
-# 28. PURPOSE OF THIS DOCUMENT
+# 30. PURPOSE OF THIS DOCUMENT
 
 This document is the authoritative context for the ongoing mathematical and cryptographic research.
 
@@ -3425,7 +3425,7 @@ The latest explicitly confirmed decision in this document takes priority over ol
 
 When information is uncertain, it must remain marked as uncertain rather than being filled in through assumptions.
 
-## 1.1 Evidence classification
+## 30.1. Evidence classification
 
 Use the following labels:
 
@@ -3443,9 +3443,9 @@ A solver timeout is not an UNSAT result and is not proof of computational hardne
 
 ---
 
-# 29. RESEARCH OBJECTIVE AND STANDARDS
+# 31. RESEARCH OBJECTIVE AND STANDARDS
 
-## 2.1 Overall ambition
+## 31.1. Overall ambition
 
 The broader ambition is to discover a mathematically sound foundation that could eventually support a practical post-quantum cryptographic primitive.
 
@@ -3462,7 +3462,7 @@ The research is exploratory. We do not assume that the Speedster / Time Wrath ar
 
 We must be willing to reject it if the mathematics does not support the intended properties.
 
-## 2.2 Research standards
+## 31.2. Research standards
 
 1. Be critical. Do not preserve an idea merely because it is interesting.
 2. Prefer mathematical proofs, existing literature, reproducible experiments, and independent cryptanalysis over LLM opinions.
@@ -3477,7 +3477,7 @@ We must be willing to reject it if the mathematics does not support the intended
 11. Distinguish a known hard mathematical problem from a genuinely new hardness mechanism.
 12. Never make a post-quantum security claim without appropriate analysis.
 
-## 2.3 Important cryptographic distinction
+## 31.3. Important cryptographic distinction
 
 A construction is not secure merely because:
 
@@ -3496,15 +3496,15 @@ The forward process must be efficient, and the corresponding any-valid-preimage 
 ---
 
 
-## 2.3 L1 direction-specific benchmark and execution roadmap
+## 31.4. L1 direction-specific benchmark and execution roadmap
 
-# 30. RESEARCH ROADMAP AND EXECUTION STRATEGY
+# 32. RESEARCH ROADMAP AND EXECUTION STRATEGY
 
 This section records not only what we want to create, but how we intend to investigate it.
 
 The research must proceed through precise specifications, mathematical study, small models, and independent attacks.
 
-## Phase 1 — Finalize the core architecture
+## 32.1. Phase 1 — Finalize the core architecture
 
 **Status: TESTED — Remnant layer failed both hardness and delay tests (retained for reference / optional honey-layer role only).**
 
@@ -3512,7 +3512,7 @@ The user explains the intended Speedster / Time Wrath construction in their own 
 
 Confirmed scope extracted: entities and their roles, creation order, parent survival, shared history, divergent futures, signals, false and genuine routes, fake needle, plane switching, decay/elimination, final survivor condition, public/secret information, and attacker capabilities. No equations or missing rules should be invented; ambiguous decisions require user confirmation.
 
-### Recorded Phase 1 test failures (Point 3 / Remnant architecture)
+### 32.1.1. Recorded Phase 1 test failures (Point 3 / Remnant architecture)
 
 1. **Test 1 — Independent hardness (`ablation_7` v1–v4, `ablation_8`, `ablation_9`, `ablation_10`; Opus audit): FAILED.**
    - Shared key across branches (`ablation_7` v1) gave zero gain (`30,272.78` work for both `n=0` and `n=4`).
@@ -3532,7 +3532,7 @@ Confirmed scope extracted: entities and their roles, creation order, parent surv
 
 **Retained residual roles (honest scope only):** honey/deniability, cover traffic under `w ≪ k+1` pursuers, or online tripwire detection. None claim delay or cryptographic hardness beyond L1.
 
-## Phase 2 — Formalize the mathematical specification
+## 32.2. Phase 2 — Formalize the mathematical specification
 
 Translate the confirmed architecture into exact mathematics.
 
@@ -3558,13 +3558,13 @@ The inversion problem must be defined precisely.
 
 The attacker must be allowed to return any valid input satisfying the public verification conditions.
 
-## Phase 3 — Study the six mathematical directions
+## 32.3. Phase 3 — Study the six mathematical directions
 
 **Status: CONDITIONAL FALLBACK — Do NOT switch to researching the other five directions unless the current first direction (L1 / exact-binary lattice TLP) fails.**
 
 The six mathematical directions remain preserved below as fallback research tracks. Only if L1 is broken or abandoned should work shift to the remaining directions, evaluated systematically one at a time using: (1) mathematics, (2) literature/prior art, (3) known results and limitations, (4) mechanism fit, (5) minimal candidate construction, (6) strongest obvious attack, (7) small experiment, and (8) record decision. Do not prematurely combine all six directions or assume a direction is useful merely because it is mathematically interesting.
 
-## Phase 4 — Build a minimal forward model
+## 32.4. Phase 4 — Build a minimal forward model
 
 Once a mechanism is sufficiently specified:
 
@@ -3578,7 +3578,7 @@ Do not use a simplified substitute while claiming to test the historical or inte
 
 If an approximation is necessary, label it explicitly.
 
-## Phase 5 — Attack the construction
+## 32.5. Phase 5 — Attack the construction
 
 The construction must be attacked as early as possible.
 
@@ -3600,7 +3600,7 @@ Relevant attack classes include:
 
 The strongest structural attack should be attempted before large-scale benchmarking.
 
-## Phase 6 — Evaluate the hypergraph / CSP contribution
+## 32.6. Phase 6 — Evaluate the hypergraph / CSP contribution
 
 Keep the following experiments conceptually separate:
 
@@ -3628,7 +3628,7 @@ The central question is whether the combined construction creates a genuinely ha
 
 A reduction in the number of valid assignments is not enough. We must determine whether an attacker can actually recover any acceptable assignment efficiently.
 
-## Phase 7 — Scale only after evidence justifies it
+## 32.7. Phase 7 — Scale only after evidence justifies it
 
 Increase parameters only when smaller experiments reveal a meaningful obstacle to known attacks.
 
@@ -3645,7 +3645,7 @@ Record:
 
 Do not waste resources scaling a construction that already has a clear structural weakness.
 
-## Phase 8 — Cryptographic evaluation
+## 32.8. Phase 8 — Cryptographic evaluation
 
 Only after a construction survives meaningful structural and computational attacks should we investigate:
 
@@ -3664,13 +3664,13 @@ No cryptographic security claim should be made before the relevant analysis exis
 ---
 
 
-# 31. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
+# 33. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
 
 This is the current concrete hypergraph investigation.
 
 It is a benchmark and experimental research track, not a claim of a newly discovered cryptographic primitive.
 
-## 6.1 Current CSP construction
+## 33.1. Current CSP construction
 
 The chosen benchmark is a planted regular locked CSP.
 
@@ -3694,7 +3694,7 @@ sum of z_i over i in e = 6.
 
 The attacker does not need to recover the planted assignment.
 
-## 6.2 Sampler
+## 33.2. Sampler
 
 The recorded sampler uses a stub-shuffle configuration procedure:
 
@@ -3715,7 +3715,7 @@ Every generated instance must pass integrity checks:
 - Every factor has exactly six selected variables.
 - The serialized instance agrees with its SAT/CNF encoding.
 
-## 6.3 Prior art
+## 33.3. Prior art
 
 This is not a novel CSP family.
 
@@ -3729,7 +3729,7 @@ Its results do not provide a cryptographic lower bound for our exact sampler.
 
 The benchmark is being retained to evaluate attacks, not to claim a new cryptographic assumption.
 
-## 6.4 Algebraic structure
+## 33.4. Algebraic structure
 
 Every exact constraint has integer sum 6.
 
@@ -3763,7 +3763,7 @@ Examples:
 
 These values are recorded for specific sampled instances. The observed rank pattern must not be promoted to a universal theorem without proof.
 
-## 6.5 CryptoMiniSat environment
+## 33.5. CryptoMiniSat environment
 
 The user installed CryptoMiniSat 5.18.1 through the `pycryptosat` Python package.
 
@@ -3780,7 +3780,7 @@ Local environment:
 - `pycryptosat` 5.18.1.
 - Project directory: `C:\Users\wfors\Desktop\Scripts\mobius-research`.
 
-## 6.6 n=96 attack results
+## 33.6. n=96 attack results
 
 The independent-instance campaign tested four n=96 hypergraphs.
 
@@ -3805,7 +3805,7 @@ Additional observations:
 - Timeouts remain UNKNOWN, not UNSAT.
 - Explicit XOR was not consistently better than CNF-only.
 
-### Interpretation
+### 33.6.1. Interpretation
 
 The CSP is not trivially solved by the tested solver at n=96.
 
@@ -3813,7 +3813,7 @@ However, all four tested instances were eventually solved by CryptoMiniSat.
 
 This is evidence about a particular solver and sampler, not a proof of asymptotic hardness or cryptographic security.
 
-## 6.7 n=108 campaign status
+## 33.7. n=108 campaign status
 
 Luna reported that no n=108 tests had been started as of the latest report.
 
@@ -3834,11 +3834,11 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 ---
 
 
-## 2.4 L1 quantum, algebraic, inversion, and attack research
+## 33.8. L1 quantum, algebraic, inversion, and attack research
 
-# 32. Quantum Attack Phase (2026-12-24)
+# 34. Quantum Attack Phase (2026-12-24)
 
-## 29.1 Current status
+## 34.1. Current status
 
 The planned quantum cryptanalysis phase is now the final major attack
 phase for the lattice/TLP core. Classical attack work is substantially
@@ -3848,7 +3848,7 @@ This does not mean that the construction is proven secure. The remaining
 major attack question is whether a quantum adversary can shortcut the
 sequential endpoint computation.
 
-## 29.2 Target security question
+## 34.2. Target security question
 
 For the exact-binary lattice sequential function
 
@@ -3866,7 +3866,7 @@ A total-work speedup is not by itself sufficient to break the
 sequentiality claim. The relevant resource is sequential circuit depth,
 or parallel time.
 
-## 29.3 Quantum attack A — Grover / amplitude amplification
+## 34.3. Quantum attack A — Grover / amplitude amplification
 
 **Status:** No depth shortcut identified.
 
@@ -3883,7 +3883,7 @@ A search procedure whose verification oracle still requires the
 **Classification:** No attack found / analytically insufficient as a
 sequential-depth break.
 
-## 29.4 Quantum attack B — quantum walk / meet-in-the-middle
+## 34.4. Quantum attack B — quantum walk / meet-in-the-middle
 
 **Status:** No `o(T)`-depth shortcut identified.
 
@@ -3899,7 +3899,7 @@ diagnostics and are not security evidence.
 
 **Classification:** No attack found / exploratory only.
 
-## 29.5 Quantum circuit-compression / repeated-squaring check
+## 34.5. Quantum circuit-compression / repeated-squaring check
 
 The exact-binary iteration does not appear to remain closed under a
 simple algebraic form that would permit an obvious
@@ -3912,7 +3912,7 @@ Small-instance checks did not identify a compact composition rule for
 
 **Classification:** No simple algebraic shortcut found.
 
-## 29.6 Quantum attack C — quantum preprocessing
+## 34.6. Quantum attack C — quantum preprocessing
 
 **Status:** OPEN and remains the main unresolved quantum attack.
 
@@ -3934,7 +3934,7 @@ reusable setup advantage.
 
 **Classification:** Unresolved.
 
-## 29.7 Quantum-phase verdict
+## 34.7. Quantum-phase verdict
 
 **Current status:**
 
@@ -3949,7 +3949,7 @@ output-only sequentiality assumption is still not proved, and passing
 the remaining preprocessing attack would not constitute a proof of
 quantum security.
 
-## 29.8 Overall attack-phase status
+## 34.8. Overall attack-phase status
 
 - Classical attacks -> mostly audited
 - Quantum A/B -> no shortcut found
@@ -3960,7 +3960,7 @@ security reduction/proof, concrete parameter selection, and
 implementation validation — not another planned family of basic
 cryptanalytic attacks.
 
-## 29.9 Evidence discipline
+## 34.9. Evidence discipline
 
 Do not describe the above as "quantum-secure" or "proven sequential."
 The appropriate status is:
@@ -3969,11 +3969,11 @@ The appropriate status is:
 > quantum preprocessing and asymptotic endpoint sequentiality remain
 > unresolved.
 
-# 33. Research Update — Quantum Attack Assessment
+# 35. Research Update — Quantum Attack Assessment
 
 **Date:** 2026-12-24
 
-## 30.1 Target
+## 35.1. Target
 
 The candidate sequential function remains:
 
@@ -3991,7 +3991,7 @@ compute `F_A^T(x)` with substantially less sequential circuit depth than
 This is a conjectural sequentiality assumption, not a proven
 post-quantum security result.
 
-## 30.2 Quantum attack assessment
+## 35.2. Quantum attack assessment
 
 | Attack | Assessment | Evidence classification |
 |---|---|---|
@@ -4000,9 +4000,9 @@ post-quantum security result.
 | Quantum cascade precomputation | Published compression techniques apply to restricted circuit structures. Applicability to the exact lattice iteration remains untested. | Literature assessment |
 | Quantum dynamic programming | Provides depth-width trade-offs for certain quantum recursions. Direct applicability to this classical function iteration is unestablished. | Literature assessment |
 
-## 30.3 Relevant quantum-precomputation literature
+## 35.3. Relevant quantum-precomputation literature
 
-### 30.3.1 Bene Watts, Chen, Helton and Slote (2025)
+### 35.3.1. Bene Watts, Chen, Helton and Slote (2025)
 
 "Quantum precomputation: parallelizing cascade circuits and the
 Moore-Nilsson conjecture is false."
@@ -4015,7 +4015,7 @@ and gives reductions for broader controlled multi-qubit cascades.
 It explicitly identifies general non-control cascades as a class that
 its techniques do not immediately handle.
 
-### 30.3.2 Bene Watts, Chen and Helton (2026)
+### 35.3.2. Bene Watts, Chen and Helton (2026)
 
 "Parallelizing cascades of multicontrolled single qubit unitaries;
 implications for 2D cascades."
@@ -4028,7 +4028,7 @@ This extends cascade compression to multicontrolled single-qubit gates.
 It does not establish compression of arbitrary full-state lattice
 iterations.
 
-### 30.3.3 Son, Gluza, Takagi and Ng (2025)
+### 35.3.3. Son, Gluza, Takagi and Ng (2025)
 
 "Quantum Dynamic Programming."
 
@@ -4040,7 +4040,7 @@ It demonstrates exponential circuit-depth reductions for certain
 quantum recursions, with increased circuit width and memory requirements.
 Applicability to `F_A^T` has not been established.
 
-## 30.4 Important correction to experimental evidence
+## 35.4. Important correction to experimental evidence
 
 A previous conversational update reported small toy results: 10/10
 instances for one-step representation and 0/10 for later iterations,
@@ -4052,7 +4052,7 @@ those exact figures has been located.
 Those figures are therefore **not accepted as experimental evidence**
 and must not be used to claim that the quantum attack was tested.
 
-## 30.5 Current verdict
+## 35.5. Current verdict
 
 - No known attack in the reviewed literature has been shown to compute
   the exact candidate endpoint in sublinear depth.
@@ -4071,7 +4071,7 @@ and must not be used to claim that the quantum attack was tested.
 - Quantum preprocessing: unresolved.
 - Proven post-quantum sequentiality: not established.
 
-## 30.6 Next experiment
+## 35.6. Next experiment
 
 Construct an explicit reversible quantum-circuit representation of the
 exact map and test whether its repeated evaluation can be expressed as
@@ -4095,7 +4095,7 @@ A reduction counts as a cryptanalytic break only if its resources fit
 the stated adversary model and it obtains the required endpoint with a
 meaningful depth advantage.
 
-## 30.7 Primary references
+## 35.7. Primary references
 
 - Lai and Malavolta, *Lattice-Based Timed Cryptography* (2024):
   https://eprint.iacr.org/2024/540
@@ -4108,11 +4108,11 @@ meaningful depth advantage.
 - *Quantum Dynamic Programming* (2025):
   https://arxiv.org/abs/2403.09187
 
-# 34. Research Update — Reversible Arithmetic and Quantum Cascade Audit
+# 36. Research Update — Reversible Arithmetic and Quantum Cascade Audit
 
 **Date:** 2026-12-24
 
-## 31.1 Objective
+## 36.1. Objective
 
 Investigate whether the exact-binary lattice sequential function can be
 parallelized using reversible arithmetic and quantum cascade techniques
@@ -4136,7 +4136,7 @@ The security question is whether an adversary can compute `F_A^T(x)` in
 online quantum circuit depth `o(T)`, with polynomial preprocessing,
 circuit size, and memory.
 
-## 31.2 Correct reversible representation
+## 36.2. Correct reversible representation
 
 Since `F_A` is not assumed to be injective, an in-place transformation:
 
@@ -4169,7 +4169,7 @@ This creates a repeated `k`-control / `k`-target cascade.
 The ordinary unrolled construction has depth `T D_F`, where `D_F` is the
 depth of one map oracle. This is a construction cost, not a lower bound.
 
-## 31.3 Reversible arithmetic implementation
+## 36.3. Reversible arithmetic implementation
 
 Two clean CNOT/Toffoli implementations were constructed:
 
@@ -4180,7 +4180,7 @@ The prefix implementation is independently constructed; it is not a
 reproduction of the Draper–Kutin–Rains–Svore quantum carry-lookahead
 adder.
 
-### 31.3.1 Adder correctness
+### 36.3.1. Adder correctness
 
 Both adders were checked as follows:
 
@@ -4189,7 +4189,7 @@ Both adders were checked as follows:
 - All outputs matched `a + b mod 2^ell`.
 - All temporary scratch registers returned to zero.
 
-### 31.3.2 Isolated adder measurements
+### 36.3.2. Isolated adder measurements
 
 | Width | Adder | Depth | Gates | Qubits | Toffoli |
 |---:|---|---:|---:|---:|---:|
@@ -4203,7 +4203,7 @@ Both adders were checked as follows:
 The prefix implementation eventually improves isolated addition depth,
 but uses substantially more gates and qubits.
 
-## 31.4 Full one-step lattice oracle
+## 36.4. Full one-step lattice oracle
 
 A clean reversible oracle for one iteration was assembled from:
 
@@ -4223,7 +4223,7 @@ The oracle was tested on random computational-basis inputs. Every tested
 output matched the direct definition of `F_A`, and temporary scratch
 registers returned to zero.
 
-### 31.4.1 Full oracle resources
+### 36.4.1. Full oracle resources
 
 | Width | Method | Depth | Gates | Qubits | Toffoli |
 |---:|---|---:|---:|---:|---:|
@@ -4244,7 +4244,7 @@ advantage is outweighed by fan-out and prefix-network overhead.
 These measurements are implementation results, not optimal circuit
 bounds.
 
-## 31.5 Important positive result — ripple carry is a 1D cascade
+## 36.5. Important positive result — ripple carry is a 1D cascade
 
 For an addition, define:
 
@@ -4308,7 +4308,7 @@ cosine-sine-decomposition parallelization circuit.
 parallelize an internal arithmetic subroutine. It does not remove the
 dependency between successive complete lattice states.
 
-## 31.6 Full 2D-cascade embedding — unresolved
+## 36.6. Full 2D-cascade embedding — unresolved
 
 The 2026 paper also gives a 2D cascade result.
 
@@ -4350,7 +4350,7 @@ Two cases matter:
 The local two-predecessor condition is much stronger than simply having
 a reversible arithmetic circuit.
 
-## 31.7 Iterated resource projection
+## 36.7. Iterated resource projection
 
 For the straightforward unrolled circuit, using the measured
 `n = 2, ell = 32` one-step resources:
@@ -4369,7 +4369,7 @@ does not by itself remove the dependency:
 x_t -> x_(t+1)
 ```
 
-## 31.8 Overall verdict
+## 36.8. Overall verdict
 
 | Question | Result | Classification |
 |---|---|---|
@@ -4386,7 +4386,7 @@ Do not claim quantum security or proven sequentiality.
 
 The exact-binary endpoint-sequentiality assumption remains conjectural.
 
-## 31.9 Next experiment — full 2D embedding attack
+## 36.9. Next experiment — full 2D embedding attack
 
 The next attack must investigate whether the entire repeated lattice
 computation can be embedded into the 2026 2D cascade or a fixed-dimensional
@@ -4416,7 +4416,7 @@ The attack succeeds only if the complete endpoint can be computed with
 sublinear online depth and polynomial total resources under the stated
 adversary model.
 
-## 31.10 Reproducibility artifacts
+## 36.10. Reproducibility artifacts
 **See Section 51.4 for corrected unpacked paths.**
 
 The reversible arithmetic audit package contains:
@@ -4442,7 +4442,7 @@ Only the prior dense-precomputation package's
 reversible arithmetic measurements should not be accepted as independently
 reproducible until their scripts and raw outputs are restored.
 
-## 31.11 References
+## 36.11. References
 
 - Lai and Malavolta, *Lattice-Based Timed Cryptography* (2024):
   https://eprint.iacr.org/2024/540
@@ -4459,11 +4459,11 @@ reproducible until their scripts and raw outputs are restored.
   *A new quantum ripple-carry addition circuit* (2004):
   https://arxiv.org/abs/quant-ph/0410184
 
-# 35. Research Update — Quantum Preprocessing and Cascade Embedding
+# 37. Research Update — Quantum Preprocessing and Cascade Embedding
 
 **Date:** 2026-12-24
 
-## 32.1 Current research target
+## 37.1. Current research target
 
 The candidate remains the exact-binary lattice sequential function:
 
@@ -4487,7 +4487,7 @@ preprocessing, circuit size, memory, ancillas, and success probability.
 The exact-binary sequentiality assumption is conjectural. No quantum
 lower bound has been established.
 
-## 32.2 Important correction — function orientation
+## 37.2. Important correction — function orientation
 
 The apparent difference between:
 
@@ -4532,7 +4532,7 @@ uniformly sampled, `-A` has the same distribution.
 This is a formula-orientation result, not an evidence of quantum
 sequentiality.
 
-## 32.3 Quantum attack status
+## 37.3. Quantum attack status
 
 | Attack | Result | Classification |
 |---|---|---|
@@ -4559,12 +4559,12 @@ The reviewed results demonstrate significant parallelization for
 particular cascade structures. None has been demonstrated to give a
 sublinear-depth algorithm for the full exact-binary lattice iteration.
 
-## 32.4 Dense Boolean dependency experiments
+## 37.4. Dense Boolean dependency experiments
 
 The map was exhaustively evaluated on small domains to investigate
 whether repeated iteration creates local or sparse dependency structures.
 
-### 32.4.1 Exact dependency results
+### 37.4.1. Exact dependency results
 
 Default campaign:
 
@@ -4601,7 +4601,7 @@ These are exact finite-domain observations for the stated toy instances.
 They do not prove asymptotic density or quantum circuit-depth lower
 bounds.
 
-### 32.4.2 Additive block decomposition
+### 37.4.2. Additive block decomposition
 
 One application of `F_A` admits an exact Four-Russians-style block-table
 decomposition because it is additive in the binary input bits.
@@ -4626,7 +4626,7 @@ At `T = 3`, the tested interaction graphs were complete for:
 The base additive block-table strategy therefore does not transfer
 directly to the iterated maps.
 
-### 32.4.3 ANF and ROBDD tests
+### 37.4.3. ANF and ROBDD tests
 
 At `T = 5`, small-instance algebraic representations became dense.
 
@@ -4640,7 +4640,7 @@ These results reject the tested simple representations as useful
 compression methods. They are not lower bounds against other arithmetic
 or quantum circuit representations.
 
-## 32.5 Reversible arithmetic and cascade theorem result
+## 37.5. Reversible arithmetic and cascade theorem result
 
 A clean reversible oracle was constructed:
 
@@ -4662,7 +4662,7 @@ Adder correctness:
 - All outputs correct.
 - All scratch registers returned to zero.
 
-### 32.5.1 Important positive result
+### 37.5.1. Important positive result
 
 The ripple-carry carry-propagation chain is exactly a one-dimensional
 multicontrolled cascade.
@@ -4706,7 +4706,7 @@ benchmarked.
 This is an internal arithmetic parallelization opportunity, not a break
 of the full sequential function.
 
-### 32.5.2 Full one-step oracle measurements
+### 37.5.2. Full one-step oracle measurements
 
 Parameters: `n = 2`, independently sampled matrix per width.
 
@@ -4725,7 +4725,7 @@ ripple on total depth, gates, and qubits.
 These are measurements of the constructed circuits, not optimal circuit
 bounds.
 
-## 32.6 Fixed-grid cascade boundary audit
+## 37.6. Fixed-grid cascade boundary audit
 
 The 2026 2D cascade result uses a specific local geometry: each gate is
 controlled by outputs of the immediately preceding cells above and to
@@ -4733,7 +4733,7 @@ its left.
 
 The complete lattice transition does not automatically fit this geometry.
 
-### 32.6.1 Stationary-port obstruction
+### 37.6.1. Stationary-port obstruction
 
 In a stationary one-to-one state-port layout, every dependency must
 respect the forward partial order of the grid.
@@ -4746,7 +4746,7 @@ state dependency graphs.
 
 This obstructs the tested stationary-port representation.
 
-### 32.6.2 Moving-port / multi-iteration tests
+### 37.6.2. Moving-port / multi-iteration tests
 
 For composed maps `F_A^L`, complete dependency blocks were observed in
 the finite campaigns listed in Section 32.4.
@@ -4760,7 +4760,7 @@ frontier or a more sophisticated encoding.
 It is a structural obstruction for the tested layout, not a general
 lower bound against all possible cascade embeddings.
 
-### 32.6.3 Alternative state encodings
+### 37.6.3. Alternative state encodings
 
 The following small-instance approaches were tested:
 
@@ -4771,7 +4771,7 @@ The following small-instance approaches were tested:
 
 Neither tested family removed dependency cycles.
 
-### 32.6.4 Monomial feature lifts
+### 37.6.4. Monomial feature lifts
 
 For `k = 8`, redundant encodings using Boolean monomial features were
 tested.
@@ -4790,7 +4790,7 @@ polynomial-size encoding as `k` grows.
 **Classification:** sampled encoding strategies rejected; general
 redundant encodings unresolved.
 
-## 32.7 Quantum phase verdict
+## 37.7. Quantum phase verdict
 
 The following approaches have not produced an `o(T)`-depth endpoint
 attack:
@@ -4808,7 +4808,7 @@ attack:
 The carry-chain theorem does apply to an internal arithmetic subroutine,
 but it does not remove the dependency between full lattice iterations.
 
-### 32.7.1 Current classification
+### 37.7.1. Current classification
 
 - Exact algebraic orientation relationship: **reportedly proven**.
 - Small-instance reversible arithmetic correctness:
@@ -4825,7 +4825,7 @@ but it does not remove the dependency between full lattice iterations.
 
 **Decision: KEEP THE CANDIDATE. Do not claim quantum security.**
 
-## 32.8 Next mathematical research target
+## 37.8. Next mathematical research target
 
 The next task is to investigate whether an arithmetic redundant encoding
 can make the complete transition local.
@@ -4849,7 +4849,7 @@ the declared adversary model.
 Do not treat local arithmetic parallelization as a full sequentiality
 break.
 
-## 32.9 Reproducibility artifacts
+## 37.9. Reproducibility artifacts
 **See Section 51.4 for corrected unpacked paths.**
 
 Relevant research packages:
@@ -4877,7 +4877,7 @@ were located for the reported reversible-arithmetic and cascade-boundary
 campaigns. These experiments must remain finite-instance structural
 diagnostics until their scripts and raw artifacts are supplied.
 
-## 32.10 Overall research position
+## 37.10. Overall research position
 
 The exact-binary lattice candidate remains alive.
 
@@ -4895,11 +4895,11 @@ The next research phase should focus on that problem before moving to the
 final security games, formal TLP reductions, parameter selection, and
 implementation validation.
 
-# 36. Latest Research Update — Functional Graphs, Adaptive Preimages, and Final Quantum-Security Stretch
+# 38. Latest Research Update — Functional Graphs, Adaptive Preimages, and Final Quantum-Security Stretch
 
 **Date:** 2026-12-24
 
-## 33.1 Status
+## 38.1. Status
 
 The lattice/TLP research has reached the final focused stage.
 
@@ -4909,7 +4909,7 @@ fixed-grid cascade ideas. The remaining work is to attack the complete
 history-preserving computation of `F_A^T` under an explicitly frozen
 quantum attacker model.
 
-## 33.2 Functional-graph investigation
+## 38.2. Functional-graph investigation
 
 The exact-binary lattice map is:
 
@@ -4922,7 +4922,7 @@ k = nell
 It was compared against matched uniformly random functions on the same
 `2^k`-state domain.
 
-### 33.2.1 Experimental observation
+### 38.2.1. Experimental observation
 
 For several complete finite functional graphs, the lattice map had
 image-size evolution remarkably close to a random mapping.
@@ -4943,7 +4943,7 @@ values:
 This is **experimentally supported**, not a theorem of
 random-function equivalence.
 
-### 33.2.2 Important qualification
+### 38.2.2. Important qualification
 
 The lattice maps are not actually random functions.
 
@@ -4959,7 +4959,7 @@ The correct conclusion is:
 
 Do not record this as “`F_A` is a random function.”
 
-## 33.3 Exact pair-collision theorem
+## 38.3. Exact pair-collision theorem
 
 For distinct inputs `x != x'`:
 
@@ -4977,7 +4977,7 @@ This is **proven**.
 It explains why the first-order collision/image statistics resemble
 random mappings. It does not imply independence of all function values.
 
-## 33.4 Algebraic correlation that survives
+## 38.4. Algebraic correlation that survives
 
 Despite the pair-collision result, the function retains exact
 correlations.
@@ -5002,7 +5002,7 @@ pairwise collision-randomness != full random-function behaviour
 
 This distinction must remain explicit in all future analysis.
 
-## 33.5 Fixed-input preimage theorem
+## 38.5. Fixed-input preimage theorem
 
 For a fixed input, let `K_b` be the number of other inputs that collide
 with its output.
@@ -5027,7 +5027,7 @@ Interpretation:
 Again, this does not imply that the entire iterated function behaves as
 a random mapping.
 
-## 33.6 Adaptive first-iteration preimage result
+## 38.6. Adaptive first-iteration preimage result
 
 The harder question is what happens when the input to the next inversion
 step depends on `A`.
@@ -5062,7 +5062,7 @@ This is **proven and experimentally verified** in the supplied report.
 The full distribution of adaptive preimage counts at later iterations
 remains unresolved.
 
-## 33.7 Reversible-lift obstruction
+## 38.7. Reversible-lift obstruction
 
 The earlier partial-sum/carry representation gave an exact classical
 redundant representation of the computation.
@@ -5104,7 +5104,7 @@ The consequence is important:
 
 This eliminates one major proposed route to a fixed-width cascade attack.
 
-## 33.8 Quantum attack status after the latest work
+## 38.8. Quantum attack status after the latest work
 
 The following have already been investigated and should not be restarted
 without a new reason:
@@ -5129,18 +5129,18 @@ No demonstrated `o(T)`-depth endpoint algorithm has been found.
 
 However, this is not a lower-bound proof.
 
-# 37. Final Stretch — Remaining Quantum-Security Research
+# 39. Final Stretch — Remaining Quantum-Security Research
 
-## 34.1 Step 1 — Freeze the quantum attacker model
+## 39.1. Step 1 — Freeze the quantum attacker model
 
 Explicitly distinguish:
 
-### 34.1.1 Model A — fixed-`A` preprocessing
+### 39.1.1. Model A — fixed-`A` preprocessing
 
 The attacker knows `A` before seeing challenge `x` and may perform
 polynomial-size preprocessing.
 
-### 34.1.2 Model B — fresh challenge
+### 39.1.2. Model B — fresh challenge
 
 `A` and `x` are fresh challenge data, so matrix-specific preprocessing
 cannot be performed beforehand.
@@ -5157,7 +5157,7 @@ For each model, specify:
 
 This must be frozen before claiming that a shortcut is absent.
 
-## 34.2 Step 2 — Construct the complete history-preserving reversible computation
+## 39.2. Step 2 — Construct the complete history-preserving reversible computation
 
 Construct the exact reversible oracle for `F_A^T(x)` while preserving
 enough information to make every transformation unitary.
@@ -5181,7 +5181,7 @@ The construction must explicitly account for:
 
 Do not use the previously rejected in-place fixed-width lift.
 
-## 34.3 Step 3 — Attack the complete history circuit
+## 39.3. Step 3 — Attack the complete history circuit
 
 Determine whether the complete computation can be reorganized into a
 circuit with:
@@ -5206,7 +5206,7 @@ A successful construction is an actual quantum attack.
 
 Failure to find one is only evidence, not a proof.
 
-## 34.4 Step 4 — Complete the mathematical security assessment
+## 39.4. Step 4 — Complete the mathematical security assessment
 
 Resolve:
 
@@ -5223,7 +5223,7 @@ Resolve:
 The functional-graph and preimage results are supporting structural
 evidence, not themselves a sequentiality theorem.
 
-## 34.5 Step 5 — Complete the actual TLP/protocol security analysis
+## 39.5. Step 5 — Complete the actual TLP/protocol security analysis
 
 After the underlying iteration survives the attack audit, verify the
 actual cryptographic construction:
@@ -5242,12 +5242,12 @@ actual cryptographic construction:
 The final protocol claim must be tied to explicit assumptions rather than
 to “no attack was found.”
 
-## 34.6 What counts as research completion?
+## 39.6. What counts as research completion?
 
 The five steps can establish a strong research conclusion, but the
 wording must be precise.
 
-### 34.6.1 If all five succeed
+### 39.6.1. If all five succeed
 
 We can reasonably conclude:
 
@@ -5261,7 +5261,7 @@ and, if the assumptions and reductions are sufficient:
 The construction has a defensible quantum-security claim.
 ```
 
-### 34.6.2 What would not be enough
+### 39.6.2. What would not be enough
 
 Simply completing all five experiments without a reduction or hardness
 assumption would not mathematically prove quantum security.
@@ -5279,9 +5279,9 @@ The goal of the final stretch is therefore not merely to “find no
 attack.” It is to determine which of these four categories the
 exact-binary iteration can legitimately occupy.
 
-## 35. Frozen Quantum Attacker Model v1.0 + Complete History-Preserving Reversible Computation
+## 39.7. Frozen Quantum Attacker Model v1.0 + Complete History-Preserving Reversible Computation
 
-### 35.1 Frozen quantum attacker model
+### 39.7.1. Frozen quantum attacker model
 
 The current mathematical candidate is
 
@@ -5306,7 +5306,7 @@ The attacker does **not** need to recover the intermediate execution trace. This
 
 Two attacker models are frozen.
 
-#### Model A — fixed-A preprocessing
+#### 39.7.1.1. Model A — fixed-A preprocessing
 
 1. The attacker receives $A$ before the challenge input $x$.
 2. Arbitrary classical and quantum preprocessing depending on $A$ is allowed.
@@ -5323,7 +5323,7 @@ $$
 
 This is a stress-test model.
 
-#### Model B — fresh-(A,x) challenge
+#### 39.7.1.2. Model B — fresh-(A,x) challenge
 
 This is the primary intended model.
 
@@ -5351,7 +5351,7 @@ Important distinction:
 
 The mathematical endpoint game gives the attacker $(A,x)$ as challenge input. The eventual TLP/SRE wrapper may hide these values, but that hiding cannot itself be treated as proof that the endpoint assumption holds. The relationship between the endpoint game and the actual TLP must be proved separately.
 
-### 35.2 Attacker capabilities
+### 39.7.2. Attacker capabilities
 
 The attacker is assumed to be very strong.
 
@@ -5382,7 +5382,7 @@ The analysis must explicitly account for:
 - Parallelism.
 - Success probability.
 
-### 35.3 What counts as a quantum shortcut
+### 39.7.3. What counts as a quantum shortcut
 
 Ordinary sequential evaluation has approximately
 
@@ -5411,7 +5411,7 @@ Guessing attacks must also be considered. If the endpoint distribution becomes s
 
 ---
 
-## 35.4 Complete history-preserving reversible computation of $F_A^T$
+## 39.8. Complete history-preserving reversible computation of $F_A^T$
 
 A fixed-width reversible map
 
@@ -5432,7 +5432,7 @@ O_{F_A^T}:
 |x\rangle|z\oplus F_A^T(x)\rangle.
 $$
 
-### 35.4.1 One iteration
+### 39.8.1. One iteration
 
 Let
 
@@ -5483,7 +5483,7 @@ $$
 
 The arithmetic workspace can then be uncomputed.
 
-### 35.4.2 Clean one-step oracle
+### 39.8.2. Clean one-step oracle
 
 The resulting clean reversible oracle has the form
 
@@ -5510,7 +5510,7 @@ This is valid even when $F_A$ is non-injective because $x$ is preserved.
 
 ---
 
-## 35.5 Complete T-iteration history construction
+## 39.9. Complete T-iteration history construction
 
 Allocate state registers
 
@@ -5577,7 +5577,7 @@ and therefore gives a valid clean reversible implementation of the complete endp
 This construction also works on arbitrary quantum superpositions.
 
 ---
-## 35.6 Resource accounting
+## 39.10. Resource accounting
 
 Let a reversible modular adder use
 
@@ -5635,9 +5635,9 @@ bits and must be counted in the eventual protocol/resource analysis.
 
 ---
 
-## 35.7 What has been established
+## 39.11. What has been established
 
-### PROVEN
+### 39.11.1. PROVEN
 
 1. $F_A$ can be computed reversibly while preserving its input.
 2. A complete $T$-iteration endpoint oracle can be constructed while preserving sufficient history.
@@ -5652,7 +5652,7 @@ bits and must be counted in the eventual protocol/resource analysis.
 
 5. The explicit construction has depth linear in $T$.
 
-### NOT PROVEN
+### 39.11.2. NOT PROVEN
 
 The following do **not** follow from the construction:
 
@@ -5674,7 +5674,7 @@ The linear-depth result applies only to the explicit history-preserving circuit 
 
 ---
 
-## 35.8 Important correction to the fresh-A attacker model
+## 39.12. Important correction to the fresh-A attacker model
 
 For Model B, the attacker must be allowed to inspect the actual sampled matrix $A$ after receiving the challenge and construct an $A$-dependent computation.
 
@@ -5691,7 +5691,7 @@ This prevents accidentally weakening the adversary.
 
 ---
 
-## 35.9 Immediate next research task
+## 39.13. Immediate next research task
 
 The complete reversible construction is now frozen as the baseline implementation.
 
@@ -5729,7 +5729,7 @@ $$
 
 Previously investigated isolated arithmetic attacks should **not** be repeated unless the complete dependency graph reveals a new applicability route.
 
-### Current central unresolved question
+### 39.13.1. Current central unresolved question
 
 $$
 \boxed{
@@ -5746,11 +5746,11 @@ $$
 
 No successful sublinear-depth quantum attack has been demonstrated so far, but no matching lower bound has been proved.
 
-## 36. Quantum Fast-Forwarding / Composition-Growth Audit
+## 39.14. Quantum Fast-Forwarding / Composition-Growth Audit
 
 This section records the work completed after the construction of the attacker model and the complete history-preserving reversible circuit.
 
-### 36.1 Cascade-parallelization audit
+### 39.14.1. Cascade-parallelization audit
 
 Known quantum cascade-parallelization results were compared against the complete T-iteration structure:
 
@@ -5774,7 +5774,7 @@ This does not prove that no other circuit representation of `F_A^T` can be paral
 
 ---
 
-### 36.2 Quantum Dynamic Programming audit
+### 39.14.2. Quantum Dynamic Programming audit
 
 Quantum Dynamic Programming (QDP) techniques were checked as a possible way to bypass the iteration chain.
 
@@ -5792,7 +5792,7 @@ Status: **REJECTED as a direct attack.**
 
 ---
 
-### 36.3 Generic iterated-function composition
+### 39.14.3. Generic iterated-function composition
 
 Generic quantum composition results do not automatically yield sublinear-depth evaluation of `F_A^T`.
 
@@ -5804,7 +5804,7 @@ Status: **NO ATTACK FOUND.**
 
 ---
 
-### 36.4 Repeated-squaring closure test
+### 39.14.4. Repeated-squaring closure test
 
 A major remaining possibility was:
 
@@ -5867,7 +5867,7 @@ Important limitation: this does **not** rule out a different compact representat
 
 ---
 
-### 36.5 Algebraic-composition growth
+### 39.14.5. Algebraic-composition growth
 
 Exact small-instance composition was examined at the Boolean level through Algebraic Normal Form (ANF).
 
@@ -5899,7 +5899,7 @@ Status: **EXPERIMENTALLY SUPPORTED structural complexity growth.**
 
 ---
 
-### 36.6 Generic functional-graph fast-forwarding
+### 39.14.6. Generic functional-graph fast-forwarding
 
 Any finite function `f: [N] -> [N]` can be fast-forwarded using sufficiently large preprocessing/storage by representing its functional graph and using pointer-jumping or table-based methods.
 
@@ -5931,7 +5931,7 @@ Status: **PROVEN generic upper-bound observation; not a security proof.**
 
 ---
 
-### 36.7 Hidden-conjugacy / easy-map audit
+### 39.14.7. Hidden-conjugacy / easy-map audit
 
 Another possible fast-forwarding mechanism is that a complicated-looking function may be conjugate to a very simple map, for example `z -> z+1`, making large iterates easy to compute.
 
@@ -5950,7 +5950,7 @@ This is not a proof that no hidden conjugacy exists.
 
 ---
 
-## 36.8 Current fast-forwarding status
+## 39.15. Current fast-forwarding status
 
 The following major representation-level routes have now been investigated:
 
@@ -5972,7 +5972,7 @@ However, this remains **UNRESOLVED** because absence of a known attack is not an
 
 ---
 
-## 36.9 The current main unresolved attack
+## 39.16. The current main unresolved attack
 
 The next major unresolved case is **fixed-A quantum preprocessing**.
 
@@ -5996,18 +5996,18 @@ The attacker is allowed to exploit the actual value of `A`, retain classical/qua
 
 The generic full-graph solution is exponential in `k`, so the relevant question is specifically whether a **polynomial-resource** compressed representation or preprocessing method exists.
 
-### Current status
+### 39.16.1. Current status
 
 - No known polynomial-resource fixed-A fast-forwarding attack.
 - No proof that such an attack is impossible.
 
 ---
 
-## 36.10 Immediate next research task
+## 39.17. Immediate next research task
 
 The next research phase should focus on:
 
-### Fixed-A quantum preprocessing and time-space trade-offs
+### 39.17.1. Fixed-A quantum preprocessing and time-space trade-offs
 
 Investigate whether an attacker can:
 
@@ -6031,11 +6031,11 @@ Until this audit is completed:
 
 **Exact-binary sequentiality remains an open research question.**
 
-## 31. Directional Rank of the Mod-4 Preimage MQ System and Coding-Theory Connection
+## 39.18. Directional Rank of the Mod-4 Preimage MQ System and Coding-Theory Connection
 
 The full derivation, code, CSVs, and experimental methodology are in `step4_mod4_directional_rank_research_2026-12-25.md`.
 
-### 31.1 Setting
+### 39.18.1. Setting
 
 For a fixed matrix
 
@@ -6063,7 +6063,7 @@ $$
 f_1(z)=\cdots=f_n(z)=0.
 $$
 
-### 31.2 Basis-invariant directional rank
+### 39.18.2. Basis-invariant directional rank
 
 Let Pi be the alternating polar matrix of the quadratic part of equation fi. For nonzero v in F2^n, define
 
@@ -6078,7 +6078,7 @@ This rank is invariant under invertible changes of equation basis.
 
 If r(v)=r, an equation-basis change makes n-r independent combinations invariant under translation z -> z+v. Only r combinations retain a nonzero directional polar derivative.
 
-### 31.3 Exact identity with a matroid cut
+### 39.18.3. Exact identity with a matroid cut
 
 The quadratic structure satisfies
 
@@ -6143,7 +6143,7 @@ $$
 
 **Do not promote this upper bound to equality.** Equality held in all sampled finite matrices, but it is not proved for arbitrary full-rank A0. The exact theorem is the matroid-cut rank identity.
 
-### 31.4 Finite exhaustive results
+### 39.18.4. Finite exhaustive results
 
 All nonzero directions were enumerated for each sampled matrix.
 
@@ -6161,7 +6161,7 @@ The direct directional rank agreed with the matroid-cut formula with zero mismat
 
 The sampled minimum directional rank also equalled min(d0-1,d1) in all 90 cases. This remains experimental, not a general theorem.
 
-### 31.5 Candidate versus generic random quadratic controls
+### 39.18.5. Candidate versus generic random quadratic controls
 
 Mean minimum directional rank:
 
@@ -6179,7 +6179,7 @@ The candidate's MQ quadratic forms have unusually low-directional-rank direction
 
 This is an experimentally supported algebraic structure, not evidence of a forward fast-forwarding algorithm.
 
-### 31.6 Elimination check and limitation
+### 39.18.6. Elimination check and limitation
 
 For 45 small public-target MQ instances with n=5 through 10:
 
@@ -6194,7 +6194,7 @@ Eliminating one coordinate leaves a quadratic system in n-1 variables. No asympt
 
 Low-weight equation bases also had common radicals that shrank to zero after enough independent equations.
 
-### 31.7 Status
+### 39.18.7. Status
 
 - **PROVEN:** Basis-invariant directional-rank definition and exact matroid-cut formula.
 - **PROVEN:** Codeword-weight upper bound.
@@ -6208,7 +6208,7 @@ Low-weight equation bases also had common radicals that shrank to zero after eno
 
 This is an inversion/preimage result, not a forward fast-forwarding result.
 
-### 31.8 Next Step 4 task
+### 39.18.8. Next Step 4 task
 
 Investigate:
 
@@ -6220,7 +6220,7 @@ Investigate:
 
 **Step 4 — DONE — substantially exhausted.**
 
-## 33. Fixed-A Compressed Reverse-Graph / Time-Memory Preprocessing Exhaustiveness
+## 39.19. Fixed-A Compressed Reverse-Graph / Time-Memory Preprocessing Exhaustiveness
 
 Step 4 investigated whether a fixed public matrix `A` allows a quantum/classical preprocessing strategy that turns the endpoint problem
 
@@ -6232,11 +6232,11 @@ into an o(T)-depth online computation for fresh challenges.
 
 The final planned attack family was **compressed reverse-graph / time-memory preprocessing**, including checkpoint tables, Hellman/rainbow-style compression, trajectory storage, and related coverage tradeoffs.
 
-### Objective
+### 39.19.1. Objective
 
 Determine whether polynomial preprocessing memory can cover enough of the functional graph that a fresh challenge can reach the endpoint using substantially fewer than `T` online iterations.
 
-### Main finding
+### 39.19.2. Main finding
 
 No useful polynomial-resource shortcut was found.
 
@@ -6262,13 +6262,13 @@ when `T = poly(k)`.
 
 Thus polynomial preprocessing cannot cover a non-negligible fraction of the `2^k`-state graph.
 
-### Actual `F_A` experiments
+### 39.19.3. Actual `F_A` experiments
 
 Matched experiments comparing `F_A` against random functional-graph controls found no systematic reverse-graph coverage advantage sufficient to change this conclusion.
 
 Previously observed cache coverage also decayed rapidly with increasing `k`. The earlier full-path cache attack therefore remains an exact algorithm with useful coverage only at small parameter sizes, not a scalable polynomial-resource attack.
 
-### Important conceptual limitation
+### 39.19.4. Important conceptual limitation
 
 Hellman/rainbow-style preprocessing is primarily an **inverse-query accelerator**.
 
@@ -6282,7 +6282,7 @@ so a reverse table helps only when it provides a shortcut that effectively jumps
 
 No such generic jump mechanism was found.
 
-### Combined Step 4 conclusion
+### 39.19.5. Combined Step 4 conclusion
 
 Across the investigated fixed-A preprocessing attack families, no concrete polynomial-resource o(T) endpoint algorithm was found.
 
@@ -6305,7 +6305,7 @@ Investigated families include:
 - generic function-composition / fast-forwarding attempts
 - reversible pebbling and history-space tradeoffs
 
-### Status
+### 39.19.6. Status
 
 **STEP 4 — SUBSTANTIALLY EXHAUSTED**
 
@@ -6317,7 +6317,7 @@ This is **not a proof of sequentiality**.
 
 It establishes only that the investigated preprocessing and structural attack routes did not produce a concrete polynomial-resource o(T) endpoint shortcut.
 
-### Remaining caveat
+### 39.19.7. Remaining caveat
 
 A previously unknown algebraic, quantum, or structural attack could still exist.
 
@@ -6327,7 +6327,7 @@ Therefore Step 4 does **not** justify the claim:
 
 Instead it justifies moving to Step 5: formulating the strongest defensible **endpoint-sequentiality assumption or reduction target**, explicitly incorporating all Step 4 evidence and limitations.
 
-## 37. Step 6 — Initial Parameter-Selection Screen (2026-12-25)
+## 39.20. Step 6 — Initial Parameter-Selection Screen (2026-12-25)
 
 Step 6 is **IN PROGRESS**. No final parameter set is justified yet.
 
@@ -6341,18 +6341,18 @@ A in Z_q^(n x k)
 ell >= 2
 ```
 
-### Exact cost accounting
+### 39.20.1. Exact cost accounting
 
 - `A` has `n*k` coefficients of `ell` bits each, hence exactly `n*k*ell = k^2` raw bits, or `k^2/8` bytes.
 - The state has `k` input bits and `k` output bits.
 - One iteration computes `n*k` selected coefficient additions modulo `q`; a bit-operation proxy is `Theta(n*k*ell)=Theta(k^2)`.
 - Total straightforward work is `Theta(T*k^2)`. This is a scaling estimate, not a wall-clock benchmark.
 
-### Generic width yardstick
+### 39.20.2. Generic width yardstick
 
 For generic quantum preimage search, the Grover yardstick is `2^(k/2)`. Thus k=256,384,512 correspond to about 128,192,256 bits respectively. This does not establish one-wayness or endpoint sequentiality. Generic collision search has a different yardstick (roughly `2^(k/3)` in the black-box model), so collision-sensitive applications may need wider outputs.
 
-### Binary kernel code scaling
+### 39.20.3. Binary kernel code scaling
 
 For `A0=A mod 2`, assuming full row rank, `ker(A0)` is a binary `[k,k-n]` code with rate `1-1/ell`. Its GV relative distance estimate solves `H2(delta)=1/ell`.
 
@@ -6368,7 +6368,7 @@ For `A0=A mod 2`, assuming full row rank, `ker(A0)` is a binary `[k,k-n]` code w
 
 The directional-rank identities and mod-4 MQ experiments from Step 4 were specific to ell=2; do not extrapolate their exact finite-instance results to larger ell.
 
-### Low-weight direction search screen
+### 39.20.4. Low-weight direction search screen
 
 For ell=2, the kernel code has length `N=k` and rate 1/2. A 2025 quantum full-distance ISD paper gives an asymptotic exponent estimate of `2^(0.058326*N)` for that codeword-search family. If used only as a rough screening estimate for low-weight kernel-vector discovery, a 128-bit exponent requires approximately:
 
@@ -6381,25 +6381,25 @@ per-round bit-operation proxy = k^2 = 4,822,416
 
 This is **not** an endpoint break, a lower bound, or a final security requirement. It only screens the cost of finding low-weight code directions. The exponent is asymptotic and the exact `d0` / `d1` problems, finite sizes, and applicability must be checked. 2026 progressive sieving-ISD results may change concrete codeword-search estimates and need a dedicated audit.
 
-### Initial parameter families
+### 39.20.5. Initial parameter families
 
 - Baseline width family: `k=256` with `(n,ell,q)=(128,2,4),(64,4,16),(32,8,256)`. Raw `A` is 8 KiB. This is only a baseline; for ell=2 the low-weight ISD screen is about 14.93 exponent bits.
 - Conservative direction-finding screen: `(n,ell,q,k)=(1098,2,4,2196)`. Use as a benchmark point, not as a secure deployment choice.
 - Higher target screens: see `step6_directional_ISD_screen.csv` for rough 192/256-bit exponent dimensions.
 
-### Matrix distribution and preprocessing
+### 39.20.6. Matrix distribution and preprocessing
 
 Uniform explicit `A` matches the random-matrix game but costs `k^2/8` bytes. Seed-expanding `A` with a PQ-secure XOF saves representation size but changes uniformity to computational pseudorandomness and requires a quantum PRG/XOF hybrid. A public seed still reveals a fixed `A`; if released before fresh `x`, Model A preprocessing applies. Releasing a fresh independent seed with the challenge may support Model B, subject to the complete TLP/SRE transcript and multi-instance proof.
 
-### T selection
+### 39.20.7. T selection
 
 T is a deployment-delay knob, not a substitute for choosing n/ell. Earlier `T=k^2` is a research scaling point only. Benchmark at several T values and choose the deployment T only after measuring the full implementation. Work scales as `Theta(T*k^2)` under the straightforward implementation.
 
-### Ed25519 target
+### 39.20.8. Ed25519 target
 
 The aspirational 32-byte seed / 32-byte public key / 64-byte signature remains frozen. These sizes do not follow from parameter selection. A 32-byte seed can encode a pseudorandom matrix description, but the signature, proof, nonce, global parameters and metadata must all be counted. RFC 8032 specifies Ed25519 sizes; ML-DSA-44 uses 1,312-byte public keys and 2,420-byte signatures, while SLH-DSA-SHA2-128s uses a 32-byte public key but a 7,856-byte signature.
 
-### Status and next actions
+### 39.20.9. Status and next actions
 
 **Completed:** storage/work formulas, generic quantum width yardstick, GV kernel-code scaling, ell=2 low-weight ISD screening, initial candidate families, fixed-A vs fresh-A distribution analysis.
 
@@ -6407,19 +6407,19 @@ The aspirational 32-byte seed / 32-byte public key / 64-byte signature remains f
 
 **Recommendation:** retain ell=2 as the primary experimentally grounded branch; keep k=256 as a small baseline and k≈2196 as a conservative low-weight-direction benchmark. Neither is presently a "secure parameter set."
 
-### Papercraft comparison (new parameter constraint)
+### 39.20.10. Papercraft comparison (new parameter constraint)
 
 Papercraft (2025) is a useful implemented exact-binariness lattice-VDF benchmark, not a direct parameter source for our scalar map. It reports >6 minutes evaluation, ~7 seconds verification, ~4 hours proving and 15.38 MB communication for one configuration. It uses a cyclotomic-ring construction and a prime modulus around 2^62 selected for ring-switching/challenge-set requirements. Our current map uses integer `q=2^ell`; these are not interchangeable without a proof. Step 7 must check compiler compatibility before Step 6 can be finalized.
 
-### Seed lengths
+### 39.20.11. Seed lengths
 
 For a generic quantum brute-force seed-search target of lambda bits, a simple seed-length yardstick is `2*lambda` bits (32/48/64 bytes for 128/192/256). This is only the compact matrix description; the complete public key, proof and signature sizes still need accounting. A shared global seed means shared fixed A and matrix-specific preprocessing; per-user seed still gives Model A; a fresh seed released with x is the candidate Model B timing rule.
 
-## 39. Advanced ISD Literature and Rate-Specific Security Audit (Step 6)
+## 39.21. Advanced ISD Literature and Rate-Specific Security Audit (Step 6)
 
 This update records only the advanced-ISD work completed in the December 25, 2026 batch. It supersedes any interpretation of the previous Step 6 Prange-only screen as a complete decoding-attack estimate.
 
-### 39.1 Code mapping
+### 39.21.1. Code mapping
 
 Let `A0=A mod 2 in F2^(n x k)`, `C=ker A0`, and assume `A0` has full row rank. Then `C` is a binary `[k,k-n]` code with rate:
 
@@ -6436,12 +6436,12 @@ d1 = min( wt(1+s): s in C )
 
 The affine set `1+C` contains zero only in the exceptional case `1 in C`, whose probability for uniform full-row-rank A0 is `(2^(k-n)-1)/(2^k-1) ~= 2^-n`. The first-moment GV threshold for distance to a fixed nonzero target vector is `delta_GV=H2^-1(1/ell)`, but that does not make its decoding distribution identical to independent-syndrome SD.
 
-### 39.2 Important decoding-distribution correction
+### 39.21.2. Important decoding-distribution correction
 
 - **d0:** minimum nonzero codeword search can be reduced by coordinate shortening to standard syndrome-decoding instances: fix the first nonzero coordinate to 1 and solve on the remaining columns. The fixed column is independent of the remaining random columns. A polynomial coordinate-choice overhead is sufficient.
 - **d1:** the affine coset problem is `A0e=A0 1`. The syndrome is derived from the same public matrix; it is not literally an independently sampled random syndrome. A random-syndrome ISD exponent must not be applied without an explicit reduction or a solver analysis for this structured coset. Previous d1 ISD work factors are provisional analogies pending this proof.
 
-### 39.3 Quantum ISD literature
+### 39.21.3. Quantum ISD literature
 
 - Kachigar-Tillich (2017) report a quantum MMT + Grover + quantum-walk GV exponent of 0.05869, but this is the **maximum over all rates**. Multiplying by k is only a coarse global envelope. It is not the rate-specific exponent and cannot certify security.
 - Li-Wang-Pan (2026), Theorem 4, report `TQ=O(2^(0.057866*N))`, `MQ=O(2^(0.026094*N))` at `R=0.454`, `delta=0.125869`. Our candidate rates are 0.5, 2/3, 0.75, 5/6, and 7/8; this single point cannot be transplanted to them.
@@ -6450,7 +6450,7 @@ The affine set `1+C` contains zero only in the exceptional case `1 in C`, whose 
 - Quantum code-sieving work reports that a natural quantum sieving-ISD construction does not beat the first quantum ISD algorithm.
 - 2026 quantum circuit improvements lower the resource count of Grover-ISD elimination oracles, but do not give a rate-specific full-distance MMT/BJMM exponent for our candidates.
 
-### 39.4 Coarse global envelope only
+### 39.21.4. Coarse global envelope only
 
 The prior candidates and the coarse `0.05869*k` products are:
 
@@ -6464,11 +6464,11 @@ The prior candidates and the coarse `0.05869*k` products are:
 
 These are not rate-specific work factors or lower bounds. The threshold `ceil(128/0.05869)=2181` (rounded to legal multiples of ell) is only an envelope bookkeeping point, **not a security recommendation**. A narrower consequence is that d0 can be shortened to standard SD, so for ell=2 this coarse Q-MMTQW envelope is only about 125.36 bits at full length k (and shortening cannot increase the length); ell=2 therefore misses a standalone 128-bit d0-discovery screen under this asymptotic algorithm estimate. That is not an endpoint break: the full directional-rank/MQ inversion step still has to be attacked. For ell>=3 the envelope is too loose to certify anything because the rate-specific attack exponent may be smaller.
 
-### 39.5 Multi-target caveat
+### 39.21.5. Multi-target caveat
 
 A 2026 multi-instance code-based analysis shows that multiple syndromes under one public key can enable DOOM speedups. This does not automatically break a single specified endpoint challenge. The protocol must specify whether one fixed A may be used for many challenges, whether many target syndromes are exposed, and whether the attacker may solve any one target or must solve a designated target.
 
-### 39.6 Status / next actions
+### 39.21.6. Status / next actions
 
 **Step 6 remains IN PROGRESS. No parameters are frozen.**
 
@@ -6489,13 +6489,13 @@ Evidence labels:
 
 ---
 
-# 38. Rate-Specific Quantum ISD Optimization and Exact d0/d1 Shortening Reduction
+# 40. Rate-Specific Quantum ISD Optimization and Exact d0/d1 Shortening Reduction
 
 **Date:** 2026-12-25  
 **Roadmap:** Step 6 — parameter selection, still **IN PROGRESS**.  
 **Scope:** current rate-optimization batch only. No historical archives are included in its ZIP.
 
-## 40.1 Exact reduction of both low-weight direction problems
+## 40.1. Exact reduction of both low-weight direction problems
 
 Let $A_0=A\bmod2\in\mathbb F_2^{n\times k}$, $k>n$,
 $$
@@ -6521,7 +6521,7 @@ conditioned on $H_j$, the $d_1$ syndrome is also uniform and independent. This r
 
 **Important:** the $k$ punctured instances are correlated with one another. The exact result concerns each fixed-coordinate marginal distribution. It does not rule out a joint algorithm exploiting all puncturings at once. Conditioning the original ensemble on full row rank changes the iid distribution by at most the negligible rank-failure probability $<2^{n-k}$; the corresponding punctured-matrix rank-failure probability is $<2^{n-k+1}$.
 
-## 40.2 Exhaustive validation
+## 40.2. Exhaustive validation
 
 The implementation enumerates every full-row-rank binary matrix for:
 - $n=1,k=3$: 7 matrices;
@@ -6529,7 +6529,7 @@ The implementation enumerates every full-row-rank binary matrix for:
 
 Both shortening identities pass all 217 checks with zero mismatches. The algebraic proof is the basis of the theorem; the exhaustive test checks the implementation.
 
-## 40.3 Quantum ISD algorithms optimized at the actual code rates
+## 40.3. Quantum ISD algorithms optimized at the actual code rates
 
 For $k=n\ell$, the shortened syndrome-decoding instance has length $N=k-1$, redundancy $n$, and asymptotic rate
 $$
@@ -6552,7 +6552,7 @@ The Li–Wang–Pan values at $R\in\{0.5,2/3,3/4,5/6,7/8\}$ are formula-driven o
 
 Exponents are asymptotic log-time/log-memory rates per shortened code length $N$. The LWP formula optimizer found lower time exponents than the two other included algorithm families at all five rates. This is a comparison among these included algorithms only—not proof that LWP is globally optimal or that no better quantum ISD attack exists.
 
-## 40.4 Illustrative direction-discovery size screen
+## 40.4. Illustrative direction-discovery size screen
 
 Using the LWP derived time exponent, finite shortened rate $R'=(k-1-n)/(k-1)$, and rounding $k$ to a multiple of $\ell$, the illustrative 128-bit direction-discovery screen is:
 
@@ -6568,7 +6568,7 @@ Full explicit $A$ storage is $k^2/8$ bytes. The package also contains 192-bit an
 
 These values target only the low-weight direction-discovery decoding subproblem under the selected algorithm/formula. They are not security parameters for the complete $F_A^T$ endpoint function, are not lower bounds, and do not imply that an attacker who finds a direction can invert $F_A$ or fast-forward it.
 
-## 40.5 Status and limitations
+## 40.5. Status and limitations
 
 - **PROVEN:** exact $d_0,d_1$ puncturing identities.
 - **PROVEN:** for iid-uniform $A_0$, each fixed-coordinate punctured instance has the random-syndrome distribution, including the $d_1$ instance.
@@ -6578,7 +6578,7 @@ These values target only the low-weight direction-discovery decoding subproblem 
 
 Step 6 remains **IN PROGRESS**. Do not freeze parameters and do not move to Step 7.
 
-## 40.6 Next work
+## 40.6. Next work
 
 1. Analyze the correlation and potential joint decoding speedup across the $k$ punctured instances.
 2. Audit the 2026 progressive-sieving ISD framework and determine what is known, or plausibly possible, for a quantum adaptation.
@@ -6586,9 +6586,9 @@ Step 6 remains **IN PROGRESS**. Do not freeze parameters and do not move to Step
 4. Combine direction-discovery cost with the subsequent directional-rank/MQ solver to obtain an end-to-end inversion estimate.
 5. Translate abstract attack exponents into circuit-level time, logical qubits, and memory where source formulas support it.
 
-## 45. Multi-target MQ, corrected one-step inversion, and residual degree profile
+## 40.7. Multi-target MQ, corrected one-step inversion, and residual degree profile
 
-### 45.1 Section-independent target-variation rank
+### 40.7.1. Section-independent target-variation rank
 
 For full-row-rank `A0 in F2^{n x k}`, let `V` span `ker(A0)` and `R` be any linear right inverse (`A0 R=I`). The target-dependent linear term in the mod-4 reduced MQ system is
 
@@ -6604,7 +6604,7 @@ If the column matroid is connected, `W=span{1}` and `rank(L_R)>=n-1`. Thus no si
 
 Under the uniform random-matrix/full-row-rank model with `k=2n`, a union bound on matroid disconnection is at most `2.37e-2` at n=12, `1.526e-4` at n=20, `5.96e-8` at n=32, and `2.78e-17` at n=64. These are rigorous upper bounds from a union bound, not estimated true probabilities.
 
-### 45.2 Correct one-step inversion cost
+### 40.7.2. Correct one-step inversion cost
 
 For a known image point `y`, solve `A0 b=-y mod2`. If `rank(A0)=n`, the candidates form an affine space `b=b0+Vz` with `k-n=n(ell-1)` free bits. Checking the full map with Grover gives
 
@@ -6614,7 +6614,7 @@ At `ell=2`, the residual inverse system is square Boolean MQ in `n` variables; t
 
 Faugere et al.'s expected `2^((0.462+eps)n)` quantum BooleanSolve algorithm requires 0.17-strong semi-regularity. Their deterministic 0.47 exponent requires a separate 0.13-strong condition. We have not proved either condition for the structured system.
 
-### 45.3 General residual Boolean degree theorem
+### 40.7.3. General residual Boolean degree theorem
 
 Let `d=k-n=n(ell-1)` be the free variables after low-bit elimination. For each row's integer linear form `S(b)=sum_j a_j b_j`, the bit-r of `S mod2^(r+1)` equals `binom(S,2^r) mod2`. Expanding `(1+X)^{S(b)}=product_j[1+b_j((1+X)^{a_j}-1)]` shows that the coefficient of `X^(2^r)` has Boolean degree at most `2^r`. Negation adds only the OR of lower bits, whose degree is at most `2^r-1`. Affine substitution `b=b0+Vz` cannot increase degree.
 
@@ -6627,7 +6627,7 @@ Therefore each residual output bit r has degree at most `min(d,2^r)`. The comple
 
 Exact ANF enumeration (five small independent matrices per ell) observed maximum degrees 2, 4, 8, 11, 15 for ell=2,3,4,5,6 respectively. This supports the bound but the theorem is the proof.
 
-### 45.4 Strong semi-regularity finite diagnostics
+### 40.7.4. Strong semi-regularity finite diagnostics
 
 For ell=2, two independent structured instances and two planted-random MQ controls were checked exhaustively over all `2^16` specializations, with four variables remaining free. The structured systems had 117 degree-3-prefix failures out of 131,072; controls had 121; neither had degree-4+ failures.
 
@@ -6635,17 +6635,17 @@ At n=30, gamma=1/6, 40,000 specializations per family were sampled across three 
 
 Therefore the 0.462n quantum MQ estimate remains conditional/unresolved for our family.
 
-### 45.5 Fixed-A endpoint low-bit distribution
+### 40.7.5. Fixed-A endpoint low-bit distribution
 
 For T=1, the low bits are exactly uniform whenever `rank(A0)=n`, because the low input bits are uniform and `A0` is surjective. For T>=2, exact finite full-state enumeration (correct negative sign) found low-bit collision ratios close to uniform: for six n=12 matrices, mean ratio was approximately 1.00019 at T=2, 1.00069 at T=4, and 1.00167 at T=8. One n=12 matrix had ratio 1.00709 at T=32 and 1.01455 at T=64. A random-map control at T=32 had ratio 1.00794. This is not an asymptotic proof.
 
 An earlier run accidentally used `+A G^{-1}`. It is invalidated and must not be cited; only the corrected negative-sign scripts/data are authoritative.
 
-### 45.6 Step 6 status
+### 40.7.6. Step 6 status
 
 Step 6 remains **IN PROGRESS**. No parameters are frozen. Next: staged higher-bit inversion for ell>=3, larger structured semi-regularity tests, general batch MQ solving for target-linear variants, and a joint attack-cost screen that keeps one-step inversion separate from forward endpoint computation.
 
-## 46. Step 6 — Staged Inversion Test
+## 40.8. Step 6 — Staged Inversion Test
 
 The one-step inversion problem was tested as a staged system after solving the low output bit.
 
@@ -6655,7 +6655,7 @@ For full-rank `A0`, the first low-bit equation `A0 b = y0` leaves
 
 binary residual variables. The first higher output bit is an `n`-equation Boolean quadratic system in these `d` variables; later output bits have degree at most `min(d,2^r)`.
 
-### Results
+### 40.8.1. Results
 
 1. **Candidate-space pruning**
 Exhaustive small-state experiments show that each additional output bit prunes approximately `n` bits of candidate entropy. No early layer collapsed the candidate space substantially more than the random-like expectation.
@@ -6679,7 +6679,7 @@ if its strong extra assumptions held. This is only `0.038n` exponent improvement
 6. **Briaud et al. 2026 quantum advantage**
 Their polynomial-time quantum solver applies to specific underdetermined polynomial distributions satisfying shift-invariance, 2-wise independence, and independent polynomial sampling. We have not established these hypotheses for our correlated first-layer system. Therefore the result is **not currently an applicable attack**.
 
-### Status
+### 40.8.2. Status
 
 **NO CONCRETE STAGED-INVERSION BREAK FOUND.**
 
@@ -6690,17 +6690,17 @@ Their polynomial-time quantum solver applies to specific underdetermined polynom
 - coherent staged solver: SPECULATIVE
 - direct quantum polynomial-time underdetermined-MQ attack: UNRESOLVED
 
-### Next Step 6 task
+### 40.8.3. Next Step 6 task
 
 Formally derive the coefficient distribution of the first-stage quadratic system from `(A0,A1,b0,V)`, and test/attempt to prove or disprove the structural hypotheses needed by underdetermined-MQ quantum algorithms (especially shift invariance and 2-wise independence), followed by a dedicated search for a joint solver exploiting the shared `A0` correlation.
 
 Do not freeze parameters yet.
 
-## 47. First Quadratic Layer: Exact Distribution and Applicability of Modern Quantum MQ Algorithms
+## 40.9. First Quadratic Layer: Exact Distribution and Applicability of Modern Quantum MQ Algorithms
 
 We tested the modern quantum underdetermined-polynomial avenue against the first higher-bit inversion layer.
 
-### Exact distribution result
+### 40.9.1. Exact distribution result
 
 For `A=A0+2A1 mod 4`, `rank(A0)=n`, nonzero low-bit target `y0`, and
 
@@ -6734,7 +6734,7 @@ The exceptional `y0=0` case occurs with probability `2^{-n}` for a uniform rando
 
 Exact exhaustive `n=2,k=4` checks over all full-row-rank `A0`, every nonzero `y0`, every possible `A1` row, and every pair of distinct evaluation points produced zero violations.
 
-### Modern quantum MQ applicability
+### 40.9.2. Modern quantum MQ applicability
 
 Briaud et al.'s SODA 2026 quantum polynomial-solving theorem accepts shift-invariant and 2-wise independent polynomial distributions, but the construction/theorem also relies on a specific global linear-code architecture:
 
@@ -6749,7 +6749,7 @@ Our first-stage system does not have this architecture:
 
 Therefore the published polynomial-time quantum algorithm **does not directly apply** to our inversion system.
 
-### Quadratic polar-rank screen
+### 40.9.3. Quadratic polar-rank screen
 
 Finite samples of individual first-layer quadratic polar ranks increase toward the ambient dimension:
 
@@ -6757,11 +6757,11 @@ Finite samples of individual first-layer quadratic polar ranks increase toward t
 
 This means low quadratic rank is not the obvious reason the modern framework fails to transfer. A custom adaptation would need to exploit the shared-variable / missing-code structure.
 
-### Literature caution
+### 40.9.4. Literature caution
 
 The 2024 quadratic precursor was withdrawn after the authors reported being informed of a classical attack. The current relevant source is the revised degree-general SODA 2026 paper. A secondary web critique flags possible issues in its decoding proof; this is not treated as established invalidity because no author correction/retraction was found.
 
-### Status
+### 40.9.5. Status
 
 - polynomial-side shift invariance: PROVEN (conditional on nonzero `y0`)
 - polynomial-side 2-wise independence: PROVEN (conditional on nonzero `y0`)
@@ -6770,15 +6770,15 @@ The 2024 quadratic precursor was withdrawn after the authors reported being info
 - custom adaptation to shared-variable system: UNRESOLVED
 - new quantum break: NONE FOUND
 
-### Next Step 6 attack
+### 40.9.6. Next Step 6 attack
 
 Investigate whether `A0 b=y0` can be retained in a mathematically equivalent formulation that supplies the kind of global code constraint needed by the Briaud framework, without changing the original inversion problem. If not, attack the shared-variable quadratic family directly using Fourier/root-state methods.
 
-## 48. 128-bit Security Gate Before Step 7
+## 40.10. 128-bit Security Gate Before Step 7
 
 Before moving to Step 7, a dedicated 128-bit screening was performed against the concrete attack families established through Steps 4-6.
 
-### Candidate family
+### 40.10.1. Candidate family
 
 The cleanest conservative family is ell=2, so
 
@@ -6786,7 +6786,7 @@ q=4, k=2n.
 
 For ell=2, one-step inversion after the exact low-bit linear reduction becomes a square Boolean MQ system in n residual variables.
 
-### Why n=256 is insufficient for a conservative 128-bit gate
+### 40.10.2. Why n=256 is insufficient for a conservative 128-bit gate
 
 Generic Grover inversion costs about
 
@@ -6800,13 +6800,13 @@ O(2^(0.462 n))
 
 under a natural algebraic assumption. Therefore n=256 gives only about 118.27 bits under that known attack model.
 
-### Threshold
+### 40.10.3. Threshold
 
 The 0.462 exponent reaches 128 bits at
 
 n >= ceil(128/0.462) = 278.
 
-### Working conservative parameter set
+### 40.10.4. Working conservative parameter set
 
 The next-stage working candidate is
 
@@ -6823,7 +6823,7 @@ This gives:
 
 A compact 32-byte seed for A remains an aspirational representation, not yet a proven compact-public-key construction.
 
-### Important caveats
+### 40.10.5. Important caveats
 
 The 0.462 MQ result is conditional on its algebraic assumption and is not a lower bound. We have no proof that the structured MQ family generated by the construction satisfies that assumption asymptotically.
 
@@ -6831,15 +6831,15 @@ The quantum ISD estimate for low-weight kernel directions is only a subproblem c
 
 ell>=3 remains less attractive for the conservative gate because the first higher-bit layer is underdetermined and modern quantum algorithms for certain underdetermined polynomial distributions create an additional unresolved attack surface.
 
-### Decision
+### 40.10.6. Decision
 
 Step 6 can be considered complete enough to enter Step 7 using (n,ell,k,q)=(320,2,640,4) as the working research candidate.
 
 This does NOT mean the construction is proven 128-bit secure or that its sequentiality is proven. It means the current known concrete attack screen clears 128 bits with margin under the stated assumptions.
 
-## 49. Step 7 — Exact-Binary F_A Compatibility with the Lattice TLP Compiler
+## 40.11. Step 7 — Exact-Binary F_A Compatibility with the Lattice TLP Compiler
 
-### Working parameters
+### 40.11.1. Working parameters
 
 For Step 7 the temporary research candidate is:
 
@@ -6852,7 +6852,7 @@ For Step 7 the temporary research candidate is:
 
 These parameters are not yet a final security selection.
 
-### Exact compiler-compatible encoding
+### 40.11.2. Exact compiler-compatible encoding
 
 Let Enc_2 map each q=4 coordinate to its unique 2-bit binary representation. Then
 
@@ -6868,13 +6868,13 @@ f_A^T(Enc_2(x)) = Enc_2(F_A^T(x)).
 
 The generic lattice-TLP compiler of Agrawal–Malavolta–Zhang requires only an efficiently computable sequential function f:X->X; it does not require their listed candidate f_A(x)=G^{-1}(Ax). Hence the earlier orientation mismatch is not a compiler incompatibility.
 
-### Output-only security match
+### 40.11.3. Output-only security match
 
 The compiler defines sequentiality as hardness of computing f^T(x) itself in o(T) depth for random x. This directly matches the Step-5 endpoint-only sequentiality assumption for F_A.
 
 The compiler proof uses an endpoint reduction; it does not require a full binary trace to be recovered by the attacker.
 
-### Conditional TLP composition
+### 40.11.4. Conditional TLP composition
 
 With a secure reusable rGC/SRE (or the paper's plain-model sublinear randomized encoding), the generic theorem gives:
 
@@ -6885,23 +6885,23 @@ With a secure reusable rGC/SRE (or the paper's plain-model sublinear randomized 
 
 For the quantum claim, every encoding/garbling assumption must be instantiated against QPT adversaries; the word "lattice" alone is insufficient.
 
-### Two deployment modes
+### 40.11.5. Two deployment modes
 
 **Fixed-A reusable mode:** A is part of the public circuit and is reused. This is the natural match for reusable setup and corresponds to Model A, so multi-challenge/preprocessing security must be included in the endpoint assumption.
 
 **Fresh-A plain mode:** A changes per puzzle. This better matches Model B but does not allow one reusable setup to cover all distinct circuits. A plain/sublinear-encoding instantiation is the cleaner route.
 
-### Parameterization caveat
+### 40.11.6. Parameterization caveat
 
 The compiler paper uses one symbol lambda for both the cryptographic security parameter and f's input length. Our candidate has a 128-bit cryptographic target but a 640-bit function state. The final theorem should therefore be restated with separate parameters kappa=128 and L=640=5*kappa. This is a formal parameterization cleanup, but must be written explicitly.
 
-### Implementation validation
+### 40.11.7. Implementation validation
 
 A deterministic 320x640 q=4 KAT passed using both the direct definition and a packed bit-mask implementation.
 
 The packed C++ implementation measured approximately 33.9 microseconds per one-step iteration on the available container over 20,000 iterations. This is not a user's-machine benchmark and carries no cryptographic performance/security claim.
 
-### Status
+### 40.11.8. Status
 
 **STEP 7 — COMPATIBILITY PROVED AT INTERFACE/REDUCTION LEVEL.**
 
@@ -6909,7 +6909,7 @@ Step 7 does not yet justify calling the complete TLP quantum-secure because the 
 
 Next roadmap step: **Step 8 — complete multi-bit key release**, with explicit multi-instance/quantum analysis.
 
-## 50. Step 8 — Multi-Bit Key Release
+## 40.12. Step 8 — Multi-Bit Key Release
 
 Goal: derive a 256-bit key from the single delayed endpoint without running 256 independent sequential chains.
 
@@ -6953,17 +6953,17 @@ Important implementation rule:
 
 ---
 
-# 39. Re-Audit Remediation & Evidence-Label Reconciliation (2026-12-26)
+# 41. Re-Audit Remediation & Evidence-Label Reconciliation (2026-12-26)
 
 This section resolves the P1–P3 audit findings without deleting historical text.
 
-## 51.1 P1 — Missing Sources & Quarantine Status
+## 41.1. P1 — Missing Sources & Quarantine Status
 
 - **`step6_directional_ISD_screen.csv`:** **`UNREPRODUCED — DO NOT CITE`**. The generating source (`step6_directional_ISD_screen.c`) and its compile/run command are missing from the repository. Also quarantined in `03_Direction 1-State Dependent Hypergraph Rewriting/step6_parameter_selection_research_package_2026-12-25/step6_parameter_selection_research_2026-12-25/README.md`.
 - **`nested_lattice_tlp_chain_pilot` (Section 28):** **Archived / missing from repository**. Both `nested_lattice_tlp_chain_pilot.py` and `nested_lattice_tlp_chain_pilot_report.md` are absent and should not be cited as active reproducible artifacts.
 - **Step 8 KDF harness:** Added `03_Direction 1-State Dependent Hypergraph Rewriting/step8_multibit_key_release_current_batch_2026-12-26/test_kdf.py` (deterministic SHAKE256 KAT for `K = SHAKE256("D1-KDF-v1" || sid || A_id || x || z)[0:32]`, domain-separation checks on `sid`, `A_id`, `x`, `z`, and exact 32-byte length). Updated `SHA256SUMS.txt` (`67f929dc6960177d38af2df9a6718164574f52a0c0b618c678005dea403e88d9`).
 
-## 51.2 P2 — Step 7 Test Rigor & Scope
+## 41.2. P2 — Step 7 Test Rigor & Scope
 
 All changes in `03_Direction 1-State Dependent Hypergraph Rewriting/step7_tlp_compatibility_current_batch_2026-12-26/`:
 - **`f4_reference.py`:** Removed dead `if False else 0` expression in `build_masks`; `__main__` now loads and verifies SHA-256 digests of `kat_A_packed.bin`, `kat_x_packed.bin`, `kat_y_packed.bin`, tests `f_naive` vs. `f_masked` across sequential rounds `T = 1..100`, and writes `kat_multi.txt` (`T = 1, 2, 10, 100`).
@@ -6972,7 +6972,7 @@ All changes in `03_Direction 1-State Dependent Hypergraph Rewriting/step7_tlp_co
 - **`tlp_interface.py`:** Strictly a shape/interface check (`toy_psolve` ignores `endpoint`); **not** cryptographic TLP testing. Recorded in `REPORT.md`.
 - **`Makefile` and `run_tests.sh`:** Single command to compile both C++ targets with `-O2 -Wall -Wextra -std=c++20` and run `f4_reference.py`, `tlp_interface.py`, `verify_kat`, and `bench_q4`.
 
-## 51.3 P3 — Strict Evidence Labels (Reconciling Section 0)
+## 41.3. P3 — Strict Evidence Labels (Reconciling Section 0)
 
 | Step | Evidence Label | Notes |
 |---|---|---|
@@ -6986,21 +6986,21 @@ All changes in `03_Direction 1-State Dependent Hypergraph Rewriting/step7_tlp_co
 | Step 8 | `CONDITIONAL-PROVED` (QROM O2H only) | Standard-model unresolved; linked to `test_kdf.py`. |
 | Step 17 | `TARGET-FROZEN` | Aspirational target only. |
 
-## 51.4 Corrected Paths for Sections 31.10 and 32.9
+## 41.4. Corrected Paths for Sections 31.10 and 32.9
 
 The following unpacked directories replace the referenced missing `.zip` archives (`quantum_preprocessing_audit.zip`, `quantum_preprocessing_dense_attack.zip`, `quantum_arithmetic_2d_cascade_audit.zip`, `quantum_cascade_boundary_audit.zip` — archives no longer present):
 - `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_arithmetic_test/`
 - `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_preprocessing_dense_attack/`
 - `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_cascade_boundary_audit/`
 
-## 51.5 Repo Hygiene
+## 41.5. Repo Hygiene
 
 - Removed tracked `__pycache__/dense_precomputation_attack.cpython-313.pyc` from `03_Direction 1-State Dependent Hypergraph Rewriting/quantum_preprocessing_dense_attack/`.
 - Added `.gitignore` ignoring `__pycache__/` and `*.py[cod]`.
 
-## 52. Low-Rank Quadratic Pencil, Row-Space Codes, and Joint-Radical Attack (2026-12-26)
+## 41.6. Low-Rank Quadratic Pencil, Row-Space Codes, and Joint-Radical Attack (2026-12-26)
 
-### 52.1 Research objective
+### 41.6.1. Research objective
 
 Investigate whether the first quadratic layer of the mod-4 preimage MQ system has exploitable low-rank structure.
 
@@ -7012,7 +7012,7 @@ The temporary candidate remains:
 
 No parameters are frozen, and no end-to-end 128-bit security claim is established.
 
-### 52.2 Exact quadratic-pencil representation
+### 41.6.2. Exact quadratic-pencil representation
 
 Let
 
@@ -7044,7 +7044,7 @@ This is a MinRank-type structure: low-rank combinations of quadratic equations c
 
 **Status: PROVEN.**
 
-### 52.3 General rank identity
+### 41.6.3. General rank identity
 
 For a nonzero codeword
 
@@ -7077,7 +7077,7 @@ For non-minimum codewords, larger supported subcodes and their self-orthogonalit
 
 **Status: PROVEN.**
 
-### 52.4 Probability of the minimum supported-codeword case
+### 41.6.4. Probability of the minimum supported-codeword case
 
 For a uniformly random binary `[640,320]` code, an ordered-pair counting argument considers distinct nonzero codewords `c,d` satisfying
 
@@ -7099,7 +7099,7 @@ Consequently, its polar rank follows the parity-dependent formula in Section 52.
 
 **Status: PROVEN probabilistically under the random-code model.**
 
-### 52.5 Expected number of low-weight row-space codewords
+### 41.6.5. Expected number of low-weight row-space codewords
 
 For a uniformly random binary `[640,320]` code, the expected number of nonzero codewords of weight at most 75 is
 
@@ -7125,7 +7125,7 @@ This establishes a likely supply of multiple independent low-rank equation combi
 
 **Status: PROVEN probabilistic bound under the random-code model.**
 
-### 52.6 Independent low-rank combinations
+### 41.6.6. Independent low-rank combinations
 
 A separate dependency count considers exact-weight-75 codewords.
 
@@ -7149,7 +7149,7 @@ The detailed expectation calculations should be retained with the reproducibilit
 
 **Status: PROBABILISTIC / ANALYTICAL SCREEN; arithmetic audit required.**
 
-### 52.7 Joint-radical identity for seven forms
+### 41.6.7. Joint-radical identity for seven forms
 
 Let `c1,...,c7` be seven independent exact-weight-75 row-space codewords, and let
 
@@ -7179,7 +7179,7 @@ This is stronger than simply measuring the individual ranks. Seven forms of rank
 
 **Status: PROVEN, conditional on the seven selected codewords being independent and having odd weight.**
 
-### 52.8 Support-union experiment
+### 41.6.8. Support-union experiment
 
 A support-distribution experiment sampled 20,000 sets of seven independent uniformly chosen 75-coordinate supports from a 640-coordinate universe.
 
@@ -7214,7 +7214,7 @@ These estimates support the conclusion that the obvious common-radical eliminati
 
 **Status: EXPERIMENTALLY SUPPORTED + EXACT CONDITIONAL SUBSPACE FORMULA.**
 
-### 52.9 Equation-basis transformation does not automatically simplify MQ solving
+### 41.6.9. Equation-basis transformation does not automatically simplify MQ solving
 
 For the full system
 
@@ -7240,7 +7240,7 @@ This is a key distinction: low-rank equations are an attack lead, not an inversi
 
 **Status: PROVEN algebraically.**
 
-### 52.10 Relation to MinRank and code-distortion algorithms
+### 41.6.10. Relation to MinRank and code-distortion algorithms
 
 The low-rank pencil naturally connects the inversion problem to MinRank and successive-minima problems in binary linear codes.
 
@@ -7250,7 +7250,7 @@ A generic successive-minima method with `O*(2^K)` complexity is still exponentia
 
 **Status: LITERATURE CONNECTION; NO COMPLETE ATTACK ESTABLISHED.**
 
-### 52.11 Security implications
+### 41.6.11. Security implications
 
 The new result corrects the earlier impression that the quadratic pencil has no significant low-rank structure.
 
@@ -7272,7 +7272,7 @@ What we do not know:
 
 **No inversion break or endpoint fast-forwarding algorithm has been demonstrated.**
 
-### 52.12 Correct status and next work
+### 41.6.12. Correct status and next work
 
 Step 6 remains IN PROGRESS.
 
@@ -7298,9 +7298,9 @@ The governing distinction remains:
 No changes to the original roadmap completion criteria are authorized by this result.
 
 
-## 2.5 Final L1 multi-solution / low-weight-basis audit
+## 41.7. Final L1 multi-solution / low-weight-basis audit
 
-# 40. Multi-Solution Stern / List-Reuse Audit (2026-12-28)
+# 42. Multi-Solution Stern / List-Reuse Audit (2026-12-28)
 
 The next plausible attack improvement was to exploit the fact that a single Stern information-set round may reveal multiple low-weight codewords. If this happened often enough, independent low-rank basis recovery could be materially cheaper than a one-word-at-a-time model.
 
@@ -7351,11 +7351,11 @@ Reproducibility artifacts:
 
 
 
-# **L1 STATUS: FROZEN — RESEARCH SPECIMEN — NOT A SECURITY CANDIDATE**
+# 43. STATUS: FROZEN — RESEARCH SPECIMEN — NOT A SECURITY CANDIDATE**
 
-# 41. L1 Frozen / Transition to L2 (2026-12-28)
+# 44. L1 Frozen / Transition to L2 (2026-12-28)
 
-## 67.1 Decision
+## 44.1. Decision
 
 **L1 is now FROZEN as a research specimen and is not a deployment candidate.**
 
@@ -7378,7 +7378,7 @@ Therefore the correct status is:
 
 The repository should preserve L1, all attack artifacts, corrections, and negative results. Do not delete or rewrite history to make the candidate look cleaner.
 
-## 67.2 What is frozen
+## 44.2. What is frozen
 
 The following are frozen for L1:
 
@@ -7391,7 +7391,7 @@ The following are frozen for L1:
 
 No further parameter tuning of L1 should be treated as an attempt to rescue it unless a genuinely new theorem or attack result changes the decision.
 
-## 67.3 Why L1 is frozen
+## 44.3. Why L1 is frozen
 
 The decision is based on risk asymmetry, not on a claimed break.
 
@@ -7401,7 +7401,7 @@ The strongest lesson from L1 is therefore not that mod-4 state-dependent rewriti
 
 > **The particular algebraic encoding used by L1 exposes a structured quadratic pencil whose low-rank spectrum is coupled to low-weight code structure. That leakage is too important to carry forward into a new security candidate without a fresh hardness argument.**
 
-## Why L1 is frozen
+## 44.4. Why L1 is frozen
 
 The decision is based on risk asymmetry, not on a claimed explicit inversion break.
 
@@ -7420,14 +7420,14 @@ The correct research conclusion is therefore not "L1 is mathematically broken." 
 
 L1 is preserved as a complete research specimen, including positive results, negative results, corrections, attack scripts, reports, and failed approaches.
 
-# 42. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
+# 45. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
 
 
 **Status: ACTIVE RESEARCH DIRECTION — DESIGN PHASE**
 
 L2 is the second of the six mathematical directions preserved in Phase 3. It is not "L1 with larger parameters" and it is not assumed to inherit L1's algebraic structure.
 
-## L2.1 Research objective
+## 45.1. Research objective
 
 Study whether a state-dependent chemical-reaction-network or Petri-net transition system can produce a useful any-valid-preimage problem.
 
@@ -7437,7 +7437,7 @@ The central question is:
 
 The attacker must be allowed to return **any** valid history or any valid initial state satisfying the public verification conditions.
 
-## L2.2 Candidate mathematical families
+## 45.2. Candidate mathematical families
 
 We will investigate, separately before combining them:
 
@@ -7449,7 +7449,7 @@ We will investigate, separately before combining them:
 
 The first candidates should remain small enough for exhaustive reachability and inversion experiments.
 
-## L2.3 Immediate structural red-team
+## 45.3. Immediate structural red-team
 
 Before claiming hardness, compute:
 
@@ -7469,7 +7469,7 @@ Before claiming hardness, compute:
 
 A candidate that collapses to independent components, linear invariants, or a small dynamic program is rejected.
 
-## L2.4 Small-scale inversion program
+## 45.4. Small-scale inversion program
 
 For dimensions where exhaustive search is possible:
 
@@ -7483,7 +7483,7 @@ For dimensions where exhaustive search is possible:
 
 The key quantity is not merely the number of histories. It is the computational cost of finding one acceptable history.
 
-## L2.5 Hardness hypotheses to test
+## 45.5. Hardness hypotheses to test
 
 Candidate L2 systems should be evaluated against explicit hypotheses rather than intuition:
 
@@ -7495,7 +7495,7 @@ Candidate L2 systems should be evaluated against explicit hypotheses rather than
 
 None of these hypotheses should be called established until experiments and mathematics support them.
 
-## L2.6 Quantum audit
+## 45.6. Quantum audit
 
 After the classical attack surface is characterized, test:
 
@@ -7513,7 +7513,7 @@ The target question remains:
 oxed{	ext{Can the endpoint be computed in }o(T)	ext{ online depth with polynomial resources?}}
 ]
 
-## L2.7 L2 kill criteria
+## 45.7. L2 kill criteria
 
 Abandon a candidate if:
 
@@ -7528,7 +7528,7 @@ Abandon a candidate if:
 
 Increasing parameters is not a valid response to a structural attack.
 
-## L2.8 Exit criteria
+## 45.8. Exit criteria
 
 L2 moves to the next stage only if at least one candidate:
 
@@ -7543,7 +7543,7 @@ L2 moves to the next stage only if at least one candidate:
 
 Only then do we consider parameter selection.
 
-## L2.9 Research order
+## 45.9. Research order
 
 The first active L2 experiment should therefore be:
 
@@ -7551,7 +7551,7 @@ The first active L2 experiment should therefore be:
 
 Do not start with a signature scheme.
 
-## L2.10 L2 evidence policy
+## 45.10. L2 evidence policy
 
 L2 inherits the L1 evidence discipline:
 
@@ -7562,13 +7562,13 @@ L2 inherits the L1 evidence discipline:
 - no heuristic exponent is called a security level;
 - every negative result states exactly which attack family was tested.
 
-## L2.11 L2-0 — Petri-Net / CRN Structural Red-Team Audit (2026-12-28)
+## 45.11. L2-0 — Petri-Net / CRN Structural Red-Team Audit (2026-12-28)
 
 **Status: FIRST ACTIVE EXPERIMENT COMPLETE.**
 
 The first L2 experiment deliberately attacked naive Petri-net / CRN families before any parameter selection.
 
-### Formal inversion game
+### 45.11.1. Formal inversion game
 
 - Public initial marking M_0.
 - Public reaction vectors / Petri transitions.
@@ -7579,7 +7579,7 @@ The first L2 experiment deliberately attacked naive Petri-net / CRN families bef
 
 This is a research model, not a finalized cryptographic primitive.
 
-### Family A — conservative token routing
+### 45.11.2. Family A — conservative token routing
 
 Parameters:
 
@@ -7612,7 +7612,7 @@ Exact forward reachability produced:
 
 **Decision: REJECTED as a standalone hardness mechanism.** The conservation law and tiny saturated state space make the history space compress to a fixed finite graph.
 
-### Family B — Boolean toggle reactions
+### 45.11.3. Family B — Boolean toggle reactions
 
 State is an m=20 bit vector. Each reaction toggles one bit.
 
@@ -7622,7 +7622,7 @@ A length-101 history was constructed directly by toggling the five differing bit
 
 **Decision: DISPROVEN as a hardness mechanism.** Endpoint inversion reduces to GF(2) parity.
 
-### Family C — dense reversible, non-conservative bounded reactions
+### 45.11.4. Family C — dense reversible, non-conservative bounded reactions
 
 Parameters:
 
@@ -7667,13 +7667,13 @@ This is not a target-scale cryptanalytic break, but it demonstrates severe histo
 
 **Decision: KEEP ONLY AS A BASELINE CONTROL.** Full stoichiometric rank does not prevent state compression or bidirectional reachability.
 
-### L2-0 structural lesson
+### 45.11.5. L2-0 structural lesson
 
 A bounded Petri/CRN system with a public complete marking is a finite directed graph on its reachable states. The important question is therefore not whether T can be made large, but whether the natural state-space representation itself remains computationally difficult in the security parameter and resists dynamic programming, decomposition, algebraic elimination, meet-in-the-middle, and fast-forwarding.
 
 For a finite transition graph with S states, exact-length reachability can in principle be represented by repeated Boolean adjacency powering. This separates **delay from repeated iteration** from **hardness caused by the size/structure of the state space**. The practical cost depends on S and the representation; this observation is not a claim that arbitrary large Petri-net reachability is easy.
 
-### L2-0 decisions
+### 45.11.6. L2-0 decisions
 
 1. Family A is rejected.
 2. Family B is rejected.
@@ -7682,7 +7682,7 @@ For a finite transition graph with S states, exact-length reachability can in pr
 5. Naive bounded finite-state iteration is not treated as evidence of sequential hardness.
 6. The next candidates must introduce a genuine obstruction to state compression or reachability reconstruction rather than merely increasing T.
 
-### Next L2 experiment
+### 45.11.7. Next L2 experiment
 
 Compare:
 
@@ -7696,7 +7696,7 @@ For each, measure invariants, connected components, reversible cycles, commutati
 
 Reproducibility artifact: research/L2_00_petri_crn_structural_red_team_2026-12-28.md.
 
-## L2.12 L2-1 — Reaction-Count Elimination Audit (2026-12-28)
+## 45.12. L2-1 — Reaction-Count Elimination Audit (2026-12-28)
 
 **Status: STRUCTURAL ATTACK FOUND AGAINST ORDINARY CRN/PETRI-NET HISTORY RECONSTRUCTION.**
 
@@ -7723,7 +7723,7 @@ The exact endpoint identity M_T-M_0=S c was verified.
 
 The sampled history had 453,600 unique permutations. Of those, 33,656 remained valid under the enabling/capacity rules and reached the same target.
 
-### Consequence
+### 45.12.1. Consequence
 
 1. A final marking cannot encode the exact firing order by itself.
 2. If S has full column rank, reaction counts can be recovered directly by linear algebra whenever the endpoint is in the image.
@@ -7733,14 +7733,14 @@ The sampled history had 453,600 unique permutations. Of those, 33,656 remained v
 
 This is **not** a universal polynomial-time attack on arbitrary Petri-net reachability. The remaining difficulty may be the count-vector feasibility problem and/or scheduling a valid order under state-dependent enabling. The result only establishes that hidden reaction order is not protected by the final marking alone.
 
-### Decision
+### 45.12.2. Decision
 
 - Ordinary reaction-order hiding is **REJECTED as a standalone hardness mechanism**.
 - Reaction-count inversion is now a **mandatory attack** for every future L2 candidate.
 - State-dependent guards remain open only as a constrained scheduling/reachability mechanism.
 - Quantum analysis has not yet begun.
 
-### Next L2 experiment
+### 45.12.3. Next L2 experiment
 
 Construct a guarded reaction family with:
 
@@ -7754,7 +7754,7 @@ Compare direct history search, count-vector solving followed by scheduling, bidi
 
 Reproducibility artifact: research/L2_01_reaction_count_elimination_audit_2026-12-28.md.
 
-## L2.13 L2-2 — Guarded CRN Count-Vector Attack (2026-12-28)
+## 45.13. L2-2 — Guarded CRN Count-Vector Attack (2026-12-28)
 
 **Status: TESTED FAMILY REJECTED AS A CRYPTOGRAPHIC FOUNDATION.**
 
@@ -7778,7 +7778,7 @@ A valid 20-step history was sampled:
 
 Exact dynamic programming found 109 reachable states at depth 20 and 1,101,431,896,507 valid histories reaching the target, approximately 2^40.00.
 
-### Count-vector attack
+### 45.13.1. Count-vector attack
 
 Every valid history satisfies:
 
@@ -7794,11 +7794,11 @@ All 15 were schedulable under the public guards, so the attack reduces from appr
 
 This is an enormous compression before any sophisticated attack. The guards constrain ordering but do not hide the stoichiometric count relation.
 
-### Decision
+### 45.13.2. Decision
 
 **Reject this guarded family as a cryptographic foundation.** Public state-dependent guards are not enough to create hardness when the endpoint still exposes the reaction-count equation.
 
-### Next L2 experiment
+### 45.13.3. Next L2 experiment
 
 Break the plain stoichiometric endpoint model rather than adding more guards. Test separately:
 
@@ -7811,7 +7811,7 @@ Each candidate must immediately face algebraic elimination, collision search, bi
 
 Reproducibility artifact: research/L2_02_guarded_crn_count_vector_attack_2026-12-28.md.
 
-## L2.14 L2-3 — Noncommutative Reaction / Permutation-Action Baseline (2026-12-28)
+## 45.14. L2-3 — Noncommutative Reaction / Permutation-Action Baseline (2026-12-28)
 
 **Status: BOUNDARY TEST ONLY; NOT A STANDARD CRN/PETRI-NET CONSTRUCTION.**
 
@@ -7847,31 +7847,31 @@ A future candidate would need a state space exponentially large in the compact s
 Reproducibility artifact: research/L2_03_noncommutative_permutation_action_baseline_2026-12-28.md.
 
 
-# 44. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
+# 46. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study whether partial orders, causal sets, event structures, and linear extensions can create a useful any-valid-preimage problem. The exact forward process, inversion problem, average-case distribution, and strongest known reconstruction algorithms must be established before any cryptographic claim.
 
-# 45. L4 — NON-CONFLUENT DYNAMIC REWRITING
+# 47. L4 — NON-CONFLUENT DYNAMIC REWRITING
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study competing rewrite rules, branching derivations, termination, confluence failure, critical pairs, joinability, and derivation-history reconstruction. The central test is whether non-confluence creates genuine reconstruction hardness rather than merely many alternative histories.
 
-# 46. L5 — AUTOMATICALLY EVOLVED DYNAMICAL SYSTEMS
+# 48. L5 — AUTOMATICALLY EVOLVED DYNAMICAL SYSTEMS
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study discrete nonlinear state evolution, state-dependent update rules, emergent dynamics, and automatically generated transition systems. Any candidate must survive direct inversion, structural simplification, collision, decomposition, and quantum fast-forwarding attacks.
 
-# 47. L6 — META-COMPLEXITY / COMPUTATIONAL DEPTH
+# 49. L6 — META-COMPLEXITY / COMPUTATIONAL DEPTH
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study computational depth, time-bounded Kolmogorov complexity, instance complexity, and the difficulty of discovering short reconstructions or explanations. The key requirement is to identify a concrete cryptographic problem and average-case hardness mechanism rather than relying on descriptive complexity alone.
 
-# 48. COMMON RESEARCH DISCIPLINE FOR L1–L6
+# 50. COMMON RESEARCH DISCIPLINE FOR L1–L6
 
 Every direction must follow the same sequence:
 
@@ -7886,7 +7886,7 @@ Every direction must follow the same sequence:
 
 A mathematically rich system is not automatically a cryptographic hardness assumption.
 
-# 49. PROJECT-WIDE STATUS
+# 51. PROJECT-WIDE STATUS
 
 - **L1:** FROZEN / RESEARCH SPECIMEN / NOT A SECURITY CANDIDATE.
 - **L2:** ACTIVE NEXT DIRECTION — CRN / PETRI-NET RESEARCH.

@@ -2777,7 +2777,7 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 
 # 27. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
 
-**Superseded by Section 40 audit table (2026-12-26).** Use Section 40.3 for reconciled Step statuses and Section 40.4 for corrected reproducibility paths.
+**Superseded by the Section 40 audit table (2026-12-26).** Use Section 40.3 for reconciled Step statuses and Section 40.4 for corrected reproducibility paths.
 
 This section is the current governing roadmap for all remaining mathematical, cryptographic, implementation, and publication work. It takes priority over older assumptions and prototyping goals. Any claim or priority that conflicts with this section must be marked unresolved or corrected.
 
@@ -7334,7 +7334,7 @@ Interpretation:
 - [Certain] This does not prove the actual structured L1 row space has the same multiplicity distribution.
 - [Certain] No inversion algorithm or o(T) endpoint fast-forward has been demonstrated.
 
-The older the earlier ~2^60.445 quantity remains only a simplified fixed-support probability/list-size proxy; it is not the current optimized Stern total-cost estimate. The current optimized screen is Section 41's 2^69.2657 before the constant information-set rejection correction.
+The earlier ~2^60.445 quantity remains only a simplified fixed-support probability/list-size proxy; it is not the current optimized Stern total-cost estimate. The current optimized screen is Section 41's 2^69.2657 before the constant information-set rejection correction.
 
 The attack chain remains:
 

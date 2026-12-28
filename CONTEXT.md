@@ -7812,6 +7812,41 @@ Each candidate must immediately face algebraic elimination, collision search, bi
 
 Reproducibility artifact: research/L2_02_guarded_crn_count_vector_attack_2026-12-28.md.
 
+## L2.14 L2-3 — Noncommutative Reaction / Permutation-Action Baseline (2026-12-28)
+
+**Status: BOUNDARY TEST ONLY; NOT A STANDARD CRN/PETRI-NET CONSTRUCTION.**
+
+Because ordinary reaction vectors erase order at the endpoint, the next escape was to make transition composition noncommutative.
+
+Toy model:
+
+- initial state x0=0;
+- two public generators g0 and g1 acting as random permutations on an S-state space;
+- hidden binary word of length T=24;
+- public output is the final state;
+- attacker may return any word of length T reaching the target.
+
+A 12/12 meet-in-the-middle split gave:
+
+| S | forward midpoint states | reverse midpoint states | intersection |
+|---:|---:|---:|---:|
+| 2^10 | 1,012 | 1,011 | 999 |
+| 2^12 | 2,600 | 2,602 | 1,645 |
+| 2^14 | 3,584 | 3,652 | 816 |
+| 2^16 | 3,964 | 3,980 | 252 |
+
+Noncommutativity removes the exact reaction-count commutativity failure, but finite-state compression remains. The attacker can work directly on the public transition graph.
+
+**Decision: DO NOT PROMOTE AS A CRYPTOGRAPHIC FOUNDATION.**
+
+The useful boundary condition is:
+
+> To escape the CRN count-vector attack, order must survive in the endpoint; but if order survives only through a finite public state graph, the attacker can attack that graph directly.
+
+A future candidate would need a state space exponentially large in the compact security parameter with a defensible hard reconstruction problem, a known hard cryptographic group-action assumption, or a fundamentally different mechanism. None is established here.
+
+Reproducibility artifact: research/L2_03_noncommutative_permutation_action_baseline_2026-12-28.md.
+
 
 # 5. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
 

@@ -7697,6 +7697,64 @@ For each, measure invariants, connected components, reversible cycles, commutati
 
 Reproducibility artifact: research/L2_00_petri_crn_structural_red_team_2026-12-28.md.
 
+## L2.12 L2-1 — Reaction-Count Elimination Audit (2026-12-28)
+
+**Status: STRUCTURAL ATTACK FOUND AGAINST ORDINARY CRN/PETRI-NET HISTORY RECONSTRUCTION.**
+
+For an ordinary reaction system with fixed reaction vectors, the final marking satisfies:
+
+M_T = M_0 + S c,
+
+where S is the stoichiometric matrix and c is the vector of reaction firing counts.
+
+The ordering of reactions disappears from this endpoint equation.
+
+A six-species, 12-reaction reversible toy instance was sampled with initial marking (1,1,1,1,1,1). The stoichiometric matrix had rank 6. A length-10 valid history produced target (1,2,1,1,3,0). Its reaction-count vector was:
+
+- reaction 0: 1;
+- reaction 1: 2;
+- reaction 2: 1;
+- reaction 4: 2;
+- reaction 6: 1;
+- reaction 7: 1;
+- reaction 10: 2;
+- all others: 0.
+
+The exact endpoint identity M_T-M_0=S c was verified.
+
+The sampled history had 453,600 unique permutations. Of those, 33,656 remained valid under the enabling/capacity rules and reached the same target.
+
+### Consequence
+
+1. A final marking cannot encode the exact firing order by itself.
+2. If S has full column rank, reaction counts can be recovered directly by linear algebra whenever the endpoint is in the image.
+3. If S has more reactions than rank, the attacker instead faces an integer-feasibility/count-vector problem.
+4. State-dependent guards can constrain which orders are valid, but they do not change the aggregate identity M_T=M_0+S c.
+5. Therefore reaction-count elimination is mandatory before treating firing-history reconstruction as hard.
+
+This is **not** a universal polynomial-time attack on arbitrary Petri-net reachability. The remaining difficulty may be the count-vector feasibility problem and/or scheduling a valid order under state-dependent enabling. The result only establishes that hidden reaction order is not protected by the final marking alone.
+
+### Decision
+
+- Ordinary reaction-order hiding is **REJECTED as a standalone hardness mechanism**.
+- Reaction-count inversion is now a **mandatory attack** for every future L2 candidate.
+- State-dependent guards remain open only as a constrained scheduling/reachability mechanism.
+- Quantum analysis has not yet begun.
+
+### Next L2 experiment
+
+Construct a guarded reaction family with:
+
+- nontrivial stoichiometric nullity;
+- many endpoint-compatible count vectors;
+- publicly computable state-dependent guards;
+- no independent components;
+- exhaustive small-instance inversion.
+
+Compare direct history search, count-vector solving followed by scheduling, bidirectional state search, and commutation-class reduction.
+
+Reproducibility artifact: research/L2_01_reaction_count_elimination_audit_2026-12-28.md.
+
 
 # 5. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
 

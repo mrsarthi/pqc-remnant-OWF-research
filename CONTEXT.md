@@ -981,7 +981,7 @@ pursuit-delay hypothesis.
 ---
 
 
-# 7. HISTORICAL REMNANT AND PARTICLE EXPERIMENTS
+# 3. HISTORICAL REMNANT AND PARTICLE EXPERIMENTS
 
 This section is especially important because several mathematical prototypes were explored under similar names.
 
@@ -1169,7 +1169,7 @@ Merely adding interactions is not enough.
 
 ---
 
-# 8. HISTORICAL PLANE-SWITCHING EXPERIMENTS
+# 4. HISTORICAL PLANE-SWITCHING EXPERIMENTS
 
 ## 8.1 Simple public 2D-to-3D gateway
 
@@ -1202,7 +1202,7 @@ The exact intended transition equations need to be specified independently.
 
 ---
 
-# 9. SIGNAL-CONCEALMENT AND DIVERSION EXPERIMENTS
+# 5. SIGNAL-CONCEALMENT AND DIVERSION EXPERIMENTS
 
 These experiments tested the information-leakage layer, not the full particle dynamics.
 
@@ -1265,7 +1265,7 @@ No successful mathematical implementation of this property has yet been demonstr
 
 ---
 
-# 10. PREVIOUS CSP + REMNANT COUPLING PILOT
+# 6. PREVIOUS CSP + REMNANT COUPLING PILOT
 
 A separate sandbox experiment tested whether a locked CSP could be combined with a simplified single-survivor remnant mechanism.
 
@@ -1351,7 +1351,7 @@ Do not integrate this toy into the intended architecture or treat its results as
 
 ---
 
-# 11. OTHER FAILED COUPLING APPROACH
+# 7. OTHER FAILED COUPLING APPROACH
 
 A separate experiment tried global coupling with chaotic pruning and a subset-sum output.
 
@@ -1394,7 +1394,7 @@ The fact that the particle decisions are globally coupled does not help if the o
 
 ---
 
-# 12. RECURRING CRYPTOGRAPHIC ATTACKS AND FAILURE MODES
+# 8. RECURRING CRYPTOGRAPHIC ATTACKS AND FAILURE MODES
 
 Keep these failure modes in mind whenever a new model is proposed.
 
@@ -1442,7 +1442,7 @@ Loss of information does not itself establish one-wayness. A map may have many p
 
 ---
 
-# 13. CURRENT RESEARCH POSITION
+# 9. CURRENT RESEARCH POSITION
 
 As of 22 December 2026:
 
@@ -1503,7 +1503,7 @@ The research remains exploratory.
 
 ---
 
-# 14. IMMEDIATE PRIORITIES AND NEXT STEPS
+# 10. IMMEDIATE PRIORITIES AND NEXT STEPS
 
 The immediate priorities are:
 
@@ -1524,7 +1524,7 @@ Every experiment should answer a specific question and have a clear failure cond
 
 ---
 
-# 15. DOCUMENT MAINTENANCE RULES
+# 11. DOCUMENT MAINTENANCE RULES
 
 This document is intended to be the persistent source of truth across future conversations.
 
@@ -1559,7 +1559,7 @@ The assistant must ask the user when a material architectural detail is ambiguou
 
 
 
-# 16. Terminology and Architecture Corrections
+# 12. Terminology and Architecture Corrections
 
 ## 16.1 Correct terminology
 
@@ -1627,7 +1627,7 @@ Generic quantum search can provide a quadratic speedup over brute force. Paramet
 
 ---
 
-# 17. New Direction — Future-Specific Computational Challenges
+# 13. New Direction — Future-Specific Computational Challenges
 
 ## 17.1 The original timing idea
 
@@ -1691,7 +1691,7 @@ We began investigating sequential dependencies between future disclosures.
 
 ---
 
-# 18. VDFs, Time-Lock Puzzles and PaperCraft
+# 14. VDFs, Time-Lock Puzzles and PaperCraft
 
 ## 18.1 Bitcoin-style Proof of Work
 
@@ -1831,7 +1831,7 @@ Lai and Malavolta formulate an exact-binary sequential relation and provide evid
 
 ---
 
-# 19. Chained Time-Lock Puzzles — Important Prior Art
+# 15. Chained Time-Lock Puzzles — Important Prior Art
 
 ## 19.1 Discovery
 
@@ -1875,7 +1875,7 @@ Our research question is whether its next-generator-privacy principle can be imp
 
 ---
 
-# 20. Multi-Remnant TLP Pilot
+# 16. Multi-Remnant TLP Pilot
 
 A first architecture/scheduling simulation tested independent future challenges, reused challenges, and nested dependencies.
 
@@ -1919,7 +1919,7 @@ Classification: **Architecture pilot, not cryptographic evidence.**
 
 ---
 
-# 21. Nested Future-Disclosure Experiment
+# 17. Nested Future-Disclosure Experiment
 
 A second prototype used:
 
@@ -1955,7 +1955,7 @@ SHA-256 iteration is not a lattice VDF or a formally established Time-Lock Puzzl
 
 ---
 
-# 22. Proposed Post-Quantum Chained TLP
+# 18. Proposed Post-Quantum Chained TLP
 
 ## 22.1 Objective
 
@@ -2055,7 +2055,7 @@ Do not claim post-quantum security merely because the construction uses lattices
 
 ---
 
-# 23. Post-Quantum Chained TLP Toy Pilot
+# 19. Post-Quantum Chained TLP Toy Pilot
 
 A further prototype tested the proposed wrapper.
 
@@ -2091,7 +2091,7 @@ The prototype validates the wrapper's intended dependency structure, not cryptog
 
 ---
 
-# 24. What the Candidate Construction Would and Would Not Provide
+# 20. What the Candidate Construction Would and Would Not Provide
 
 ## Intended benefit
 
@@ -2115,7 +2115,7 @@ The chain does not yet guarantee that the attacker will pursue the fake needle o
 
 ---
 
-# 25. Standalone Hypergraph/CSP Campaign — Final n=108 Results
+# 21. Standalone Hypergraph/CSP Campaign — Final n=108 Results
 
 Luna completed the previously assigned capped n=108 attack campaign.
 
@@ -2186,7 +2186,7 @@ Do not continue increasing n without a specific research question.
 
 ---
 
-# 26. Current Research Decisions
+# 22. Current Research Decisions
 
 The following decisions are now authoritative:
 
@@ -2215,7 +2215,7 @@ The following decisions are now authoritative:
 
 ---
 
-# 27. Immediate Next Steps
+# 23. Immediate Next Steps
 
 1. Resolve the exact sequential-function compatibility issue between PaperCraft and the lattice TLP.
 2. Determine whether the selected lattice function satisfies the output-only sequentiality requirement.
@@ -2233,7 +2233,7 @@ No finalized equations for the complete Speedster architecture exist yet.
 
 ---
 
-# 28. Supporting Research Papers and Artifacts
+# 24. Supporting Research Papers and Artifacts
 
 ## Primary literature
 
@@ -2600,11 +2600,11 @@ the sequential depth required to unlock later stages?
 Do not claim total delay L*T until this is established.
 
 
-# 3. L1 — COMPLETE RESEARCH RECORD
+# 25. L1 — COMPLETE RESEARCH RECORD
 
 ## 2.1 L1 original mathematical benchmark
 
-# 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
+# 26. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
 
 This is the current concrete hypergraph investigation.
 
@@ -2775,7 +2775,7 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 
 ## 2.2 General research roadmap and standards
 
-# 0. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
+# 27. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
 
 **Superseded by Section 51 audit table (2026-12-26).** Use Section 51.3 for reconciled Step statuses and Section 51.4 for corrected reproducibility paths.
 
@@ -3402,7 +3402,7 @@ I would not abandon the current L1 research. But I would also not let the TLP re
 ---
 
 
-# 1. PURPOSE OF THIS DOCUMENT
+# 28. PURPOSE OF THIS DOCUMENT
 
 This document is the authoritative context for the ongoing mathematical and cryptographic research.
 
@@ -3443,7 +3443,7 @@ A solver timeout is not an UNSAT result and is not proof of computational hardne
 
 ---
 
-# 2. RESEARCH OBJECTIVE AND STANDARDS
+# 29. RESEARCH OBJECTIVE AND STANDARDS
 
 ## 2.1 Overall ambition
 
@@ -3498,7 +3498,7 @@ The forward process must be efficient, and the corresponding any-valid-preimage 
 
 ## 2.3 L1 direction-specific benchmark and execution roadmap
 
-# 4. RESEARCH ROADMAP AND EXECUTION STRATEGY
+# 30. RESEARCH ROADMAP AND EXECUTION STRATEGY
 
 This section records not only what we want to create, but how we intend to investigate it.
 
@@ -3664,7 +3664,7 @@ No cryptographic security claim should be made before the relevant analysis exis
 ---
 
 
-# 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
+# 31. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
 
 This is the current concrete hypergraph investigation.
 
@@ -3836,7 +3836,7 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 
 ## 2.4 L1 quantum, algebraic, inversion, and attack research
 
-# 29. Quantum Attack Phase (2026-12-24)
+# 32. Quantum Attack Phase (2026-12-24)
 
 ## 29.1 Current status
 
@@ -3969,7 +3969,7 @@ The appropriate status is:
 > quantum preprocessing and asymptotic endpoint sequentiality remain
 > unresolved.
 
-# 30. Research Update — Quantum Attack Assessment
+# 33. Research Update — Quantum Attack Assessment
 
 **Date:** 2026-12-24
 
@@ -4108,7 +4108,7 @@ meaningful depth advantage.
 - *Quantum Dynamic Programming* (2025):
   https://arxiv.org/abs/2403.09187
 
-# 31. Research Update — Reversible Arithmetic and Quantum Cascade Audit
+# 34. Research Update — Reversible Arithmetic and Quantum Cascade Audit
 
 **Date:** 2026-12-24
 
@@ -4459,7 +4459,7 @@ reproducible until their scripts and raw outputs are restored.
   *A new quantum ripple-carry addition circuit* (2004):
   https://arxiv.org/abs/quant-ph/0410184
 
-# 32. Research Update — Quantum Preprocessing and Cascade Embedding
+# 35. Research Update — Quantum Preprocessing and Cascade Embedding
 
 **Date:** 2026-12-24
 
@@ -4895,7 +4895,7 @@ The next research phase should focus on that problem before moving to the
 final security games, formal TLP reductions, parameter selection, and
 implementation validation.
 
-# 33. Latest Research Update — Functional Graphs, Adaptive Preimages, and Final Quantum-Security Stretch
+# 36. Latest Research Update — Functional Graphs, Adaptive Preimages, and Final Quantum-Security Stretch
 
 **Date:** 2026-12-24
 
@@ -5129,7 +5129,7 @@ No demonstrated `o(T)`-depth endpoint algorithm has been found.
 
 However, this is not a lower-bound proof.
 
-# 34. Final Stretch — Remaining Quantum-Security Research
+# 37. Final Stretch — Remaining Quantum-Security Research
 
 ## 34.1 Step 1 — Freeze the quantum attacker model
 
@@ -6489,7 +6489,7 @@ Evidence labels:
 
 ---
 
-# 40. Rate-Specific Quantum ISD Optimization and Exact d0/d1 Shortening Reduction
+# 38. Rate-Specific Quantum ISD Optimization and Exact d0/d1 Shortening Reduction
 
 **Date:** 2026-12-25  
 **Roadmap:** Step 6 — parameter selection, still **IN PROGRESS**.  
@@ -6953,7 +6953,7 @@ Important implementation rule:
 
 ---
 
-# 51. Re-Audit Remediation & Evidence-Label Reconciliation (2026-12-26)
+# 39. Re-Audit Remediation & Evidence-Label Reconciliation (2026-12-26)
 
 This section resolves the P1–P3 audit findings without deleting historical text.
 
@@ -7300,7 +7300,7 @@ No changes to the original roadmap completion criteria are authorized by this re
 
 ## 2.5 Final L1 multi-solution / low-weight-basis audit
 
-# 66. Multi-Solution Stern / List-Reuse Audit (2026-12-28)
+# 40. Multi-Solution Stern / List-Reuse Audit (2026-12-28)
 
 The next plausible attack improvement was to exploit the fact that a single Stern information-set round may reveal multiple low-weight codewords. If this happened often enough, independent low-rank basis recovery could be materially cheaper than a one-word-at-a-time model.
 
@@ -7353,7 +7353,7 @@ Reproducibility artifacts:
 
 # **L1 STATUS: FROZEN — RESEARCH SPECIMEN — NOT A SECURITY CANDIDATE**
 
-# 67. L1 Frozen / Transition to L2 (2026-12-28)
+# 41. L1 Frozen / Transition to L2 (2026-12-28)
 
 ## 67.1 Decision
 
@@ -7420,9 +7420,9 @@ The correct research conclusion is therefore not "L1 is mathematically broken." 
 
 L1 is preserved as a complete research specimen, including positive results, negative results, corrections, attack scripts, reports, and failed approaches.
 
-# 4. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
+# 42. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
 
-# 4. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
+# 43. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
 
 **Status: ACTIVE RESEARCH DIRECTION — DESIGN PHASE**
 
@@ -7848,31 +7848,31 @@ A future candidate would need a state space exponentially large in the compact s
 Reproducibility artifact: research/L2_03_noncommutative_permutation_action_baseline_2026-12-28.md.
 
 
-# 5. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
+# 44. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study whether partial orders, causal sets, event structures, and linear extensions can create a useful any-valid-preimage problem. The exact forward process, inversion problem, average-case distribution, and strongest known reconstruction algorithms must be established before any cryptographic claim.
 
-# 6. L4 — NON-CONFLUENT DYNAMIC REWRITING
+# 45. L4 — NON-CONFLUENT DYNAMIC REWRITING
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study competing rewrite rules, branching derivations, termination, confluence failure, critical pairs, joinability, and derivation-history reconstruction. The central test is whether non-confluence creates genuine reconstruction hardness rather than merely many alternative histories.
 
-# 7. L5 — AUTOMATICALLY EVOLVED DYNAMICAL SYSTEMS
+# 46. L5 — AUTOMATICALLY EVOLVED DYNAMICAL SYSTEMS
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study discrete nonlinear state evolution, state-dependent update rules, emergent dynamics, and automatically generated transition systems. Any candidate must survive direct inversion, structural simplification, collision, decomposition, and quantum fast-forwarding attacks.
 
-# 8. L6 — META-COMPLEXITY / COMPUTATIONAL DEPTH
+# 47. L6 — META-COMPLEXITY / COMPUTATIONAL DEPTH
 
 **Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
 
 Study computational depth, time-bounded Kolmogorov complexity, instance complexity, and the difficulty of discovering short reconstructions or explanations. The key requirement is to identify a concrete cryptographic problem and average-case hardness mechanism rather than relying on descriptive complexity alone.
 
-# 9. COMMON RESEARCH DISCIPLINE FOR L1–L6
+# 48. COMMON RESEARCH DISCIPLINE FOR L1–L6
 
 Every direction must follow the same sequence:
 
@@ -7887,7 +7887,7 @@ Every direction must follow the same sequence:
 
 A mathematically rich system is not automatically a cryptographic hardness assumption.
 
-# 10. PROJECT-WIDE STATUS
+# 49. PROJECT-WIDE STATUS
 
 - **L1:** FROZEN / RESEARCH SPECIMEN / NOT A SECURITY CANDIDATE.
 - **L2:** ACTIVE NEXT DIRECTION — CRN / PETRI-NET RESEARCH.

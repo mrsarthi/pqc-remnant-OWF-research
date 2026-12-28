@@ -7563,6 +7563,140 @@ L2 inherits the L1 evidence discipline:
 - no heuristic exponent is called a security level;
 - every negative result states exactly which attack family was tested.
 
+## L2.11 L2-0 — Petri-Net / CRN Structural Red-Team Audit (2026-12-28)
+
+**Status: FIRST ACTIVE EXPERIMENT COMPLETE.**
+
+The first L2 experiment deliberately attacked naive Petri-net / CRN families before any parameter selection.
+
+### Formal inversion game
+
+- Public initial marking M_0.
+- Public reaction vectors / Petri transitions.
+- Hidden firing sequence of length T.
+- Selected transitions must be enabled.
+- Public output is the final marking M_T.
+- The attacker may return **ANY valid firing sequence** producing the target.
+
+This is a research model, not a finalized cryptographic primitive.
+
+### Family A — conservative token routing
+
+Parameters:
+
+- m=8 places.
+- k=4 indistinguishable tokens.
+- Every transition moves one token from place i to a distinct place j.
+- Initial marking (4,0,0,0,0,0,0,0).
+- All 56 directed moves are public.
+
+The invariant is:
+
+sum_i M_i = 4.
+
+The full unconstrained marking space has exactly
+
+C(m+k-1,k)=C(11,4)=330
+
+states.
+
+Exact forward reachability produced:
+
+| depth | reachable markings |
+|---:|---:|
+| 0 | 1 |
+| 1 | 7 |
+| 2 | 36 |
+| 3 | 120 |
+| 4 | 330 |
+| 5+ | 330 |
+
+**Decision: REJECTED as a standalone hardness mechanism.** The conservation law and tiny saturated state space make the history space compress to a fixed finite graph.
+
+### Family B — Boolean toggle reactions
+
+State is an m=20 bit vector. Each reaction toggles one bit.
+
+For initial state 0^20 and target ones at {1,5,7,13,19}, a valid length-T history exists exactly when T>=5 and T has the same parity as 5.
+
+A length-101 history was constructed directly by toggling the five differing bits once and padding with cancelling pairs.
+
+**Decision: DISPROVEN as a hardness mechanism.** Endpoint inversion reduces to GF(2) parity.
+
+### Family C — dense reversible, non-conservative bounded reactions
+
+Parameters:
+
+- m=8 species/places.
+- Capacity 3 per species.
+- 32 reversible reaction pairs, hence 64 directed transitions.
+- Each pair has the form e_i -> e_j + e_k and its reverse.
+- Initial state (1,1,1,1,1,1,1,1).
+- Exact-length enumeration through T=12.
+
+The stoichiometric matrix had full rank 8, so the tested instance had **no nonzero linear conservation law**.
+
+Reachable-state counts:
+
+| T | reachable states |
+|---:|---:|
+| 0 | 1 |
+| 1 | 60 |
+| 2 | 1,083 |
+| 3 | 6,244 |
+| 4 | 14,404 |
+| 5 | 21,233 |
+| 6 | 25,964 |
+| 7 | 29,019 |
+| 8 | 30,851 |
+| 9 | 31,884 |
+| 10 | 32,406 |
+| 11 | 32,640 |
+| 12 | 32,730 |
+
+The full bounded marking space has 4^8=65,536 states.
+
+At T=12, the number of valid firing histories was approximately 2^62.93, while only 32,730 distinct final states were reachable (about 2^15). The average number of valid histories per reachable final state was therefore about 2^47.9.
+
+A six-step meet-in-the-middle screen for a sampled reachable target found:
+
+- forward midpoint states: 25,964;
+- reverse midpoint states: 27,695;
+- midpoint intersection: 23,403.
+
+This is not a target-scale cryptanalytic break, but it demonstrates severe history-to-state compression and a natural bidirectional attack surface.
+
+**Decision: KEEP ONLY AS A BASELINE CONTROL.** Full stoichiometric rank does not prevent state compression or bidirectional reachability.
+
+### L2-0 structural lesson
+
+A bounded Petri/CRN system with a public complete marking is a finite directed graph on its reachable states. The important question is therefore not whether T can be made large, but whether the natural state-space representation itself remains computationally difficult in the security parameter and resists dynamic programming, decomposition, algebraic elimination, meet-in-the-middle, and fast-forwarding.
+
+For a finite transition graph with S states, exact-length reachability can in principle be represented by repeated Boolean adjacency powering. This separates **delay from repeated iteration** from **hardness caused by the size/structure of the state space**. The practical cost depends on S and the representation; this observation is not a claim that arbitrary large Petri-net reachability is easy.
+
+### L2-0 decisions
+
+1. Family A is rejected.
+2. Family B is rejected.
+3. Family C is retained only as a baseline control.
+4. Exponential history count is not treated as a security measure.
+5. Naive bounded finite-state iteration is not treated as evidence of sequential hardness.
+6. The next candidates must introduce a genuine obstruction to state compression or reachability reconstruction rather than merely increasing T.
+
+### Next L2 experiment
+
+Compare:
+
+1. random bounded CRNs with full-rank stoichiometric matrices;
+2. state-dependent guarded reactions;
+3. reaction systems with a deliberately hidden history-dependent state component.
+
+For each, measure invariants, connected components, reversible cycles, commutation classes, state-space saturation, forward/reverse BFS, meet-in-the-middle, algebraic reaction-count elimination, dependency graph/treewidth, and any-valid-preimage recovery.
+
+**Evidence classification:** Family A conservation/state-space result is **PROVEN for the specified model**; Family B parity inversion is **PROVEN for the specified model**; Family C rank and compression are **EXPERIMENTALLY TESTED for the specified instance**; the finite-state powering observation is a **MATHEMATICAL STRUCTURAL OBSERVATION**. L2 quantum security is **NOT TESTED YET**.
+
+Reproducibility artifact: research/L2_00_petri_crn_structural_red_team_2026-12-28.md.
+
 
 # 5. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
 

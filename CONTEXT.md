@@ -1,730 +1,290 @@
-# 0. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
+# MASTER RESEARCH CONTEXT — L1–L6 RESEARCH PROGRAM
 
-**Superseded by Section 51 audit table (2026-12-26).** Use Section 51.3 for reconciled Step statuses and Section 51.4 for corrected reproducibility paths.
+This document is the project source of truth. The research program is organized by the six mathematical directions first, followed by the Speedster/Remnant conceptual history, then the complete L1 record, the explicit L1 freeze decision, and the active L2 program.
 
-This section is the current governing roadmap for all remaining mathematical, cryptographic, implementation, and publication work. It takes priority over older assumptions and prototyping goals. Any claim or priority that conflicts with this section must be marked unresolved or corrected.
+# 1. THE SIX MATHEMATICAL DIRECTIONS — L1 TO L6
 
-# **Roadmap: from the current construction to a quantum-secure Ed25519 alternative**
+# L1–L6: Six Mathematical Research Directions
 
-Our original goal was not merely to invent a map that appears sequential. It was to build a **complete digital-signature scheme** that aims for the practical simplicity, compactness, and speed of Ed25519, while remaining secure against quantum-capable attackers.
+The user wants to investigate six directions systematically before selecting a mathematical foundation.
 
-That means we have two distinct jobs:
+The purpose is to understand the mathematics, identify existing results, and discover whether any direction contains a useful mechanism for the research.
 
-1. **Establish that the mathematical core has a defensible quantum-hardness basis.**
-2. **Build and prove a signature scheme around that core, then demonstrate that its keys, signatures, and performance are practical.**
+## L1 — State-dependent hypergraph / causal rewriting
 
-We have made progress on the first job, but we have not completed it. And even a successful result on the first job would not automatically give us a secure signature scheme.
+Study:
 
-The central unresolved mathematical question is still:
+- Hypergraph rewriting.
+- State-dependent rewrite rules.
+- Graph transformation systems.
+- Double-pushout rewriting.
+- Non-confluence and critical pairs.
+- Causal graphs and event structures.
+- Reachability and reconstruction.
 
-$$
-\boxed{\text{Can a quantum attacker compute }F_A^T(x)\text{ in }o(T)
-\text{ online depth, with polynomial resources?}}
-$$
+Main question:
 
-We have not found such an attack, but we also have not proved that one cannot exist. That distinction must remain explicit.
+Can local, state-dependent structural changes produce an output whose valid history is difficult to reconstruct?
 
-## **1. Where the research actually stands**
+## L2 — Chemical reaction networks / Petri-net dynamics
 
-The current L1 candidate is:
+Study:
 
-$$
-F_A(x)=-A\,G^{-1}(x)\pmod{2^\ell},
-\qquad q=2^\ell,\quad k=n\ell.
-$$
+- Petri nets and transition systems.
+- Chemical reaction networks.
+- Conservation laws.
+- Reachability and firing sequences.
+- Reaction-network state reconstruction.
+- Stoichiometric structure.
 
-The work has established some useful facts, but not quantum security:
+Main question:
 
-Area | Current status
+Can constrained reaction histories produce a useful any-valid-preimage problem?
 
-Exact relationship between the two function orientations | **PROVEN** algebraically
+## L3 — Causal sets / partial-order history reconstruction
 
-Pair-collision probability for distinct inputs | **PROVEN**
+Study:
 
-Several random-function-like graph statistics | **EXPERIMENTALLY SUPPORTED**, not equivalence to a random function
+- Partially ordered sets.- Causal sets.
+- Event structures.
+- Linear extensions.
+- History reconstruction.
+- Causal order and local information.
 
-Exact-binary sequentiality | **CONJECTURAL / UNPROVEN**
+Main question:
 
-Classical attack work | Substantially investigated; no successful general break established in the tested classes
+Can a final causal structure conceal the sequence of events that generated it?
 
-Quantum Grover, walk, MITM and basic composition attacks | No concrete sublinear-depth attack found
+## L4 — Non-confluent dynamic rewriting
 
-Quantum preprocessing and online depth compression | **STEP 4 SUBSTANTIALLY EXHAUSTED — no concrete polynomial-resource shortcut found; sequentiality remains unresolved**
+Study:
 
-Complete quantum-secure TLP | **NOT ESTABLISHED**
+- Competing rewrite rules.
+- Branching derivations.
+- Termination and confluence.
+- Critical pairs.
+- Joinability.
+- Derivation histories.
 
-Complete digital-signature scheme | **NOT YET DESIGNED or established**
+Main question:
 
-The next quantum attack is not simply “try another adder.” We need to analyze the *complete reversible computation*, including the history and workspace required because $F_A$ is not assumed to be injective. The earlier arithmetic work did not establish a sublinear-depth attack or a lower bound.
+Can dynamic competition between rewrite rules produce a useful reconstruction problem?
 
-CONTEXT(1).md
+## L5 — Automatically evolved dynamical systems
 
-One important separation: the Time Remnant/L2 mechanism has been rejected as an independent source of computational hardness. It should not be used to support the quantum-security claim for L1. Concealment may remain a separate protocol feature, but it does not repair L1's open security assumption.
+Study:
 
-CONTEXT(1).md
+- Dynamical-system evolution.
+- State-dependent update rules.
+- Discrete nonlinear systems.
+- Emergent dynamics.
+- Automatically generated transition systems.
 
-## **2. Finish the mathematical foundation**
+Main question:
 
-These are the remaining steps for the current L1 candidate, in order.
+Can the update mechanism itself evolve in a way that creates a useful mathematical obstruction to inversion?
 
-### **Step 1 — Freeze the exact mathematical construction**
+## L6 — Meta-complexity / computational depth
 
-We need one unambiguous specification containing:
+Study:
 
-- The domains and dimensions of $A$ and $x$.
-- How $A$ is sampled and how it is represented.
-- The exact binary decomposition $G^{-1}$.
-- The modulus $q=2^\ell$.
-- The iteration count $T$.
-- The exact input and output of the sequential function.
-- The permitted parameter ranges, excluding degenerate cases such as $\ell=1$.
-- The security parameter and input distribution.
+- Complexity of computational representations.
+- Time-bounded Kolmogorov complexity.
+- Computational depth.
+- Instance complexity.
+- Hardness of discovering a short explanation or reconstruction.
 
-We have already resolved the orientation relationship algebraically. We must preserve that result, but it does not establish sequentiality.
+Main question:
 
-**Completion condition:** An independent implementation can reproduce the exact mathematical function and its test vectors.
+Can the difficulty of reconstructing an output be tied to a deeper computational-complexity property?
 
-### **Step 2 — Freeze the quantum attacker model — DONE**
-
-The attacker must be assumed to know the construction and all public parameters.
-
-The model must explicitly allow:
-
-- Classical and quantum preprocessing.
-- Arbitrary feasible preprocessing of the public matrix.
-- Persistent memory and quantum advice, where permitted by the model.
-- Massive classical and quantum parallelism.
-- A fresh challenge arriving after preprocessing.
-- Multiple challenges and possible reuse of preprocessing.
-- Time-space trade-offs and success probabilities.
-
-Our preferred direction is the instance-carried matrix construction:
-
-$$
-g(A,x)=(A,F_A(x)),
-$$
-
-with a fresh random $A$ per puzzle and $A$ preserved through the iteration.
-
-We still need to audit this against the actual reusable TLP construction. It is a way to address fixed-matrix preprocessing, not an established security result.
-
-**Completion condition:** A formal security game specifies exactly what the attacker receives, when it receives it, and what counts as a successful shortcut.
-
-**Status:** DONE — frozen as Section 35.1–35.3. Model A and Model B are explicitly defined, along with attacker capabilities, resource accounting, and the criterion for a quantum shortcut.
-
-### **Step 3 — Finish the complete reversible quantum-circuit representation**
-
-This is our next major mathematical task.
-
-The target is:
-
-$$
-O_{F_A^T}:
-|x\rangle|z\rangle
-\longmapsto
-|x\rangle|z\oplus F_A^T(x)\rangle.
-$$
-
-We must construct and account for the complete circuit, including:
-
-- Every iteration.
-- All intermediate states.
-- Partial sums and carry registers.
-- Temporary values and garbage.
-- Fan-out and uncomputation.
-- Ancillas, routing and memory.
-- Total circuit size and online depth.
-
-The non-injectivity issue matters: we cannot simply assume that
-
-$$
-|x\rangle\longmapsto |F_A(x)\rangle
-$$
-
-is a valid reversible quantum operation. The computation must preserve the input or retain enough history.
-
-**Completion condition:** We have a correct, fully accounted reversible computation of the actual endpoint, not merely a fast implementation of one arithmetic operation.
-
-### **Step 4 — Complete the quantum-preprocessing attack — DONE**
-
-Once Step 3 is finished, we attack the complete circuit.
-
-The investigation should cover:
-
-1. Quantum cascade compression and preprocessing.
-2. Reversible pebbling and history-management strategies.
-3. Quantum dynamic programming.
-4. Alternative state encodings and representations.
-5. Block composition and intermediate transformations.
-6. Quantum time-space trade-offs.
-7. Multi-instance and shared-parameter attacks.
-8. Any technique that could produce a sublinear-in-$T$ online computation.
-
-The decisive attack target remains:
-
-$$
-D_{\mathrm{online}}(T)=o(T)
-$$
-
-with polynomial circuit size, preprocessing, storage and a meaningful success probability.
-
-We have already investigated many simpler approaches. We should not repeat them without a new mathematical reason.
-
-**Completion condition:** Either we discover and understand a real shortcut, or we finish a rigorous applicability audit of the relevant known attack families. The absence of an attack is not itself a lower-bound proof.
-
-**Status:** DONE — substantially exhausted as Section 33. The fixed-A preprocessing and reverse-graph attack families were investigated, but no concrete polynomial-resource o(T) endpoint shortcut was found. This is an attack-search result, not a proof of sequentiality.
-
-### **Step 5 — Establish the actual sequentiality assumption — DONE**
-
-This is the most important theoretical gate.
-
-We need to establish exactly what assumption we are relying on:
-
-- Exact-binary endpoint sequentiality.
-- SIS-Seq trace-finding hardness.
-- Any relationship between the two.
-
-These are distinct security games. Recovering a complete binary execution trace being difficult does not automatically prove that computing the endpoint is difficult.
-
-We need either:
-
-**Option A:** A reduction from our endpoint-sequentiality problem to an established problem with credible quantum-hardness evidence.
-
-**Option B:** An explicit, carefully defined quantum sequentiality assumption for our exact-binary function, supported by the literature review and independent cryptanalysis.
-
-Option B could support a conditional security claim, but it would remain an assumption—not a proven mathematical lower bound.
-
-**Completion condition:** We can write down the assumption precisely, identify its evidence and limitations, and prove that our construction actually satisfies the conditions required by it.
-
-**Status:** DONE — the strongest defensible result is the explicit exact-binary endpoint-sequentiality assumption, subject to a separate formal reduction or assumption-based security argument. The limitation remains explicit: Step 4's attack-search exhaustion and the existing evidence do not prove a lower bound or that no unknown quantum, algebraic, or structural attack exists.
-
-### **Step 6 — Select and justify security parameters — IN PROGRESS**
-
-Only after the previous steps should we finalize:
-
-- $n,\ell,q,T$.
-- Matrix distributions.
-- Per-puzzle randomness.
-- Classical preprocessing costs.
-- Quantum preprocessing costs.
-- Quantum online costs.
-- Multi-instance security.
-- Security margins and parameter scaling.
-
-We need to account for the strongest known attacks, not just the cost of directly evaluating the function.
-
-**Completion condition:** A concrete parameter set has a defensible security estimate, with assumptions and attack costs documented.
-
-## **3. Finish the post-quantum chained TLP**
-
-This is the construction we have actually been developing around L1. It is a time-lock/future-disclosure mechanism, not yet a signature algorithm.
-
-The remaining protocol work is:
-
-### **Step 7 — Prove compatibility with the TLP construction**
-
-We need to show that the exact-binary sequential function satisfies the output-only sequentiality requirement of the selected lattice TLP compiler.
-
-We must separately analyze:
-
-- Puzzle generation.
-- Puzzle solving.
-- Reusable garbling or SRE.
-- Completeness and soundness.
-- Hiding of the locked information.
-- Quantum security of the complete puzzle.
-
-The sequentiality of a mathematical function does not automatically prove the security of the compiler that uses it.
-
-### **Step 8 — Complete multi-bit key release**
-
-The current proposal uses independently randomized one-bit lattice puzzles to protect a stage key.
-
-The proposal must be formally checked for:
-
-- Correct multi-bit composition.
-- Independence of puzzle instances.
-- Randomness reuse.
-- Correlated-input attacks.
-- Partial puzzle-solving attacks.
-- Candidate-key testing.
-- Quantum multi-instance attacks.
-
-The existing individual-link TLP-plus-AEAD proof sketch is conditional. It does not establish the security of the entire chain.
-
-CONTEXT(1).md
-
-### **Step 9 — Prove the complete chain remains sequential**
-
-This is a separate and essential proof.
-
-Our intended architecture is:
-
-$$
-\text{Stage}_1
-\rightarrow
-\text{Stage}_2
-\rightarrow
-\text{Stage}_3
-\rightarrow \cdots
-$$
-
-Each stage reveals the information needed to access the next stage.
-
-We must show that an attacker cannot obtain a later stage through:
-
-- Preprocessing.
-- Parallel solving of future puzzles.
-- Predicting future random values.
-- Recovering future puzzle bundles.
-- Exploiting shared parameters.
-- Reusing work across stages.
-- Exploiting metadata or ciphertext structure.
-
-We must prove the next puzzle bundle remains hidden until its preceding stage unlocks.
-
-### **Step 10 — Prove the complete cryptographic composition**
-
-The complete chain needs a security argument covering:
-
-- AEAD confidentiality and integrity.
-- Key commitment.
-- Fresh nonces and stage-specific associated data.
-- Domain separation.
-- Independent stage keys.
-- Future-stage metadata concealment.
-- Partial-function failures.
-- Classical and quantum attackers.
-
-The key question is whether the complete composed protocol preserves the intended sequential delay—not merely whether one individual link is secure.
-
-### **Step 11 — Implement and independently validate the TLP**
-
-We then need a complete prototype with:
-
-- Reproducible parameter generation.
-- Independent implementations of critical operations.
-- Known-answer test vectors.
-- Correctness and malformed-input testing.
-- Memory and performance measurements.
-- Failure and recovery handling.
-- Security review of the implementation.
-
-**At the end of Steps 1–11**, we could potentially describe the result as a *quantum-resistant chained TLP under a stated quantum sequentiality assumption*, provided the reductions and composition proofs succeed.
-
-We could not yet call it an Ed25519 alternative.
-
-## **4. The missing major step: create an actual signature scheme**
-
-This is where I need to be especially clear.
-
-**Our current TLP work does not automatically produce a digital-signature algorithm.**
-
-A time-lock puzzle delays access to information. A digital signature proves that the signer possesses a secret corresponding to a public key and has authorized a particular message.
-
-Those are different cryptographic functions.
-
-Even proving that $F_A^T(x)$ is quantum-sequential would not automatically give us:
-
-- A private signing key.
-- A public verification key.
-- A signing algorithm.
-- A signature format.
-- A security proof against signature forgery.
-
-This is a substantial design stage that remains ahead of us.
-
-### **Step 12 — Define the signature architecture**
-
-We need to design three algorithms:
-
-$$
-\operatorname{KeyGen}(1^\lambda)\rightarrow(pk,sk)
-$$
-$$
-\operatorname{Sign}(sk,m)\rightarrow\sigma
-$$
-$$
-\operatorname{Verify}(pk,m,\sigma)\rightarrow\{0,1\}.
-$$
-
-We must determine precisely:
-
-- What the private key represents.
-- How the public key is generated.
-- What mathematical relationship the verifier checks.
-- How a signature is generated efficiently.
-- How message hashing is incorporated.
-- Whether signing requires randomness.
-- Whether the scheme is deterministic or randomized.
-- What public parameters must be distributed.
-
-Most importantly, **the signing operation must not require solving the TLP's expensive sequential puzzle every time**, unless we can demonstrate that the resulting signing speed is still practical.
-
-### **Step 13 — Define the signature security game**
-
-The scheme must resist existential forgery under chosen-message attacks.
-
-In practical terms, an attacker should be able to:
-
-1. Obtain the public key.
-2. Request signatures for messages of its choice.
-3. Analyze all returned signatures.
-4. Attempt to create a valid signature for a new message.
-
-We must establish security against both classical and quantum attackers.
-
-The proof must account for adaptive queries to the signing algorithm, multiple users, and any quantum random-oracle assumptions if we use hash functions in that way.
-
-### **Step 14 — Connect forgery resistance to the mathematical hardness**
-
-This is the central signature-theory requirement.
-
-We need a reduction of the form:
-
-$$
-\text{Successful quantum forger}
-\Longrightarrow
-\text{Successful solver of the underlying hard problem}.
-$$
-
-The underlying problem could involve our lattice construction, an appropriate SIS-style relation, or another well-defined problem. We must not assume that the sequentiality assumption alone provides this result.
-
-The reduction must identify:
-
-- The exact hardness assumption.
-- The attacker's capabilities.
-- The reduction's success probability.
-- The loss in security.
-- Any random-oracle or other auxiliary assumptions.
-
-A signature scheme can be based on a quantum-hard mathematical problem without that problem being our sequential function. What matters is that the scheme's forgery security has a correct proof.
-
-### **Step 15 — Complete cryptographic correctness and safety analysis**
-
-Before considering the signature scheme finished, we need to check:
-
-- Public-key binding.
-- Signature malleability.
-- Message substitution.
-- Replay and cross-protocol issues.
-- Randomness failures.
-- Secret-key recovery.
-- Chosen-message attacks.
-- Multi-user attacks.
-- Side channels.
-- Fault attacks.
-- Key-generation bias.
-- Serialization ambiguity.
-- Verification edge cases.
-
-We also need to prove that the secret key cannot be recovered from public information or signatures using the relevant classical and quantum attacks.
-
-### **Step 16 — Decide whether L1 is actually useful to the signature scheme**
-
-There are three possible outcomes:
-
-**A. Direct signature construction:** We discover a valid way to use L1 as the basis of an efficient signature scheme.
-
-**B. Supporting primitive:** L1 provides a useful component, but a separate signature construction is needed.
-
-**C. Separate projects:** L1 remains a potentially useful TLP, while the Ed25519 alternative needs a different mathematical foundation.
-
-We must be willing to choose C. The original goal is a practical signature algorithm, not forcing every research discovery into one construction.
-
-## **5. Achieve the Ed25519-like size and speed**
-
-This is a separate engineering and optimization target, not something a security proof automatically gives us.
-
-### **The baseline we are trying to match**
-
-**Ed25519**
-
-Target
-
-# **32 B**
-
-Private seed
-
-# **32 B**
-
-Public key
-
-# **64 B**
-
-Signature
-
-Sizes specified in RFC 8032.
-
-IETF Datatracker+1
-
-[RFC 8032 — EdDSA specification](https://datatracker.ietf.org/doc/rfc8032/?utm_source=chatgpt.com)
-
-For comparison, the NIST-standardized ML-DSA-44 has a 1,312-byte public key and a 2,420-byte signature. Its expanded private-key representation is 2,560 bytes, although a 32-byte seed can be stored to regenerate it.
-
-NIST Publications+1
-
-[NIST FIPS 204 — ML-DSA standard](https://nvlpubs.nist.gov/nistpubs/fips/NIST.FIPS.204.pdf#page=26)
-
-That comparison shows how demanding our size goal is. Matching Ed25519's compactness while achieving post-quantum security is not something we should assume will be possible.
-
-### **Step 17 — Establish explicit size targets — DONE**
-
-Our aspirational target should be:
-
-Component | Ed25519 target
-
-Private seed | 32 bytes
-
-Public key | 32 bytes
-
-Signature | 64 bytes
-
-Every byte must be counted, including:
-
-- Public parameter encodings.
-- Matrix seeds or descriptions.
-- Nonces and salts.
-- Hash outputs.
-- Proofs or auxiliary commitments.
-- Signature metadata.
-- Any information required to verify the signature.
-
-We cannot claim a 32-byte public key if the verifier also needs a large uncounted public parameter file.
-
-If exact Ed25519 sizes prove infeasible, we should publish the smallest defensible alternative rather than quietly changing the target.
-
-**Status:** DONE — the aspirational targets are frozen as 32-byte private seed, 32-byte public key, and 64-byte signature. Any public parameters or verifier inputs must be counted separately.
-
-### **Step 18 — Optimize and benchmark**
-
-We need separate measurements for:
-
-- Key generation.
-- Signing.
-- Verification.
-- Public-key generation and loading.
-- Memory consumption.
-- Code size.
-- Latency and throughput.
-- Performance across different message sizes.
-
-The comparisons must use the same hardware, compiler settings, message lengths and measurement methodology.
-
-At minimum, benchmark against:
-
-- Ed25519.
-- ML-DSA-44.
-- A suitable hash-based post-quantum signature baseline.
-- Any credible compact post-quantum signature candidate that survives our correctness and security checks.
-
-The primary question is not whether one microbenchmark looks fast. It is whether the complete signing scheme is practically competitive.
-
-### **Step 19 — Optimize without weakening security**
-
-Only after the construction and its assumptions are fixed should we optimize:
-
-- Matrix representation and generation.
-- Arithmetic.
-- Hashing.
-- Memory usage.
-- Verification paths.
-- Serialization.
-- Parallel execution.
-- Constant-time implementation.
-
-Any optimization that changes the mathematical relation must be revalidated. We cannot trade away security to reach a size or speed target.
-
-## **6. Independent verification and final security claim**
-
-### **Step 20 — Independent cryptanalysis**
-
-Before making a serious post-quantum claim, the construction needs scrutiny beyond our own experiments.
-
-We should have independent reviewers try to:
-
-- Break the underlying hardness assumption.
-- Find a classical shortcut.
-- Find a quantum shortcut.
-- Break the TLP composition, if retained.
-- Forge signatures.
-- Recover secret keys.
-- Exploit implementation leakage.
-- Find parameter or distribution weaknesses.
-
-The reviewers should receive a complete specification and reproducible artifacts—not just our conclusions.
-
-### **Step 21 — Formal proof and reproducibility package**
-
-The final research package should contain:
-
-- The complete mathematical specification.
-- The attacker models.
-- The security assumptions.
-- Formal reductions and proof documents.
-- All known attacks and failed approaches.
-- Parameter justification.
-- Reproducible test vectors.
-- Independent implementation results.
-- Benchmark results.
-- Security limitations.
-
-Negative results must stay in the record. We should not erase attacks that were ruled out or experiments that invalidated earlier claims.
-
-### **Step 22 — Peer review and standardization consideration**
-
-A serious cryptographic construction needs independent expert scrutiny and publication.
-
-Standardization is not a mathematical prerequisite for a conditional security theorem, but it is an important step toward broad trust and adoption.
-
-## **7. What would let us claim success?**
-
-There are three separate milestones. We should not merge them.
-
-## **Milestone A — Quantum-resistant mathematical core**
-
-Not achieved
-
-We have an exact candidate and meaningful attack work, but exact-binary quantum sequentiality remains conjectural. We need the formal attacker model, preprocessing audit, and a defensible assumption or reduction.
-
-## **Milestone B — Quantum-resistant chained TLP**
-
-Not achieved
-
-We need the compiler compatibility proof, multi-bit and AEAD composition, complete chain-sequentiality proof, and quantum security analysis.
-
-## **Milestone C — Ed25519-class post-quantum signature**
-
-Not achieved
-
-We need a genuine signature construction, a quantum EUF-CMA security proof under explicit assumptions, safe parameters, compact keys and signatures, and practical benchmarks.
-
-The strongest honest final security statement would look something like:
-
-> The signature scheme is existentially unforgeable against polynomial-time quantum adversaries, under the explicitly stated quantum hardness assumption, with the stated security reduction and parameters.
-
-That is a meaningful cryptographic claim. It does not mean we have mathematically proved that no quantum algorithm could ever break the assumption. Cryptographic security claims normally depend on carefully stated hardness assumptions.
-
-## **My recommended order from here**
-
-I would keep the work in this order:
-
-1. **Finish the full history-preserving reversible circuit.**
-2. **Complete the quantum-preprocessing attack against that circuit.**
-3. **Establish the endpoint-sequentiality assumption and its exact relationship to the TLP.**
-4. **Finish and prove the chained TLP composition.**
-5. **Design the actual signature scheme around a defensible quantum-hard problem.**
-6. **Prove quantum EUF-CMA security.**
-7. **Optimize key size, signature size, signing speed and verification speed.**
-8. **Obtain independent cryptanalysis and publish the complete result.**
-
-The most important distinction is this: **we are not yet one final benchmark away from an Ed25519 replacement.** We still have one major open mathematical security question for the TLP, and then a separate signature-design and security-proof problem.
-
-I would not abandon the current L1 research. But I would also not let the TLP research quietly become a substitute for the signature scheme we originally set out to build. The final objective remains a compact, fast, independently audited post-quantum signature—not merely a sequential mathematical construction.
+## Research discipline for all six directions
+
+Do not confuse mathematical richness with cryptographic hardness.
+
+For every direction, identify:
+
+- The precise forward process.
+- The exact inversion problem.
+- Its input distribution.
+- Known algorithms and attacks.
+- Existing literature and prior art.
+- Whether the problem is worst-case or average-case.
+- Whether it is relevant to practical cryptography.
 
 ---
 
-# MASTER RESEARCH CONTEXT
-## Speedster / Time Wrath Architecture and Mathematical Research
+# 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
 
-**Document version:** 0.10  
-**Last updated:** 25 December 2026  
-**Purpose:** Persistent research context and decision record; the governing roadmap is in Section 0.
+This is the current concrete hypergraph investigation.
+
+It is a benchmark and experimental research track, not a claim of a newly discovered cryptographic primitive.
+
+## 6.1 Current CSP construction
+
+The chosen benchmark is a planted regular locked CSP.
+
+Parameters:
+
+- n Boolean variables.
+- Every variable has degree L = 5.
+- Every hyperedge contains 12 distinct variables.
+- Every hyperedge requires exactly 6 selected variables.
+- Number of hyperedges: M = 5n/12.
+- The planted assignment is balanced.
+- Each hyperedge contains 6 variables from each planted colour class.
+
+The public object is the hypergraph. The planted assignment is retained only as a hidden evaluation witness.
+
+The inversion problem is to find ANY binary vector z satisfying:
+
+For every hyperedge e:
+
+sum of z_i over i in e = 6.
+
+The attacker does not need to recover the planted assignment.
+
+## 6.2 Sampler
+
+The recorded sampler uses a stub-shuffle configuration procedure:
+
+1. Split variables into two equal planted colour classes.
+2. Give every variable exactly 5 distinguishable stubs.
+3. Randomly shuffle and allocate stubs into labelled factors with six sockets per colour class.
+4. Reject any factor containing a repeated variable.
+5. Pair the factor structures from the two classes.
+6. Randomly permute public vertex labels.
+
+The procedure is intended to sample uniformly from the labelled simple biregular factor graphs under the specified configuration model, conditioned on simplicity.
+
+Every generated instance must pass integrity checks:
+
+- Each factor has 12 distinct variables.
+- Each variable has degree 5.
+- The planted assignment is balanced.
+- Every factor has exactly six selected variables.
+- The serialized instance agrees with its SAT/CNF encoding.
+
+## 6.3 Prior art
+
+This is not a novel CSP family.
+
+Relevant prior work:
+
+Zdeborová and Krzakala, 2011 — *Quiet Planting in the Locked Constraint Satisfaction Problems.*
+
+The paper studies planted locked CSPs and regions where planted solutions may be difficult to recover using statistical-physics analysis.
+
+Its results do not provide a cryptographic lower bound for our exact sampler.
+
+The benchmark is being retained to evaluate attacks, not to claim a new cryptographic assumption.
+
+## 6.4 Algebraic structure
+
+Every exact constraint has integer sum 6.
+
+Reducing modulo 2 gives:
+
+A z = 0 over GF(2),
+
+where A is the hypergraph incidence matrix.
+
+For the tested degree-5 instances, observed rank and nullity were:
+
+rank = 5n/12
+
+nullity = 7n/12.
+
+Examples:
+
+| n | Rank | Nullity |
+|---:|---:|---:|
+| 60 | 25 | 35 |
+| 72 | 30 | 42 |
+| 84 | 35 | 49 |
+| 96 | 40 | 56 |
+| 108 | 45 | 63 |
+| 120 | 50 | 70 |
+| 132 | 55 | 77 |
+| 144 | 60 | 84 |
+| 168 | 70 | 98 |
+| 192 | 80 | 112 |
+| 216 | 90 | 126 |
+
+These values are recorded for specific sampled instances. The observed rank pattern must not be promoted to a universal theorem without proof.
+
+## 6.5 CryptoMiniSat environment
+
+The user installed CryptoMiniSat 5.18.1 through the `pycryptosat` Python package.
+
+The installation was performed offline and smoke-tested successfully.
+
+Local environment:
+
+- Windows 11.
+- HP Pavilion Gaming Laptop 15-ec1xxx.
+- AMD Ryzen 5 4600H, 6 cores / 12 threads.
+- 16 GB RAM.
+- NVIDIA GTX 1650 Ti, 4 GB VRAM.
+- Python 3.13.9, 64-bit.
+- `pycryptosat` 5.18.1.
+- Project directory: `C:\Users\wfors\Desktop\Scripts\mobius-research`.
+
+## 6.6 n=96 attack results
+
+The independent-instance campaign tested four n=96 hypergraphs.
+
+Fastest successful results:
+
+| Instance seed | Configuration | Time | Result |
+|---|---|---:|---|
+| 20261222096 | Explicit XOR | 42.810 s | Valid alternative |
+| 20261222097 | Explicit XOR | 156.898 s | Valid alternative |
+| 20261222098 | Explicit XOR, solver seed 2 | 37.450 s | Valid alternative |
+| 20261222099 | CNF-only | 282.734 s | Valid alternative |
+
+All successful assignments were independently validated against the exact integer constraints and their CNF encodings.
+
+They were alternative valid assignments, not the planted assignment or its complement.
+
+Additional observations:
+
+- n=96 instance 20261222098 varied significantly across solver seeds.
+- Instance 20261222099 timed out in every configuration at 60 seconds, but CNF-only solved it at the 300-second limit.
+- Explicit XOR timed out at 300 seconds on that same instance.
+- Timeouts remain UNKNOWN, not UNSAT.
+- Explicit XOR was not consistently better than CNF-only.
+
+### Interpretation
+
+The CSP is not trivially solved by the tested solver at n=96.
+
+However, all four tested instances were eventually solved by CryptoMiniSat.
+
+This is evidence about a particular solver and sampler, not a proof of asymptotic hardness or cryptographic security.
+
+## 6.7 n=108 campaign status
+
+Luna reported that no n=108 tests had been started as of the latest report.
+
+A controlled campaign was recommended:
+
+- Four independent n=108 instances.
+- CNF-only and explicit-XOR configurations.
+- Three solver seeds per configuration.
+- Initial runtime cap of 60 seconds.
+- No automatic escalation to 300 seconds.
+
+This is a proposed experiment, not a completed experiment or a confirmed active run.
+
+The purpose is to obtain one more standalone CSP scaling checkpoint, not to scale indefinitely.
+
+The decision to proceed with n=108 remains pending explicit confirmation.
 
 ---
 
-# 1. PURPOSE OF THIS DOCUMENT
 
-This document is the authoritative context for the ongoing mathematical and cryptographic research.
-
-Its purpose is to preserve everything important that might otherwise be lost across long conversations:
-
-- The original research objective.
-- The Speedster / Time Wrath concept.
-- Its intended rules and architecture.
-- Mathematical equations once finalized.
-- The six mathematical research directions.
-- Research methodology and execution strategy.
-- Important experimental results.
-- Accepted and rejected approaches.
-- Current research priorities.
-- Unresolved questions and pending decisions.
-
-This is not intended to be a chronological record of every experiment. Detailed scripts, raw data, solver logs, and experiment reports remain in the research folder.
-
-The latest explicitly confirmed decision in this document takes priority over older conversations and historical prototypes.
-
-When information is uncertain, it must remain marked as uncertain rather than being filled in through assumptions.
-
-## 1.1 Evidence classification
-
-Use the following labels:
-
-- **PROVEN:** Established mathematically.
-- **EXPERIMENTALLY SUPPORTED:** Supported by reproducible experiments within the tested scope.
-- **PLAUSIBLE:** Has a credible mathematical mechanism but insufficient evidence.
-- **SPECULATIVE:** An idea without sufficient mathematical justification yet.
-- **DISPROVEN:** A specific construction or claim has been defeated.
-- **REJECTED:** A research decision not to pursue a particular approach.
-- **UNRESOLVED:** Insufficient evidence to reach a conclusion.
-
-A failed implementation does not automatically disprove the broader mathematical idea.
-
-A solver timeout is not an UNSAT result and is not proof of computational hardness.
-
----
-
-# 2. RESEARCH OBJECTIVE AND STANDARDS
-
-## 2.1 Overall ambition
-
-The broader ambition is to discover a mathematically sound foundation that could eventually support a practical post-quantum cryptographic primitive.
-
-The desired characteristics are inspired by Ed25519:
-
-- Simple construction.
-- Compact representation.
-- Fast execution.
-- Practical implementation.
-- Strong security foundations.
-- Ideally, a genuinely new source of computational hardness.
-
-The research is exploratory. We do not assume that the Speedster / Time Wrath architecture will necessarily become a cryptographic primitive.
-
-We must be willing to reject it if the mathematics does not support the intended properties.
-
-## 2.2 Research standards
-
-1. Be critical. Do not preserve an idea merely because it is interesting.
-2. Prefer mathematical proofs, existing literature, reproducible experiments, and independent cryptanalysis over LLM opinions.
-3. Identify prior art before claiming novelty.
-4. Test the smallest meaningful version of a hypothesis before scaling it.
-5. Assume the attacker knows the entire public construction and its equations.
-6. In inversion experiments, the attacker needs **ANY valid preimage**, not necessarily the original planted input.
-7. Do not confuse a large number of possible histories with computational hardness.
-8. Do not confuse information loss, chaos, branching, or complicated dynamics with one-wayness.
-9. Identify structural weaknesses before investing in larger experiments.
-10. Preserve negative results and reasons for rejection.
-11. Distinguish a known hard mathematical problem from a genuinely new hardness mechanism.
-12. Never make a post-quantum security claim without appropriate analysis.
-
-## 2.3 Important cryptographic distinction
-
-A construction is not secure merely because:
-
-- It has many particles.
-- It creates a huge number of branches.
-- It has chaotic behaviour.
-- It loses information.
-- It is difficult to visualize.
-- Its forward execution looks complicated.
-- A solver takes a long time on a small instance.
-
-The actual problem is whether an attacker can efficiently find **any valid input that produces the required public output**.
-
-The forward process must be efficient, and the corresponding any-valid-preimage problem must resist the relevant attacks.
-
----
+# 2. SPEEDSTER / REMNANT ANALOGY AND ARCHITECTURAL HISTORY
 
 # 3. SPEEDSTER / TIME WRATH ARCHITECTURE
 
@@ -1590,449 +1150,6 @@ pursuit-delay hypothesis.
 
 ---
 
-# 4. RESEARCH ROADMAP AND EXECUTION STRATEGY
-
-This section records not only what we want to create, but how we intend to investigate it.
-
-The research must proceed through precise specifications, mathematical study, small models, and independent attacks.
-
-## Phase 1 — Finalize the core architecture
-
-**Status: TESTED — Remnant layer failed both hardness and delay tests (retained for reference / optional honey-layer role only).**
-
-The user explains the intended Speedster / Time Wrath construction in their own words.
-
-Confirmed scope extracted: entities and their roles, creation order, parent survival, shared history, divergent futures, signals, false and genuine routes, fake needle, plane switching, decay/elimination, final survivor condition, public/secret information, and attacker capabilities. No equations or missing rules should be invented; ambiguous decisions require user confirmation.
-
-### Recorded Phase 1 test failures (Point 3 / Remnant architecture)
-
-1. **Test 1 — Independent hardness (`ablation_7` v1–v4, `ablation_8`, `ablation_9`, `ablation_10`; Opus audit): FAILED.**
-   - Shared key across branches (`ablation_7` v1) gave zero gain (`30,272.78` work for both `n=0` and `n=4`).
-   - Independent keys with per-branch signals (`ablation_7` v2) only grew total work linearly (`5×`) while parallel depth grew only `~1.7×` (`31,282` vs. `54,246`).
-   - Joint digest at equal `TOTAL_BITS=20` (`ablation_7` v4) produced identical search space (`2^20`), identification (`0.05`), and work (`9,716` vs. `9,805`).
-   - Fake needle (`ablation_8`) created ambiguity only (`D` accuracy `1.00 → 0.49`), not computational hardness, and reduced parallel depth `5×` under equal-sized pursuit.
-   - Chained Remnants (`ablation_10`) gave depth `500`, identical to a single `5T` TLP with zero Remnants (`A2`).
-   - **Mathematical barrier:** Depth cannot exceed the honest path; hash-only chains cannot beat parallel solvers in ROM/QROM; `n+1` Wraths cover all `n+1` candidates.
-
-2. **Test 2 — Pursuit delay (34-page formal pursuit-evasion report, 24 Dec 2026; T1–T8): FAILED (NO-GO).**
-   - No delay can be forced (`T2`, PROVEN): guessing one candidate with all Wraths guarantees baseline catch probability `≥ 1/(N+1)`.
-   - The chain creation rule leaks the genuine after the second fork (`T3`, PROVEN).
-   - `K ≥ N+1` Wraths reduce escape to `0` (`T4`, PROVEN).
-   - Reassignment delays were absorbed in all `430/430` tested two-capture plans (`EXP-SUPPORTED`).
-   - Plane switching on a flat plane gives no shortcut (`Option A`, PROVEN), and with secret gateways adding the switch to Remnants helped in `0/240` settings (`EXP-SUPPORTED`).
-   - The only surviving effect is a fragile `1/(N+1)` pinning probability at `K = N` inside the narrow band `σ − c < b·sin²(π/(N+1))` (`T7`, PROVEN at `ρ=1`; `160/1,800` settings), removed entirely by one extra Wrath.
-
-**Retained residual roles (honest scope only):** honey/deniability, cover traffic under `w ≪ k+1` pursuers, or online tripwire detection. None claim delay or cryptographic hardness beyond L1.
-
-## Phase 2 — Formalize the mathematical specification
-
-Translate the confirmed architecture into exact mathematics.
-
-Define:
-
-- Particle state spaces.
-- Initial conditions.
-- State transitions.
-- History representation.
-- Creation and branching rules.
-- Route selection.
-- Signal generation.
-- Plane transition.
-- Survival and elimination.
-- Output serialization.
-- Input distribution.
-- Security parameter.
-- Public and secret values.
-
-The forward algorithm must be efficient and completely deterministic once its public parameters and input are supplied, unless randomness is explicitly part of the specification.
-
-The inversion problem must be defined precisely.
-
-The attacker must be allowed to return any valid input satisfying the public verification conditions.
-
-## Phase 3 — Study the six mathematical directions
-
-**Status: CONDITIONAL FALLBACK — Do NOT switch to researching the other five directions unless the current first direction (L1 / exact-binary lattice TLP) fails.**
-
-The six mathematical directions remain preserved below as fallback research tracks. Only if L1 is broken or abandoned should work shift to the remaining directions, evaluated systematically one at a time using: (1) mathematics, (2) literature/prior art, (3) known results and limitations, (4) mechanism fit, (5) minimal candidate construction, (6) strongest obvious attack, (7) small experiment, and (8) record decision. Do not prematurely combine all six directions or assume a direction is useful merely because it is mathematically interesting.
-
-## Phase 4 — Build a minimal forward model
-
-Once a mechanism is sufficiently specified:
-
-1. Implement its forward process.
-2. Verify the equations independently.
-3. Check deterministic behaviour and edge cases.
-4. Create reproducible test vectors.
-5. Confirm correctness before attempting cryptanalysis.
-
-Do not use a simplified substitute while claiming to test the historical or intended construction.
-
-If an approximation is necessary, label it explicitly.
-
-## Phase 5 — Attack the construction
-
-The construction must be attacked as early as possible.
-
-Relevant attack classes include:
-
-- Backward reconstruction.
-- Any-preimage search.
-- Meet-in-the-middle.
-- Dynamic programming.
-- State compression.
-- Alternative valid histories.
-- Branch and lineage factorization.
-- Algebraic elimination.
-- SAT/CSP attacks.
-- Lattice attacks where applicable.
-- Signal and side-channel leakage.
-- Repeated-observation attacks.
-- Quantum attacks at later evaluation stages.
-
-The strongest structural attack should be attempted before large-scale benchmarking.
-
-## Phase 6 — Evaluate the hypergraph / CSP contribution
-
-Keep the following experiments conceptually separate:
-
-**A. Hypergraph alone**
-
-Measure how difficult it is to find any valid assignment without the remnant output.
-
-**B. Remnant alone**
-
-Measure whether the remnant output can be inverted without hypergraph constraints.
-
-**C. Combined construction**
-
-Require both a valid hypergraph assignment and an exact match with the public remnant output.
-
-**D. Plane-switching comparison**
-
-Compare the combined construction with and without plane switching, where both versions are precisely specified.
-
-**E. Concealment comparison**
-
-Test whether the genuine particle and fake needle are distinguishable through signals, histories, or outputs.
-
-The central question is whether the combined construction creates a genuinely harder any-valid-preimage problem.
-
-A reduction in the number of valid assignments is not enough. We must determine whether an attacker can actually recover any acceptable assignment efficiently.
-
-## Phase 7 — Scale only after evidence justifies it
-
-Increase parameters only when smaller experiments reveal a meaningful obstacle to known attacks.
-
-Record:
-
-- Exact instance and random seed.
-- Parameter values.
-- Solver and version.
-- Hardware and software environment.
-- Runtime and memory.
-- Timeouts and failures.
-- Validation of recovered solutions.
-- Whether the attacker found the original or merely another valid preimage.
-
-Do not waste resources scaling a construction that already has a clear structural weakness.
-
-## Phase 8 — Cryptographic evaluation
-
-Only after a construction survives meaningful structural and computational attacks should we investigate:
-
-- Security parameters.
-- Classical and quantum attack costs.
-- Formal security definitions.
-- Reductions to known hard problems, if applicable.
-- Key and output sizes.
-- Signing and verification costs.
-- Implementation risks.
-- Constant-time behaviour.
-- Practical benchmarks.
-
-No cryptographic security claim should be made before the relevant analysis exists.
-
----
-
-# 5. THE SIX MATHEMATICAL RESEARCH DIRECTIONS
-
-The user wants to investigate six directions systematically before selecting a mathematical foundation.
-
-The purpose is to understand the mathematics, identify existing results, and discover whether any direction contains a useful mechanism for the research.
-
-## Direction 1 — State-dependent hypergraph / causal rewriting
-
-Study:
-
-- Hypergraph rewriting.
-- State-dependent rewrite rules.
-- Graph transformation systems.
-- Double-pushout rewriting.
-- Non-confluence and critical pairs.
-- Causal graphs and event structures.
-- Reachability and reconstruction.
-
-Main question:
-
-Can local, state-dependent structural changes produce an output whose valid history is difficult to reconstruct?
-
-## Direction 2 — Chemical reaction networks / Petri-net dynamics
-
-Study:
-
-- Petri nets and transition systems.
-- Chemical reaction networks.
-- Conservation laws.
-- Reachability and firing sequences.
-- Reaction-network state reconstruction.
-- Stoichiometric structure.
-
-Main question:
-
-Can constrained reaction histories produce a useful any-valid-preimage problem?
-
-## Direction 3 — Causal sets / partial-order history reconstruction
-
-Study:
-
-- Partially ordered sets.- Causal sets.
-- Event structures.
-- Linear extensions.
-- History reconstruction.
-- Causal order and local information.
-
-Main question:
-
-Can a final causal structure conceal the sequence of events that generated it?
-
-## Direction 4 — Non-confluent dynamic rewriting
-
-Study:
-
-- Competing rewrite rules.
-- Branching derivations.
-- Termination and confluence.
-- Critical pairs.
-- Joinability.
-- Derivation histories.
-
-Main question:
-
-Can dynamic competition between rewrite rules produce a useful reconstruction problem?
-
-## Direction 5 — Automatically evolved dynamical systems
-
-Study:
-
-- Dynamical-system evolution.
-- State-dependent update rules.
-- Discrete nonlinear systems.
-- Emergent dynamics.
-- Automatically generated transition systems.
-
-Main question:
-
-Can the update mechanism itself evolve in a way that creates a useful mathematical obstruction to inversion?
-
-## Direction 6 — Meta-complexity / computational depth
-
-Study:
-
-- Complexity of computational representations.
-- Time-bounded Kolmogorov complexity.
-- Computational depth.
-- Instance complexity.
-- Hardness of discovering a short explanation or reconstruction.
-
-Main question:
-
-Can the difficulty of reconstructing an output be tied to a deeper computational-complexity property?
-
-## Research discipline for all six directions
-
-Do not confuse mathematical richness with cryptographic hardness.
-
-For every direction, identify:
-
-- The precise forward process.
-- The exact inversion problem.
-- Its input distribution.
-- Known algorithms and attacks.
-- Existing literature and prior art.
-- Whether the problem is worst-case or average-case.
-- Whether it is relevant to practical cryptography.
-
----
-
-# 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
-
-This is the current concrete hypergraph investigation.
-
-It is a benchmark and experimental research track, not a claim of a newly discovered cryptographic primitive.
-
-## 6.1 Current CSP construction
-
-The chosen benchmark is a planted regular locked CSP.
-
-Parameters:
-
-- n Boolean variables.
-- Every variable has degree L = 5.
-- Every hyperedge contains 12 distinct variables.
-- Every hyperedge requires exactly 6 selected variables.
-- Number of hyperedges: M = 5n/12.
-- The planted assignment is balanced.
-- Each hyperedge contains 6 variables from each planted colour class.
-
-The public object is the hypergraph. The planted assignment is retained only as a hidden evaluation witness.
-
-The inversion problem is to find ANY binary vector z satisfying:
-
-For every hyperedge e:
-
-sum of z_i over i in e = 6.
-
-The attacker does not need to recover the planted assignment.
-
-## 6.2 Sampler
-
-The recorded sampler uses a stub-shuffle configuration procedure:
-
-1. Split variables into two equal planted colour classes.
-2. Give every variable exactly 5 distinguishable stubs.
-3. Randomly shuffle and allocate stubs into labelled factors with six sockets per colour class.
-4. Reject any factor containing a repeated variable.
-5. Pair the factor structures from the two classes.
-6. Randomly permute public vertex labels.
-
-The procedure is intended to sample uniformly from the labelled simple biregular factor graphs under the specified configuration model, conditioned on simplicity.
-
-Every generated instance must pass integrity checks:
-
-- Each factor has 12 distinct variables.
-- Each variable has degree 5.
-- The planted assignment is balanced.
-- Every factor has exactly six selected variables.
-- The serialized instance agrees with its SAT/CNF encoding.
-
-## 6.3 Prior art
-
-This is not a novel CSP family.
-
-Relevant prior work:
-
-Zdeborová and Krzakala, 2011 — *Quiet Planting in the Locked Constraint Satisfaction Problems.*
-
-The paper studies planted locked CSPs and regions where planted solutions may be difficult to recover using statistical-physics analysis.
-
-Its results do not provide a cryptographic lower bound for our exact sampler.
-
-The benchmark is being retained to evaluate attacks, not to claim a new cryptographic assumption.
-
-## 6.4 Algebraic structure
-
-Every exact constraint has integer sum 6.
-
-Reducing modulo 2 gives:
-
-A z = 0 over GF(2),
-
-where A is the hypergraph incidence matrix.
-
-For the tested degree-5 instances, observed rank and nullity were:
-
-rank = 5n/12
-
-nullity = 7n/12.
-
-Examples:
-
-| n | Rank | Nullity |
-|---:|---:|---:|
-| 60 | 25 | 35 |
-| 72 | 30 | 42 |
-| 84 | 35 | 49 |
-| 96 | 40 | 56 |
-| 108 | 45 | 63 |
-| 120 | 50 | 70 |
-| 132 | 55 | 77 |
-| 144 | 60 | 84 |
-| 168 | 70 | 98 |
-| 192 | 80 | 112 |
-| 216 | 90 | 126 |
-
-These values are recorded for specific sampled instances. The observed rank pattern must not be promoted to a universal theorem without proof.
-
-## 6.5 CryptoMiniSat environment
-
-The user installed CryptoMiniSat 5.18.1 through the `pycryptosat` Python package.
-
-The installation was performed offline and smoke-tested successfully.
-
-Local environment:
-
-- Windows 11.
-- HP Pavilion Gaming Laptop 15-ec1xxx.
-- AMD Ryzen 5 4600H, 6 cores / 12 threads.
-- 16 GB RAM.
-- NVIDIA GTX 1650 Ti, 4 GB VRAM.
-- Python 3.13.9, 64-bit.
-- `pycryptosat` 5.18.1.
-- Project directory: `C:\Users\wfors\Desktop\Scripts\mobius-research`.
-
-## 6.6 n=96 attack results
-
-The independent-instance campaign tested four n=96 hypergraphs.
-
-Fastest successful results:
-
-| Instance seed | Configuration | Time | Result |
-|---|---|---:|---|
-| 20261222096 | Explicit XOR | 42.810 s | Valid alternative |
-| 20261222097 | Explicit XOR | 156.898 s | Valid alternative |
-| 20261222098 | Explicit XOR, solver seed 2 | 37.450 s | Valid alternative |
-| 20261222099 | CNF-only | 282.734 s | Valid alternative |
-
-All successful assignments were independently validated against the exact integer constraints and their CNF encodings.
-
-They were alternative valid assignments, not the planted assignment or its complement.
-
-Additional observations:
-
-- n=96 instance 20261222098 varied significantly across solver seeds.
-- Instance 20261222099 timed out in every configuration at 60 seconds, but CNF-only solved it at the 300-second limit.
-- Explicit XOR timed out at 300 seconds on that same instance.
-- Timeouts remain UNKNOWN, not UNSAT.
-- Explicit XOR was not consistently better than CNF-only.
-
-### Interpretation
-
-The CSP is not trivially solved by the tested solver at n=96.
-
-However, all four tested instances were eventually solved by CryptoMiniSat.
-
-This is evidence about a particular solver and sampler, not a proof of asymptotic hardness or cryptographic security.
-
-## 6.7 n=108 campaign status
-
-Luna reported that no n=108 tests had been started as of the latest report.
-
-A controlled campaign was recommended:
-
-- Four independent n=108 instances.
-- CNF-only and explicit-XOR configurations.
-- Three solver seeds per configuration.
-- Initial runtime cap of 60 seconds.
-- No automatic escalation to 300 seconds.
-
-This is a proposed experiment, not a completed experiment or a confirmed active run.
-
-The purpose is to obtain one more standalone CSP scaling checkpoint, not to scale indefinitely.
-
-The decision to proceed with n=108 remains pending explicit confirmation.
-
----
 
 # 7. HISTORICAL REMNANT AND PARTICLE EXPERIMENTS
 
@@ -3651,6 +2768,1072 @@ shared setup parameters, or cross-stage correlations to reduce
 the sequential depth required to unlock later stages?
 
 Do not claim total delay L*T until this is established.
+
+
+# 3. L1 — COMPLETE RESEARCH RECORD
+
+## 3.1 General research roadmap and standards
+
+# 0. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
+
+**Superseded by Section 51 audit table (2026-12-26).** Use Section 51.3 for reconciled Step statuses and Section 51.4 for corrected reproducibility paths.
+
+This section is the current governing roadmap for all remaining mathematical, cryptographic, implementation, and publication work. It takes priority over older assumptions and prototyping goals. Any claim or priority that conflicts with this section must be marked unresolved or corrected.
+
+# **Roadmap: from the current construction to a quantum-secure Ed25519 alternative**
+
+Our original goal was not merely to invent a map that appears sequential. It was to build a **complete digital-signature scheme** that aims for the practical simplicity, compactness, and speed of Ed25519, while remaining secure against quantum-capable attackers.
+
+That means we have two distinct jobs:
+
+1. **Establish that the mathematical core has a defensible quantum-hardness basis.**
+2. **Build and prove a signature scheme around that core, then demonstrate that its keys, signatures, and performance are practical.**
+
+We have made progress on the first job, but we have not completed it. And even a successful result on the first job would not automatically give us a secure signature scheme.
+
+The central unresolved mathematical question is still:
+
+$$
+\boxed{\text{Can a quantum attacker compute }F_A^T(x)\text{ in }o(T)
+\text{ online depth, with polynomial resources?}}
+$$
+
+We have not found such an attack, but we also have not proved that one cannot exist. That distinction must remain explicit.
+
+## **1. Where the research actually stands**
+
+The current L1 candidate is:
+
+$$
+F_A(x)=-A\,G^{-1}(x)\pmod{2^\ell},
+\qquad q=2^\ell,\quad k=n\ell.
+$$
+
+The work has established some useful facts, but not quantum security:
+
+Area | Current status
+
+Exact relationship between the two function orientations | **PROVEN** algebraically
+
+Pair-collision probability for distinct inputs | **PROVEN**
+
+Several random-function-like graph statistics | **EXPERIMENTALLY SUPPORTED**, not equivalence to a random function
+
+Exact-binary sequentiality | **CONJECTURAL / UNPROVEN**
+
+Classical attack work | Substantially investigated; no successful general break established in the tested classes
+
+Quantum Grover, walk, MITM and basic composition attacks | No concrete sublinear-depth attack found
+
+Quantum preprocessing and online depth compression | **STEP 4 SUBSTANTIALLY EXHAUSTED — no concrete polynomial-resource shortcut found; sequentiality remains unresolved**
+
+Complete quantum-secure TLP | **NOT ESTABLISHED**
+
+Complete digital-signature scheme | **NOT YET DESIGNED or established**
+
+The next quantum attack is not simply “try another adder.” We need to analyze the *complete reversible computation*, including the history and workspace required because $F_A$ is not assumed to be injective. The earlier arithmetic work did not establish a sublinear-depth attack or a lower bound.
+
+CONTEXT(1).md
+
+One important separation: the Time Remnant/L2 mechanism has been rejected as an independent source of computational hardness. It should not be used to support the quantum-security claim for L1. Concealment may remain a separate protocol feature, but it does not repair L1's open security assumption.
+
+CONTEXT(1).md
+
+## **2. Finish the mathematical foundation**
+
+These are the remaining steps for the current L1 candidate, in order.
+
+### **Step 1 — Freeze the exact mathematical construction**
+
+We need one unambiguous specification containing:
+
+- The domains and dimensions of $A$ and $x$.
+- How $A$ is sampled and how it is represented.
+- The exact binary decomposition $G^{-1}$.
+- The modulus $q=2^\ell$.
+- The iteration count $T$.
+- The exact input and output of the sequential function.
+- The permitted parameter ranges, excluding degenerate cases such as $\ell=1$.
+- The security parameter and input distribution.
+
+We have already resolved the orientation relationship algebraically. We must preserve that result, but it does not establish sequentiality.
+
+**Completion condition:** An independent implementation can reproduce the exact mathematical function and its test vectors.
+
+### **Step 2 — Freeze the quantum attacker model — DONE**
+
+The attacker must be assumed to know the construction and all public parameters.
+
+The model must explicitly allow:
+
+- Classical and quantum preprocessing.
+- Arbitrary feasible preprocessing of the public matrix.
+- Persistent memory and quantum advice, where permitted by the model.
+- Massive classical and quantum parallelism.
+- A fresh challenge arriving after preprocessing.
+- Multiple challenges and possible reuse of preprocessing.
+- Time-space trade-offs and success probabilities.
+
+Our preferred direction is the instance-carried matrix construction:
+
+$$
+g(A,x)=(A,F_A(x)),
+$$
+
+with a fresh random $A$ per puzzle and $A$ preserved through the iteration.
+
+We still need to audit this against the actual reusable TLP construction. It is a way to address fixed-matrix preprocessing, not an established security result.
+
+**Completion condition:** A formal security game specifies exactly what the attacker receives, when it receives it, and what counts as a successful shortcut.
+
+**Status:** DONE — frozen as Section 35.1–35.3. Model A and Model B are explicitly defined, along with attacker capabilities, resource accounting, and the criterion for a quantum shortcut.
+
+### **Step 3 — Finish the complete reversible quantum-circuit representation**
+
+This is our next major mathematical task.
+
+The target is:
+
+$$
+O_{F_A^T}:
+|x\rangle|z\rangle
+\longmapsto
+|x\rangle|z\oplus F_A^T(x)\rangle.
+$$
+
+We must construct and account for the complete circuit, including:
+
+- Every iteration.
+- All intermediate states.
+- Partial sums and carry registers.
+- Temporary values and garbage.
+- Fan-out and uncomputation.
+- Ancillas, routing and memory.
+- Total circuit size and online depth.
+
+The non-injectivity issue matters: we cannot simply assume that
+
+$$
+|x\rangle\longmapsto |F_A(x)\rangle
+$$
+
+is a valid reversible quantum operation. The computation must preserve the input or retain enough history.
+
+**Completion condition:** We have a correct, fully accounted reversible computation of the actual endpoint, not merely a fast implementation of one arithmetic operation.
+
+### **Step 4 — Complete the quantum-preprocessing attack — DONE**
+
+Once Step 3 is finished, we attack the complete circuit.
+
+The investigation should cover:
+
+1. Quantum cascade compression and preprocessing.
+2. Reversible pebbling and history-management strategies.
+3. Quantum dynamic programming.
+4. Alternative state encodings and representations.
+5. Block composition and intermediate transformations.
+6. Quantum time-space trade-offs.
+7. Multi-instance and shared-parameter attacks.
+8. Any technique that could produce a sublinear-in-$T$ online computation.
+
+The decisive attack target remains:
+
+$$
+D_{\mathrm{online}}(T)=o(T)
+$$
+
+with polynomial circuit size, preprocessing, storage and a meaningful success probability.
+
+We have already investigated many simpler approaches. We should not repeat them without a new mathematical reason.
+
+**Completion condition:** Either we discover and understand a real shortcut, or we finish a rigorous applicability audit of the relevant known attack families. The absence of an attack is not itself a lower-bound proof.
+
+**Status:** DONE — substantially exhausted as Section 33. The fixed-A preprocessing and reverse-graph attack families were investigated, but no concrete polynomial-resource o(T) endpoint shortcut was found. This is an attack-search result, not a proof of sequentiality.
+
+### **Step 5 — Establish the actual sequentiality assumption — DONE**
+
+This is the most important theoretical gate.
+
+We need to establish exactly what assumption we are relying on:
+
+- Exact-binary endpoint sequentiality.
+- SIS-Seq trace-finding hardness.
+- Any relationship between the two.
+
+These are distinct security games. Recovering a complete binary execution trace being difficult does not automatically prove that computing the endpoint is difficult.
+
+We need either:
+
+**Option A:** A reduction from our endpoint-sequentiality problem to an established problem with credible quantum-hardness evidence.
+
+**Option B:** An explicit, carefully defined quantum sequentiality assumption for our exact-binary function, supported by the literature review and independent cryptanalysis.
+
+Option B could support a conditional security claim, but it would remain an assumption—not a proven mathematical lower bound.
+
+**Completion condition:** We can write down the assumption precisely, identify its evidence and limitations, and prove that our construction actually satisfies the conditions required by it.
+
+**Status:** DONE — the strongest defensible result is the explicit exact-binary endpoint-sequentiality assumption, subject to a separate formal reduction or assumption-based security argument. The limitation remains explicit: Step 4's attack-search exhaustion and the existing evidence do not prove a lower bound or that no unknown quantum, algebraic, or structural attack exists.
+
+### **Step 6 — Select and justify security parameters — IN PROGRESS**
+
+Only after the previous steps should we finalize:
+
+- $n,\ell,q,T$.
+- Matrix distributions.
+- Per-puzzle randomness.
+- Classical preprocessing costs.
+- Quantum preprocessing costs.
+- Quantum online costs.
+- Multi-instance security.
+- Security margins and parameter scaling.
+
+We need to account for the strongest known attacks, not just the cost of directly evaluating the function.
+
+**Completion condition:** A concrete parameter set has a defensible security estimate, with assumptions and attack costs documented.
+
+## **3. Finish the post-quantum chained TLP**
+
+This is the construction we have actually been developing around L1. It is a time-lock/future-disclosure mechanism, not yet a signature algorithm.
+
+The remaining protocol work is:
+
+### **Step 7 — Prove compatibility with the TLP construction**
+
+We need to show that the exact-binary sequential function satisfies the output-only sequentiality requirement of the selected lattice TLP compiler.
+
+We must separately analyze:
+
+- Puzzle generation.
+- Puzzle solving.
+- Reusable garbling or SRE.
+- Completeness and soundness.
+- Hiding of the locked information.
+- Quantum security of the complete puzzle.
+
+The sequentiality of a mathematical function does not automatically prove the security of the compiler that uses it.
+
+### **Step 8 — Complete multi-bit key release**
+
+The current proposal uses independently randomized one-bit lattice puzzles to protect a stage key.
+
+The proposal must be formally checked for:
+
+- Correct multi-bit composition.
+- Independence of puzzle instances.
+- Randomness reuse.
+- Correlated-input attacks.
+- Partial puzzle-solving attacks.
+- Candidate-key testing.
+- Quantum multi-instance attacks.
+
+The existing individual-link TLP-plus-AEAD proof sketch is conditional. It does not establish the security of the entire chain.
+
+CONTEXT(1).md
+
+### **Step 9 — Prove the complete chain remains sequential**
+
+This is a separate and essential proof.
+
+Our intended architecture is:
+
+$$
+\text{Stage}_1
+\rightarrow
+\text{Stage}_2
+\rightarrow
+\text{Stage}_3
+\rightarrow \cdots
+$$
+
+Each stage reveals the information needed to access the next stage.
+
+We must show that an attacker cannot obtain a later stage through:
+
+- Preprocessing.
+- Parallel solving of future puzzles.
+- Predicting future random values.
+- Recovering future puzzle bundles.
+- Exploiting shared parameters.
+- Reusing work across stages.
+- Exploiting metadata or ciphertext structure.
+
+We must prove the next puzzle bundle remains hidden until its preceding stage unlocks.
+
+### **Step 10 — Prove the complete cryptographic composition**
+
+The complete chain needs a security argument covering:
+
+- AEAD confidentiality and integrity.
+- Key commitment.
+- Fresh nonces and stage-specific associated data.
+- Domain separation.
+- Independent stage keys.
+- Future-stage metadata concealment.
+- Partial-function failures.
+- Classical and quantum attackers.
+
+The key question is whether the complete composed protocol preserves the intended sequential delay—not merely whether one individual link is secure.
+
+### **Step 11 — Implement and independently validate the TLP**
+
+We then need a complete prototype with:
+
+- Reproducible parameter generation.
+- Independent implementations of critical operations.
+- Known-answer test vectors.
+- Correctness and malformed-input testing.
+- Memory and performance measurements.
+- Failure and recovery handling.
+- Security review of the implementation.
+
+**At the end of Steps 1–11**, we could potentially describe the result as a *quantum-resistant chained TLP under a stated quantum sequentiality assumption*, provided the reductions and composition proofs succeed.
+
+We could not yet call it an Ed25519 alternative.
+
+## **4. The missing major step: create an actual signature scheme**
+
+This is where I need to be especially clear.
+
+**Our current TLP work does not automatically produce a digital-signature algorithm.**
+
+A time-lock puzzle delays access to information. A digital signature proves that the signer possesses a secret corresponding to a public key and has authorized a particular message.
+
+Those are different cryptographic functions.
+
+Even proving that $F_A^T(x)$ is quantum-sequential would not automatically give us:
+
+- A private signing key.
+- A public verification key.
+- A signing algorithm.
+- A signature format.
+- A security proof against signature forgery.
+
+This is a substantial design stage that remains ahead of us.
+
+### **Step 12 — Define the signature architecture**
+
+We need to design three algorithms:
+
+$$
+\operatorname{KeyGen}(1^\lambda)\rightarrow(pk,sk)
+$$
+$$
+\operatorname{Sign}(sk,m)\rightarrow\sigma
+$$
+$$
+\operatorname{Verify}(pk,m,\sigma)\rightarrow\{0,1\}.
+$$
+
+We must determine precisely:
+
+- What the private key represents.
+- How the public key is generated.
+- What mathematical relationship the verifier checks.
+- How a signature is generated efficiently.
+- How message hashing is incorporated.
+- Whether signing requires randomness.
+- Whether the scheme is deterministic or randomized.
+- What public parameters must be distributed.
+
+Most importantly, **the signing operation must not require solving the TLP's expensive sequential puzzle every time**, unless we can demonstrate that the resulting signing speed is still practical.
+
+### **Step 13 — Define the signature security game**
+
+The scheme must resist existential forgery under chosen-message attacks.
+
+In practical terms, an attacker should be able to:
+
+1. Obtain the public key.
+2. Request signatures for messages of its choice.
+3. Analyze all returned signatures.
+4. Attempt to create a valid signature for a new message.
+
+We must establish security against both classical and quantum attackers.
+
+The proof must account for adaptive queries to the signing algorithm, multiple users, and any quantum random-oracle assumptions if we use hash functions in that way.
+
+### **Step 14 — Connect forgery resistance to the mathematical hardness**
+
+This is the central signature-theory requirement.
+
+We need a reduction of the form:
+
+$$
+\text{Successful quantum forger}
+\Longrightarrow
+\text{Successful solver of the underlying hard problem}.
+$$
+
+The underlying problem could involve our lattice construction, an appropriate SIS-style relation, or another well-defined problem. We must not assume that the sequentiality assumption alone provides this result.
+
+The reduction must identify:
+
+- The exact hardness assumption.
+- The attacker's capabilities.
+- The reduction's success probability.
+- The loss in security.
+- Any random-oracle or other auxiliary assumptions.
+
+A signature scheme can be based on a quantum-hard mathematical problem without that problem being our sequential function. What matters is that the scheme's forgery security has a correct proof.
+
+### **Step 15 — Complete cryptographic correctness and safety analysis**
+
+Before considering the signature scheme finished, we need to check:
+
+- Public-key binding.
+- Signature malleability.
+- Message substitution.
+- Replay and cross-protocol issues.
+- Randomness failures.
+- Secret-key recovery.
+- Chosen-message attacks.
+- Multi-user attacks.
+- Side channels.
+- Fault attacks.
+- Key-generation bias.
+- Serialization ambiguity.
+- Verification edge cases.
+
+We also need to prove that the secret key cannot be recovered from public information or signatures using the relevant classical and quantum attacks.
+
+### **Step 16 — Decide whether L1 is actually useful to the signature scheme**
+
+There are three possible outcomes:
+
+**A. Direct signature construction:** We discover a valid way to use L1 as the basis of an efficient signature scheme.
+
+**B. Supporting primitive:** L1 provides a useful component, but a separate signature construction is needed.
+
+**C. Separate projects:** L1 remains a potentially useful TLP, while the Ed25519 alternative needs a different mathematical foundation.
+
+We must be willing to choose C. The original goal is a practical signature algorithm, not forcing every research discovery into one construction.
+
+## **5. Achieve the Ed25519-like size and speed**
+
+This is a separate engineering and optimization target, not something a security proof automatically gives us.
+
+### **The baseline we are trying to match**
+
+**Ed25519**
+
+Target
+
+# **32 B**
+
+Private seed
+
+# **32 B**
+
+Public key
+
+# **64 B**
+
+Signature
+
+Sizes specified in RFC 8032.
+
+IETF Datatracker+1
+
+[RFC 8032 — EdDSA specification](https://datatracker.ietf.org/doc/rfc8032/?utm_source=chatgpt.com)
+
+For comparison, the NIST-standardized ML-DSA-44 has a 1,312-byte public key and a 2,420-byte signature. Its expanded private-key representation is 2,560 bytes, although a 32-byte seed can be stored to regenerate it.
+
+NIST Publications+1
+
+[NIST FIPS 204 — ML-DSA standard](https://nvlpubs.nist.gov/nistpubs/fips/NIST.FIPS.204.pdf#page=26)
+
+That comparison shows how demanding our size goal is. Matching Ed25519's compactness while achieving post-quantum security is not something we should assume will be possible.
+
+### **Step 17 — Establish explicit size targets — DONE**
+
+Our aspirational target should be:
+
+Component | Ed25519 target
+
+Private seed | 32 bytes
+
+Public key | 32 bytes
+
+Signature | 64 bytes
+
+Every byte must be counted, including:
+
+- Public parameter encodings.
+- Matrix seeds or descriptions.
+- Nonces and salts.
+- Hash outputs.
+- Proofs or auxiliary commitments.
+- Signature metadata.
+- Any information required to verify the signature.
+
+We cannot claim a 32-byte public key if the verifier also needs a large uncounted public parameter file.
+
+If exact Ed25519 sizes prove infeasible, we should publish the smallest defensible alternative rather than quietly changing the target.
+
+**Status:** DONE — the aspirational targets are frozen as 32-byte private seed, 32-byte public key, and 64-byte signature. Any public parameters or verifier inputs must be counted separately.
+
+### **Step 18 — Optimize and benchmark**
+
+We need separate measurements for:
+
+- Key generation.
+- Signing.
+- Verification.
+- Public-key generation and loading.
+- Memory consumption.
+- Code size.
+- Latency and throughput.
+- Performance across different message sizes.
+
+The comparisons must use the same hardware, compiler settings, message lengths and measurement methodology.
+
+At minimum, benchmark against:
+
+- Ed25519.
+- ML-DSA-44.
+- A suitable hash-based post-quantum signature baseline.
+- Any credible compact post-quantum signature candidate that survives our correctness and security checks.
+
+The primary question is not whether one microbenchmark looks fast. It is whether the complete signing scheme is practically competitive.
+
+### **Step 19 — Optimize without weakening security**
+
+Only after the construction and its assumptions are fixed should we optimize:
+
+- Matrix representation and generation.
+- Arithmetic.
+- Hashing.
+- Memory usage.
+- Verification paths.
+- Serialization.
+- Parallel execution.
+- Constant-time implementation.
+
+Any optimization that changes the mathematical relation must be revalidated. We cannot trade away security to reach a size or speed target.
+
+## **6. Independent verification and final security claim**
+
+### **Step 20 — Independent cryptanalysis**
+
+Before making a serious post-quantum claim, the construction needs scrutiny beyond our own experiments.
+
+We should have independent reviewers try to:
+
+- Break the underlying hardness assumption.
+- Find a classical shortcut.
+- Find a quantum shortcut.
+- Break the TLP composition, if retained.
+- Forge signatures.
+- Recover secret keys.
+- Exploit implementation leakage.
+- Find parameter or distribution weaknesses.
+
+The reviewers should receive a complete specification and reproducible artifacts—not just our conclusions.
+
+### **Step 21 — Formal proof and reproducibility package**
+
+The final research package should contain:
+
+- The complete mathematical specification.
+- The attacker models.
+- The security assumptions.
+- Formal reductions and proof documents.
+- All known attacks and failed approaches.
+- Parameter justification.
+- Reproducible test vectors.
+- Independent implementation results.
+- Benchmark results.
+- Security limitations.
+
+Negative results must stay in the record. We should not erase attacks that were ruled out or experiments that invalidated earlier claims.
+
+### **Step 22 — Peer review and standardization consideration**
+
+A serious cryptographic construction needs independent expert scrutiny and publication.
+
+Standardization is not a mathematical prerequisite for a conditional security theorem, but it is an important step toward broad trust and adoption.
+
+## **7. What would let us claim success?**
+
+There are three separate milestones. We should not merge them.
+
+## **Milestone A — Quantum-resistant mathematical core**
+
+Not achieved
+
+We have an exact candidate and meaningful attack work, but exact-binary quantum sequentiality remains conjectural. We need the formal attacker model, preprocessing audit, and a defensible assumption or reduction.
+
+## **Milestone B — Quantum-resistant chained TLP**
+
+Not achieved
+
+We need the compiler compatibility proof, multi-bit and AEAD composition, complete chain-sequentiality proof, and quantum security analysis.
+
+## **Milestone C — Ed25519-class post-quantum signature**
+
+Not achieved
+
+We need a genuine signature construction, a quantum EUF-CMA security proof under explicit assumptions, safe parameters, compact keys and signatures, and practical benchmarks.
+
+The strongest honest final security statement would look something like:
+
+> The signature scheme is existentially unforgeable against polynomial-time quantum adversaries, under the explicitly stated quantum hardness assumption, with the stated security reduction and parameters.
+
+That is a meaningful cryptographic claim. It does not mean we have mathematically proved that no quantum algorithm could ever break the assumption. Cryptographic security claims normally depend on carefully stated hardness assumptions.
+
+## **My recommended order from here**
+
+I would keep the work in this order:
+
+1. **Finish the full history-preserving reversible circuit.**
+2. **Complete the quantum-preprocessing attack against that circuit.**
+3. **Establish the endpoint-sequentiality assumption and its exact relationship to the TLP.**
+4. **Finish and prove the chained TLP composition.**
+5. **Design the actual signature scheme around a defensible quantum-hard problem.**
+6. **Prove quantum EUF-CMA security.**
+7. **Optimize key size, signature size, signing speed and verification speed.**
+8. **Obtain independent cryptanalysis and publish the complete result.**
+
+The most important distinction is this: **we are not yet one final benchmark away from an Ed25519 replacement.** We still have one major open mathematical security question for the TLP, and then a separate signature-design and security-proof problem.
+
+I would not abandon the current L1 research. But I would also not let the TLP research quietly become a substitute for the signature scheme we originally set out to build. The final objective remains a compact, fast, independently audited post-quantum signature—not merely a sequential mathematical construction.
+
+---
+
+
+# 1. PURPOSE OF THIS DOCUMENT
+
+This document is the authoritative context for the ongoing mathematical and cryptographic research.
+
+Its purpose is to preserve everything important that might otherwise be lost across long conversations:
+
+- The original research objective.
+- The Speedster / Time Wrath concept.
+- Its intended rules and architecture.
+- Mathematical equations once finalized.
+- The six mathematical research directions.
+- Research methodology and execution strategy.
+- Important experimental results.
+- Accepted and rejected approaches.
+- Current research priorities.
+- Unresolved questions and pending decisions.
+
+This is not intended to be a chronological record of every experiment. Detailed scripts, raw data, solver logs, and experiment reports remain in the research folder.
+
+The latest explicitly confirmed decision in this document takes priority over older conversations and historical prototypes.
+
+When information is uncertain, it must remain marked as uncertain rather than being filled in through assumptions.
+
+## 1.1 Evidence classification
+
+Use the following labels:
+
+- **PROVEN:** Established mathematically.
+- **EXPERIMENTALLY SUPPORTED:** Supported by reproducible experiments within the tested scope.
+- **PLAUSIBLE:** Has a credible mathematical mechanism but insufficient evidence.
+- **SPECULATIVE:** An idea without sufficient mathematical justification yet.
+- **DISPROVEN:** A specific construction or claim has been defeated.
+- **REJECTED:** A research decision not to pursue a particular approach.
+- **UNRESOLVED:** Insufficient evidence to reach a conclusion.
+
+A failed implementation does not automatically disprove the broader mathematical idea.
+
+A solver timeout is not an UNSAT result and is not proof of computational hardness.
+
+---
+
+# 2. RESEARCH OBJECTIVE AND STANDARDS
+
+## 2.1 Overall ambition
+
+The broader ambition is to discover a mathematically sound foundation that could eventually support a practical post-quantum cryptographic primitive.
+
+The desired characteristics are inspired by Ed25519:
+
+- Simple construction.
+- Compact representation.
+- Fast execution.
+- Practical implementation.
+- Strong security foundations.
+- Ideally, a genuinely new source of computational hardness.
+
+The research is exploratory. We do not assume that the Speedster / Time Wrath architecture will necessarily become a cryptographic primitive.
+
+We must be willing to reject it if the mathematics does not support the intended properties.
+
+## 2.2 Research standards
+
+1. Be critical. Do not preserve an idea merely because it is interesting.
+2. Prefer mathematical proofs, existing literature, reproducible experiments, and independent cryptanalysis over LLM opinions.
+3. Identify prior art before claiming novelty.
+4. Test the smallest meaningful version of a hypothesis before scaling it.
+5. Assume the attacker knows the entire public construction and its equations.
+6. In inversion experiments, the attacker needs **ANY valid preimage**, not necessarily the original planted input.
+7. Do not confuse a large number of possible histories with computational hardness.
+8. Do not confuse information loss, chaos, branching, or complicated dynamics with one-wayness.
+9. Identify structural weaknesses before investing in larger experiments.
+10. Preserve negative results and reasons for rejection.
+11. Distinguish a known hard mathematical problem from a genuinely new hardness mechanism.
+12. Never make a post-quantum security claim without appropriate analysis.
+
+## 2.3 Important cryptographic distinction
+
+A construction is not secure merely because:
+
+- It has many particles.
+- It creates a huge number of branches.
+- It has chaotic behaviour.
+- It loses information.
+- It is difficult to visualize.
+- Its forward execution looks complicated.
+- A solver takes a long time on a small instance.
+
+The actual problem is whether an attacker can efficiently find **any valid input that produces the required public output**.
+
+The forward process must be efficient, and the corresponding any-valid-preimage problem must resist the relevant attacks.
+
+---
+
+
+## 3.2 L1 direction-specific benchmark and execution roadmap
+
+# 4. RESEARCH ROADMAP AND EXECUTION STRATEGY
+
+This section records not only what we want to create, but how we intend to investigate it.
+
+The research must proceed through precise specifications, mathematical study, small models, and independent attacks.
+
+## Phase 1 — Finalize the core architecture
+
+**Status: TESTED — Remnant layer failed both hardness and delay tests (retained for reference / optional honey-layer role only).**
+
+The user explains the intended Speedster / Time Wrath construction in their own words.
+
+Confirmed scope extracted: entities and their roles, creation order, parent survival, shared history, divergent futures, signals, false and genuine routes, fake needle, plane switching, decay/elimination, final survivor condition, public/secret information, and attacker capabilities. No equations or missing rules should be invented; ambiguous decisions require user confirmation.
+
+### Recorded Phase 1 test failures (Point 3 / Remnant architecture)
+
+1. **Test 1 — Independent hardness (`ablation_7` v1–v4, `ablation_8`, `ablation_9`, `ablation_10`; Opus audit): FAILED.**
+   - Shared key across branches (`ablation_7` v1) gave zero gain (`30,272.78` work for both `n=0` and `n=4`).
+   - Independent keys with per-branch signals (`ablation_7` v2) only grew total work linearly (`5×`) while parallel depth grew only `~1.7×` (`31,282` vs. `54,246`).
+   - Joint digest at equal `TOTAL_BITS=20` (`ablation_7` v4) produced identical search space (`2^20`), identification (`0.05`), and work (`9,716` vs. `9,805`).
+   - Fake needle (`ablation_8`) created ambiguity only (`D` accuracy `1.00 → 0.49`), not computational hardness, and reduced parallel depth `5×` under equal-sized pursuit.
+   - Chained Remnants (`ablation_10`) gave depth `500`, identical to a single `5T` TLP with zero Remnants (`A2`).
+   - **Mathematical barrier:** Depth cannot exceed the honest path; hash-only chains cannot beat parallel solvers in ROM/QROM; `n+1` Wraths cover all `n+1` candidates.
+
+2. **Test 2 — Pursuit delay (34-page formal pursuit-evasion report, 24 Dec 2026; T1–T8): FAILED (NO-GO).**
+   - No delay can be forced (`T2`, PROVEN): guessing one candidate with all Wraths guarantees baseline catch probability `≥ 1/(N+1)`.
+   - The chain creation rule leaks the genuine after the second fork (`T3`, PROVEN).
+   - `K ≥ N+1` Wraths reduce escape to `0` (`T4`, PROVEN).
+   - Reassignment delays were absorbed in all `430/430` tested two-capture plans (`EXP-SUPPORTED`).
+   - Plane switching on a flat plane gives no shortcut (`Option A`, PROVEN), and with secret gateways adding the switch to Remnants helped in `0/240` settings (`EXP-SUPPORTED`).
+   - The only surviving effect is a fragile `1/(N+1)` pinning probability at `K = N` inside the narrow band `σ − c < b·sin²(π/(N+1))` (`T7`, PROVEN at `ρ=1`; `160/1,800` settings), removed entirely by one extra Wrath.
+
+**Retained residual roles (honest scope only):** honey/deniability, cover traffic under `w ≪ k+1` pursuers, or online tripwire detection. None claim delay or cryptographic hardness beyond L1.
+
+## Phase 2 — Formalize the mathematical specification
+
+Translate the confirmed architecture into exact mathematics.
+
+Define:
+
+- Particle state spaces.
+- Initial conditions.
+- State transitions.
+- History representation.
+- Creation and branching rules.
+- Route selection.
+- Signal generation.
+- Plane transition.
+- Survival and elimination.
+- Output serialization.
+- Input distribution.
+- Security parameter.
+- Public and secret values.
+
+The forward algorithm must be efficient and completely deterministic once its public parameters and input are supplied, unless randomness is explicitly part of the specification.
+
+The inversion problem must be defined precisely.
+
+The attacker must be allowed to return any valid input satisfying the public verification conditions.
+
+## Phase 3 — Study the six mathematical directions
+
+**Status: CONDITIONAL FALLBACK — Do NOT switch to researching the other five directions unless the current first direction (L1 / exact-binary lattice TLP) fails.**
+
+The six mathematical directions remain preserved below as fallback research tracks. Only if L1 is broken or abandoned should work shift to the remaining directions, evaluated systematically one at a time using: (1) mathematics, (2) literature/prior art, (3) known results and limitations, (4) mechanism fit, (5) minimal candidate construction, (6) strongest obvious attack, (7) small experiment, and (8) record decision. Do not prematurely combine all six directions or assume a direction is useful merely because it is mathematically interesting.
+
+## Phase 4 — Build a minimal forward model
+
+Once a mechanism is sufficiently specified:
+
+1. Implement its forward process.
+2. Verify the equations independently.
+3. Check deterministic behaviour and edge cases.
+4. Create reproducible test vectors.
+5. Confirm correctness before attempting cryptanalysis.
+
+Do not use a simplified substitute while claiming to test the historical or intended construction.
+
+If an approximation is necessary, label it explicitly.
+
+## Phase 5 — Attack the construction
+
+The construction must be attacked as early as possible.
+
+Relevant attack classes include:
+
+- Backward reconstruction.
+- Any-preimage search.
+- Meet-in-the-middle.
+- Dynamic programming.
+- State compression.
+- Alternative valid histories.
+- Branch and lineage factorization.
+- Algebraic elimination.
+- SAT/CSP attacks.
+- Lattice attacks where applicable.
+- Signal and side-channel leakage.
+- Repeated-observation attacks.
+- Quantum attacks at later evaluation stages.
+
+The strongest structural attack should be attempted before large-scale benchmarking.
+
+## Phase 6 — Evaluate the hypergraph / CSP contribution
+
+Keep the following experiments conceptually separate:
+
+**A. Hypergraph alone**
+
+Measure how difficult it is to find any valid assignment without the remnant output.
+
+**B. Remnant alone**
+
+Measure whether the remnant output can be inverted without hypergraph constraints.
+
+**C. Combined construction**
+
+Require both a valid hypergraph assignment and an exact match with the public remnant output.
+
+**D. Plane-switching comparison**
+
+Compare the combined construction with and without plane switching, where both versions are precisely specified.
+
+**E. Concealment comparison**
+
+Test whether the genuine particle and fake needle are distinguishable through signals, histories, or outputs.
+
+The central question is whether the combined construction creates a genuinely harder any-valid-preimage problem.
+
+A reduction in the number of valid assignments is not enough. We must determine whether an attacker can actually recover any acceptable assignment efficiently.
+
+## Phase 7 — Scale only after evidence justifies it
+
+Increase parameters only when smaller experiments reveal a meaningful obstacle to known attacks.
+
+Record:
+
+- Exact instance and random seed.
+- Parameter values.
+- Solver and version.
+- Hardware and software environment.
+- Runtime and memory.
+- Timeouts and failures.
+- Validation of recovered solutions.
+- Whether the attacker found the original or merely another valid preimage.
+
+Do not waste resources scaling a construction that already has a clear structural weakness.
+
+## Phase 8 — Cryptographic evaluation
+
+Only after a construction survives meaningful structural and computational attacks should we investigate:
+
+- Security parameters.
+- Classical and quantum attack costs.
+- Formal security definitions.
+- Reductions to known hard problems, if applicable.
+- Key and output sizes.
+- Signing and verification costs.
+- Implementation risks.
+- Constant-time behaviour.
+- Practical benchmarks.
+
+No cryptographic security claim should be made before the relevant analysis exists.
+
+---
+
+
+# 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
+
+This is the current concrete hypergraph investigation.
+
+It is a benchmark and experimental research track, not a claim of a newly discovered cryptographic primitive.
+
+## 6.1 Current CSP construction
+
+The chosen benchmark is a planted regular locked CSP.
+
+Parameters:
+
+- n Boolean variables.
+- Every variable has degree L = 5.
+- Every hyperedge contains 12 distinct variables.
+- Every hyperedge requires exactly 6 selected variables.
+- Number of hyperedges: M = 5n/12.
+- The planted assignment is balanced.
+- Each hyperedge contains 6 variables from each planted colour class.
+
+The public object is the hypergraph. The planted assignment is retained only as a hidden evaluation witness.
+
+The inversion problem is to find ANY binary vector z satisfying:
+
+For every hyperedge e:
+
+sum of z_i over i in e = 6.
+
+The attacker does not need to recover the planted assignment.
+
+## 6.2 Sampler
+
+The recorded sampler uses a stub-shuffle configuration procedure:
+
+1. Split variables into two equal planted colour classes.
+2. Give every variable exactly 5 distinguishable stubs.
+3. Randomly shuffle and allocate stubs into labelled factors with six sockets per colour class.
+4. Reject any factor containing a repeated variable.
+5. Pair the factor structures from the two classes.
+6. Randomly permute public vertex labels.
+
+The procedure is intended to sample uniformly from the labelled simple biregular factor graphs under the specified configuration model, conditioned on simplicity.
+
+Every generated instance must pass integrity checks:
+
+- Each factor has 12 distinct variables.
+- Each variable has degree 5.
+- The planted assignment is balanced.
+- Every factor has exactly six selected variables.
+- The serialized instance agrees with its SAT/CNF encoding.
+
+## 6.3 Prior art
+
+This is not a novel CSP family.
+
+Relevant prior work:
+
+Zdeborová and Krzakala, 2011 — *Quiet Planting in the Locked Constraint Satisfaction Problems.*
+
+The paper studies planted locked CSPs and regions where planted solutions may be difficult to recover using statistical-physics analysis.
+
+Its results do not provide a cryptographic lower bound for our exact sampler.
+
+The benchmark is being retained to evaluate attacks, not to claim a new cryptographic assumption.
+
+## 6.4 Algebraic structure
+
+Every exact constraint has integer sum 6.
+
+Reducing modulo 2 gives:
+
+A z = 0 over GF(2),
+
+where A is the hypergraph incidence matrix.
+
+For the tested degree-5 instances, observed rank and nullity were:
+
+rank = 5n/12
+
+nullity = 7n/12.
+
+Examples:
+
+| n | Rank | Nullity |
+|---:|---:|---:|
+| 60 | 25 | 35 |
+| 72 | 30 | 42 |
+| 84 | 35 | 49 |
+| 96 | 40 | 56 |
+| 108 | 45 | 63 |
+| 120 | 50 | 70 |
+| 132 | 55 | 77 |
+| 144 | 60 | 84 |
+| 168 | 70 | 98 |
+| 192 | 80 | 112 |
+| 216 | 90 | 126 |
+
+These values are recorded for specific sampled instances. The observed rank pattern must not be promoted to a universal theorem without proof.
+
+## 6.5 CryptoMiniSat environment
+
+The user installed CryptoMiniSat 5.18.1 through the `pycryptosat` Python package.
+
+The installation was performed offline and smoke-tested successfully.
+
+Local environment:
+
+- Windows 11.
+- HP Pavilion Gaming Laptop 15-ec1xxx.
+- AMD Ryzen 5 4600H, 6 cores / 12 threads.
+- 16 GB RAM.
+- NVIDIA GTX 1650 Ti, 4 GB VRAM.
+- Python 3.13.9, 64-bit.
+- `pycryptosat` 5.18.1.
+- Project directory: `C:\Users\wfors\Desktop\Scripts\mobius-research`.
+
+## 6.6 n=96 attack results
+
+The independent-instance campaign tested four n=96 hypergraphs.
+
+Fastest successful results:
+
+| Instance seed | Configuration | Time | Result |
+|---|---|---:|---|
+| 20261222096 | Explicit XOR | 42.810 s | Valid alternative |
+| 20261222097 | Explicit XOR | 156.898 s | Valid alternative |
+| 20261222098 | Explicit XOR, solver seed 2 | 37.450 s | Valid alternative |
+| 20261222099 | CNF-only | 282.734 s | Valid alternative |
+
+All successful assignments were independently validated against the exact integer constraints and their CNF encodings.
+
+They were alternative valid assignments, not the planted assignment or its complement.
+
+Additional observations:
+
+- n=96 instance 20261222098 varied significantly across solver seeds.
+- Instance 20261222099 timed out in every configuration at 60 seconds, but CNF-only solved it at the 300-second limit.
+- Explicit XOR timed out at 300 seconds on that same instance.
+- Timeouts remain UNKNOWN, not UNSAT.
+- Explicit XOR was not consistently better than CNF-only.
+
+### Interpretation
+
+The CSP is not trivially solved by the tested solver at n=96.
+
+However, all four tested instances were eventually solved by CryptoMiniSat.
+
+This is evidence about a particular solver and sampler, not a proof of asymptotic hardness or cryptographic security.
+
+## 6.7 n=108 campaign status
+
+Luna reported that no n=108 tests had been started as of the latest report.
+
+A controlled campaign was recommended:
+
+- Four independent n=108 instances.
+- CNF-only and explicit-XOR configurations.
+- Three solver seeds per configuration.
+- Initial runtime cap of 60 seconds.
+- No automatic escalation to 300 seconds.
+
+This is a proposed experiment, not a completed experiment or a confirmed active run.
+
+The purpose is to obtain one more standalone CSP scaling checkpoint, not to scale indefinitely.
+
+The decision to proceed with n=108 remains pending explicit confirmation.
+
+---
+
+
+## 3.3 L1 quantum, algebraic, inversion, and attack research
 
 # 29. Quantum Attack Phase (2026-12-24)
 
@@ -7113,6 +7296,9 @@ The governing distinction remains:
 
 No changes to the original roadmap completion criteria are authorized by this result.
 
+
+## 3.4 Final L1 multi-solution / low-weight-basis audit
+
 # 66. Multi-Solution Stern / List-Reuse Audit (2026-12-28)
 
 The next plausible attack improvement was to exploit the fact that a single Stern information-set round may reveal multiple low-weight codewords. If this happened often enough, independent low-rank basis recovery could be materially cheaper than a one-word-at-a-time model.
@@ -7163,6 +7349,9 @@ Reproducibility artifacts:
 03_Direction 1-State Dependent Hypergraph Rewriting/step6_multisolution_stern_list_reuse_current_batch_2026-12-28/
 
 
+
+# **L1 STATUS: FROZEN — RESEARCH SPECIMEN — NOT A SECURITY CANDIDATE**
+
 # 67. L1 Frozen / Transition to L2 (2026-12-28)
 
 ## 67.1 Decision
@@ -7211,122 +7400,212 @@ The strongest lesson from L1 is therefore not that mod-4 state-dependent rewriti
 
 > **The particular algebraic encoding used by L1 exposes a structured quadratic pencil whose low-rank spectrum is coupled to low-weight code structure. That leakage is too important to carry forward into a new security candidate without a fresh hardness argument.**
 
-## 67.4 L2 design objective
+## Why L1 is frozen
 
-L2 must not be L1 with larger parameters.
+The decision is based on risk asymmetry, not on a claimed explicit inversion break.
 
-L2 should preserve the desirable research property—iterated state-dependent transformation with no demonstrated cheap classical or quantum shortcut—while removing the specific algebraic leakage identified in L1.
+The accumulated evidence established a persistent structural concern: the L1 first quadratic layer exposes a structured low-rank pencil coupled to low-weight code structure. Target-scale random-code analysis predicts many such low-weight words, and repeated toy Stern experiments show that independent low-weight bases can be accumulated. Direct variable elimination and treewidth attacks did not produce a complete break, and the corrected low-rank/MQ experiments showed only finite-size solver effects, but none of these negative results proves the structure harmless.
 
-The first L2 objective is:
+At the same time:
 
-[Certain] Design a candidate whose observable algebraic representation does not expose a useful low-rank code/pencil correspondence.
+- no complete one-step inversion algorithm was demonstrated;
+- no o(T) endpoint fast-forwarding algorithm was demonstrated;
+- exact-binary sequentiality remains unproved;
+- heuristic attack exponents are not security levels.
 
-The second objective is:
+The correct research conclusion is therefore not "L1 is mathematically broken." It is:
 
-[Certain] Establish a concrete sequentiality/hardness hypothesis before designing the signature layer.
+> **The evidence is insufficient to justify treating L1 as a security candidate, while the structural leakage is too significant to justify continued rescue work as the main research path.**
 
-The third objective is:
+L1 is preserved as a complete research specimen, including positive results, negative results, corrections, attack scripts, reports, and failed approaches.
 
-[Certain] Attack L2 from the beginning with the L1 attack suite, rather than adding attacks after parameters are chosen.
+# 4. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
 
-## 67.5 L2 design principles
+# 4. L2 — CHEMICAL REACTION NETWORKS / PETRI-NET DYNAMICS
 
-### Principle A — Separate sequentiality from the algebraic encoding
+**Status: ACTIVE RESEARCH DIRECTION — DESIGN PHASE**
 
-Do not assume that an efficient sequential iteration remains hard merely because each round looks nonlinear. The construction must be analyzed as a reversible computation/state transition, and the attacker must be given the best algebraic representation available.
+L2 is the second of the six mathematical directions preserved in Phase 3. It is not "L1 with larger parameters" and it is not assumed to inherit L1's algebraic structure.
 
-### Principle B — Remove linear-code leakage
+## L2.1 Research objective
 
-L2 must avoid a construction in which coefficient combinations naturally map to sparse codewords whose supports directly control polar rank. In particular, do not reuse the L1 pattern P_s = V^T diag(H^T s)V without a new argument showing why its low-rank spectrum is harmless.
+Study whether a state-dependent chemical-reaction-network or Petri-net transition system can produce a useful any-valid-preimage problem.
 
-### Principle C — Avoid relying on a hidden low-weight basis
+The central question is:
 
-L2 security must not depend on an assumption that the attacker cannot find many special equations if the construction itself creates them.
+> Can a compact, efficiently evaluable reaction/transition system produce a final state whose valid reconstruction history is substantially harder to recover than the forward process?
 
-### Principle D — Attack-first parameter selection
+The attacker must be allowed to return **any** valid history or any valid initial state satisfying the public verification conditions.
 
-Before selecting a final parameter set, L2 must pass small-scale attacks including low-rank/MinRank spectrum, low-weight codeword discovery, treewidth / induced width, variable elimination, Groebner / XL at increasing degree, SAT/CP-style encodings where applicable, differential/state-collision structure, meet-in-the-middle and composition attacks, and reversible-circuit / quantum fast-forwarding screens.
+## L2.2 Candidate mathematical families
 
-### Principle E — No signature layer until the primitive survives
+We will investigate, separately before combining them:
 
-The signature construction is downstream. First establish a credible one-way/sequential core. Do not let protocol complexity hide weaknesses in the mathematical primitive.
+1. **Petri nets** — places, transitions, markings, enabling conditions, firing sequences.
+2. **Chemical reaction networks** — species counts, reaction vectors, conservation laws, reachable states.
+3. **State-dependent reaction rules** — transition availability determined by the current marking.
+4. **Bounded/integer reaction systems** — finite state spaces with carefully specified saturation or rejection rules.
+5. **History-carrying reaction systems** — constructions where the final public state commits to a long transition history.
 
-## 67.6 L2 research phases
+The first candidates should remain small enough for exhaustive reachability and inversion experiments.
 
-### Phase L2-0 — Requirements and failure-mode freeze
+## L2.3 Immediate structural red-team
 
-Write down the exact properties L2 must satisfy: public evaluation; compact description; efficient honest iteration; explicit quantum attacker model; whether the goal is OWF, TLP, or both; allowed preprocessing; whether A/state is public or hidden; required iteration count T; target resource model.
+Before claiming hardness, compute:
 
-Exit criterion: attacker model and security claim are precise enough that an attack can falsify them.
+- conservation laws and stoichiometric invariants;
+- linear and affine reductions;
+- Petri-net reachability structure;
+- siphons and traps;
+- invariants induced by reaction vectors;
+- reversible reactions and short cycles;
+- commuting transitions;
+- independent-subsystem factorization;
+- state compression;
+- meet-in-the-middle decompositions;
+- alternative histories leading to the same marking;
+- algebraic elimination of reaction counts;
+- graph/treewidth structure of the dependency system.
 
-### Phase L2-1 — Encoding redesign
+A candidate that collapses to independent components, linear invariants, or a small dynamic program is rejected.
 
-Generate several independent construction families rather than one immediate candidate. The primary design constraint is to break the L1 correspondence between sparse codewords and low-rank quadratic forms. Candidate directions should be compared on algebraic transparency, reversibility, iteration cost, and attack surface before parameters are selected.
+## L2.4 Small-scale inversion program
 
-Exit criterion: at least 2–3 materially different candidate families survive basic structural screening.
+For dimensions where exhaustive search is possible:
 
-### Phase L2-2 — Structural red-team gate
+1. Generate random and planted instances.
+2. Run complete forward reachability.
+3. Measure the number of valid preimages/histories.
+4. Attempt recovery of any valid preimage.
+5. Compare against matched random transition systems.
+6. Repeat across increasing dimensions.
+7. Record actual inversion scaling.
 
-For every candidate, immediately compute polar-rank spectrum, coefficient-space rank distribution, low-weight-codeword correspondence if any, common-radical dimension, quadratic-support graph, treewidth/induced width, low-degree Macaulay rank growth, low-weight/ISD analogue, and obvious state-collision or decomposition structure.
+The key quantity is not merely the number of histories. It is the computational cost of finding one acceptable history.
 
-Kill candidates that reproduce the L1 structural fingerprint.
+## L2.5 Hardness hypotheses to test
 
-Exit criterion: no candidate proceeds because it merely looks nonlinear.
+Candidate L2 systems should be evaluated against explicit hypotheses rather than intuition:
 
-### Phase L2-3 — Small-scale inversion
+- **H1:** reachability/reconstruction is hard on the chosen average-case distribution.
+- **H2:** state-dependent reactions prevent decomposition into independent subproblems.
+- **H3:** conservation laws do not expose enough information to reconstruct a history efficiently.
+- **H4:** the final state does not admit a compact dynamic-programming representation.
+- **H5:** iteration does not admit an o(T) endpoint computation.
 
-Use deliberately attackable dimensions where exhaustive or near-exhaustive inversion is possible. For each candidate, measure actual inversion cost rather than proxy statistics. Compare against matched random controls and record scaling with dimension.
+None of these hypotheses should be called established until experiments and mathematics support them.
 
-Exit criterion: empirical scaling must remain consistent with the intended hardness hypothesis over multiple independent sizes.
+## L2.6 Quantum audit
 
-### Phase L2-4 — Quantum audit
+After the classical attack surface is characterized, test:
 
-Only after classical attacks are characterized, test Groverization of the best classical search, quantum walk / collision variants, reversible evaluation depth, meet-in-the-middle quantum composition, preprocessing-amortized quantum attacks, and any special algebraic quantum algorithm suggested by the representation.
+- Grover search over reaction histories;
+- quantum walks over the reachable-state graph;
+- collision/state-merging attacks;
+- quantum meet-in-the-middle;
+- reversible simulation of the reaction network;
+- quantum preprocessing of fixed public transition rules;
+- composition/fast-forwarding attacks.
 
-The key question remains whether an attacker can compute the endpoint in o(T) online depth with polynomial resources.
+The target question remains:
 
-Exit criterion: no concrete polynomial-resource sublinear-depth attack is found, and the remaining quantum cost can be stated as a defensible assumption rather than intuition.
+[
+oxed{	ext{Can the endpoint be computed in }o(T)	ext{ online depth with polynomial resources?}}
+]
 
-### Phase L2-5 — Parameter selection
+## L2.7 L2 kill criteria
 
-Select parameters only after the attack curves exist. Do not start from 128 bits and back-solve a parameter set.
+Abandon a candidate if:
 
-Use: construction -> attacks -> scaling model -> conservative parameters -> repeat attacks.
+1. reachability reduces to a known easy subclass;
+2. conservation laws determine the hidden state/history;
+3. independent reaction components factor the problem;
+4. a short-state dynamic program solves reconstruction;
+5. a meet-in-the-middle attack scales materially better than intended;
+6. a concrete one-step inversion algorithm appears;
+7. an o(T) endpoint algorithm appears;
+8. quantum search reduces the problem to an inadequate exponent.
 
-Exit criterion: security margin is derived from measured/analysed attack costs plus explicit assumptions.
+Increasing parameters is not a valid response to a structural attack.
 
-### Phase L2-6 — Primitive specification
+## L2.8 Exit criteria
 
-Freeze the mathematical primitive independently of the signature layer. Specify domain/range, public parameters, evaluation algorithm, reversible implementation requirements, iteration semantics, failure/collision behavior, security game, attacker preprocessing model, and quantum resource accounting.
+L2 moves to the next stage only if at least one candidate:
 
-Exit criterion: an independent researcher can implement and attack the same primitive without interpreting undocumented assumptions.
+- has a precisely defined forward process;
+- has a precise any-valid-preimage problem;
+- survives structural algebraic analysis;
+- survives small-scale exhaustive inversion;
+- shows nontrivial scaling across multiple dimensions;
+- has no obvious decomposition;
+- has a clearly stated remaining hardness assumption;
+- survives the first quantum fast-forwarding audit.
 
-### Phase L2-7 — Signature layer
+Only then do we consider parameter selection.
 
-Only after the primitive survives the preceding gates: choose a standard-compatible signature architecture where possible; specify Fiat-Shamir / transcript binding; define key generation, signing, verification; prove the reduction that is actually available; analyze QROM issues explicitly; benchmark concrete sizes.
+## L2.9 Research order
 
-## 67.7 L2 kill criteria
+The first active L2 experiment should therefore be:
 
-L2 should be abandoned immediately if any of the following recur without a compelling counterargument: a large low-rank spectrum tied to a simple linear-code object; an efficiently recoverable sparse/low-weight basis; a low-degree elimination attack whose scaling improves with dimension; a concrete one-step inversion shortcut; an o(T) endpoint algorithm; a preprocessing attack that destroys the intended asymptotic model; or a quantum algorithm with a materially better exponent than the intended security estimate.
+**Petri-net / reaction-network candidate generation → invariant extraction → exhaustive reachability → any-history inversion → decomposition attack → scaling.**
 
-A candidate is not saved by increasing parameters if the attack scales structurally with those parameters.
+Do not start with a signature scheme.
 
-## 67.8 L2 evidence policy
+## L2.10 L2 evidence policy
 
-L2 inherits the stricter evidence policy established during L1:
+L2 inherits the L1 evidence discipline:
 
-- exact algebraic identities are labeled PROVEN;
-- computational observations are labeled EXPERIMENTAL / TESTED-REPRODUCIBLE;
-- heuristic complexity estimates are labeled ATTACK SCREEN / HEURISTIC;
-- conjectured sequentiality is labeled CONJECTURAL until proved;
+- exact identities: **PROVEN**;
+- measured computations: **EXPERIMENTAL / TESTED-REPRODUCIBLE**;
+- complexity estimates: **ATTACK SCREEN / HEURISTIC**;
+- sequentiality claims: **CONJECTURAL** until established;
 - no heuristic exponent is called a security level;
-- every negative result states what attack family was actually tested.
+- every negative result states exactly which attack family was tested.
 
-## 67.9 Transition status
+
+# 5. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
+
+**Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
+
+Study whether partial orders, causal sets, event structures, and linear extensions can create a useful any-valid-preimage problem. The exact forward process, inversion problem, average-case distribution, and strongest known reconstruction algorithms must be established before any cryptographic claim.
+
+# 6. L4 — NON-CONFLUENT DYNAMIC REWRITING
+
+**Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
+
+Study competing rewrite rules, branching derivations, termination, confluence failure, critical pairs, joinability, and derivation-history reconstruction. The central test is whether non-confluence creates genuine reconstruction hardness rather than merely many alternative histories.
+
+# 7. L5 — AUTOMATICALLY EVOLVED DYNAMICAL SYSTEMS
+
+**Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
+
+Study discrete nonlinear state evolution, state-dependent update rules, emergent dynamics, and automatically generated transition systems. Any candidate must survive direct inversion, structural simplification, collision, decomposition, and quantum fast-forwarding attacks.
+
+# 8. L6 — META-COMPLEXITY / COMPUTATIONAL DEPTH
+
+**Status: PRESERVED FALLBACK DIRECTION — NOT YET ACTIVE.**
+
+Study computational depth, time-bounded Kolmogorov complexity, instance complexity, and the difficulty of discovering short reconstructions or explanations. The key requirement is to identify a concrete cryptographic problem and average-case hardness mechanism rather than relying on descriptive complexity alone.
+
+# 9. COMMON RESEARCH DISCIPLINE FOR L1–L6
+
+Every direction must follow the same sequence:
+
+1. precise forward process;
+2. exact inversion problem;
+3. input distribution;
+4. literature and prior art;
+5. strongest obvious classical attack;
+6. smallest useful experiment;
+7. quantum attack surface;
+8. decision: continue, modify, or kill.
+
+A mathematically rich system is not automatically a cryptographic hardness assumption.
+
+# 10. PROJECT-WIDE STATUS
 
 - **L1:** FROZEN / RESEARCH SPECIMEN / NOT A SECURITY CANDIDATE.
-- **L2:** DESIGN PHASE NOT YET STARTED.
-- **Step 6 for L1:** closed for active candidate development; retained as historical attack record.
-- **Signature layer:** blocked until L2 primitive passes its structural and inversion gates.
-
-The next active research task is therefore **L2-0: define the primitive requirements and construct multiple materially different algebraic encodings whose first-order representation does not reproduce L1's low-rank leakage.**
+- **L2:** ACTIVE NEXT DIRECTION — CRN / PETRI-NET RESEARCH.
+- **L3–L6:** PRESERVED FALLBACK DIRECTIONS.
+- **Signature layer:** BLOCKED until a mathematical primitive survives the corresponding attack gates.
+- **Evidence policy:** inherited from L1 and applied to every future direction.

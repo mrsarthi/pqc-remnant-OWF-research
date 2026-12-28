@@ -7755,6 +7755,63 @@ Compare direct history search, count-vector solving followed by scheduling, bidi
 
 Reproducibility artifact: research/L2_01_reaction_count_elimination_audit_2026-12-28.md.
 
+## L2.13 L2-2 — Guarded CRN Count-Vector Attack (2026-12-28)
+
+**Status: TESTED FAMILY REJECTED AS A CRYPTOGRAPHIC FOUNDATION.**
+
+This experiment tested whether public state-dependent guards can hide the aggregate reaction counts.
+
+Instance:
+
+- 6 species.
+- 12 public reactions.
+- Reactions of the form e_i -> e_j + e_k.
+- Capacity 5.
+- Public state-dependent guards.
+- Initial marking (1,1,1,1,1,1).
+- Target (5,5,3,3,5,5).
+- Hidden history length T=20.
+- Stoichiometric rank 6; reaction-count nullity 6.
+
+A valid 20-step history was sampled:
+
+9, 4, 4, 9, 10, 2, 1, 0, 0, 4, 8, 4, 0, 0, 10, 10, 10, 4, 10, 8
+
+Exact dynamic programming found 109 reachable states at depth 20 and 1,101,431,896,507 valid histories reaching the target, approximately 2^40.00.
+
+### Count-vector attack
+
+Every valid history satisfies:
+
+M_T - M_0 = S c
+
+and
+
+sum_i c_i = T.
+
+Enumerating nonnegative integer count vectors satisfying the endpoint equation and T=20 produced exactly **15** candidate reaction-count vectors.
+
+All 15 were schedulable under the public guards, so the attack reduces from approximately 2^40 valid histories to exactly 15 aggregate candidates followed by a scheduling search.
+
+This is an enormous compression before any sophisticated attack. The guards constrain ordering but do not hide the stoichiometric count relation.
+
+### Decision
+
+**Reject this guarded family as a cryptographic foundation.** Public state-dependent guards are not enough to create hardness when the endpoint still exposes the reaction-count equation.
+
+### Next L2 experiment
+
+Break the plain stoichiometric endpoint model rather than adding more guards. Test separately:
+
+1. nonlinear state-dependent output commitments;
+2. history-carrying state where ordering survives in the endpoint;
+3. genuinely noncommutative transformations;
+4. bounded systems whose compact description does not expose a low-dimensional count equation.
+
+Each candidate must immediately face algebraic elimination, collision search, bidirectional search, and any-valid-preimage recovery.
+
+Reproducibility artifact: research/L2_02_guarded_crn_count_vector_attack_2026-12-28.md.
+
 
 # 5. L3 — CAUSAL SETS / PARTIAL-ORDER HISTORY RECONSTRUCTION
 

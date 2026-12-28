@@ -7998,3 +7998,29 @@ The next experiment is therefore a combined ISD + basis-recovery + coefficient-s
 7. only if a solver-level reduction appears, propagate it to one-step inversion.
 
 **Step 6 remains IN PROGRESS. Candidate (320,2,640,4) remains UNFROZEN. No 128-bit claim is established.**
+
+
+## 62. MinRank equivalence / rank-decomposition audit (2026-12-28)
+
+A dedicated MinRank audit was completed. For the structured first-stage pencil
+\[
+P_s=V^T\operatorname{diag}(H^Ts)V,
+\]
+coefficient-space MinRank is algebraically tied to the low-weight/structured codeword problem because the exact rank identity is
+\[
+\operatorname{rank}(P_s)=w-\gamma-\delta.
+\]
+
+At target parameters [640,320], the random-code model predicts about 600.58 weight-75 words, but these occupy only about
+\[
+600.58/2^{320}\approx2^{-310.77}
+\]
+of coefficient space. Thus uniform coefficient sampling is useless; MinRank is not an independent easy escape from ISD.
+
+Toy coefficient-space enumeration with deliberately recovered low-weight bases confirms that the structured pencil has a heavier low-rank spectrum than rank-matched random controls, but this advantage is measured after the hard low-weight-basis discovery step.
+
+The coefficient-to-polar map showed no persistent large kernel for n>=10 in the tested random full-rank instances. The planted-root audit likewise showed no reproducible excess solution multiplicity.
+
+Conclusion: structural MinRank weakness is supported, but no independent target-scale inversion shortcut has been found. The next serious attack is hybrid low-rank-normal-form + partial elimination, followed by degree-4/5 Macaulay rank-growth.
+
+**Step 6 remains IN PROGRESS. Candidate (n,ell,k,q)=(320,2,640,4) remains UNFROZEN. No 128-bit claim is established.**

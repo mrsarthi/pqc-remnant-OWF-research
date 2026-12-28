@@ -2777,7 +2777,7 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 
 # 27. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
 
-**Superseded by Section 51 audit table (2026-12-26).** Use Section 51.3 for reconciled Step statuses and Section 51.4 for corrected reproducibility paths.
+**Superseded by Section 40 audit table (2026-12-26).** Use Section 40.3 for reconciled Step statuses and Section 40.4 for corrected reproducibility paths.
 
 This section is the current governing roadmap for all remaining mathematical, cryptographic, implementation, and publication work. It takes priority over older assumptions and prototyping goals. Any claim or priority that conflicts with this section must be marked unresolved or corrected.
 
@@ -4417,7 +4417,7 @@ sublinear online depth and polynomial total resources under the stated
 adversary model.
 
 ## 35.10 Reproducibility artifacts
-**See Section 51.4 for corrected unpacked paths.**
+**See Section 40.4 for corrected unpacked paths.**
 
 The reversible arithmetic audit package contains:
 
@@ -4850,7 +4850,7 @@ Do not treat local arithmetic parallelization as a full sequentiality
 break.
 
 ## 36.9 Reproducibility artifacts
-**See Section 51.4 for corrected unpacked paths.**
+**See Section 40.4 for corrected unpacked paths.**
 
 Relevant research packages:
 
@@ -6960,7 +6960,7 @@ This section resolves the P1–P3 audit findings without deleting historical tex
 ## 40.1 P1 — Missing Sources & Quarantine Status
 
 - **`step6_directional_ISD_screen.csv`:** **`UNREPRODUCED — DO NOT CITE`**. The generating source (`step6_directional_ISD_screen.c`) and its compile/run command are missing from the repository. Also quarantined in `03_Direction 1-State Dependent Hypergraph Rewriting/step6_parameter_selection_research_package_2026-12-25/step6_parameter_selection_research_2026-12-25/README.md`.
-- **`nested_lattice_tlp_chain_pilot` (Section 28):** **Archived / missing from repository**. Both `nested_lattice_tlp_chain_pilot.py` and `nested_lattice_tlp_chain_pilot_report.md` are absent and should not be cited as active reproducible artifacts.
+- **`nested_lattice_tlp_chain_pilot` (Section 17):** **Archived / missing from repository**. Both `nested_lattice_tlp_chain_pilot.py` and `nested_lattice_tlp_chain_pilot_report.md` are absent and should not be cited as active reproducible artifacts.
 - **Step 8 KDF harness:** Added `03_Direction 1-State Dependent Hypergraph Rewriting/step8_multibit_key_release_current_batch_2026-12-26/test_kdf.py` (deterministic SHAKE256 KAT for `K = SHAKE256("D1-KDF-v1" || sid || A_id || x || z)[0:32]`, domain-separation checks on `sid`, `A_id`, `x`, `z`, and exact 32-byte length). Updated `SHA256SUMS.txt` (`67f929dc6960177d38af2df9a6718164574f52a0c0b618c678005dea403e88d9`).
 
 ## 40.2 P2 — Step 7 Test Rigor & Scope
@@ -6972,13 +6972,13 @@ All changes in `03_Direction 1-State Dependent Hypergraph Rewriting/step7_tlp_co
 - **`tlp_interface.py`:** Strictly a shape/interface check (`toy_psolve` ignores `endpoint`); **not** cryptographic TLP testing. Recorded in `REPORT.md`.
 - **`Makefile` and `run_tests.sh`:** Single command to compile both C++ targets with `-O2 -Wall -Wextra -std=c++20` and run `f4_reference.py`, `tlp_interface.py`, `verify_kat`, and `bench_q4`.
 
-## 40.3 P3 — Strict Evidence Labels (Reconciling Section 0)
+## 40.3 P3 — Strict Evidence Labels (Reconciling the earlier evidence-label baseline)
 
 | Step | Evidence Label | Notes |
 |---|---|---|
 | Step 1 | `SPEC-FROZEN` | Problem definition & attacker model frozen. |
 | Step 2 | `SPEC-FROZEN` | Not yet tested end-to-end. |
-| Step 3 | `CONDITIONAL-PROVED` / pointer to Sec. 35.4–35.6 | Reconciles Section 0 with the history-preserving reversible construction in Sec. 35.4–35.6. |
+| Step 3 | `CONDITIONAL-PROVED` / pointer to Sec. 35.4–35.6 | Reconciles the earlier evidence-label baseline with/g the history-preserving reversible construction in Sec. 35.4–35.6. |
 | Step 4 | `EXHAUSTED-SEARCH` / `TESTED-REPRODUCIBLE` | Explicitly **not** a lower-bound proof. |
 | Step 5 | `ASSUMED/CONJECTURAL` | Exact-binary sequentiality is **not** proved. |
 | Step 6 | `IN PROGRESS` | Reconciles Sec. 0 with Sec. 48; `step6_directional_ISD_screen.csv` is quarantined (`UNREPRODUCED — DO NOT CITE`). |
@@ -7095,7 +7095,7 @@ By Markov's inequality,
 
 Thus, in the stated random-code model, with probability at least `1-2^-235.67`, every nonzero row-space codeword of weight at most 75 has `gamma=1`.
 
-Consequently, its polar rank follows the parity-dependent formula in Section 52.3.
+Consequently, its polar rank follows the parity-dependent formula in Section 40.6.3.
 
 **Status: PROVEN probabilistically under the random-code model.**
 
@@ -7306,11 +7306,11 @@ The next plausible attack improvement was to exploit the fact that a single Ster
 
 The target-scale random-code screen does not show such a large amortization effect.
 
-For the Section 61 Stern point [640,320], W=75, ell=25, p=8:
+For the Section 41 Stern point [640,320], W=75, ell=25, p=8:
 - expected weight-75 row-space words: 600.5817195, log2 = 9.23021675;
 - Stern pattern probability for a fixed weight-75 word: log2(P) = -53.35702809;
 - expected weight-75 hits per valid information-set round: 2^-44.12681134 = 5.2060e-14;
-- per-round work exponent from the Section 61 model: 25.13885028;
+- per-round work exponent from the Section 41 model: 25.13885028;
 - multiplicity-adjusted Stern exponent: 78.49587838 - 9.23021675 = 69.26566162.
 
 Thus, under this model, a target-scale Stern round is overwhelmingly a zero-hit event. List reuse cannot materially lower the leading exponent by returning many solutions from the same round.
@@ -7334,7 +7334,7 @@ Interpretation:
 - [Certain] This does not prove the actual structured L1 row space has the same multiplicity distribution.
 - [Certain] No inversion algorithm or o(T) endpoint fast-forward has been demonstrated.
 
-The older Section 56 ~2^60.445 quantity remains only a simplified fixed-support probability/list-size proxy; it is not the current optimized Stern total-cost estimate. The current optimized screen is Section 61's 2^69.2657 before the constant information-set rejection correction.
+The older the earlier ~2^60.445 quantity remains only a simplified fixed-support probability/list-size proxy; it is not the current optimized Stern total-cost estimate. The current optimized screen is Section 41's 2^69.2657 before the constant information-set rejection correction.
 
 The attack chain remains:
 

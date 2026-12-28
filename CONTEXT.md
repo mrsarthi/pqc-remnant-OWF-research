@@ -114,176 +114,6 @@ For every direction, identify:
 
 ---
 
-# 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
-
-This is the current concrete hypergraph investigation.
-
-It is a benchmark and experimental research track, not a claim of a newly discovered cryptographic primitive.
-
-## 6.1 Current CSP construction
-
-The chosen benchmark is a planted regular locked CSP.
-
-Parameters:
-
-- n Boolean variables.
-- Every variable has degree L = 5.
-- Every hyperedge contains 12 distinct variables.
-- Every hyperedge requires exactly 6 selected variables.
-- Number of hyperedges: M = 5n/12.
-- The planted assignment is balanced.
-- Each hyperedge contains 6 variables from each planted colour class.
-
-The public object is the hypergraph. The planted assignment is retained only as a hidden evaluation witness.
-
-The inversion problem is to find ANY binary vector z satisfying:
-
-For every hyperedge e:
-
-sum of z_i over i in e = 6.
-
-The attacker does not need to recover the planted assignment.
-
-## 6.2 Sampler
-
-The recorded sampler uses a stub-shuffle configuration procedure:
-
-1. Split variables into two equal planted colour classes.
-2. Give every variable exactly 5 distinguishable stubs.
-3. Randomly shuffle and allocate stubs into labelled factors with six sockets per colour class.
-4. Reject any factor containing a repeated variable.
-5. Pair the factor structures from the two classes.
-6. Randomly permute public vertex labels.
-
-The procedure is intended to sample uniformly from the labelled simple biregular factor graphs under the specified configuration model, conditioned on simplicity.
-
-Every generated instance must pass integrity checks:
-
-- Each factor has 12 distinct variables.
-- Each variable has degree 5.
-- The planted assignment is balanced.
-- Every factor has exactly six selected variables.
-- The serialized instance agrees with its SAT/CNF encoding.
-
-## 6.3 Prior art
-
-This is not a novel CSP family.
-
-Relevant prior work:
-
-Zdeborová and Krzakala, 2011 — *Quiet Planting in the Locked Constraint Satisfaction Problems.*
-
-The paper studies planted locked CSPs and regions where planted solutions may be difficult to recover using statistical-physics analysis.
-
-Its results do not provide a cryptographic lower bound for our exact sampler.
-
-The benchmark is being retained to evaluate attacks, not to claim a new cryptographic assumption.
-
-## 6.4 Algebraic structure
-
-Every exact constraint has integer sum 6.
-
-Reducing modulo 2 gives:
-
-A z = 0 over GF(2),
-
-where A is the hypergraph incidence matrix.
-
-For the tested degree-5 instances, observed rank and nullity were:
-
-rank = 5n/12
-
-nullity = 7n/12.
-
-Examples:
-
-| n | Rank | Nullity |
-|---:|---:|---:|
-| 60 | 25 | 35 |
-| 72 | 30 | 42 |
-| 84 | 35 | 49 |
-| 96 | 40 | 56 |
-| 108 | 45 | 63 |
-| 120 | 50 | 70 |
-| 132 | 55 | 77 |
-| 144 | 60 | 84 |
-| 168 | 70 | 98 |
-| 192 | 80 | 112 |
-| 216 | 90 | 126 |
-
-These values are recorded for specific sampled instances. The observed rank pattern must not be promoted to a universal theorem without proof.
-
-## 6.5 CryptoMiniSat environment
-
-The user installed CryptoMiniSat 5.18.1 through the `pycryptosat` Python package.
-
-The installation was performed offline and smoke-tested successfully.
-
-Local environment:
-
-- Windows 11.
-- HP Pavilion Gaming Laptop 15-ec1xxx.
-- AMD Ryzen 5 4600H, 6 cores / 12 threads.
-- 16 GB RAM.
-- NVIDIA GTX 1650 Ti, 4 GB VRAM.
-- Python 3.13.9, 64-bit.
-- `pycryptosat` 5.18.1.
-- Project directory: `C:\Users\wfors\Desktop\Scripts\mobius-research`.
-
-## 6.6 n=96 attack results
-
-The independent-instance campaign tested four n=96 hypergraphs.
-
-Fastest successful results:
-
-| Instance seed | Configuration | Time | Result |
-|---|---|---:|---|
-| 20261222096 | Explicit XOR | 42.810 s | Valid alternative |
-| 20261222097 | Explicit XOR | 156.898 s | Valid alternative |
-| 20261222098 | Explicit XOR, solver seed 2 | 37.450 s | Valid alternative |
-| 20261222099 | CNF-only | 282.734 s | Valid alternative |
-
-All successful assignments were independently validated against the exact integer constraints and their CNF encodings.
-
-They were alternative valid assignments, not the planted assignment or its complement.
-
-Additional observations:
-
-- n=96 instance 20261222098 varied significantly across solver seeds.
-- Instance 20261222099 timed out in every configuration at 60 seconds, but CNF-only solved it at the 300-second limit.
-- Explicit XOR timed out at 300 seconds on that same instance.
-- Timeouts remain UNKNOWN, not UNSAT.
-- Explicit XOR was not consistently better than CNF-only.
-
-### Interpretation
-
-The CSP is not trivially solved by the tested solver at n=96.
-
-However, all four tested instances were eventually solved by CryptoMiniSat.
-
-This is evidence about a particular solver and sampler, not a proof of asymptotic hardness or cryptographic security.
-
-## 6.7 n=108 campaign status
-
-Luna reported that no n=108 tests had been started as of the latest report.
-
-A controlled campaign was recommended:
-
-- Four independent n=108 instances.
-- CNF-only and explicit-XOR configurations.
-- Three solver seeds per configuration.
-- Initial runtime cap of 60 seconds.
-- No automatic escalation to 300 seconds.
-
-This is a proposed experiment, not a completed experiment or a confirmed active run.
-
-The purpose is to obtain one more standalone CSP scaling checkpoint, not to scale indefinitely.
-
-The decision to proceed with n=108 remains pending explicit confirmation.
-
----
-
-
 # 2. SPEEDSTER / REMNANT ANALOGY AND ARCHITECTURAL HISTORY
 
 # 3. SPEEDSTER / TIME WRATH ARCHITECTURE
@@ -2772,7 +2602,178 @@ Do not claim total delay L*T until this is established.
 
 # 3. L1 — COMPLETE RESEARCH RECORD
 
-## 3.1 General research roadmap and standards
+## 3.1 L1 original mathematical benchmark
+
+# 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
+
+This is the current concrete hypergraph investigation.
+
+It is a benchmark and experimental research track, not a claim of a newly discovered cryptographic primitive.
+
+## 6.1 Current CSP construction
+
+The chosen benchmark is a planted regular locked CSP.
+
+Parameters:
+
+- n Boolean variables.
+- Every variable has degree L = 5.
+- Every hyperedge contains 12 distinct variables.
+- Every hyperedge requires exactly 6 selected variables.
+- Number of hyperedges: M = 5n/12.
+- The planted assignment is balanced.
+- Each hyperedge contains 6 variables from each planted colour class.
+
+The public object is the hypergraph. The planted assignment is retained only as a hidden evaluation witness.
+
+The inversion problem is to find ANY binary vector z satisfying:
+
+For every hyperedge e:
+
+sum of z_i over i in e = 6.
+
+The attacker does not need to recover the planted assignment.
+
+## 6.2 Sampler
+
+The recorded sampler uses a stub-shuffle configuration procedure:
+
+1. Split variables into two equal planted colour classes.
+2. Give every variable exactly 5 distinguishable stubs.
+3. Randomly shuffle and allocate stubs into labelled factors with six sockets per colour class.
+4. Reject any factor containing a repeated variable.
+5. Pair the factor structures from the two classes.
+6. Randomly permute public vertex labels.
+
+The procedure is intended to sample uniformly from the labelled simple biregular factor graphs under the specified configuration model, conditioned on simplicity.
+
+Every generated instance must pass integrity checks:
+
+- Each factor has 12 distinct variables.
+- Each variable has degree 5.
+- The planted assignment is balanced.
+- Every factor has exactly six selected variables.
+- The serialized instance agrees with its SAT/CNF encoding.
+
+## 6.3 Prior art
+
+This is not a novel CSP family.
+
+Relevant prior work:
+
+Zdeborová and Krzakala, 2011 — *Quiet Planting in the Locked Constraint Satisfaction Problems.*
+
+The paper studies planted locked CSPs and regions where planted solutions may be difficult to recover using statistical-physics analysis.
+
+Its results do not provide a cryptographic lower bound for our exact sampler.
+
+The benchmark is being retained to evaluate attacks, not to claim a new cryptographic assumption.
+
+## 6.4 Algebraic structure
+
+Every exact constraint has integer sum 6.
+
+Reducing modulo 2 gives:
+
+A z = 0 over GF(2),
+
+where A is the hypergraph incidence matrix.
+
+For the tested degree-5 instances, observed rank and nullity were:
+
+rank = 5n/12
+
+nullity = 7n/12.
+
+Examples:
+
+| n | Rank | Nullity |
+|---:|---:|---:|
+| 60 | 25 | 35 |
+| 72 | 30 | 42 |
+| 84 | 35 | 49 |
+| 96 | 40 | 56 |
+| 108 | 45 | 63 |
+| 120 | 50 | 70 |
+| 132 | 55 | 77 |
+| 144 | 60 | 84 |
+| 168 | 70 | 98 |
+| 192 | 80 | 112 |
+| 216 | 90 | 126 |
+
+These values are recorded for specific sampled instances. The observed rank pattern must not be promoted to a universal theorem without proof.
+
+## 6.5 CryptoMiniSat environment
+
+The user installed CryptoMiniSat 5.18.1 through the `pycryptosat` Python package.
+
+The installation was performed offline and smoke-tested successfully.
+
+Local environment:
+
+- Windows 11.
+- HP Pavilion Gaming Laptop 15-ec1xxx.
+- AMD Ryzen 5 4600H, 6 cores / 12 threads.
+- 16 GB RAM.
+- NVIDIA GTX 1650 Ti, 4 GB VRAM.
+- Python 3.13.9, 64-bit.
+- `pycryptosat` 5.18.1.
+- Project directory: `C:\Users\wfors\Desktop\Scripts\mobius-research`.
+
+## 6.6 n=96 attack results
+
+The independent-instance campaign tested four n=96 hypergraphs.
+
+Fastest successful results:
+
+| Instance seed | Configuration | Time | Result |
+|---|---|---:|---|
+| 20261222096 | Explicit XOR | 42.810 s | Valid alternative |
+| 20261222097 | Explicit XOR | 156.898 s | Valid alternative |
+| 20261222098 | Explicit XOR, solver seed 2 | 37.450 s | Valid alternative |
+| 20261222099 | CNF-only | 282.734 s | Valid alternative |
+
+All successful assignments were independently validated against the exact integer constraints and their CNF encodings.
+
+They were alternative valid assignments, not the planted assignment or its complement.
+
+Additional observations:
+
+- n=96 instance 20261222098 varied significantly across solver seeds.
+- Instance 20261222099 timed out in every configuration at 60 seconds, but CNF-only solved it at the 300-second limit.
+- Explicit XOR timed out at 300 seconds on that same instance.
+- Timeouts remain UNKNOWN, not UNSAT.
+- Explicit XOR was not consistently better than CNF-only.
+
+### Interpretation
+
+The CSP is not trivially solved by the tested solver at n=96.
+
+However, all four tested instances were eventually solved by CryptoMiniSat.
+
+This is evidence about a particular solver and sampler, not a proof of asymptotic hardness or cryptographic security.
+
+## 6.7 n=108 campaign status
+
+Luna reported that no n=108 tests had been started as of the latest report.
+
+A controlled campaign was recommended:
+
+- Four independent n=108 instances.
+- CNF-only and explicit-XOR configurations.
+- Three solver seeds per configuration.
+- Initial runtime cap of 60 seconds.
+- No automatic escalation to 300 seconds.
+
+This is a proposed experiment, not a completed experiment or a confirmed active run.
+
+The purpose is to obtain one more standalone CSP scaling checkpoint, not to scale indefinitely.
+
+The decision to proceed with n=108 remains pending explicit confirmation.
+
+---
+
+## 3.2 General research roadmap and standards
 
 # 0. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
 
@@ -3495,7 +3496,7 @@ The forward process must be efficient, and the corresponding any-valid-preimage 
 ---
 
 
-## 3.2 L1 direction-specific benchmark and execution roadmap
+## 3.3 L1 direction-specific benchmark and execution roadmap
 
 # 4. RESEARCH ROADMAP AND EXECUTION STRATEGY
 
@@ -3833,7 +3834,7 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 ---
 
 
-## 3.3 L1 quantum, algebraic, inversion, and attack research
+## 3.4 L1 quantum, algebraic, inversion, and attack research
 
 # 29. Quantum Attack Phase (2026-12-24)
 
@@ -7297,7 +7298,7 @@ The governing distinction remains:
 No changes to the original roadmap completion criteria are authorized by this result.
 
 
-## 3.4 Final L1 multi-solution / low-weight-basis audit
+## 3.5 Final L1 multi-solution / low-weight-basis audit
 
 # 66. Multi-Solution Stern / List-Reuse Audit (2026-12-28)
 

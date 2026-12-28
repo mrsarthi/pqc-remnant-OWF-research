@@ -7837,3 +7837,83 @@ The next step is stronger than vertex cover: measure treewidth/pathwidth-style e
 If induced width remains close to d, the current variable-elimination lead is likely a finite-size artifact. If it remains materially below the controls and scales favorably, this becomes a serious attack path.
 
 **Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen. No security level is claimed.**
+
+
+# 60. Treewidth / Induced-Width and Stronger Attack Audit (2026-12-28)
+
+## 60.1 Main result
+
+The direct variable-elimination attack does not scale favorably. The stronger reason is that the union quadratic-support graph becomes essentially complete at target-relevant dimensions.
+
+For H=A0 in F2^(n x 2n) and V a basis of ker(H), the first-stage polar matrices are P_i = V^T diag(H_i) V. Their union quadratic graph has edge (a,b) iff some row of V contains both coordinates a,b, equivalently iff the integer Gram support of V^T V contains (a,b).
+
+For dense random V, a fixed pair is absent with probability approximately (3/4)^n, so the expected number of missing edges is C(n,2)(3/4)^n.
+
+## 60.2 Induced-width scaling
+
+Fresh random full-rank instances gave:
+
+| n | observed union edges | induced width |
+|---:|---:|---:|
+| 16 | 119-120 of 120 | 14-15 |
+| 32 | 494-496 of 496 | 30-31 |
+| 64 | 2016 of 2016 | 63 |
+| 128 | 8128 of 8128 | 127 |
+| 160 | 12720 of 12720 | 159 |
+| 240 | 28680 of 28680 | 239 |
+| 320 | 51040 of 51040 | 319 |
+
+At n=64 and above the sampled graphs were complete. Since K_n has exact treewidth n-1, there is no variable ordering that reduces the quadratic elimination width once the graph is complete.
+
+Expected missing-edge counts under the dense-random support model are approximately 1.20 at n=16, 0.0498 at n=32, 2.0e-5 at n=64, 8.3e-13 at n=128, and 5.3e-36 at n=320.
+
+Thus K_320 is overwhelmingly expected under the random-code support model, rather than a sampling accident.
+
+For K_320, both minimum vertex cover and exact treewidth are 319. Ordinary quadratic-support variable elimination therefore requires essentially 2^319 branches.
+
+## 60.3 Toy min-fill comparison
+
+At n=8,10,12, min-fill and minimum-degree gave the same maximum induced widths on the tested systems. Mean maximum widths were:
+
+| n | structured | rank-matched random |
+|---:|---:|---:|
+| 8 | 5.4 | 6.8 |
+| 10 | 8.2 | 9.0 |
+| 12 | 10.2 | 10.9 |
+
+Mean sums of elimination widths were 24.6 vs 27.65 at n=8, 42.3 vs 45.0 at n=10, and 63.15 vs 66.0 at n=12. The advantage shrinks rather than grows.
+
+## 60.4 Stronger degree-3 XL/Macaulay screen
+
+A degree-3 XL/Macaulay linearization was also tested: each quadratic equation and each variable-times-equation multiple was represented as a linear equation in Boolean monomials through degree 3. Twenty independent instances were tested at n=5,...,10 against rank-matched random alternating-quadratic controls.
+
+Mean linearization ranks:
+
+| n | structured | control | control-structured |
+|---:|---:|---:|---:|
+| 5 | 21.6 | 23.85 | 2.25 |
+| 6 | 36.15 | 39.55 | 3.40 |
+| 7 | 53.95 | 55.90 | 1.95 |
+| 8 | 71.35 | 72.00 | 0.65 |
+| 9 | 89.65 | 90.00 | 0.35 |
+| 10 | 109.90 | 110.00 | 0.10 |
+
+The difference disappears with dimension. This gives no evidence of a persistent degree-3 XL advantage.
+
+## 60.5 Attack triage
+
+Deprioritize ordinary quadratic-support variable elimination, treewidth-based sparse elimination, simple equation ordering by polar rank, naive common-radical elimination, and the assumption that low rank automatically creates excess preimages.
+
+Prioritize:
+
+1. target-relevant Dumer/MMT/BJMM-style ISD cost analysis for recovering independent low-weight words;
+2. dedicated coefficient-space MinRank/rank-decomposition attack;
+3. degree-4/5 Macaulay rank-growth experiments;
+4. hybrid low-rank-normal-form plus partial elimination;
+5. quantum acceleration only after a classical attack cost is established.
+
+## 60.6 Security interpretation
+
+Structural anomaly is established: the quadratic pencil has an unusual low-rank spectrum and low-weight codewords may be recoverable. Inversion weakness is not established: direct variable elimination collapses at target dimensions and degree-3 XL shows no persistent advantage.
+
+**Step 6 remains IN PROGRESS. Candidate (n,ell,k,q)=(320,2,640,4) remains UNFROZEN. No 128-bit claim is established.**

@@ -7917,3 +7917,84 @@ Prioritize:
 Structural anomaly is established: the quadratic pencil has an unusual low-rank spectrum and low-weight codewords may be recoverable. Inversion weakness is not established: direct variable elimination collapses at target dimensions and degree-3 XL shows no persistent advantage.
 
 **Step 6 remains IN PROGRESS. Candidate (n,ell,k,q)=(320,2,640,4) remains UNFROZEN. No 128-bit claim is established.**
+
+
+# 61. Target-Scale ISD / Low-Weight-Basis Cost Audit (2026-12-28)
+
+## 61.1 Purpose and model
+
+Section 60 eliminated ordinary quadratic-support elimination as a plausible target-scale shortcut. The next attack path is:
+
+low-weight codeword discovery -> independent low-rank basis recovery -> specialized MinRank/MQ attack.
+
+Target screen: [640,320], W=75. Under the random-code model,
+
+log2 E[A_75] = log2(C(640,75)) - 320 = 9.23021675,
+
+so E[A_75] = 600.5817 expected weight-75 row-space words.
+
+The zero-syndrome setting is a low-weight-codeword search. The multiplicity adjustment used here treats the expected 600 words as approximately Poisson/independent at the information-set level. This is a first-order random-code heuristic, not a target security estimate.
+
+## 61.2 Generic ISD results
+
+The concrete Prange/Stern/MMT/BJMM formulas were optimized at N=640,K=320,W=75. The literature basis is the concrete ISD survey of Biasse et al.; it explicitly warns that dense-error asymptotic gains should not simply be applied to sparse-error cryptographic parameters.
+
+### Prange
+
+Fixed-support:
+- classical: 2^82.1002;
+- quantum Grover screen: 2^41.0501.
+
+After first-order multiplicity adjustment by 600.5817:
+- classical any-word screen: 2^72.8699;
+- quantum any-word screen: 2^36.4350.
+
+Explicit information-set invertibility probability contributes about 1.7919 classical bits, or 0.8960 quantum bits, if singular draws are counted.
+
+### Stern
+
+Full concrete windowed Stern optimization found:
+- ell=25;
+- p=8.
+
+Results:
+- fixed-support classical: 2^78.4959;
+- multiplicity-adjusted classical: 2^69.2657;
+- fixed-support quantum: 2^43.3915;
+- multiplicity-adjusted quantum: 2^38.7764.
+
+Including the constant invertibility correction gives approximately 2^71.06 classical and 2^39.67 quantum.
+
+This corrects the interpretation of Section 55: the earlier ~2^69.675 value was a fixed-support probability/list-size proxy, not a complete Stern total-cost estimate.
+
+### MMT
+
+The simplified two-level MMT optimizer does not beat Prange/Stern at W=75. The global minimum degenerates to p=0/Prange at 2^72.8699 after multiplicity adjustment. The best nonzero-p point found was ell=14,p=2 at about 2^80.68 classical in the same first-order model.
+
+### BJMM
+
+The simplified two-level BJMM screen also does not beat Prange/Stern. The best non-degenerate point found was approximately ell=0,p=4,epsilon=1 at about 2^86.15 classical after multiplicity adjustment.
+
+These MMT/BJMM numbers are only the stated two-level formulas; they do not rule out more elaborate tree-depth, nearest-neighbor, or concrete implementation variants.
+
+## 61.3 Security interpretation
+
+The immediate conclusion is not that the candidate has 69- or 72-bit security. These are generic random-code attack screens under a multiplicity heuristic. They omit target-specific structure, rank-accumulation effects, memory constraints, implementation constants, dependencies among low-weight words, and the cost of converting recovered words into an actual inversion attack.
+
+The real unresolved quantity is the cost to obtain an independent low-rank basis. Section 57 showed full-rank recovery at toy scale when the search schedule covered the successive-minima range, but no target-scale rank-accumulation result exists.
+
+A deliberately optimistic uniform-vector sanity model would need about 321.6 discovered vectors to span a 320-dimensional space, but this is not a target attack estimate because the low-weight subset need not be uniformly distributed and one ISD round can return multiple candidates.
+
+## 61.4 Next attack
+
+The next experiment is therefore a combined ISD + basis-recovery + coefficient-space MinRank audit:
+
+1. run optimized low-weight search while maintaining an incremental basis;
+2. measure cost to ranks 1,2,4,8,...,320;
+3. reconstruct the recovered polar pencil;
+4. solve coefficient-space MinRank/rank-decomposition;
+5. compare with matched random symmetric pencils;
+6. test low-rank normal forms and hybrid elimination;
+7. only if a solver-level reduction appears, propagate it to one-step inversion.
+
+**Step 6 remains IN PROGRESS. Candidate (320,2,640,4) remains UNFROZEN. No 128-bit claim is established.**

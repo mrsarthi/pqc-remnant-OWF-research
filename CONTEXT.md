@@ -173,7 +173,7 @@ Every previously created particle continues moving and developing its own future
 
 This is an essential property of the architecture.
 
-The number of required Wraths has not been decided. We need a mathematical reason for determining the required number rather than selecting an arbitrary fixed count.
+The number of required Time Remnants has not been decided. We need a mathematical reason for determining the required number rather than selecting an arbitrary fixed count.
 
 An earlier illustration used one original and five Time Remnants. Five is illustrative, not a finalized parameter.
 
@@ -244,7 +244,7 @@ The attacker pursues, captures, or discovers the fake and believes the search ha
 
 The fake therefore provides a false conclusion to the attacker's search.
 
-The exact mechanism for constructing and identifying this fake needle has not been decided. It may be one of the Time Wraths, but this needs to be specified.
+The exact mechanism for constructing and identifying this fake needle has not been decided. It may be one of the Time Remnants, but this needs to be specified.
 
 ### Combined strategy — Confirmed intention
 
@@ -289,7 +289,7 @@ Assume the attacker:
 
 - Knows the complete public construction and mathematical rules.- Can observe the public outputs and available signals.
 - Can simulate the forward process.
-- Can create as many pursuers as we create Time Wraths.
+- Can create as many Time Wraths (pursuers) as we create Time Remnants.
 - Can search for any valid explanation or preimage.
 - Can exploit common histories, repeated observations, state compression, branching, or other structural weaknesses.
 
@@ -328,7 +328,7 @@ The following are confirmed conceptual decisions:
 10. The genuine particle must reach D.
 11. The concealment strategy combines disguising the genuine particle and planting a false needle.
 12. The original eventually leaves the 2D haystack.
-13. The attacker can create as many pursuers as we create Time Remnants.
+13. The attacker can deploy as many Time Wraths (pursuers) as we create Time Remnants.
 
 These rules define the conceptual architecture, not a finalized mathematical implementation.
 

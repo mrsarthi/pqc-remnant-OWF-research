@@ -7761,3 +7761,79 @@ Interpretation: simply exposing low-rank equations first does not produce a repr
 The next research action is a direct specialized-pencil experiment: construct the recovered low-rank quadratic pencil, enumerate low-rank coefficient combinations, test dedicated rank-decomposition/MinRank recovery, compare against random symmetric pencils with matched dimensions/rank spectra, and test whether the recovered pencil enables coordinate restriction or variable elimination.
 
 **Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen.**
+
+
+# 59. Direct Variable-Elimination Attack Audit (2026-12-28)
+
+## 59.1 Attack definition
+
+The next attack was made explicit rather than inferred from Groebner equation ordering. For the first-stage Boolean MQ system, construct the union graph G_Q whose vertices are Boolean variables and whose edge (i,j) exists when any equation contains the quadratic monomial x_i*x_j.
+
+If S is a vertex cover of G_Q, fixing the variables in S removes every quadratic monomial among the remaining variables. The complete system is then affine-linear in the remaining variables and can be solved by Gaussian elimination over F_2.
+
+Therefore an exact variable-elimination attack has cost approximately 2^tau * poly(d), where tau is the minimum vertex-cover size of G_Q.
+
+This is a genuine direct elimination algorithm, not an equation-ordering proxy.
+
+## 59.2 Rank-matched control
+
+For each structured instance, a random alternating-quadratic control was generated with the same per-equation polar ranks. Linear terms were random and the constant term was chosen so that z=0 was a planted root.
+
+The experiment is toy-scale only.
+
+## 59.3 Results
+
+Ten independent instances were measured for n=4,...,10, with five additional instances for n=11,12.
+
+| n | structured mean tau | control mean tau | gain | structured mean edges | control mean edges |
+|---:|---:|---:|---:|---:|---:|
+| 4 | 2.1 | 2.2 | 0.1 | 4.1 | 5.1 |
+| 5 | 2.6 | 3.5 | 0.9 | 6.1 | 9.5 |
+| 6 | 3.8 | 4.6 | 0.8 | 10.8 | 14.4 |
+| 7 | 5.0 | 5.5 | 0.5 | 18.3 | 20.4 |
+| 8 | 5.9 | 6.9 | 1.0 | 24.5 | 27.9 |
+| 9 | 7.0 | 7.8 | 0.8 | 32.2 | 35.8 |
+| 10 | 7.9 | 9.0 | 1.1 | 41.5 | 45.0 |
+| 11 | 9.4 | 9.8 | 0.4 | 53.2 | 54.8 |
+| 12 | 10.2 | 11.0 | 0.8 | 63.2 | 66.0 |
+
+The structured system consistently has a somewhat smaller quadratic-support graph and therefore a somewhat smaller exact vertex-cover elimination exponent. At n=10 the mean exponent is about 7.9 instead of 9.0, a reduction of about 1.1 bits.
+
+## 59.4 Root-count sanity check
+
+The exact vertex-cover solver was also used to count roots. No reproducible root-multiplicity explosion appeared relative to the planted random controls. The earlier full-equation planted-root audit measured structured versus random means of 1.90 vs 1.87 at n=4, 2.20 vs 1.83 at n=5, 1.70 vs 2.30 at n=6, and 1.83 vs 1.73 at n=7.
+
+Thus the current signal is tied to quadratic-support geometry rather than an obvious excess of preimages.
+
+## 59.5 Interpretation
+
+The result establishes a real direct variable-elimination signal at toy scale: the structured system has a smaller union quadratic graph than the rank-matched random control, and minimum vertex cover gives an exact 2^tau-style elimination algorithm.
+
+The advantage is modest. Across the tested range it is roughly 0.4-1.1 bits in the mean vertex-cover exponent, not an exponential-collapse phenomenon.
+
+This is stronger evidence than the earlier equation-ordering experiment because it measures a concrete attack algorithm.
+
+However, it does NOT establish:
+
+- target-scale security or insecurity;
+- asymptotic behavior at d=320;
+- sublinear growth of tau;
+- polynomial-time inversion;
+- a quantum speedup;
+- a 128-bit security level.
+
+## 59.6 New attack metric
+
+The correct object to track is now
+
+`tau(G_Q)` = minimum vertex-cover size of the union quadratic-interaction graph.
+
+The previous common-radical experiment asked whether several low-rank forms jointly leave a large radical. That was nearly negative. The vertex-cover experiment asks whether a small set of variables hits every quadratic interaction. The current data says there is a small finite-size advantage, but not a demonstrated asymptotic weakness.
+
+## 59.7 Next experiment
+
+The next step is stronger than vertex cover: measure treewidth/pathwidth-style elimination width and fill-in using exact minimum-degree and min-fill orderings at toy dimensions, compare structured and rank-matched controls, and then execute actual symbolic quadratic elimination using the resulting ordering.
+
+If induced width remains close to d, the current variable-elimination lead is likely a finite-size artifact. If it remains materially below the controls and scales favorably, this becomes a serious attack path.
+
+**Step 6 remains IN PROGRESS. The candidate (n,ell,k,q)=(320,2,640,4) remains unfrozen. No security level is claimed.**

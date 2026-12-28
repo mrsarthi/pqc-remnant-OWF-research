@@ -8063,3 +8063,43 @@ Interpretation:
 
 The reproducibility artifacts are in:
 03_Direction 1-State Dependent Hypergraph Rewriting/step6_hybrid_low_rank_partial_elimination_current_batch_2026-12-28/
+
+
+# 64. Target-Scale Low-Weight-Basis Recovery Cost Audit (2026-12-28)
+
+The next question was whether obtaining several independent low-weight forms materially costs more than obtaining one. Under the existing random [640,320] code model:
+
+- Expected exact weight-75 row-space words: 600.5817; log2 = 9.23021675.
+- Simplified Stern optimum remains ell=25, p=8.
+- Multiplicity-adjusted any-word classical screen: 2^69.2657.
+- Multiplicity-adjusted quantum screen: 2^38.7764.
+- Information-set rejection adds about 1.7919 classical bits and 0.8960 quantum bits.
+
+Assuming discovered weight-75 words behave like random vectors in the 320-dimensional row space, after rank r the next word is independent with probability 1-2^(r-320). Expected discovery multipliers are essentially t for small t:
+
+| independent words | expected discoveries | classical exponent | quantum screen exponent |
+|---:|---:|---:|---:|
+| 1 | 1.0000 | 71.06 | 39.67 |
+| 2 | 2.0000 | 72.06 | 40.67 |
+| 4 | 4.0000 | 73.06 | 41.67 |
+| 8 | 8.0000 | 74.06 | 42.67 |
+| 16 | 16.0000 | 75.06 | 43.67 |
+| 32 | 32.0000 | 76.06 | 44.67 |
+| 64 | 64.0000 | 77.06 | 45.67 |
+| 128 | 128.0000 | 78.06 | 46.67 |
+| 256 | 256.0000 | 79.06 | 47.67 |
+| 320 | 321.6067 | 79.39 | 48.00 |
+
+A random-vector union bound gives failure probability below 2^-280 for 600 vectors to span F2^320. This is only a random-code model statement, not a target-scale fact about the actual structured row space.
+
+Interpretation:
+
+- [Likely] Four independent low-weight forms do not cost much more than one successful discovery under the stated heuristic: about two additional bits.
+- [Likely] Therefore, if the four-form hybrid solver advantage scaled to target dimensions, low-weight recovery would not automatically kill the attack.
+- [Certain] No target-scale inversion algorithm has been demonstrated.
+- [Certain] These exponents are exploratory attack screens, not security levels and not complete best-known ISD estimates.
+
+Step 6 remains IN PROGRESS. Candidate (320,2,640,4) remains UNFROZEN. The decisive next test is whether the four-form joint-radical/Macaulay signal persists with increasing d and non-cherry-picked low-weight bases.
+
+Reproducibility artifacts:
+03_Direction 1-State Dependent Hypergraph Rewriting/step6_lowweight_basis_cost_current_batch_2026-12-28/

@@ -114,11 +114,11 @@ For every direction, identify:
 
 ---
 
-# 2. SPEEDSTER / REMNANT ANALOGY AND ARCHITECTURAL HISTORY
+## Speedster / Remnant analogy and architectural history
 
-# 3. SPEEDSTER / TIME WRATH ARCHITECTURE
+# 2. SPEEDSTER / TIME REMNANT ARCHITECTURE AND TIME WRATH ATTACKER MODEL
 
-## 3.1 Inspiration
+## 2.1 Inspiration
 
 The architecture is inspired by the Time Remnants from the DCTV show *The Flash*.
 
@@ -128,13 +128,13 @@ We want to translate this concept into a mathematical construction.
 
 There is one genuine particle, the **Speedster**, whose objective is to travel from an initial point A to a destination D.
 
-It creates multiple decoys called **Time Wraths** or remnants.
+It creates multiple decoys called **Time Remnants**.
 
-The Wraths are intended to mislead the attackers, while the genuine particle reaches its destination.
+The **Time Remnants** are intended to mislead the **Time Wraths** (attackers), while the genuine particle reaches its destination.
 
 The analogy is inspiration only. The mathematical construction must have exact rules and a demonstrable computational property.
 
-## 3.2 Initial paths
+## 2.2 Initial paths
 
 Define:
 
@@ -145,11 +145,11 @@ Define:
 
 The original Speedster initially travels along F rather than immediately taking P.
 
-This allows it to create the Time Wraths before escaping towards D.
+This allows it to create the Time Remnants before escaping towards D.
 
 The exact mathematical representation of P and F has not been finalized.
 
-## 3.3 Sequential creation of Time Wraths
+## 2.3 Sequential creation of Time Remnants
 
 The creation process follows a chain:
 
@@ -161,7 +161,7 @@ R1 creates R2.
 
 R2 creates R3.
 
-The process continues until the required number of Wraths has been created.
+The process continues until the required number of Time Remnants has been created.
 
 **Confirmed rule: A parent remains active after creating its child.**
 
@@ -175,13 +175,13 @@ This is an essential property of the architecture.
 
 The number of required Wraths has not been decided. We need a mathematical reason for determining the required number rather than selecting an arbitrary fixed count.
 
-An earlier illustration used one original and five Wraths. Five is illustrative, not a finalized parameter.
+An earlier illustration used one original and five Time Remnants. Five is illustrative, not a finalized parameter.
 
-## 3.4 Shared history and divergent futures
+## 2.4 Shared history and divergent futures
 
 This is one of the defining properties of the architecture.
 
-When a particle creates a Time Wrath:
+When a particle creates a Time Remnant:
 
 1. The new Wrath inherits the history of its parent up to the moment of creation.
 2. Both particles therefore share the same past up to that point.
@@ -199,7 +199,7 @@ Whether the common history should be hidden, partially revealed, or publicly rep
 
 We must not assume that hiding history is necessarily useful. We need to evaluate what an attacker can reconstruct from any information we publish.
 
-## 3.5 Signals and false identities
+## 2.5 Signals and false identities
 
 Every apparent candidate sends a signal claiming:
 
@@ -213,14 +213,14 @@ The original must not become identifiable simply because it is the only particle
 
 Requirements:
 
-- The original and the Wraths must appear genuine.
+- The original and the Time Remnants must appear genuine.
 - Signals must not disclose the true identity.
 - Timing, route behaviour, repeated observations, or stable fingerprints must not reveal the original.
 - A public signal-generation rule must not give the attacker an easy way to distinguish the candidates.
 
 The exact signal mechanism has not been decided.
 
-## 3.6 Needle-in-a-haystack strategy
+## 2.6 Needle-in-a-haystack strategy
 
 We have discussed two related concealment approaches.
 
@@ -258,9 +258,9 @@ Both strategies are intended to work together:
 
 The particularly interesting possibility is that the original is no longer present in the 2D candidate space when the attacker completes its search.
 
-## 3.7 Plane switching and escape
+## 2.7 Plane switching and escape
 
-After the required number of Time Wraths has been created, the original changes course:
+After the required number of Time Remnants has been created, the original changes course:
 
 1. It leaves the false path F.
 2. It takes the genuine path P.
@@ -283,7 +283,7 @@ We need to investigate whether there is a genuine mathematical asymmetry, rather
 
 The exact plane-switching equations have not been recovered or finalized.
 
-## 3.8 Attacker model
+## 2.8 Attacker model
 
 Assume the attacker:
 
@@ -297,14 +297,14 @@ We must not rely on the attacker having fewer pursuers than there are decoys.
 
 If the architecture is intended for post-quantum cryptography, appropriate quantum attacks must also be considered later.
 
-## 3.9 Desired final outcome
+## 2.9 Desired final outcome
 
 The intended outcome is:
 
 - The genuine Speedster reaches D.
 - The original is not captured or intercepted.
-- The Time Wraths do not reach D.
-- The Wraths lead attackers towards false destinations.
+- The Time Remnants do not reach D.
+- The Time Remnants lead Time Wraths (attackers) towards false destinations.
 - The attacker can capture or eliminate decoys and falsely conclude that the original has been found.
 - The original has already escaped through the plane-switching mechanism.
 
@@ -312,15 +312,15 @@ The ideal mathematical outcome is exactly one genuine survivor reaching D, with 
 
 The precise mathematical meaning of capture, elimination, and survival must be defined in the final model.
 
-## 3.10 Confirmed architecture rules
+## 2.10 Confirmed architecture rules
 
 The following are confirmed conceptual decisions:
 
 1. There is one genuine original particle.
-2. Time Wraths are created sequentially in a parent-child chain.
+2. Time Remnants are created sequentially in a parent-child chain.
 3. Every parent remains active after creating its child.
-4. Each new Wrath inherits its parent's history up to creation.
-5. Each Wrath immediately develops a different future.
+4. Each new Time Remnant inherits its parent's history up to creation.
+5. Each Time Remnant immediately develops a different future.
 6. Every apparent candidate claims to be genuine through a signal.
 7. The original initially follows a false path F.
 8. The original eventually takes the genuine path P.
@@ -328,20 +328,20 @@ The following are confirmed conceptual decisions:
 10. The genuine particle must reach D.
 11. The concealment strategy combines disguising the genuine particle and planting a false needle.
 12. The original eventually leaves the 2D haystack.
-13. The attacker can create as many pursuers as we create Wraths.
+13. The attacker can create as many pursuers as we create Time Remnants.
 
 These rules define the conceptual architecture, not a finalized mathematical implementation.
 
-## 3.11 Unresolved architecture questions
+## 2.11 Unresolved architecture questions
 
-- How many Time Wraths are required?
+- How many Time Remnants are required?
 - How should that number be determined?
 - What exact mathematical process generates P and F?
 - How are the histories encoded?
 - Should history be hidden, partially exposed, or publicly represented?
 - How are the signals generated?
 - How can genuine and decoy signals be made indistinguishable?
-- Which Wrath acts as the fake needle?
+- Which Time Remnant acts as the fake needle?
 - How does the fake convince the attacker that the pursuit is over?
 - How does the original switch from 2D to 3D?
 - Can an attacker detect or reproduce the switch?
@@ -354,7 +354,7 @@ These rules define the conceptual architecture, not a finalized mathematical imp
 These questions must be answered before the architecture is considered a complete mathematical construction.
 
 
-### 3.12 Exact-copy creation and globally distinct futures
+### 2.12 Exact-copy creation and globally distinct futures
 
 **CONFIRMED WORKING ARCHITECTURAL RULE**
 
@@ -375,7 +375,7 @@ The mechanism must also guarantee globally distinct, non-colliding trajectories.
 
 The precise mathematical definition of a path collision (same position, same full state, or another condition) and the mechanism guaranteeing its impossibility remain to be formalized.
 
-### 3.13 Computational security objective
+### 2.13 Computational security objective
 
 **PRIMARY SECURITY GOAL**
 
@@ -399,7 +399,7 @@ The ultimate objective is to establish a precise any-valid-preimage problem for 
 
 Do not claim that brute force is the only possible attack merely because experiments have failed to find another one.
 
-### 3.14 Remnant hardness failure and architectural redirection
+### 2.14 Remnant hardness failure and architectural redirection
 
 **Date:** 2026-12-24
 
@@ -745,7 +745,7 @@ rejected independent-hardness claim.
 failure archive, and investigate L2 as a possible diversion and
 pursuit-delay mechanism.
 
-### 3.15 Time Remnant pursuit-delay audit (2026-12-24)
+### 2.15 Time Remnant pursuit-delay audit (2026-12-24)
 
 **Status:** NO-GO as a guaranteed pursuit-delay mechanism.
 
@@ -985,7 +985,7 @@ pursuit-delay hypothesis.
 
 This section is especially important because several mathematical prototypes were explored under similar names.
 
-They must not be confused with the current Speedster / Time Wrath concept.
+They must not be confused with the current Speedster / Time Remnant architecture, whose decoys are Time Remnants and whose attackers are Time Wraths.
 
 ## 7.1 Möbius construction
 
@@ -1119,7 +1119,7 @@ No plane-switching mechanism exists in this version.
 
 No finalized cryptographic security parameter or seed-to-initial-state encoding exists.
 
-**Status:** Historical prototype only. Do not silently merge it into the Speedster / Time Wrath architecture.
+**Status:** Historical prototype only. Do not silently merge it into the Speedster / Time Remnant architecture.
 
 ## 7.5 Historical compact-population interaction model
 
@@ -1211,11 +1211,11 @@ These experiments tested the information-leakage layer, not the full particle dy
 One illustration used:
 
 - One original Speedster.
-- Five Time Wraths.
+- Five Time Remnants.
 - Six apparent trajectories.
 - Five pursuers.
 
-The original took route A, while the Wraths took routes B, C, D, E, and F.
+The original took route A, while the Time Remnants took routes B, C, D, E, and F.
 
 The intended purpose was to see whether the original could remain concealed while the attacker pursued the decoys.
 
@@ -1233,7 +1233,7 @@ This is only a random-allocation result.
 
 It does not protect against an attacker who can identify the genuine route computationally.
 
-Therefore, simply increasing the number of Wraths is not sufficient.
+Therefore, simply increasing the number of Time Remnants is not sufficient.
 
 ## 9.3 Missing-signal leakage
 
@@ -1271,7 +1271,7 @@ A separate sandbox experiment tested whether a locked CSP could be combined with
 
 This was a new toy prototype reconstructed from high-level notes.
 
-It was NOT the exact historical remnant model and NOT the final Speedster / Time Wrath architecture.
+It was NOT the exact historical remnant model and NOT the final Speedster / Time Remnant architecture.
 
 ## 10.1 Toy model
 
@@ -1448,7 +1448,7 @@ As of 22 December 2026:
 
 ## Core architecture
 
-- The user has restated the original Speedster / Time Wrath concept.
+- The user has restated the original Speedster / Time Remnant concept.
 - The sequential parent-child creation chain is confirmed.
 - Every parent remains active after creating a child.
 - Shared history and divergent futures are core rules.
@@ -1493,7 +1493,7 @@ The user wants to investigate all six directions systematically:
 - It showed target binding can reduce solution multiplicity.
 - MITM defeated the toy remnant layer.
 - No hardness amplification was demonstrated.
-- The exact intended Speedster / Time Wrath construction has not yet been combined with the hypergraph in a faithful experiment.
+- The exact intended Speedster / Time Remnant construction has not yet been combined with the hypergraph in a faithful experiment.
 
 ## Overall conclusion
 
@@ -1507,7 +1507,7 @@ The research remains exploratory.
 
 The immediate priorities are:
 
-1. Finish recording the user's complete intended Speedster / Time Wrath rules.
+1. Finish recording the user's complete intended Speedster / Time Remnant rules.
 2. Resolve the remaining architecture questions without assumptions.
 3. Formalize the exact state, history, creation, signal, path, and plane-switching rules.
 4. Continue the systematic study of the six mathematical directions.
@@ -2602,7 +2602,7 @@ Do not claim total delay L*T until this is established.
 
 # 3. L1 — COMPLETE RESEARCH RECORD
 
-## 3.1 L1 original mathematical benchmark
+## 2.1 L1 original mathematical benchmark
 
 # 6. DIRECTION 1 — HYPERGRAPH / LOCKED-CSP BENCHMARK
 
@@ -2773,7 +2773,7 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 
 ---
 
-## 3.2 General research roadmap and standards
+## 2.2 General research roadmap and standards
 
 # 0. GOVERNING ROADMAP FROM CURRENT CONSTRUCTION TO QUANTUM-SECURE ED25519 ALTERNATIVE
 
@@ -3496,7 +3496,7 @@ The forward process must be efficient, and the corresponding any-valid-preimage 
 ---
 
 
-## 3.3 L1 direction-specific benchmark and execution roadmap
+## 2.3 L1 direction-specific benchmark and execution roadmap
 
 # 4. RESEARCH ROADMAP AND EXECUTION STRATEGY
 
@@ -3834,7 +3834,7 @@ The decision to proceed with n=108 remains pending explicit confirmation.
 ---
 
 
-## 3.4 L1 quantum, algebraic, inversion, and attack research
+## 2.4 L1 quantum, algebraic, inversion, and attack research
 
 # 29. Quantum Attack Phase (2026-12-24)
 
@@ -7298,7 +7298,7 @@ The governing distinction remains:
 No changes to the original roadmap completion criteria are authorized by this result.
 
 
-## 3.5 Final L1 multi-solution / low-weight-basis audit
+## 2.5 Final L1 multi-solution / low-weight-basis audit
 
 # 66. Multi-Solution Stern / List-Reuse Audit (2026-12-28)
 
